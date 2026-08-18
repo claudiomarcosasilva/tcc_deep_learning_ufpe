@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50002159020194036114005ID:_586420669_-_2026-05-28_18:11:58.2_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50002159020194036114005ID:_586420669_-_2026-05-28_18:11:58.2_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).txt",
+    "processo": "50002159020194036114005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": false
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "ALMIR APARECIDO CEPULVEDA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "ALMIR APARECIDO CEPULVEDA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: ANTONIO CARLOS BARBOSA DA SILVA - SP314560-A\nADVOGADO do(a) APELANTE: LEONARDO PAULO ANSILIERO VILA RAMIREZ - SP312382-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: ANTONIO CARLOS BARBOSA DA SILVA - SP314560-A\nADVOGADO do(a) APELADO: LEONARDO PAULO ANSILIERO VILA RAMIREZ - SP312382-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000215-90.2019.4.03.6114",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, ALMIR APARECIDO CEPULVEDA",
+    "polo_passivo": "ALMIR APARECIDO CEPULVEDA, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ANTONIO CARLOS BARBOSA DA SILVA - SP314560-A",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

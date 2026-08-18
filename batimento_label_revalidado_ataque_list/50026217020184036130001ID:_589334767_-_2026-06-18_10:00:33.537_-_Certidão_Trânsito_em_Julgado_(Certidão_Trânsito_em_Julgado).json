@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50026217020184036130001ID:_589334767_-_2026-06-18_10:00:33.537_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50026217020184036130001ID:_589334767_-_2026-06-18_10:00:33.537_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).txt",
+    "processo": "50026217020184036130001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "ALUIZIO FERREIRA DA COSTA"
+          ]
+        },
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "ADENICE GOMES FERREIRA DA COSTA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: FERNANDO GONCALVES DIAS - SP286841-S\nADVOGADO do(a) APELADO: HUGO GONCALVES DIAS - SP194212-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5002621-70.2018.4.03.6130",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "ADENICE GOMES FERREIRA DA COSTA",
+    "advogado": "FERNANDO GONCALVES DIAS - SP286841-S",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

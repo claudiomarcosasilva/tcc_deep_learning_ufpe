@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "50282119520254036100000ID:_588348470_-_2026-06-11_12:50:58.359_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50282119520254036100000ID:_588348470_-_2026-06-11_12:50:58.359_-_Certidão_(Certidão).txt",
+    "processo": "50282119520254036100000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "ISRAEL BELIZARIO DOS SANTOS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            ". SUPERINTENDENTE REGIONAL DO INSTITUTO NACIONAL DO SEGURO SOCIAL (INSS) - SUDESTE I - SÃO PAULO - SP"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: JOSE ESTANISLAU - SP277243\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5028211-95.2025.4.03.6100",
+    "polo_ativo": "ISRAEL BELIZARIO DOS SANTOS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, . SUPERINTENDENTE REGIONAL DO INSTITUTO NACIONAL DO SEGURO SOCIAL (INSS) - SUDESTE I - SÃO PAULO - SP",
+    "advogado": "JOSE ESTANISLAU - SP277243",
+    "tipo_documento": "MANDADO"
+  },
+  "corrida": "ataque_list"
+}

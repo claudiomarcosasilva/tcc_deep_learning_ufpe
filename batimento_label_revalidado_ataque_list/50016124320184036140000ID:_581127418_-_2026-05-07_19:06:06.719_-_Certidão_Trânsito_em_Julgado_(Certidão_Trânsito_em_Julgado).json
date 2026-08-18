@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50016124320184036140000ID:_581127418_-_2026-05-07_19:06:06.719_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50016124320184036140000ID:_581127418_-_2026-05-07_19:06:06.719_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).txt",
+    "processo": "50016124320184036140000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "VALDEMIR DE SOUZA MEDEIROS"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MARILEIDE DE SOUZA MEDEIROS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: ANA PAULA ROCA VOLPERT - SP373829\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5001612-43.2018.4.03.6140",
+    "polo_ativo": "VALDEMIR DE SOUZA MEDEIROS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ANA PAULA ROCA VOLPERT - SP373829",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

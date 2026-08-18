@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "50068007720214036183002ID:_594648837_-_2026-05-22_17:43:13.031_-_Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito_(Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50068007720214036183002ID:_594648837_-_2026-05-22_17:43:13.031_-_Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito_(Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito).txt",
+    "processo": "50068007720214036183002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "LUIZ CARLOS CARDOZO"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: JORGE HENRIQUE CARDOSO\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5006800-77.2021.4.03.6183",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "LUIZ CARLOS CARDOZO",
+    "advogado": "JORGE HENRIQUE CARDOSO",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

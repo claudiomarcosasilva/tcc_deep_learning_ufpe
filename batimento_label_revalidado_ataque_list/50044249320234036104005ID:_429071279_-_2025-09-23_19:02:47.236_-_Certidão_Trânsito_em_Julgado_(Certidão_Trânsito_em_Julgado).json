@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50044249320234036104005ID:_429071279_-_2025-09-23_19:02:47.236_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50044249320234036104005ID:_429071279_-_2025-09-23_19:02:47.236_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).txt",
+    "processo": "50044249320234036104005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": false
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "A. L. N. D. S."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "MARCELA MELO DO NASCIMENTO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: HERCULYS SILVA BARBOSA - SP412627-A\nADVOGADO do(a) APELANTE: GUILHERME FELIX PATROCINIO DOS SANTOS - SP410763-A\nREPRESENTANTE do(a) APELANTE: MARCELA MELO DO NASCIMENTO\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004424-93.2023.4.03.6104",
+    "polo_ativo": "A. L. N. D. S.",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "HERCULYS SILVA BARBOSA - SP412627-A",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

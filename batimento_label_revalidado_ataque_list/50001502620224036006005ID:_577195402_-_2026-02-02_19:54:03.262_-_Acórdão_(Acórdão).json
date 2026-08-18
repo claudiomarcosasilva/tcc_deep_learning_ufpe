@@ -1,0 +1,66 @@
+{
+  "arquivo_origem": "50001502620224036006005ID:_577195402_-_2026-02-02_19:54:03.262_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50001502620224036006005ID:_577195402_-_2026-02-02_19:54:03.262_-_Acórdão_(Acórdão).txt",
+    "processo": "50001502620224036006005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": false
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "BANCO BRADESCO SA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "PARTE RE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        },
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "JOAO RAMAO PEREIRA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: PAULO EDUARDO PRADO - SP182951-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: IOLANDA MICHELSEN PEREIRA\nADVOGADO do(a) APELADO: RAFAEL DOS SANTOS GOMES - MS28164-A\n",
+      "terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000150-26.2022.4.03.6006",
+    "polo_ativo": "BANCO BRADESCO SA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "PAULO EDUARDO PRADO - SP182951-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

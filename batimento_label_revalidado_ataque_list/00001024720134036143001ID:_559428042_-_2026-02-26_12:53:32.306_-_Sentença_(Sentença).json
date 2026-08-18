@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "00001024720134036143001ID:_559428042_-_2026-02-26_12:53:32.306_-_Sentença_(Sentença).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00001024720134036143001ID:_559428042_-_2026-02-26_12:53:32.306_-_Sentença_(Sentença).txt",
+    "processo": "00001024720134036143001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "ANTONIO BENEDITO DIOTTO"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MARIA DE MELO SILVA MARTINS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: ERICA CILENE MARTINS - SP247653\nADVOGADO do(a) SUCEDIDO: DIEGO INHESTA HILARIO - SP286973\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "TERCEIRO INTERESSADO: ERICA CILENE MARTINS SOCIEDADE INDIVIDUAL DE ADVOCACIA\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000102-47.2013.4.03.6143",
+    "polo_ativo": "ANTONIO BENEDITO DIOTTO",
+    "polo_passivo": "ERICA CILENE MARTINS SOCIEDADE INDIVIDUAL DE ADVOCACIA",
+    "advogado": "ERICA CILENE MARTINS - SP247653",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

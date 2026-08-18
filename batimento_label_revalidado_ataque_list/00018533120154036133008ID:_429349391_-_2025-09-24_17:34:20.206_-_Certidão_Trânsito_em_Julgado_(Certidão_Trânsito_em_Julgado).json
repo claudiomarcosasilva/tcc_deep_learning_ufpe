@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "00018533120154036133008ID:_429349391_-_2025-09-24_17:34:20.206_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00018533120154036133008ID:_429349391_-_2025-09-24_17:34:20.206_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).txt",
+    "processo": "00018533120154036133008",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "BENEDITO APARECIDO NOBREGA BARBOSA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: BRUNO SANTOS DO NASCIMENTO - SP372794-A\nADVOGADO do(a) APELANTE: CARLOS MOLTENI JUNIOR - SP15155-N\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001853-31.2015.4.03.6133",
+    "polo_ativo": "BENEDITO APARECIDO NOBREGA BARBOSA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "BRUNO SANTOS DO NASCIMENTO - SP372794-A",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

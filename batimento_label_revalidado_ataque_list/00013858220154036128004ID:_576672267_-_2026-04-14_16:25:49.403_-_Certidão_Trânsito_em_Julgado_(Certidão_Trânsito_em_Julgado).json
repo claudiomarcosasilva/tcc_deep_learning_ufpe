@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "00013858220154036128004ID:_576672267_-_2026-04-14_16:25:49.403_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00013858220154036128004ID:_576672267_-_2026-04-14_16:25:49.403_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).txt",
+    "processo": "00013858220154036128004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": false
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "TADEU REIS DOS SANTOS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: CARLOS EDUARDO ZACCARO GABARRA - SP333911-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001385-82.2015.4.03.6128",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "TADEU REIS DOS SANTOS",
+    "advogado": "CARLOS EDUARDO ZACCARO GABARRA - SP333911-A",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

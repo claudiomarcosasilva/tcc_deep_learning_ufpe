@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50000114120264036004000ID:_585960368_-_2026-05-27_20:34:39.339_-_Despacho_de_Inspeção_(Despacho_de_Inspeção).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50000114120264036004000ID:_585960368_-_2026-05-27_20:34:39.339_-_Despacho_de_Inspeção_(Despacho_de_Inspeção).txt",
+    "processo": "50000114120264036004000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": false
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "M. V. E."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "NATHALIE LUZ DE VASCONCELLOS ESCOBAR"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "IMPETRADO",
+          "partes": [
+            "GERENTE EXECUTIVO INSS",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CRIANÇA INTERESSADA: HARISON MATHEUS CHAVEZ KASSAR - MS22492\nREPRESENTANTE do(a) CRIANÇA INTERESSADA: NATHALIE LUZ DE VASCONCELLOS ESCOBAR\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000011-41.2026.4.03.6004",
+    "polo_ativo": "M. V. E.",
+    "polo_passivo": "GERENTE EXECUTIVO INSS, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "HARISON MATHEUS CHAVEZ KASSAR - MS22492",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

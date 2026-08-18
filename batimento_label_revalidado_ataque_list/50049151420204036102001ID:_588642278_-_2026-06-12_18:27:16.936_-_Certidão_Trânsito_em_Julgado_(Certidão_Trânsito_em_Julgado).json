@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "50049151420204036102001ID:_588642278_-_2026-06-12_18:27:16.936_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50049151420204036102001ID:_588642278_-_2026-06-12_18:27:16.936_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).txt",
+    "processo": "50049151420204036102001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": false
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "EDSON JOSE INACIO"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: HILARIO BOCCHI JUNIOR - SP90916-A\n",
+      "terceiro_interessado": "JUIZO RECORRENTE: SUBSEÇÃO JUDICIÁRIA DE RIBEIRÃO PRETO/SP - 7ª VARA FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004915-14.2020.4.03.6102",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "EDSON JOSE INACIO",
+    "advogado": "HILARIO BOCCHI JUNIOR - SP90916-A",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

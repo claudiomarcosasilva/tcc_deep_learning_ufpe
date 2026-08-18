@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50000972120174036103003ID:_576411050_-_2026-04-13_13:15:42.081_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50000972120174036103003ID:_576411050_-_2026-04-13_13:15:42.081_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).txt",
+    "processo": "50000972120174036103003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "JOSE DIMAS DA SILVA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL",
+            "JOSE DIMAS DA SILVA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: FREDERICO WERNER - SP325264-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: FREDERICO WERNER - SP325264-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000097-21.2017.4.03.6103",
+    "polo_ativo": "JOSE DIMAS DA SILVA, INSTITUTO NACIONAL DO SEGURO SOCIAL",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL, JOSE DIMAS DA SILVA",
+    "advogado": "FREDERICO WERNER - SP325264-A",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,66 @@
+{
+  "arquivo_origem": "50044052320194036106009ID:_582910406_-_2025-11-06_17:18:56.844_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50044052320194036106009ID:_582910406_-_2025-11-06_17:18:56.844_-_Decisão_(Decisão).txt",
+    "processo": "50044052320194036106009",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        },
+        {
+          "tipo": "PROCURADOR",
+          "partes": [
+            "PROCURADORIA-REGIONAL FEDERAL DA 3ª REGIÃO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "JANE EYRE SICHIN"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: RODRIGO TUNES BARBERATO - SP279397-N\nADVOGADO do(a) APELADO: PAULO TOSHIO OKADO - SP129369-N\n",
+      "terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004405-23.2019.4.03.6106",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "JANE EYRE SICHIN",
+    "advogado": "RODRIGO TUNES BARBERATO - SP279397-N",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

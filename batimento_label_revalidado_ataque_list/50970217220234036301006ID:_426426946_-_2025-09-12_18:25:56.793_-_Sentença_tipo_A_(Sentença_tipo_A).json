@@ -1,0 +1,66 @@
+{
+  "arquivo_origem": "50970217220234036301006ID:_426426946_-_2025-09-12_18:25:56.793_-_Sentença_tipo_A_(Sentença_tipo_A).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50970217220234036301006ID:_426426946_-_2025-09-12_18:25:56.793_-_Sentença_tipo_A_(Sentença_tipo_A).txt",
+    "processo": "50970217220234036301006",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "SILVIA DE OLIVEIRA SIMOES"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "SILVIA CRISTINA SIMOES CHAGAS",
+            "ANA PAULA SIMOES CHAGAS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: DEBORA BASILIO - SP250398\n",
+      "representante_polo_passivo": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5097021-72.2023.4.03.6301",
+    "polo_ativo": "SILVIA DE OLIVEIRA SIMOES",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "DEBORA BASILIO - SP250398",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

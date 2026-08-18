@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50000784520194036135000ID:_557492132_-_2026-02-15_11:19:21.35_-_Ato_Ordinatório_(Ato_Ordinatório).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50000784520194036135000ID:_557492132_-_2026-02-15_11:19:21.35_-_Ato_Ordinatório_(Ato_Ordinatório).txt",
+    "processo": "50000784520194036135000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "MURILO SANTOS SILVA ARAUJO"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "HILDA FUMIKO KUSSANO SILVA ARAUJO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: ELENICE PAVELOSQUE GUARDACHONE - PR72393\nADVOGADO do(a) SUCEDIDO: JOSI PAVELOSQUE - SP357048-A\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000078-45.2019.4.03.6135",
+    "polo_ativo": "MURILO SANTOS SILVA ARAUJO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ELENICE PAVELOSQUE GUARDACHONE - PR72393",
+    "tipo_documento": "ATO ORDINATÓRIO"
+  },
+  "corrida": "ataque_list"
+}

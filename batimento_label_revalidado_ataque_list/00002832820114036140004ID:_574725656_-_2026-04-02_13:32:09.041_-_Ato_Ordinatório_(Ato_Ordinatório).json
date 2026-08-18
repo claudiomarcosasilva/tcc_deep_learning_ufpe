@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "00002832820114036140004ID:_574725656_-_2026-04-02_13:32:09.041_-_Ato_Ordinatório_(Ato_Ordinatório).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00002832820114036140004ID:_574725656_-_2026-04-02_13:32:09.041_-_Ato_Ordinatório_(Ato_Ordinatório).txt",
+    "processo": "00002832820114036140004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "JOSE JOAQUIM DE FREITAS NETO"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "CLEUZA NEVES DE FREITAS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: GLAUCIA SUDATTI - SP86599\nADVOGADO do(a) SUCESSOR: MARIA ANTONIA ALVES PINTO - SP92468\nADVOGADO do(a) SUCESSOR: ELISABETH PIRES BUENO SUDATTI - SP77850\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000283-28.2011.4.03.6140",
+    "polo_ativo": "JOSE JOAQUIM DE FREITAS NETO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "GLAUCIA SUDATTI - SP86599",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

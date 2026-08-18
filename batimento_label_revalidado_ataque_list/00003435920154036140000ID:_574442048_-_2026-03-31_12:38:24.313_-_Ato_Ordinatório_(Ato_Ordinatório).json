@@ -1,0 +1,69 @@
+{
+  "arquivo_origem": "00003435920154036140000ID:_574442048_-_2026-03-31_12:38:24.313_-_Ato_Ordinatório_(Ato_Ordinatório).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00003435920154036140000ID:_574442048_-_2026-03-31_12:38:24.313_-_Ato_Ordinatório_(Ato_Ordinatório).txt",
+    "processo": "00003435920154036140000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "CELSO SIMAO DOS REIS",
+            "SILVESTRE SIMAO DOS REIS",
+            "CESAR SIMAO DOS REIS",
+            "SILVANA APARECIDA DOS REIS",
+            "SANDRA APARECIDA DOS REIS",
+            "ROBSON SIMAO DOS REIS",
+            "TABATHA BEATRIZ PEDREIRA REIS",
+            "M. L. B. D. R.",
+            "P. H. B. D. R."
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: MARIA CAROLINA TERRA BLANCO - SP336157-A\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000343-59.2015.4.03.6140",
+    "polo_ativo": "CELSO SIMAO DOS REIS, SILVESTRE SIMAO DOS REIS, CESAR SIMAO DOS REIS, SILVANA APARECIDA DOS REIS, SANDRA APARECIDA DOS REIS, ROBSON SIMAO DOS REIS, TABATHA BEATRIZ PEDREIRA REIS, M. L. B. D. R., P. H. B. D. R.",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "MARIA CAROLINA TERRA BLANCO - SP336157-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

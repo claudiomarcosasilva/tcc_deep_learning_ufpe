@@ -1,0 +1,82 @@
+{
+  "arquivo_origem": "00010864219994036104001ID:_577500953_-_2026-04-17_18:27:30.169_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00010864219994036104001ID:_577500953_-_2026-04-17_18:27:30.169_-_Despacho_(Despacho).txt",
+    "processo": "00010864219994036104001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "DIRCEU CARDOSO",
+            "DOMINGOS DELEGIDO RODRIGUES",
+            "TERESA TEIXEIRA",
+            "EDISON DA SILVA",
+            "EMIDIO VICENTE GARCIA",
+            "GIL THEUS DE OLIVEIRA",
+            "ASSUMPCAO SILVA AMARO MASSA",
+            "MARIA AMARO DIAS",
+            "ODETTE SIMOES DOS SANTOS",
+            "HONOR PRUDENTE DE OLIVEIRA",
+            "IRENO DOS SANTOS",
+            "JAIME FRANCISCO CHAVES",
+            "MARIA JOSE TEIXEIRA MIGUEL",
+            "TERESA MARIA TEIXEIRA PEGORETTI",
+            "ANA TEIXEIRA DOS SANTOS",
+            "IVONE RAMOS GARCIA"
+          ]
+        },
+        {
+          "tipo": "EXEQUENTE",
+          "partes": [
+            "MARIA INEZ SANTOS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: NILTON SOARES DE OLIVEIRA JUNIOR - SP18423\nADVOGADO do(a) SUCESSOR: ORLANDO VENTURA DE CAMPOS - SP110155\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001086-42.1999.4.03.6104",
+    "polo_ativo": "DIRCEU CARDOSO, DOMINGOS DELEGIDO RODRIGUES, TERESA TEIXEIRA, EDISON DA SILVA, EMIDIO VICENTE GARCIA, GIL THEUS DE OLIVEIRA, ASSUMPCAO SILVA AMARO MASSA, MARIA AMARO DIAS, ODETTE SIMOES DOS SANTOS, HONOR PRUDENTE DE OLIVEIRA, IRENO DOS SANTOS, JAIME FRANCISCO CHAVES, MARIA JOSE TEIXEIRA MIGUEL, TERESA MARIA TEIXEIRA PEGORETTI, ANA TEIXEIRA DOS SANTOS, IVONE RAMOS GARCIA",
+    "polo_passivo": null,
+    "advogado": "NILTON SOARES DE OLIVEIRA JUNIOR - SP18423",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

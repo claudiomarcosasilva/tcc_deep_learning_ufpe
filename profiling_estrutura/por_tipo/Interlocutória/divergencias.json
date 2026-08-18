@@ -1,0 +1,92 @@
+[
+  {
+    "item": "el:dd",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.0083,
+    "delta": 0.9917
+  },
+  {
+    "item": "el:linha",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.0083,
+    "delta": 0.9917
+  },
+  {
+    "item": "el:title",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.0083,
+    "delta": 0.9917
+  },
+  {
+    "item": "tag:dd",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.0083,
+    "delta": 0.9917
+  },
+  {
+    "item": "tag:linha",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.0083,
+    "delta": 0.9917
+  },
+  {
+    "item": "tag:title",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.0083,
+    "delta": 0.9917
+  },
+  {
+    "item": "el:meta",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.0087,
+    "delta": 0.9913
+  },
+  {
+    "item": "tag:meta",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.0087,
+    "delta": 0.9913
+  },
+  {
+    "item": "el:i",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.011,
+    "delta": 0.989
+  },
+  {
+    "item": "el:font",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.0122,
+    "delta": 0.9878
+  },
+  {
+    "item": "tag:font",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.0122,
+    "delta": 0.9878
+  },
+  {
+    "item": "el:hr",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.0201,
+    "delta": 0.9799
+  },
+  {
+    "item": "tag:hr",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.0468,
+    "delta": 0.9532
+  },
+  {
+    "item": "tag:link",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.1333,
+    "delta": 0.8667
+  },
+  {
+    "item": "el:p",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.3877,
+    "delta": 0.6123
+  }
+]

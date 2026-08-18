@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "50096505520184036104003ID:_431862847_-_2025-10-07_18:54:36.229_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50096505520184036104003ID:_431862847_-_2025-10-07_18:54:36.229_-_Decisão_(Decisão).txt",
+    "processo": "50096505520184036104003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "CARMEN SIMOES DE ANDRADE PATARO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: MARCUS ANTONIO COELHO - SP191005\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5009650-55.2018.4.03.6104",
+    "polo_ativo": "CARMEN SIMOES DE ANDRADE PATARO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "MARCUS ANTONIO COELHO - SP191005",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

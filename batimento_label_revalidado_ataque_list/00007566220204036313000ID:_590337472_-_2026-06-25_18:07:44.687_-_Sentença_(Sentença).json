@@ -1,0 +1,64 @@
+{
+  "arquivo_origem": "00007566220204036313000ID:_590337472_-_2026-06-25_18:07:44.687_-_Sentença_(Sentença).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00007566220204036313000ID:_590337472_-_2026-06-25_18:07:44.687_-_Sentença_(Sentença).txt",
+    "processo": "00007566220204036313000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "ALEX DOS SANTOS DIAS",
+            "ALEXANDRE DOS SANTOS DIAS",
+            "ISAIAS DOS SANTOS DIAS",
+            "ELLEN DOS SANTOS DIAS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: ALINE CRISTINA MESQUITA MARCAL - SP208182\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000756-62.2020.4.03.6313",
+    "polo_ativo": "ALEX DOS SANTOS DIAS, ALEXANDRE DOS SANTOS DIAS, ISAIAS DOS SANTOS DIAS, ELLEN DOS SANTOS DIAS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ALINE CRISTINA MESQUITA MARCAL - SP208182",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

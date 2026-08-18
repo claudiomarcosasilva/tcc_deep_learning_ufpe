@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "00019352220214036337003ID:_562932444_-_2026-03-12_16:35:46.859_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00019352220214036337003ID:_562932444_-_2026-03-12_16:35:46.859_-_Decisão_(Decisão).txt",
+    "processo": "00019352220214036337003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "WILLIAN DE PAULA AMADOR"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "CLEUNICE EMILIA DE PAULA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: LUZIA GUERRA DE OLIVEIRA RODRIGUES GOMES - SP111577\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001935-22.2021.4.03.6337",
+    "polo_ativo": "WILLIAN DE PAULA AMADOR",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "LUZIA GUERRA DE OLIVEIRA RODRIGUES GOMES - SP111577",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

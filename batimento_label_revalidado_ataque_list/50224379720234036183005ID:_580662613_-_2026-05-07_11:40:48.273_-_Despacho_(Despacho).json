@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50224379720234036183005ID:_580662613_-_2026-05-07_11:40:48.273_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50224379720234036183005ID:_580662613_-_2026-05-07_11:40:48.273_-_Despacho_(Despacho).txt",
+    "processo": "50224379720234036183005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "ESPÓLIO",
+          "partes": [
+            "JOSE PEDRO DE OLIVEIRA"
+          ]
+        },
+        {
+          "tipo": "INVENTARIANTE",
+          "partes": [
+            "KARINA DE JESUS DE OLIVEIRA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "INVENTARIANTE do(a) ESPÓLIO: KARINA DE JESUS DE OLIVEIRA\nADVOGADO do(a) ESPÓLIO: ADELINA VIEIRA XAVIER - SP330375\nADVOGADO do(a) ESPÓLIO: SUMAIA CHAHINE - SP391771\nADVOGADO do(a) ESPÓLIO: JOISE LEIDE ALMEIDA DE ARAUJO - SP300972\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5022437-97.2023.4.03.6183",
+    "polo_ativo": "JOSE PEDRO DE OLIVEIRA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ADELINA VIEIRA XAVIER - SP330375",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

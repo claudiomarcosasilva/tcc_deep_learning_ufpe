@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "50188635320254036100002ID:_592893899_-_2026-05-11_14:18:39.449_-_Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito_(Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50188635320254036100002ID:_592893899_-_2026-05-11_14:18:39.449_-_Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito_(Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito).txt",
+    "processo": "50188635320254036100002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "GERENTE DO SERVIÇO DE CENTRALIZAÇÃO DA ANÁLISE DE RECONHECIMENTO DE DIREITOS DA SUPERINTENDÊNCIA REGIONAL - SR SUDESTE I - SRSE I EM SÃO PAULO/SP"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "ADEMIRO PEREIRA DE ALMEIDA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: SILVIA REGINA RIBEIRO DAMASCENO ROCHA - SP273710-A\n",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\nJUIZO RECORRENTE: SUBSEÇÃO JUDICIÁRIA DE SÃO PAULO/SP - 8ª VARA FEDERAL CÍVEL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5018863-53.2025.4.03.6100",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, GERENTE DO SERVIÇO DE CENTRALIZAÇÃO DA ANÁLISE DE RECONHECIMENTO DE DIREITOS DA SUPERINTENDÊNCIA REGIONAL - SR SUDESTE I - SRSE I EM SÃO PAULO/SP",
+    "polo_passivo": "ADEMIRO PEREIRA DE ALMEIDA",
+    "advogado": "SILVIA REGINA RIBEIRO DAMASCENO ROCHA - SP273710-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

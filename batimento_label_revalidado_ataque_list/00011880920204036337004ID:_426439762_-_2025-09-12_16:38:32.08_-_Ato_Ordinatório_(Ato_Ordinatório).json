@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "00011880920204036337004ID:_426439762_-_2025-09-12_16:38:32.08_-_Ato_Ordinatório_(Ato_Ordinatório).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00011880920204036337004ID:_426439762_-_2025-09-12_16:38:32.08_-_Ato_Ordinatório_(Ato_Ordinatório).txt",
+    "processo": "00011880920204036337004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": false,
+      "representante_terceiro_interessado": false,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "ANA LUCIA ADAO FERREIRA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "ODAIR LUIZ FERREIRA",
+            "GILMAR LEANDRO FERREIRA",
+            "JULIANO LUIS ADAO FERREIRA",
+            "JUNIO FERNANDO FERREIRA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: RICARDO SEVERINO GIROTO - SP318804\nADVOGADO do(a) SUCEDIDO: ROBERTO JOSE SEVERINO GIROTO - SP334700\n",
+      "representante_polo_passivo": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001188-09.2020.4.03.6337",
+    "polo_ativo": "ANA LUCIA ADAO FERREIRA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "RICARDO SEVERINO GIROTO - SP318804",
+    "tipo_documento": "ATO ORDINATÓRIO"
+  },
+  "corrida": "ataque_list"
+}

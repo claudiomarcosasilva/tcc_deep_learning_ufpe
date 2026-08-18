@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50046791320204036183005ID:_590516298_-_2026-04-23_18:08:53.378_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50046791320204036183005ID:_590516298_-_2026-04-23_18:08:53.378_-_Decisão_(Decisão).txt",
+    "processo": "50046791320204036183005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "OSMAR JOSE DE ALMEIDA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "OSMAR JOSE DE ALMEIDA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: ANDREA CARNEIRO ALENCAR - SP256821-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: ANDREA CARNEIRO ALENCAR - SP256821-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004679-13.2020.4.03.6183",
+    "polo_ativo": "OSMAR JOSE DE ALMEIDA, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, OSMAR JOSE DE ALMEIDA",
+    "advogado": "ANDREA CARNEIRO ALENCAR - SP256821-A",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

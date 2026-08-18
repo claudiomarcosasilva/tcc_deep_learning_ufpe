@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50045107820224036337002ID:_592556040_-_2026-05-25_20:24:23.561_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50045107820224036337002ID:_592556040_-_2026-05-25_20:24:23.561_-_Acórdão_(Acórdão).txt",
+    "processo": "50045107820224036337002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "RECORRENTE",
+          "partes": [
+            "ELEN CRISTINA CARVALHO",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "RECORRIDO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "ELEN CRISTINA CARVALHO"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) RECORRENTE: RAMON GIOVANINI PERES - SP380564-N\n",
+      "representante_polo_passivo": "ADVOGADO do(a) RECORRIDO: RAMON GIOVANINI PERES - SP380564-N\n",
+      "terceiro_interessado": "ASSISTENTE: LCBANK FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO PADRONIZADOS\n",
+      "representante_terceiro_interessado": "REPRESENTANTE(S) do OUTRO INTERESSADO LCBANK FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO PADRONIZADOS: CARLA VIAN PELLIZER SEREA - DF34621-A"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004510-78.2022.4.03.6337",
+    "polo_ativo": "ELEN CRISTINA CARVALHO, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "RAMON GIOVANINI PERES - SP380564-N",
+    "advogado": "RAMON GIOVANINI PERES - SP380564-N",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

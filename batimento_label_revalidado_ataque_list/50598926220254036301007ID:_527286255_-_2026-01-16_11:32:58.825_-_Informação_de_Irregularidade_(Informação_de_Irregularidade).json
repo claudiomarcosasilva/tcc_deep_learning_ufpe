@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50598926220254036301007ID:_527286255_-_2026-01-16_11:32:58.825_-_Informação_de_Irregularidade_(Informação_de_Irregularidade).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50598926220254036301007ID:_527286255_-_2026-01-16_11:32:58.825_-_Informação_de_Irregularidade_(Informação_de_Irregularidade).txt",
+    "processo": "50598926220254036301007",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "D. S. D. S."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "VANESSA APARECIDA DA SILVA SANTOS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CRIANÇA INTERESSADA: MARCOS ANTONIO INACIO DA SILVA - PB4007-A\nREPRESENTANTE do(a) CRIANÇA INTERESSADA: VANESSA APARECIDA DA SILVA SANTOS\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5059892-62.2025.4.03.6301",
+    "polo_ativo": "D. S. D. S.",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "MARCOS ANTONIO INACIO DA SILVA - PB4007-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

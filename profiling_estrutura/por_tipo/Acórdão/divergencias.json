@@ -1,0 +1,38 @@
+[
+  {
+    "item": "tag:hr",
+    "suporte_tipo": 0.85,
+    "suporte_global": 0.0468,
+    "delta": 0.8032
+  },
+  {
+    "item": "el:hr@style",
+    "suporte_tipo": 0.825,
+    "suporte_global": 0.0287,
+    "delta": 0.7963
+  },
+  {
+    "item": "el:p",
+    "suporte_tipo": 0.975,
+    "suporte_global": 0.3877,
+    "delta": 0.5873
+  },
+  {
+    "item": "class:bold-smaller",
+    "suporte_tipo": 0.95,
+    "suporte_global": 0.385,
+    "delta": 0.565
+  },
+  {
+    "item": "el:p.bold-smaller@style",
+    "suporte_tipo": 0.95,
+    "suporte_global": 0.385,
+    "delta": 0.565
+  },
+  {
+    "item": "el:img@src@style",
+    "suporte_tipo": 0.95,
+    "suporte_global": 0.4125,
+    "delta": 0.5375
+  }
+]

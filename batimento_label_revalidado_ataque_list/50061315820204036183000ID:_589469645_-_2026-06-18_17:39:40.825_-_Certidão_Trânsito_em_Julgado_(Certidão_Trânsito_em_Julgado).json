@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50061315820204036183000ID:_589469645_-_2026-06-18_17:39:40.825_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50061315820204036183000ID:_589469645_-_2026-06-18_17:39:40.825_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).txt",
+    "processo": "50061315820204036183000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "CAMILA FERNANDA FLORES SALDIVIA"
+          ]
+        },
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "GABRIELA LEZZIA FLORES SALDIVIA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: RUBENS GONCALVES MOREIRA JUNIOR - SP229593\nSUCEDIDO do(a) SUCESSOR: GABRIELA LEZZIA FLORES SALDIVIA\nADVOGADO do(a) SUCESSOR: BRUNO BIANCO SILVA DE MELO - SP293380\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "TERCEIRO INTERESSADO: CM FEDERAL II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS - RESPONSABILIDADE LIMITADA\n",
+      "representante_terceiro_interessado": "REPRESENTANTE(S) do OUTRO INTERESSADO CM FEDERAL II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS - RESPONSABILIDADE LIMITADA: LETICIA MESSIAS - SP365485"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5006131-58.2020.4.03.6183",
+    "polo_ativo": "CAMILA FERNANDA FLORES SALDIVIA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "RUBENS GONCALVES MOREIRA JUNIOR - SP229593",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,60 @@
+{
+  "arquivo_origem": "50109749520224036183003ID:_574249953_-_2025-11-11_17:55:42.731_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50109749520224036183003ID:_574249953_-_2025-11-11_17:55:42.731_-_Decisão_(Decisão).txt",
+    "processo": "50109749520224036183003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": false,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "ROBERTO LOFFREDO"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: DIEGO AUGUSTO SILVA E OLIVEIRA - SP210778-A\nADVOGADO do(a) APELADO: ALBERTO YEREVAN CHAMLIAN FILHO - SP208323-A\nADVOGADO do(a) APELADO: ALEXANDRE CARLOS GIANCOLI FILHO - SP206321-A\n",
+      "terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5010974-95.2022.4.03.6183",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "ROBERTO LOFFREDO",
+    "advogado": "DIEGO AUGUSTO SILVA E OLIVEIRA - SP210778-A",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50068282420234036329005ID:_576894130_-_2026-04-17_12:17:16.087_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50068282420234036329005ID:_576894130_-_2026-04-17_12:17:16.087_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).txt",
+    "processo": "50068282420234036329005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "M. V. D. S."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "DANIELA ELEN VILLACA BORGES"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CRIANÇA INTERESSADA: MEIRIELLE TALITA PAULA DE SOUZA - SP375347\nREPRESENTANTE do(a) CRIANÇA INTERESSADA: DANIELA ELEN VILLACA BORGES\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5006828-24.2023.4.03.6329",
+    "polo_ativo": "M. V. D. S.",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "MEIRIELLE TALITA PAULA DE SOUZA - SP375347",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

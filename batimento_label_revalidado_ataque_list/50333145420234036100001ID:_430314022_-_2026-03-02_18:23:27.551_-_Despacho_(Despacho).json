@@ -1,0 +1,76 @@
+{
+  "arquivo_origem": "50333145420234036100001ID:_430314022_-_2026-03-02_18:23:27.551_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50333145420234036100001ID:_430314022_-_2026-03-02_18:23:27.551_-_Despacho_(Despacho).txt",
+    "processo": "50333145420234036100001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "LUIZ GONZAGA AMORIM",
+            "MARIA DE FATIMA CAMARA AMORIM"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MARIA DA PENHA BELMONT CAMARA",
+            "MARCELO SANTOS CAMARA",
+            "DANIELE SANTOS CAMARA"
+          ]
+        },
+        {
+          "tipo": "LITISCONSORTE",
+          "partes": [
+            "MOTA & ADVOGADOS ASSOCIADOS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REQUERIDO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: MARIANA PRADO GARCIA DE QUEIROZ VELHO - DF16362\nADVOGADO do(a) SUCESSOR: CASSIO NOVAES DOS SANTOS\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5033314-54.2023.4.03.6100",
+    "polo_ativo": "LUIZ GONZAGA AMORIM, MARIA DE FATIMA CAMARA AMORIM",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "MARIANA PRADO GARCIA DE QUEIROZ VELHO - DF16362",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

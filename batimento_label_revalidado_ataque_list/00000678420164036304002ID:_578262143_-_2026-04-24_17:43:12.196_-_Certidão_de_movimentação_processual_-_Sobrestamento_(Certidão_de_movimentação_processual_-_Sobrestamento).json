@@ -1,0 +1,69 @@
+{
+  "arquivo_origem": "00000678420164036304002ID:_578262143_-_2026-04-24_17:43:12.196_-_Certidão_de_movimentação_processual_-_Sobrestamento_(Certidão_de_movimentação_processual_-_Sobrestamento).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00000678420164036304002ID:_578262143_-_2026-04-24_17:43:12.196_-_Certidão_de_movimentação_processual_-_Sobrestamento_(Certidão_de_movimentação_processual_-_Sobrestamento).txt",
+    "processo": "00000678420164036304002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "JOSE MORALES SANCHES"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MARGARIDA DE ALMEIDA MORALES",
+            "CLAUDIO MORALES SANCHES",
+            "CLOVIS MORALES SANCHES"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: REGINA CELIA CANDIDO GREGORIO - SP156450\nADVOGADO do(a) SUCEDIDO: VILMA POZZANI - SP187081\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000067-84.2016.4.03.6304",
+    "polo_ativo": "JOSE MORALES SANCHES",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "REGINA CELIA CANDIDO GREGORIO - SP156450",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

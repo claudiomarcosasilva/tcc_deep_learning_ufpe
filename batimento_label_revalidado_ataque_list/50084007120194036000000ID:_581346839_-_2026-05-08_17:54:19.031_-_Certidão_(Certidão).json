@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50084007120194036000000ID:_581346839_-_2026-05-08_17:54:19.031_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50084007120194036000000ID:_581346839_-_2026-05-08_17:54:19.031_-_Certidão_(Certidão).txt",
+    "processo": "50084007120194036000000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "MARIA JOSE MARTINS MALDONADO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "GERENTE EXECUTIVO DO INSS EM CAMPO GRANDE",
+            "MS",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: FERNANDO FRANCO SERROU CAMY - MS9200\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/MS\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5008400-71.2019.4.03.6000",
+    "polo_ativo": "MARIA JOSE MARTINS MALDONADO",
+    "polo_passivo": "GERENTE EXECUTIVO DO INSS EM CAMPO GRANDE, MS, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "FERNANDO FRANCO SERROU CAMY - MS9200",
+    "tipo_documento": "MANDADO"
+  },
+  "corrida": "ataque_list"
+}

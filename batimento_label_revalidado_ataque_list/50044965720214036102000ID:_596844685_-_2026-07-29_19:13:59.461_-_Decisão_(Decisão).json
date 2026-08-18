@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "50044965720214036102000ID:_596844685_-_2026-07-29_19:13:59.461_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50044965720214036102000ID:_596844685_-_2026-07-29_19:13:59.461_-_Decisão_(Decisão).txt",
+    "processo": "50044965720214036102000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "LEVI EDNILSON DELOLIO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: MARCO ANTONIO BARBOSA DE OLIVEIRA - SP250484\nADVOGADO do(a) APELANTE: ROSEDSON LOBO SILVA JUNIOR - AL14200\nADVOGADO do(a) APELANTE: LUCILADY SILVA FERREIRA - SP450576\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004496-57.2021.4.03.6102",
+    "polo_ativo": "LEVI EDNILSON DELOLIO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "MARCO ANTONIO BARBOSA DE OLIVEIRA - SP250484",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

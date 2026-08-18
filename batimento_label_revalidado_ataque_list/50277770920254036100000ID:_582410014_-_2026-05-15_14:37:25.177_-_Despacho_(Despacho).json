@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "50277770920254036100000ID:_582410014_-_2026-05-15_14:37:25.177_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50277770920254036100000ID:_582410014_-_2026-05-15_14:37:25.177_-_Despacho_(Despacho).txt",
+    "processo": "50277770920254036100000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "IZABEL BISPO DE ANDRADE"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "DIRETOR DO DEPARTAMENTO DE BENEFICIOS ASSISTENCIAIS",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: SALETE MARIA CRISOSTOMO - SP168333\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5027777-09.2025.4.03.6100",
+    "polo_ativo": "IZABEL BISPO DE ANDRADE",
+    "polo_passivo": "DIRETOR DO DEPARTAMENTO DE BENEFICIOS ASSISTENCIAIS, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "SALETE MARIA CRISOSTOMO - SP168333",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

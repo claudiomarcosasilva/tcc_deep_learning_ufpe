@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "00025927220124036112001ID:_574454614_-_2026-03-31_13:39:10.74_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00025927220124036112001ID:_574454614_-_2026-03-31_13:39:10.74_-_Despacho_(Despacho).txt",
+    "processo": "00025927220124036112001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "GERCINO DE SOUZA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: SILVANO FLUMIGNAN - SP43507\nADVOGADO do(a) APELADO: JANE GOMES FLUMIGNAN - SP50216\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0002592-72.2012.4.03.6112",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "GERCINO DE SOUZA",
+    "advogado": "SILVANO FLUMIGNAN - SP43507",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50000715120224036134003ID:_585367836_-_2026-05-25_10:44:38.828_-_Ato_Ordinatório_(Ato_Ordinatório).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50000715120224036134003ID:_585367836_-_2026-05-25_10:44:38.828_-_Ato_Ordinatório_(Ato_Ordinatório).txt",
+    "processo": "50000715120224036134003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "LUIZ ALVES DE SOUZA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "RAPHAEL ALEXANDRE DE SOUZA",
+            "RENAN WILIAN DE SOUZA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: BRUNA FURLAN GALLO - SP369435\nADVOGADO do(a) SUCEDIDO: CRISTINA DOS SANTOS REZENDE - SP198643\nADVOGADO do(a) SUCEDIDO: MARCELA JACOB - SP282165\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000071-51.2022.4.03.6134",
+    "polo_ativo": "LUIZ ALVES DE SOUZA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "BRUNA FURLAN GALLO - SP369435",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,74 @@
+{
+  "arquivo_origem": "50066973120254036183007ID:_562059567_-_2026-03-10_15:33:25.819_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50066973120254036183007ID:_562059567_-_2026-03-10_15:33:25.819_-_Certidão_(Certidão).txt",
+    "processo": "50066973120254036183007",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "UBIRAJARA RESENDE PINTO"
+          ]
+        },
+        {
+          "tipo": "CURADOR",
+          "partes": [
+            "ELIANA RESENDE PINTO"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "ELIANA RESENDE PINTO",
+            "RACHEL RESENDE PINTO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: FABIANI BERTOLO GARCIA - SP254888\nCURADOR do(a) SUCEDIDO: ELIANA RESENDE PINTO\nADVOGADO do(a) SUCEDIDO: RACHEL RESENDE PINTO - SP60094\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5006697-31.2025.4.03.6183",
+    "polo_ativo": "UBIRAJARA RESENDE PINTO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "FABIANI BERTOLO GARCIA - SP254888",
+    "tipo_documento": "TIPO NÃO IDENTIFICADO"
+  },
+  "corrida": "ataque_list"
+}

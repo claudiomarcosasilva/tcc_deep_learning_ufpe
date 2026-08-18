@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "50251226420254036100000ID:_588584280_-_2026-06-12_15:22:30.942_-_Ato_Ordinatório_(Ato_Ordinatório).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50251226420254036100000ID:_588584280_-_2026-06-12_15:22:30.942_-_Ato_Ordinatório_(Ato_Ordinatório).txt",
+    "processo": "50251226420254036100000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "SANDRA LUCIA DOS SANTOS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "GERENTE EXECUTIVO INSS DE SÃO PAULO",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: FERNANDA LINGEARDI MORENO - SP315883\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5025122-64.2025.4.03.6100",
+    "polo_ativo": "SANDRA LUCIA DOS SANTOS",
+    "polo_passivo": "GERENTE EXECUTIVO INSS DE SÃO PAULO, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "FERNANDA LINGEARDI MORENO - SP315883",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

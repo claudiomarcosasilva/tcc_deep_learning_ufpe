@@ -1,0 +1,70 @@
+{
+  "arquivo_origem": "50105348120184036105000ID:_593218471_-_2026-07-10_17:43:47.37_-_suspensão_da_tramitação_por_ordem_do_TRF_da_3ª_Região_-_IRDR_nº_5022820-39.2019.4.03.0000._(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50105348120184036105000ID:_593218471_-_2026-07-10_17:43:47.37_-_suspensão_da_tramitação_por_ordem_do_TRF_da_3ª_Região_-_IRDR_nº_5022820-39.2019.4.03.0000._(Certidão).txt",
+    "processo": "50105348120184036105000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "EDNEY DE MORAES BUENO"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MARIANA TRONDI DE MORAES BUENO DE ANGELIS",
+            "ISABELA TRONDI DE MORAES BUENO",
+            "JULIANA TRONDI DE MORAES BUENO",
+            "FERNANDA TRONDI DE MORAES BUENO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: SORAYA HORN DE ARAUJO MATTOS - SP413709-A\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5010534-81.2018.4.03.6105",
+    "polo_ativo": "EDNEY DE MORAES BUENO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "SORAYA HORN DE ARAUJO MATTOS - SP413709-A",
+    "tipo_documento": "TIPO NÃO IDENTIFICADO"
+  },
+  "corrida": "ataque_list"
+}

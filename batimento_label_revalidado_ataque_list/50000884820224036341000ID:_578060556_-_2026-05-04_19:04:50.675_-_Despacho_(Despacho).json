@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50000884820224036341000ID:_578060556_-_2026-05-04_19:04:50.675_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50000884820224036341000ID:_578060556_-_2026-05-04_19:04:50.675_-_Despacho_(Despacho).txt",
+    "processo": "50000884820224036341000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "JOSE DOMINGUES DA COSTA NETO"
+          ]
+        },
+        {
+          "tipo": "CURADOR",
+          "partes": [
+            "VALDINEIA MARCIA DA COSTA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "CURADOR do(a) SUCESSOR: VALDINEIA MARCIA DA COSTA\nADVOGADO do(a) SUCESSOR: ROGERIO MENDES DE QUEIROZ - SP260251\nADVOGADO do(a) SUCESSOR: BRUNO JOSE RIBEIRO DE PROENCA - SP335436\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000088-48.2022.4.03.6341",
+    "polo_ativo": "JOSE DOMINGUES DA COSTA NETO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ROGERIO MENDES DE QUEIROZ - SP260251",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "50404224520254036301001ID:_596130533_-_2026-06-12_13:50:47.356_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50404224520254036301001ID:_596130533_-_2026-06-12_13:50:47.356_-_Acórdão_(Acórdão).txt",
+    "processo": "50404224520254036301001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "RECORRENTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "RECORRIDO",
+          "partes": [
+            "EDMIR BORGES"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) RECORRIDO: RENATO DE MATTOS RIBEIRO - MG241630-A\nADVOGADO do(a) RECORRIDO: GUILHERME GOMES QUINTAS - SP325504-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5040422-45.2025.4.03.6301",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "RENATO DE MATTOS RIBEIRO - MG241630-A",
+    "advogado": "RENATO DE MATTOS RIBEIRO - MG241630-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

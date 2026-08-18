@@ -1,0 +1,75 @@
+{
+  "arquivo_origem": "00011583920164036102005ID:_545103619_-_2025-10-17_12:54:56.461_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00011583920164036102005ID:_545103619_-_2025-10-17_12:54:56.461_-_Certidão_(Certidão).txt",
+    "processo": "00011583920164036102005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "OSVALDAIR ANTONIO DI BELLO"
+          ]
+        },
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "ROSANGELA MARIA PLATI DI BELLO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "OSVALDAIR ANTONIO DI BELLO"
+          ]
+        },
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "ROSANGELA MARIA PLATI DI BELLO"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: ANTONIO APARECIDO BRUSTELLO - SP88236-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) SUCEDIDO: ANTONIO APARECIDO BRUSTELLO - SP88236-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001158-39.2016.4.03.6102",
+    "polo_ativo": "OSVALDAIR ANTONIO DI BELLO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, ROSANGELA MARIA PLATI DI BELLO",
+    "advogado": "ANTONIO APARECIDO BRUSTELLO - SP88236-A",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,80 @@
+{
+  "arquivo_origem": "00010666520204036314004ID:_481234443_-_2025-12-15_16:45:30.976_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00010666520204036314004ID:_481234443_-_2025-12-15_16:45:30.976_-_Despacho_(Despacho).txt",
+    "processo": "00010666520204036314004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "ADEMIR JANINI"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "RITA DA SILVA JANINI",
+            "ROSINEIA DA SILVA JANINI",
+            "LUCILENE JANINI",
+            "ROSANA DA SILVA JANINI",
+            "MAURICIO JANINI",
+            "ROSEMARA JANINI",
+            "FRANCIENE JANINI",
+            "TATIANE DA SILVA JANINI"
+          ]
+        },
+        {
+          "tipo": "CURADOR ESPECIAL",
+          "partes": [
+            "RITA DA SILVA JANINI"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: RONALDO ARDENGHE - SP152848\nCURADOR ESPECIAL do(a) SUCESSOR: RITA DA SILVA JANINI\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001066-65.2020.4.03.6314",
+    "polo_ativo": "ADEMIR JANINI",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "RONALDO ARDENGHE - SP152848",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

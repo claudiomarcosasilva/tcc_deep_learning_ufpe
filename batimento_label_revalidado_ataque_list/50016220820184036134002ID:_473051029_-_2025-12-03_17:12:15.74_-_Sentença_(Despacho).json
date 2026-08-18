@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50016220820184036134002ID:_473051029_-_2025-12-03_17:12:15.74_-_Sentença_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50016220820184036134002ID:_473051029_-_2025-12-03_17:12:15.74_-_Sentença_(Despacho).txt",
+    "processo": "50016220820184036134002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "VIVIANE LOPES MERGULHAO",
+            "R. D. A."
+          ]
+        },
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "JORGE ERNANI DE ALMEIDA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: CAMILA PILOTTO GALHO - SP241894\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5001622-08.2018.4.03.6134",
+    "polo_ativo": "VIVIANE LOPES MERGULHAO, R. D. A.",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "CAMILA PILOTTO GALHO - SP241894",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

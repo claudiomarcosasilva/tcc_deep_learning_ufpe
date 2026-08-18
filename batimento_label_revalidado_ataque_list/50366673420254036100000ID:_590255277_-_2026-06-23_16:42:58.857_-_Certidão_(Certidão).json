@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50366673420254036100000ID:_590255277_-_2026-06-23_16:42:58.857_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50366673420254036100000ID:_590255277_-_2026-06-23_16:42:58.857_-_Certidão_(Certidão).txt",
+    "processo": "50366673420254036100000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "L. D. S. S. A."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "NATHALIA DA SILVA ARENAS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "IMPETRADO",
+          "partes": [
+            "GERENTE-EXECUTIVO CHEFE DA SUPERINTENDÊNCIA REGIONAL SUDESTE I",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CRIANÇA INTERESSADA: RAFAEL OLIVEIRA CAMARGO - SP406985\nREPRESENTANTE do(a) CRIANÇA INTERESSADA: NATHALIA DA SILVA ARENAS\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5036667-34.2025.4.03.6100",
+    "polo_ativo": "L. D. S. S. A.",
+    "polo_passivo": "GERENTE-EXECUTIVO CHEFE DA SUPERINTENDÊNCIA REGIONAL SUDESTE I, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "RAFAEL OLIVEIRA CAMARGO - SP406985",
+    "tipo_documento": "MANDADO"
+  },
+  "corrida": "ataque_list"
+}

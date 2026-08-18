@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50097437220184036183006ID:_563765279_-_2025-12-02_09:23:12.743_-_Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito_(Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50097437220184036183006ID:_563765279_-_2025-12-02_09:23:12.743_-_Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito_(Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito).txt",
+    "processo": "50097437220184036183006",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "OZANIRA BISPO DOS SANTOS",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "OZANIRA BISPO DOS SANTOS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: RODNEY ALVES DA SILVA - SP222641-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: RODNEY ALVES DA SILVA - SP222641-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5009743-72.2018.4.03.6183",
+    "polo_ativo": "OZANIRA BISPO DOS SANTOS, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, OZANIRA BISPO DOS SANTOS",
+    "advogado": "RODNEY ALVES DA SILVA - SP222641-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "50482249420254036301002ID:_481662092_-_2025-12-16_13:49:43.19_-_Despacho_de_Prevenção_(Despacho_de_Prevenção).json",
+  "detalhes_antes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50482249420254036301002ID:_481662092_-_2025-12-16_13:49:43.19_-_Despacho_de_Prevenção_(Despacho_de_Prevenção).txt",
+    "processo": "50482249420254036301002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "AUTOR",
+          "partes": [
+            "FABIO HENRIQUE SULZBACHER"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) AUTOR: MURILO GURJAO SILVEIRA AITH - SP251190\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5048224-94.2025.4.03.6301",
+    "polo_ativo": "FABIO HENRIQUE SULZBACHER",
+    "polo_passivo": null,
+    "advogado": "MURILO GURJAO SILVEIRA AITH - SP251190",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

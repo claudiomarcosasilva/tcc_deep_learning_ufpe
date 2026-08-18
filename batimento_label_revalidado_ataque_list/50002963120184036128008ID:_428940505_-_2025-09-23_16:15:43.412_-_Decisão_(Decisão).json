@@ -1,0 +1,76 @@
+{
+  "arquivo_origem": "50002963120184036128008ID:_428940505_-_2025-09-23_16:15:43.412_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50002963120184036128008ID:_428940505_-_2025-09-23_16:15:43.412_-_Decisão_(Decisão).txt",
+    "processo": "50002963120184036128008",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "MARINALDO COSMO DA SILVA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "M. C. D. S.",
+            "LUCAS CONCEICAO DA SILVA",
+            "MAGNAILDA CONCEICAO BOAVENTURA",
+            "J. V. D. C. O."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "MAGNAILDA CONCEICAO BOAVENTURA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: CLAUDELI RIBEIRO MARTINS ROMERO - SP134192\nREPRESENTANTE do(a) SUCESSOR: MAGNAILDA CONCEICAO BOAVENTURA\n",
+      "representante_polo_passivo": "ADVOGADO do(a) EXECUTADO: CARLA CRUZ MURTA DE CASTRO - SP172776\n",
+      "terceiro_interessado": "TERCEIRO INTERESSADO: MTR CREDITOS SELECIONADOS I FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA\n",
+      "representante_terceiro_interessado": "REPRESENTANTE(S) do TERCEIRO INTERESSADO MTR CREDITOS SELECIONADOS I FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA: LETICIA MESSIAS"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000296-31.2018.4.03.6128",
+    "polo_ativo": "MARINALDO COSMO DA SILVA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "CLAUDELI RIBEIRO MARTINS ROMERO - SP134192",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

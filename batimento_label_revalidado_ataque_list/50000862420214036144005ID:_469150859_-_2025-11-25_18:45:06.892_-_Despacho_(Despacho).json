@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50000862420214036144005ID:_469150859_-_2025-11-25_18:45:06.892_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50000862420214036144005ID:_469150859_-_2025-11-25_18:45:06.892_-_Despacho_(Despacho).txt",
+    "processo": "50000862420214036144005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "CARLOS ALBERTO DE ALMEIDA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "ZILDA FAGUNDES DE ALMEIDA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: CLAUDIA MORAES FAGUNDES DE ALMEIDA - SP330684\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000086-24.2021.4.03.6144",
+    "polo_ativo": "CARLOS ALBERTO DE ALMEIDA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "CLAUDIA MORAES FAGUNDES DE ALMEIDA - SP330684",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

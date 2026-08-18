@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "00003653520204036337002ID:_576601689_-_2026-04-15_00:20:51.241_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00003653520204036337002ID:_576601689_-_2026-04-15_00:20:51.241_-_Decisão_(Decisão).txt",
+    "processo": "00003653520204036337002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "ESPÓLIO",
+          "partes": [
+            "ADELIA FERREIRA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "ULIANA FERREIRA DA SILVA",
+            "YURI FERREIRA DA SILVA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) ESPÓLIO: MARIA CLARA AGUIAR NOVAES DE PAULA - SP318011\nADVOGADO do(a) ESPÓLIO: PATRICIA GONCALEZ MENDES - SP126598\nADVOGADO do(a) ESPÓLIO: GISELE GONCALVES RODRIGUES SERRILHO - SP338629\n",
+      "representante_polo_passivo": "ADVOGADO do(a) EXECUTADO: MARILIA CASTANHO PEREIRA DOS SANTOS - SP253065\n",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000365-35.2020.4.03.6337",
+    "polo_ativo": "ADELIA FERREIRA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "MARIA CLARA AGUIAR NOVAES DE PAULA - SP318011",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

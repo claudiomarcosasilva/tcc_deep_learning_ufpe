@@ -1,0 +1,26 @@
+[
+  {
+    "item": "attr:data-polo",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.3291,
+    "delta": 0.6709
+  },
+  {
+    "item": "el:div.bd-cabecalho.bd-rop@data-mostrar@data-polo@style",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.3291,
+    "delta": 0.6709
+  },
+  {
+    "item": "class:bd-def-pp",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.3716,
+    "delta": 0.6284
+  },
+  {
+    "item": "el:p.bd-def-pp@style",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.3716,
+    "delta": 0.6284
+  }
+]

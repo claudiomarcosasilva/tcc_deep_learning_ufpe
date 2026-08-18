@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50046639420244036126004ID:_582002640_-_2026-03-10_13:24:38.619_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50046639420244036126004ID:_582002640_-_2026-03-10_13:24:38.619_-_Acórdão_(Acórdão).txt",
+    "processo": "50046639420244036126004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": false
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "RITA DE CASSIA PEREIRA DA COSTA PIVETTA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "RITA DE CASSIA PEREIRA DA COSTA PIVETTA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: BRUNO DELOMODARME SILVA - SP342949-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: BRUNO DELOMODARME SILVA - SP342949-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004663-94.2024.4.03.6126",
+    "polo_ativo": "RITA DE CASSIA PEREIRA DA COSTA PIVETTA, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, RITA DE CASSIA PEREIRA DA COSTA PIVETTA",
+    "advogado": "BRUNO DELOMODARME SILVA - SP342949-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

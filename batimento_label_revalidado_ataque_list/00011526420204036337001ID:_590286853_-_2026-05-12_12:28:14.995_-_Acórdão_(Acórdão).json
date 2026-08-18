@@ -1,0 +1,75 @@
+{
+  "arquivo_origem": "00011526420204036337001ID:_590286853_-_2026-05-12_12:28:14.995_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00011526420204036337001ID:_590286853_-_2026-05-12_12:28:14.995_-_Acórdão_(Acórdão).txt",
+    "processo": "00011526420204036337001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "RECORRENTE",
+          "partes": [
+            "EDSON VIEIRA LIMA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        },
+        {
+          "tipo": "PROCURADOR",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "RECORRIDO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "EDSON VIEIRA LIMA"
+          ]
+        },
+        {
+          "tipo": "PROCURADOR",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) RECORRENTE: LUCAS FIORI CURTI - SP423957-N\nADVOGADO do(a) RECORRENTE: EDGARD PAGLIARANI SAMPAIO - SP135327-N\n",
+      "representante_polo_passivo": "ADVOGADO do(a) RECORRIDO: LUCAS FIORI CURTI - SP423957-N\nADVOGADO do(a) RECORRIDO: EDGARD PAGLIARANI SAMPAIO - SP135327-N\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001152-64.2020.4.03.6337",
+    "polo_ativo": "EDSON VIEIRA LIMA, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "LUCAS FIORI CURTI - SP423957-N",
+    "advogado": "LUCAS FIORI CURTI - SP423957-N",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

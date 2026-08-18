@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "50043287420214036128007ID:_551799917_-_2025-10-28_12:33:23.433_-_Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito_(Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50043287420214036128007ID:_551799917_-_2025-10-28_12:33:23.433_-_Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito_(Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito).txt",
+    "processo": "50043287420214036128007",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "JOZEIR SILVA NEVES"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: CARLOS ALBERTO COPETE - SP303473-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004328-74.2021.4.03.6128",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "JOZEIR SILVA NEVES",
+    "advogado": "CARLOS ALBERTO COPETE - SP303473-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

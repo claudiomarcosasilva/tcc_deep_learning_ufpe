@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50106435620224036105002ID:_582003253_-_2026-03-10_13:24:25.382_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50106435620224036105002ID:_582003253_-_2026-03-10_13:24:25.382_-_Acórdão_(Acórdão).txt",
+    "processo": "50106435620224036105002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": false
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "VALMIR DE SOUZA SILVA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "VALMIR DE SOUZA SILVA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: NATTAN MENDES DA SILVA - SP343841-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: NATTAN MENDES DA SILVA - SP343841-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5010643-56.2022.4.03.6105",
+    "polo_ativo": "VALMIR DE SOUZA SILVA, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, VALMIR DE SOUZA SILVA",
+    "advogado": "NATTAN MENDES DA SILVA - SP343841-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

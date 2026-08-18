@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "00041455620194036324000ID:_580545239_-_2026-05-06_12:33:43.766_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00041455620194036324000ID:_580545239_-_2026-05-06_12:33:43.766_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).txt",
+    "processo": "00041455620194036324000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "JOSE FLORENTINO DOS SANTOS",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "JOSE FLORENTINO DOS SANTOS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: FREDERICO FIORAVANTE - SP274621-A\nADVOGADO do(a) APELANTE: WELITON LUIS DE SOUZA - SP277377-N\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: FREDERICO FIORAVANTE - SP274621-A\nADVOGADO do(a) APELADO: WELITON LUIS DE SOUZA - SP277377-N\n",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0004145-56.2019.4.03.6324",
+    "polo_ativo": "JOSE FLORENTINO DOS SANTOS, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, JOSE FLORENTINO DOS SANTOS",
+    "advogado": "FREDERICO FIORAVANTE - SP274621-A",
+    "tipo_documento": "ACÓRDÃO"
+  },
+  "corrida": "ataque_list"
+}

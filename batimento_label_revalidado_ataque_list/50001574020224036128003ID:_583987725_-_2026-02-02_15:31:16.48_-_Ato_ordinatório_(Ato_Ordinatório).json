@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50001574020224036128003ID:_583987725_-_2026-02-02_15:31:16.48_-_Ato_ordinatório_(Ato_Ordinatório).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50001574020224036128003ID:_583987725_-_2026-02-02_15:31:16.48_-_Ato_ordinatório_(Ato_Ordinatório).txt",
+    "processo": "50001574020224036128003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "JOSE ALVES DE ARAUJO",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "JOSE ALVES DE ARAUJO"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: RODRIGO DE OLIVEIRA CEVALLOS - SP265041-N\nADVOGADO do(a) APELANTE: SALVIANO SANTANA DE OLIVEIRA NETO - SP377497-N\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: RODRIGO DE OLIVEIRA CEVALLOS - SP265041-N\nADVOGADO do(a) APELADO: SALVIANO SANTANA DE OLIVEIRA NETO - SP377497-N\n",
+      "terceiro_interessado": "ASSISTENTE: PERITO VINÍCIUS RUGGERI TUON, PERITO LEANDRO BINATTI\nASSISTENTE: PERITO VINÍCIUS RUGGERI TUON, PERITO LEANDRO BINATTI\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000157-40.2022.4.03.6128",
+    "polo_ativo": "JOSE ALVES DE ARAUJO, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, JOSE ALVES DE ARAUJO",
+    "advogado": "RODRIGO DE OLIVEIRA CEVALLOS - SP265041-N",
+    "tipo_documento": "ATO ORDINATÓRIO"
+  },
+  "corrida": "ataque_list"
+}

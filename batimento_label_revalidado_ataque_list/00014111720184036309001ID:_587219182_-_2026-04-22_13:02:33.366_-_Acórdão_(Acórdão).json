@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "00014111720184036309001ID:_587219182_-_2026-04-22_13:02:33.366_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00014111720184036309001ID:_587219182_-_2026-04-22_13:02:33.366_-_Acórdão_(Acórdão).txt",
+    "processo": "00014111720184036309001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "RECORRENTE",
+          "partes": [
+            "ALICE YOSHIKO ALVES DE CAMPOS",
+            "ANDREIA TSUKAHARA CAMPOS SILVA",
+            "ALEXANDRE ALVES DE CAMPOS",
+            "VICTOR ALVES DE CAMPOS",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "CAIXA ECONÔMICA FEDERAL"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "RECORRIDO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "CAIXA ECONÔMICA FEDERAL"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) RECORRENTE: ANTONIO CARLOS LOURENCO BUGIGA - SP298316-A\nADVOGADO do(a) RECORRENTE: DIEGO MARTIGNONI - RS65244-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) RECORRIDO: DIEGO MARTIGNONI - RS65244-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001411-17.2018.4.03.6309",
+    "polo_ativo": "ALICE YOSHIKO ALVES DE CAMPOS, ANDREIA TSUKAHARA CAMPOS SILVA, ALEXANDRE ALVES DE CAMPOS, VICTOR ALVES DE CAMPOS, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, CAIXA ECONÔMICA FEDERAL",
+    "polo_passivo": "DIEGO MARTIGNONI - RS65244-A",
+    "advogado": "ANTONIO CARLOS LOURENCO BUGIGA - SP298316-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "51002261220234036301001ID:_427969224_-_2025-09-19_17:32:55.292_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "51002261220234036301001ID:_427969224_-_2025-09-19_17:32:55.292_-_Certidão_(Certidão).txt",
+    "processo": "51002261220234036301001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "A. H. D. S. L."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "LUCIANE LUCIA DE LIMA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CRIANÇA INTERESSADA: KEROLEN SIMONE ANDRADE DE JESUS - RS109042\nREPRESENTANTE do(a) CRIANÇA INTERESSADA: LUCIANE LUCIA DE LIMA\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5100226-12.2023.4.03.6301",
+    "polo_ativo": "A. H. D. S. L.",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "KEROLEN SIMONE ANDRADE DE JESUS - RS109042",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

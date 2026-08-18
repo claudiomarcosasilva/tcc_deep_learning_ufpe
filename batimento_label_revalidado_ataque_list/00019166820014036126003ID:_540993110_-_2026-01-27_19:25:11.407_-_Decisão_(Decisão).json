@@ -1,0 +1,71 @@
+{
+  "arquivo_origem": "00019166820014036126003ID:_540993110_-_2026-01-27_19:25:11.407_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00019166820014036126003ID:_540993110_-_2026-01-27_19:25:11.407_-_Decisão_(Decisão).txt",
+    "processo": "00019166820014036126003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "DORALICE FONSECA ROCHA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "SUELI DINIZ ROCHA",
+            "CLAUDEMIR FONSECA DA ROCHA",
+            "CIRLENE FONSECA ROCHA PESTANA",
+            "CLAUDINEI FONSECA ROCHA",
+            "CLAUDINEIA DA ROCHA MARIANO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: FABIO FREDERICO DE FREITAS TERTULIANO - SP195284\n",
+      "representante_polo_passivo": "ADVOGADO do(a) EXECUTADO: MARIA TERESA FERREIRA CAHALI - SP56715\nADVOGADO do(a) EXECUTADO: OLDEGAR LOPES ALVIM - SP33985-B\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001916-68.2001.4.03.6126",
+    "polo_ativo": "DORALICE FONSECA ROCHA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "FABIO FREDERICO DE FREITAS TERTULIANO - SP195284",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

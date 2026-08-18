@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50305866920254036100007ID:_437418101_-_2025-10-16_13:22:42.226_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50305866920254036100007ID:_437418101_-_2025-10-16_13:22:42.226_-_Certidão_(Certidão).txt",
+    "processo": "50305866920254036100007",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "V. S. S."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "BEATRIZ DE SOUSA SANTOS SILVA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "IMPETRADO",
+          "partes": [
+            "DIRETOR E SUPERINTENDENTE REGIONAL SUDESTE I (SR-I) CEAB RECONHECIMENTO DE DIREITO DA SRI",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "REPRESENTANTE do(a) CRIANÇA INTERESSADA: BEATRIZ DE SOUSA SANTOS SILVA\nADVOGADO do(a) CRIANÇA INTERESSADA: JANE ROQUE DA SILVA\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5030586-69.2025.4.03.6100",
+    "polo_ativo": "V. S. S.",
+    "polo_passivo": "DIRETOR E SUPERINTENDENTE REGIONAL SUDESTE I (SR-I) CEAB RECONHECIMENTO DE DIREITO DA SRI, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "JANE ROQUE DA SILVA",
+    "tipo_documento": "MANDADO"
+  },
+  "corrida": "ataque_list"
+}

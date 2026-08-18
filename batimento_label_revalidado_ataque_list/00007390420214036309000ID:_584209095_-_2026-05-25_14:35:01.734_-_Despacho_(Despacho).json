@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "00007390420214036309000ID:_584209095_-_2026-05-25_14:35:01.734_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00007390420214036309000ID:_584209095_-_2026-05-25_14:35:01.734_-_Despacho_(Despacho).txt",
+    "processo": "00007390420214036309000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "NELI DE OLIVEIRA PRADO",
+            "JOAO ANTONIO DE OLIVEIRA PRADO",
+            "MARCIA APARECIDA MARIANO DE CARVALHO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: JOSIELE DE MIRANDA WUO LOURENCO - SP344504\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "TESTEMUNHA: NILZA VELLOSO DE ALMEIDA, VIRGILINA MARIA CAMILO DA FONSECA, MAURO SERGIO DOS SANTOS\nTESTEMUNHA: NILZA VELLOSO DE ALMEIDA, VIRGILINA MARIA CAMILO DA FONSECA, MAURO SERGIO DOS SANTOS\nTESTEMUNHA: NILZA VELLOSO DE ALMEIDA, VIRGILINA MARIA CAMILO DA FONSECA, MAURO SERGIO DOS SANTOS\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000739-04.2021.4.03.6309",
+    "polo_ativo": "NELI DE OLIVEIRA PRADO, JOAO ANTONIO DE OLIVEIRA PRADO, MARCIA APARECIDA MARIANO DE CARVALHO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "JOSIELE DE MIRANDA WUO LOURENCO - SP344504",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

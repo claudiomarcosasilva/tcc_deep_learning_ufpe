@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50069235720234036328012ID:_428962792_-_2025-09-24_15:13:19.779_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50069235720234036328012ID:_428962792_-_2025-09-24_15:13:19.779_-_Certidão_(Certidão).txt",
+    "processo": "50069235720234036328012",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "EZEQUIEL JACINTO DA SILVA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "FLAVIO DA SILVA",
+            "LUIZA ALVES DA SILVA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: ALINE RAQUEL GOMES SILVERIO - SP413717\nADVOGADO do(a) SUCEDIDO: JOSE LUIZ FERNANDES VARELA - MS26555\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5006923-57.2023.4.03.6328",
+    "polo_ativo": "EZEQUIEL JACINTO DA SILVA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ALINE RAQUEL GOMES SILVERIO - SP413717",
+    "tipo_documento": "CITAÇÃO"
+  },
+  "corrida": "ataque_list"
+}

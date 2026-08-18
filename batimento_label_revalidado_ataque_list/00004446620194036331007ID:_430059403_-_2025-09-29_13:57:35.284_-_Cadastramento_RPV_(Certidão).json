@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "00004446620194036331007ID:_430059403_-_2025-09-29_13:57:35.284_-_Cadastramento_RPV_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00004446620194036331007ID:_430059403_-_2025-09-29_13:57:35.284_-_Cadastramento_RPV_(Certidão).txt",
+    "processo": "00004446620194036331007",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "MANOEL MESSIAS JOSE DA SILVA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "GISLAINE CRISTINA DA SILVA",
+            "SANDRA MARIA DA SILVA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: CARLOS BERKENBROCK - SP263146-A\nADVOGADO do(a) SUCESSOR: SAYLES RODRIGO SCHUTZ - SC15426\nADVOGADO do(a) SUCESSOR: LEANDRO MORATELLI - SC46128\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000444-66.2019.4.03.6331",
+    "polo_ativo": "MANOEL MESSIAS JOSE DA SILVA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "CARLOS BERKENBROCK - SP263146-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

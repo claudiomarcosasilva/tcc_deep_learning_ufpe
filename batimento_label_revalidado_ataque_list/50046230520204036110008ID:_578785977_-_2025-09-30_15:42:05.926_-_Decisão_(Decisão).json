@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50046230520204036110008ID:_578785977_-_2025-09-30_15:42:05.926_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50046230520204036110008ID:_578785977_-_2025-09-30_15:42:05.926_-_Decisão_(Decisão).txt",
+    "processo": "50046230520204036110008",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "JOSE FERREIRA DE BARROS FILHO",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "JOSE FERREIRA DE BARROS FILHO"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: ALEXANDRE INTRIERI - SP259014-N\nADVOGADO do(a) APELANTE: ANTONIO MARCOS SAMPAIO TIENGO JUNIOR - SP375194-N\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: ANTONIO MARCOS SAMPAIO TIENGO JUNIOR - SP375194-N\nADVOGADO do(a) APELADO: ALEXANDRE INTRIERI - SP259014-N\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004623-05.2020.4.03.6110",
+    "polo_ativo": "JOSE FERREIRA DE BARROS FILHO, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, JOSE FERREIRA DE BARROS FILHO",
+    "advogado": "ALEXANDRE INTRIERI - SP259014-N",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

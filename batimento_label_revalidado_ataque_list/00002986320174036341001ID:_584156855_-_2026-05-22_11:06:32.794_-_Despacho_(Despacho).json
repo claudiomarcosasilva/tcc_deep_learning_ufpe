@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "00002986320174036341001ID:_584156855_-_2026-05-22_11:06:32.794_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00002986320174036341001ID:_584156855_-_2026-05-22_11:06:32.794_-_Despacho_(Despacho).txt",
+    "processo": "00002986320174036341001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "TEREZINHA FRANCO DE LIMA FORTES"
+          ]
+        },
+        {
+          "tipo": "CESSIONÁRIO",
+          "partes": [
+            "V V L SERVICOS ADMINISTRATIVOS LTDA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "CESSIONÁRIO do(a) SUCESSOR: V V L SERVICOS ADMINISTRATIVOS LTDA\nADVOGADO do(a) SUCESSOR: RAFAEL ANTUNES DE LIMA ARANTES - SP348120\nADVOGADO do(a) CESSIONÁRIO: VICTORIA VITTI DE LAURENTIZ - SP393965\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000298-63.2017.4.03.6341",
+    "polo_ativo": "TEREZINHA FRANCO DE LIMA FORTES",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "RAFAEL ANTUNES DE LIMA ARANTES - SP348120",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

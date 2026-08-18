@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "00102056220154036105005ID:_587223374_-_2025-12-18_11:22:06.262_-_Ato_ordinatório_(Ato_Ordinatório).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00102056220154036105005ID:_587223374_-_2025-12-18_11:22:06.262_-_Ato_ordinatório_(Ato_Ordinatório).txt",
+    "processo": "00102056220154036105005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "VALDECIR ANTONIO RICARDO"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: CRISTIANO HENRIQUE PEREIRA - SP221167-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0010205-62.2015.4.03.6105",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "VALDECIR ANTONIO RICARDO",
+    "advogado": "CRISTIANO HENRIQUE PEREIRA - SP221167-A",
+    "tipo_documento": "ATO ORDINATÓRIO"
+  },
+  "corrida": "ataque_list"
+}

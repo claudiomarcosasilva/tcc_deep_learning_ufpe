@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "00004898020164036103003ID:_582614313_-_2026-04-21_13:53:35.199_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00004898020164036103003ID:_582614313_-_2026-04-21_13:53:35.199_-_Decisão_(Decisão).txt",
+    "processo": "00004898020164036103003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "CARLOS ALVES DA COSTA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "CARLOS ALVES DA COSTA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: RUBENS FRANCISCO COUTO - SP189346-A\nADVOGADO do(a) APELANTE: ANDRE GUSTAVO LOPES DA SILVA - SP187040-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: RUBENS FRANCISCO COUTO - SP189346-A\nADVOGADO do(a) APELADO: ANDRE GUSTAVO LOPES DA SILVA - SP187040-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000489-80.2016.4.03.6103",
+    "polo_ativo": "CARLOS ALVES DA COSTA, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, CARLOS ALVES DA COSTA",
+    "advogado": "RUBENS FRANCISCO COUTO - SP189346-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

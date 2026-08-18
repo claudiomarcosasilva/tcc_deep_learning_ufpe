@@ -1,0 +1,1202 @@
+{
+  "n_docs": 34,
+  "n_erros": 0,
+  "selector_teor": {
+    "div.folha": {
+      "count": 34,
+      "suporte": 1.0
+    }
+  },
+  "shallow_sig_hash": [
+    {
+      "hash": "fdf5c2360cd7",
+      "count": 29,
+      "suporte": 0.8529
+    },
+    {
+      "hash": "f9ffd0422ac3",
+      "count": 3,
+      "suporte": 0.0882
+    },
+    {
+      "hash": "9d19ecc34c91",
+      "count": 1,
+      "suporte": 0.0294
+    },
+    {
+      "hash": "7bfa30711bea",
+      "count": 1,
+      "suporte": 0.0294
+    }
+  ],
+  "tokens": [
+    {
+      "item": "class:btn",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "class:btn-default",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "class:btn-sm",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "class:text-center",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:a#XXXXX@href@onclick",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:b",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:br",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:button.btn.btn-default.btn-sm@onclick",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:center",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:div#XXXXX",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:div#XXXXX@style",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:div#j_idXXXXX.container-fluid.content.impresso",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:div#j_idXXXXX.folha",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:form#j_idXXXXX@action",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:i.btn.btn-default.btn-sm",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:img#XXXXX@src",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:img@src",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:input#XXXXX@value",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:input@value",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:link@href",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:small",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:span#XXXXX",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:span.text-center",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:table",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:td",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:tr",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "selector:div.folha",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:a",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:b",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:br",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:button",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:center",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:div",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:form",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:i",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:img",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:input",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:p",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:small",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:span",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:table",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:td",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:tr",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "ui:Gerar PDF",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "ui:ID do documento:",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "ui:Imprimir",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "attr:data-mostrar",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "class:ProseMirror",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "class:ProseMirror-widget",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "class:bd-assinatura",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "class:bd-cabecalho",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "class:bd-def-pp",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "class:bd-doc-subtitulo",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "class:bd-doc-titulo",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "class:bd-ens",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "class:bd-hide-on-print",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "class:bd-rop",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "class:content",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "class:footer-print",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "class:footer-space",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "class:header-print",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "class:header-space",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "class:pje-polo",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "class:print-only",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "el:div",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "el:div#XXXXX.ProseMirror-widget.bd-ens@style",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "el:div#XXXXX.ProseMirror@style",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "el:div#XXXXX.content@style",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "el:div.bd-assinatura.bd-rop@style",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "el:div.bd-hide-on-print@style",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "el:div.footer-print",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "el:div.footer-space",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "el:div.header-print",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "el:div.header-space",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "el:div@style",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "el:img#XXXXX@src@style",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "el:p#XXXXX.pje-polo@style",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "el:p#XXXXX@style",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "el:p.bd-def-pp@style",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "el:p.bd-doc-subtitulo@style",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "el:p.bd-doc-titulo@style",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "el:span@style",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "el:strong",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "el:table#XXXXX.print-only@style",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "el:tbody",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "el:tfoot",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "el:thead",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "tag:strong",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "tag:tbody",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "tag:tfoot",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "tag:thead",
+      "docs": 32,
+      "suporte": 0.9412
+    },
+    {
+      "item": "class:bd-def-citacao",
+      "docs": 30,
+      "suporte": 0.8824
+    },
+    {
+      "item": "el:p.bd-def-citacao@style",
+      "docs": 30,
+      "suporte": 0.8824
+    },
+    {
+      "item": "attr:data-polo",
+      "docs": 25,
+      "suporte": 0.7353
+    },
+    {
+      "item": "class:ProseMirror-trailingBreak",
+      "docs": 25,
+      "suporte": 0.7353
+    },
+    {
+      "item": "el:br.ProseMirror-trailingBreak",
+      "docs": 25,
+      "suporte": 0.7353
+    },
+    {
+      "item": "el:div.bd-cabecalho.bd-rop@data-mostrar@data-polo@style",
+      "docs": 25,
+      "suporte": 0.7353
+    },
+    {
+      "item": "class:bd-def-pctlz",
+      "docs": 24,
+      "suporte": 0.7059
+    },
+    {
+      "item": "el:p.bd-def-pctlz@style",
+      "docs": 24,
+      "suporte": 0.7059
+    },
+    {
+      "item": "el:p@style",
+      "docs": 14,
+      "suporte": 0.4118
+    },
+    {
+      "item": "el:em",
+      "docs": 12,
+      "suporte": 0.3529
+    },
+    {
+      "item": "tag:em",
+      "docs": 12,
+      "suporte": 0.3529
+    },
+    {
+      "item": "class:bd-def-citacao-ii",
+      "docs": 10,
+      "suporte": 0.2941
+    },
+    {
+      "item": "el:p.bd-def-citacao-ii@style",
+      "docs": 10,
+      "suporte": 0.2941
+    },
+    {
+      "item": "el:div.bd-cabecalho.bd-rop@data-mostrar@style",
+      "docs": 7,
+      "suporte": 0.2059
+    },
+    {
+      "item": "tag:link",
+      "docs": 5,
+      "suporte": 0.1471
+    },
+    {
+      "item": "class:bd-def-psr",
+      "docs": 4,
+      "suporte": 0.1176
+    },
+    {
+      "item": "el:p.bd-def-psr@style",
+      "docs": 4,
+      "suporte": 0.1176
+    },
+    {
+      "item": "el:u",
+      "docs": 3,
+      "suporte": 0.0882
+    },
+    {
+      "item": "tag:u",
+      "docs": 3,
+      "suporte": 0.0882
+    },
+    {
+      "item": "el:dd",
+      "docs": 2,
+      "suporte": 0.0588
+    },
+    {
+      "item": "el:font",
+      "docs": 2,
+      "suporte": 0.0588
+    },
+    {
+      "item": "el:hr",
+      "docs": 2,
+      "suporte": 0.0588
+    },
+    {
+      "item": "el:i",
+      "docs": 2,
+      "suporte": 0.0588
+    },
+    {
+      "item": "el:linha",
+      "docs": 2,
+      "suporte": 0.0588
+    },
+    {
+      "item": "el:meta",
+      "docs": 2,
+      "suporte": 0.0588
+    },
+    {
+      "item": "el:p",
+      "docs": 2,
+      "suporte": 0.0588
+    },
+    {
+      "item": "el:title",
+      "docs": 2,
+      "suporte": 0.0588
+    },
+    {
+      "item": "tag:dd",
+      "docs": 2,
+      "suporte": 0.0588
+    },
+    {
+      "item": "tag:font",
+      "docs": 2,
+      "suporte": 0.0588
+    },
+    {
+      "item": "tag:hr",
+      "docs": 2,
+      "suporte": 0.0588
+    },
+    {
+      "item": "tag:linha",
+      "docs": 2,
+      "suporte": 0.0588
+    },
+    {
+      "item": "tag:meta",
+      "docs": 2,
+      "suporte": 0.0588
+    },
+    {
+      "item": "tag:title",
+      "docs": 2,
+      "suporte": 0.0588
+    }
+  ],
+  "tokens_universal": [
+    {
+      "item": "class:btn",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "class:btn-default",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "class:btn-sm",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "class:text-center",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:a#XXXXX@href@onclick",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:b",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:br",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:button.btn.btn-default.btn-sm@onclick",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:center",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:div#XXXXX",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:div#XXXXX@style",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:div#j_idXXXXX.container-fluid.content.impresso",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:div#j_idXXXXX.folha",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:form#j_idXXXXX@action",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:i.btn.btn-default.btn-sm",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:img#XXXXX@src",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:img@src",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:input#XXXXX@value",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:input@value",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:link@href",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:small",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:span#XXXXX",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:span.text-center",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:table",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:td",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:tr",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "selector:div.folha",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:a",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:b",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:br",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:button",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:center",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:div",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:form",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:i",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:img",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:input",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:p",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:small",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:span",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:table",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:td",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:tr",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "ui:Gerar PDF",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "ui:ID do documento:",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "ui:Imprimir",
+      "docs": 34,
+      "suporte": 1.0
+    }
+  ],
+  "tokens_quase": [
+    {
+      "item": "class:btn",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "class:btn-default",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "class:btn-sm",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "class:text-center",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:a#XXXXX@href@onclick",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:b",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:br",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:button.btn.btn-default.btn-sm@onclick",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:center",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:div#XXXXX",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:div#XXXXX@style",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:div#j_idXXXXX.container-fluid.content.impresso",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:div#j_idXXXXX.folha",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:form#j_idXXXXX@action",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:i.btn.btn-default.btn-sm",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:img#XXXXX@src",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:img@src",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:input#XXXXX@value",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:input@value",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:link@href",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:small",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:span#XXXXX",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:span.text-center",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:table",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:td",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "el:tr",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "selector:div.folha",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:a",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:b",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:br",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:button",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:center",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:div",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:form",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:i",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:img",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:input",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:p",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:small",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:span",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:table",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:td",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "tag:tr",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "ui:Gerar PDF",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "ui:ID do documento:",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "ui:Imprimir",
+      "docs": 34,
+      "suporte": 1.0
+    }
+  ],
+  "paths_quase": [
+    {
+      "item": "body.scroll-y > div#j_idXXXXX.container-fluid.content.impresso",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "body.scroll-y > div#j_idXXXXX.container-fluid.content.impresso > div#j_idXXXXX.folha",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "body.scroll-y > div#j_idXXXXX.container-fluid.content.impresso > div#j_idXXXXX.folha > center",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "body.scroll-y > div#j_idXXXXX.container-fluid.content.impresso > div#j_idXXXXX.folha > center > span#XXXXX",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "body.scroll-y > div#j_idXXXXX.container-fluid.content.impresso > div#j_idXXXXX.folha > center > span#XXXXX > form#j_idXXXXX@action",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "body.scroll-y > div#j_idXXXXX.container-fluid.content.impresso > div#j_idXXXXX.folha > table",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "body.scroll-y > div#j_idXXXXX.container-fluid.content.impresso > div#j_idXXXXX.folha > table > tr",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "body.scroll-y > div#j_idXXXXX.container-fluid.content.impresso > div#j_idXXXXX.folha > table > tr > td",
+      "docs": 34,
+      "suporte": 1.0
+    }
+  ],
+  "paths_tipo_core": [
+    {
+      "item": "body.scroll-y > div#j_idXXXXX.container-fluid.content.impresso",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "body.scroll-y > div#j_idXXXXX.container-fluid.content.impresso > div#j_idXXXXX.folha",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "body.scroll-y > div#j_idXXXXX.container-fluid.content.impresso > div#j_idXXXXX.folha > center",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "body.scroll-y > div#j_idXXXXX.container-fluid.content.impresso > div#j_idXXXXX.folha > center > span#XXXXX",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "body.scroll-y > div#j_idXXXXX.container-fluid.content.impresso > div#j_idXXXXX.folha > center > span#XXXXX > form#j_idXXXXX@action",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "body.scroll-y > div#j_idXXXXX.container-fluid.content.impresso > div#j_idXXXXX.folha > table",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "body.scroll-y > div#j_idXXXXX.container-fluid.content.impresso > div#j_idXXXXX.folha > table > tr",
+      "docs": 34,
+      "suporte": 1.0
+    },
+    {
+      "item": "body.scroll-y > div#j_idXXXXX.container-fluid.content.impresso > div#j_idXXXXX.folha > table > tr > td",
+      "docs": 34,
+      "suporte": 1.0
+    }
+  ]
+}

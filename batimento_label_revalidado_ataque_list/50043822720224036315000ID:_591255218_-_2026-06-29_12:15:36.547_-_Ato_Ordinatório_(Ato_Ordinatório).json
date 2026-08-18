@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50043822720224036315000ID:_591255218_-_2026-06-29_12:15:36.547_-_Ato_Ordinatório_(Ato_Ordinatório).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50043822720224036315000ID:_591255218_-_2026-06-29_12:15:36.547_-_Ato_Ordinatório_(Ato_Ordinatório).txt",
+    "processo": "50043822720224036315000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "D. P. M."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "IVETE MENDES SARAIVA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "REPRESENTANTE do(a) CRIANÇA INTERESSADA: IVETE MENDES SARAIVA\nADVOGADO do(a) CRIANÇA INTERESSADA: JULIANA EIKO TANGI - SP302066\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\nTERCEIRO INTERESSADO: ILANA SILVA MARTINS\n",
+      "representante_terceiro_interessado": "REPRESENTANTE(S) do OUTRO INTERESSADO ILANA SILVA MARTINS: MAIARA ALECRIM MIRANDA - BA48880"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004382-27.2022.4.03.6315",
+    "polo_ativo": "D. P. M.",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "JULIANA EIKO TANGI - SP302066",
+    "tipo_documento": "ATO ORDINATÓRIO"
+  },
+  "corrida": "ataque_list"
+}

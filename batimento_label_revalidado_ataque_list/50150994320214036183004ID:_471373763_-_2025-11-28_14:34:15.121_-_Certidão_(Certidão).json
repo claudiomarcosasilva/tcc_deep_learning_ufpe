@@ -1,0 +1,70 @@
+{
+  "arquivo_origem": "50150994320214036183004ID:_471373763_-_2025-11-28_14:34:15.121_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50150994320214036183004ID:_471373763_-_2025-11-28_14:34:15.121_-_Certidão_(Certidão).txt",
+    "processo": "50150994320214036183004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "COSME ROSA DE JESUS"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MARIA CONCEICAO DOS SANTOS JESUS",
+            "CARLOS ROGERIO SANTOS DE JESUS",
+            "CLEUDISON SANTOS DE JESUS",
+            "CLEIDE SANTOS DE JESUS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: ANDREA DE LIMA MELCHIOR - SP149480\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5015099-43.2021.4.03.6183",
+    "polo_ativo": "COSME ROSA DE JESUS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ANDREA DE LIMA MELCHIOR - SP149480",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

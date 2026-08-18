@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "50063073720204036183002ID:_579180065_-_2026-02-18_18:59:24.935_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50063073720204036183002ID:_579180065_-_2026-02-18_18:59:24.935_-_Decisão_(Decisão).txt",
+    "processo": "50063073720204036183002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "JOSE CARLOS HERNANDES DA CUNHA BUENO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: AGUINALDO VENANCIO\nADVOGADO do(a) APELANTE: RODRIGO MALAGUETA CHECOLI - SP285036-A\nADVOGADO do(a) APELANTE: CLAUDIA ALBINO DE SOUZA CHECOLI - SP205187-A\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5006307-37.2020.4.03.6183",
+    "polo_ativo": "JOSE CARLOS HERNANDES DA CUNHA BUENO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "AGUINALDO VENANCIO",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

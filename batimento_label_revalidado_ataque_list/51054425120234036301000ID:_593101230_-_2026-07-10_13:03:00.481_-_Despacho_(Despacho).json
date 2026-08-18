@@ -1,0 +1,72 @@
+{
+  "arquivo_origem": "51054425120234036301000ID:_593101230_-_2026-07-10_13:03:00.481_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "51054425120234036301000ID:_593101230_-_2026-07-10_13:03:00.481_-_Despacho_(Despacho).txt",
+    "processo": "51054425120234036301000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "JOSEFA MARIA DE JESUS"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "GILVANEIDE DE JESUS SANTOS VIEIRA",
+            "JOCINEIDE DE JESUS SANTOS",
+            "JACIARA DE JESUS SANTOS SOUZA",
+            "USCLEI DE JESUS SANTOS",
+            "JOCELAN DE JESUS SANTOS",
+            "MARCELO DE JESUS SANTOS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: RAQUEL MIYUKI KANDA - SP301379\nADVOGADO do(a) SUCEDIDO: JOSE SILVANO ALVES MATOS - SE5874\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5105442-51.2023.4.03.6301",
+    "polo_ativo": "JOSEFA MARIA DE JESUS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "RAQUEL MIYUKI KANDA - SP301379",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

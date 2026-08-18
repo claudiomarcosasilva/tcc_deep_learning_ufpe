@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "50166156820234036332003ID:_589997893_-_2026-05-11_13:11:44.939_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50166156820234036332003ID:_589997893_-_2026-05-11_13:11:44.939_-_Acórdão_(Acórdão).txt",
+    "processo": "50166156820234036332003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "RECORRENTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "RECORRIDO",
+          "partes": [
+            "Y. F. D. O."
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) RECORRENTE: CARLOS ALBERTO HEILMANN - SP134179-N\n",
+      "representante_polo_passivo": "ADVOGADO do(a) RECORRIDO: MATHEUS BORGES HONORATO FELIPE - SP468496-A\n",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5016615-68.2023.4.03.6332",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "MATHEUS BORGES HONORATO FELIPE - SP468496-A",
+    "advogado": "CARLOS ALBERTO HEILMANN - SP134179-N",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "50206709720184036183005ID:_443165738_-_2025-10-21_17:43:50.897_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50206709720184036183005ID:_443165738_-_2025-10-21_17:43:50.897_-_Despacho_(Despacho).txt",
+    "processo": "50206709720184036183005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MARINEIDE DE SANTANA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: EDSON JANCHIS GROSMAN - SP236023\nADVOGADO do(a) SUCESSOR: ANDRESA MENDES DE OLIVEIRA - SP295617\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "TERCEIRO INTERESSADO: MICHELLE DOS SANTOS FRANKLIN\n",
+      "representante_terceiro_interessado": "REPRESENTANTE(S) do TERCEIRO INTERESSADO MICHELLE DOS SANTOS FRANKLIN: VICTORIA PINTO DO CARMO - SP511386"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5020670-97.2018.4.03.6183",
+    "polo_ativo": "MARINEIDE DE SANTANA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "EDSON JANCHIS GROSMAN - SP236023",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50043412920264036183003ID:_582194524_-_2026-05-14_15:03:59.336_-_Decurso_de_prazo_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50043412920264036183003ID:_582194524_-_2026-05-14_15:03:59.336_-_Decurso_de_prazo_(Certidão).txt",
+    "processo": "50043412920264036183003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "E. N. D. S."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "ADRIANA MARIA DO NASCIMENTO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CRIANÇA INTERESSADA: HELOYSE APARECIDA ALVES DE SOUZA NASCIMENTO - SP283370\nREPRESENTANTE do(a) CRIANÇA INTERESSADA: ADRIANA MARIA DO NASCIMENTO\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004341-29.2026.4.03.6183",
+    "polo_ativo": "E. N. D. S.",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "HELOYSE APARECIDA ALVES DE SOUZA NASCIMENTO - SP283370",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

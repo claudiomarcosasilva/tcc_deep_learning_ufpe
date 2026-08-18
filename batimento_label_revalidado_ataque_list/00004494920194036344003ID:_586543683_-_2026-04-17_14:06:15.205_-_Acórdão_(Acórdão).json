@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "00004494920194036344003ID:_586543683_-_2026-04-17_14:06:15.205_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00004494920194036344003ID:_586543683_-_2026-04-17_14:06:15.205_-_Acórdão_(Acórdão).txt",
+    "processo": "00004494920194036344003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "RECORRENTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "ANTONIO DE PAULA STEVANATO"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MARIA APARECIDA DE SOUZA STEVANATO"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) SUCEDIDO: DAYSE CIACCO DE OLIVEIRA - SP126930-A\nADVOGADO do(a) SUCEDIDO: CAMILA DAMAS GUIMARAES - SP255069-A\nADVOGADO do(a) SUCEDIDO: HERMETI PIOCHI CIACCO DE OLIVEIRA LINO - SP366883-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000449-49.2019.4.03.6344",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "Assim, faz jus a parte autora à concessão do benefício de aposentadoria por tempo de contribuição a partir de 08/05/2020 (DER Reafirmada).",
+    "advogado": "DAYSE CIACCO DE OLIVEIRA - SP126930-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

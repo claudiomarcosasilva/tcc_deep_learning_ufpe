@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "50044711020244036144001ID:_588202773_-_2026-06-11_16:48:25.905_-_Ato_Ordinatório_(Ato_Ordinatório).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50044711020244036144001ID:_588202773_-_2026-06-11_16:48:25.905_-_Ato_Ordinatório_(Ato_Ordinatório).txt",
+    "processo": "50044711020244036144001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "CHEFE DA AGENCIA DA PREVIDENCIA SOCIAL",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "WAGNER NASCIMENTO DA SILVA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: DANIEL DOMINGUES BRANCO - SP357910\n",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004471-10.2024.4.03.6144",
+    "polo_ativo": "CHEFE DA AGENCIA DA PREVIDENCIA SOCIAL, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "WAGNER NASCIMENTO DA SILVA",
+    "advogado": "DANIEL DOMINGUES BRANCO - SP357910",
+    "tipo_documento": "ATO ORDINATÓRIO"
+  },
+  "corrida": "ataque_list"
+}

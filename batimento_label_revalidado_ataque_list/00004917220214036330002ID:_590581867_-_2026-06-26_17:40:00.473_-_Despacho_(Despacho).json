@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "00004917220214036330002ID:_590581867_-_2026-06-26_17:40:00.473_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00004917220214036330002ID:_590581867_-_2026-06-26_17:40:00.473_-_Despacho_(Despacho).txt",
+    "processo": "00004917220214036330002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "MARIA ESTELA PORTES DE OLIVEIRA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "ANA CARLA PORTES DE OLIVEIRA",
+            "ERNANDIS PORTES OLIVEIRA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: ENEY CURADO BROM FILHO - GO14000\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000491-72.2021.4.03.6330",
+    "polo_ativo": "MARIA ESTELA PORTES DE OLIVEIRA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ENEY CURADO BROM FILHO - GO14000",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

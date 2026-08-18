@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50284616520244036100002ID:_448206604_-_2025-10-29_18:49:27.831_-_Sentença_tipo_A_(Sentença_tipo_A).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50284616520244036100002ID:_448206604_-_2025-10-29_18:49:27.831_-_Sentença_tipo_A_(Sentença_tipo_A).txt",
+    "processo": "50284616520244036100002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": false,
+      "titulo": false
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "MARIA ORTIZ MACARELLI"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MARIA APARECIDA MACARELLI DA SILVA",
+            "IVONE MACARELLI TEIXEIRA",
+            "JORGE MACARELLI NETO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: ANA PAULA DE ALMEIDA BORGES TREVISAN - SP452580\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5028461-65.2024.4.03.6100",
+    "polo_ativo": "MARIA ORTIZ MACARELLI",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ANA PAULA DE ALMEIDA BORGES TREVISAN - SP452580",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

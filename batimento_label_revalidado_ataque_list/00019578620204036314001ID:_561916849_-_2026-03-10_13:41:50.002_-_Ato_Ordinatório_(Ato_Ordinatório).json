@@ -1,0 +1,76 @@
+{
+  "arquivo_origem": "00019578620204036314001ID:_561916849_-_2026-03-10_13:41:50.002_-_Ato_Ordinatório_(Ato_Ordinatório).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00019578620204036314001ID:_561916849_-_2026-03-10_13:41:50.002_-_Ato_Ordinatório_(Ato_Ordinatório).txt",
+    "processo": "00019578620204036314001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "DIVINA FERREIRA DE CARLIS"
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "ANTONIO MARCOS DE CARLIS"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "ROSA MARIA DE CARLIS MIRANDA",
+            "PAULO SERGIO DE CARLIS",
+            "IVETE APARECIDA DE CARLIS CAZARI",
+            "ANTONIO MARCOS DE CARLIS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: FRANCISCO ANTONIO CAMPOS LOUZADA - SP253284\nREPRESENTANTE do(a) SUCEDIDO: ANTONIO MARCOS DE CARLIS\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001957-86.2020.4.03.6314",
+    "polo_ativo": "DIVINA FERREIRA DE CARLIS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "FRANCISCO ANTONIO CAMPOS LOUZADA - SP253284",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

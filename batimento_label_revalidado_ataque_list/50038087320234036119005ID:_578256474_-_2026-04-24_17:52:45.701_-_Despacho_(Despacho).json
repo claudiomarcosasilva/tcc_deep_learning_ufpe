@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "50038087320234036119005ID:_578256474_-_2026-04-24_17:52:45.701_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50038087320234036119005ID:_578256474_-_2026-04-24_17:52:45.701_-_Despacho_(Despacho).txt",
+    "processo": "50038087320234036119005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "VALDEMAR PEREIRA RODRIGUES"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: DANIEL JUNIO DE LIMA - SP401600\nADVOGADO do(a) APELANTE: DANIELA BATISTA PEZZUOL - SP257613\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5003808-73.2023.4.03.6119",
+    "polo_ativo": "VALDEMAR PEREIRA RODRIGUES",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "DANIEL JUNIO DE LIMA - SP401600",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

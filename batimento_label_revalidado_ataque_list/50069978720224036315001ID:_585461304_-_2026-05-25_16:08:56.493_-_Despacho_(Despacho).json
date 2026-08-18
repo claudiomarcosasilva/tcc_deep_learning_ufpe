@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50069978720224036315001ID:_585461304_-_2026-05-25_16:08:56.493_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50069978720224036315001ID:_585461304_-_2026-05-25_16:08:56.493_-_Despacho_(Despacho).txt",
+    "processo": "50069978720224036315001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "JANUARIO FERREIRA DA CRUZ"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "RITA GARDINO DA CRUZ"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: THAIS ARANTES SILVA SEWAYBRICKER - SP443750\nADVOGADO do(a) SUCEDIDO: NATALIA CONSTANTINO DA FONSECA - SP407650\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5006997-87.2022.4.03.6315",
+    "polo_ativo": "JANUARIO FERREIRA DA CRUZ",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "THAIS ARANTES SILVA SEWAYBRICKER - SP443750",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

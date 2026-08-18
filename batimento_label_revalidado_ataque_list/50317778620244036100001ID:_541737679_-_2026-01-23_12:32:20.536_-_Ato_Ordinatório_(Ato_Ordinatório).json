@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "50317778620244036100001ID:_541737679_-_2026-01-23_12:32:20.536_-_Ato_Ordinatório_(Ato_Ordinatório).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50317778620244036100001ID:_541737679_-_2026-01-23_12:32:20.536_-_Ato_Ordinatório_(Ato_Ordinatório).txt",
+    "processo": "50317778620244036100001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "JOSE JOAQUIM DA SILVA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "GERENTE EXECUTIVO DA AGENCIA DA PREVIDENCIA SOCIAL CEAB - RECONHECIMENTO DE DIREITO SRI DE SÃO PAULO",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: VAGNER CARLOS DE MELO - SP445582\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5031777-86.2024.4.03.6100",
+    "polo_ativo": "JOSE JOAQUIM DA SILVA",
+    "polo_passivo": "GERENTE EXECUTIVO DA AGENCIA DA PREVIDENCIA SOCIAL CEAB - RECONHECIMENTO DE DIREITO SRI DE SÃO PAULO, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "VAGNER CARLOS DE MELO - SP445582",
+    "tipo_documento": "ATO ORDINATÓRIO"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50002245920264036000005ID:_527897975_-_2026-01-16_18:45:06.904_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50002245920264036000005ID:_527897975_-_2026-01-16_18:45:06.904_-_Certidão_(Certidão).txt",
+    "processo": "50002245920264036000005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "E. H. E. D. S."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "ROZIANE ESCOLHANTE SAMPAIO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "IMPETRADO",
+          "partes": [
+            "GERENTE EXECUTIVO DA AGENCIA DA PREVIDENCIA SOCIAL",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CRIANÇA INTERESSADA: ALAN CRISTIAN SCARDIN PERIN - MS23070\nREPRESENTANTE do(a) CRIANÇA INTERESSADA: ROZIANE ESCOLHANTE SAMPAIO\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000224-59.2026.4.03.6000",
+    "polo_ativo": "E. H. E. D. S.",
+    "polo_passivo": "GERENTE EXECUTIVO DA AGENCIA DA PREVIDENCIA SOCIAL, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ALAN CRISTIAN SCARDIN PERIN - MS23070",
+    "tipo_documento": "MANDADO"
+  },
+  "corrida": "ataque_list"
+}

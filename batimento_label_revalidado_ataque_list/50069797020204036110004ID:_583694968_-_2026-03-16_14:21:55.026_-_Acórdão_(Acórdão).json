@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50069797020204036110004ID:_583694968_-_2026-03-16_14:21:55.026_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50069797020204036110004ID:_583694968_-_2026-03-16_14:21:55.026_-_Acórdão_(Acórdão).txt",
+    "processo": "50069797020204036110004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "ANTONIO VAZ DE AZEVEDO",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "ANTONIO VAZ DE AZEVEDO"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: MARCOS TADEU PIACITELLI VENDRAMINI - SP253692-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: MARCOS TADEU PIACITELLI VENDRAMINI - SP253692-A\n",
+      "terceiro_interessado": "JUIZO RECORRENTE: 3ª VARA FEDERAL DE SOROCABA\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5006979-70.2020.4.03.6110",
+    "polo_ativo": "ANTONIO VAZ DE AZEVEDO, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, ANTONIO VAZ DE AZEVEDO",
+    "advogado": "MARCOS TADEU PIACITELLI VENDRAMINI - SP253692-A",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

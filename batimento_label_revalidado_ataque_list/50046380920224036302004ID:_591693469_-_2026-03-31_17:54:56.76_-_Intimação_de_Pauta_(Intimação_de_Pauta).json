@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "50046380920224036302004ID:_591693469_-_2026-03-31_17:54:56.76_-_Intimação_de_Pauta_(Intimação_de_Pauta).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50046380920224036302004ID:_591693469_-_2026-03-31_17:54:56.76_-_Intimação_de_Pauta_(Intimação_de_Pauta).txt",
+    "processo": "50046380920224036302004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "IRENE CARDOSO MACHADO DE OLIVEIRA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: MARIA APARECIDA SILVA FACIOLI - SP142593-N\n",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004638-09.2022.4.03.6302",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "IRENE CARDOSO MACHADO DE OLIVEIRA",
+    "advogado": "MARIA APARECIDA SILVA FACIOLI - SP142593-N",
+    "tipo_documento": "INTIMAÇÃO"
+  },
+  "corrida": "ataque_list"
+}

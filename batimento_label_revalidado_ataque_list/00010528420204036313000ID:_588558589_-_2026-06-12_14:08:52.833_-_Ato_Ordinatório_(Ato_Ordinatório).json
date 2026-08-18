@@ -1,0 +1,69 @@
+{
+  "arquivo_origem": "00010528420204036313000ID:_588558589_-_2026-06-12_14:08:52.833_-_Ato_Ordinatório_(Ato_Ordinatório).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00010528420204036313000ID:_588558589_-_2026-06-12_14:08:52.833_-_Ato_Ordinatório_(Ato_Ordinatório).txt",
+    "processo": "00010528420204036313000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "FRANCISCO GOMES DE JESUS"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "ODISSEA DE OLIVEIRA GOMES",
+            "FERNANDO DE OLIVEIRA GOMES",
+            "LUANA DE OLIVEIRA GOMES"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: ALINE CRISTINA MESQUITA MARCAL - SP208182\nADVOGADO do(a) SUCESSOR: MARIANA MONTI PETRECHE - SP261724\nADVOGADO do(a) SUCESSOR: VANESSA BOLOGNINI DA COSTA SOARES - SP288454\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001052-84.2020.4.03.6313",
+    "polo_ativo": "FRANCISCO GOMES DE JESUS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ALINE CRISTINA MESQUITA MARCAL - SP208182",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "50042177620184036102005ID:_557628104_-_2025-11-10_12:40:04.022_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50042177620184036102005ID:_557628104_-_2025-11-10_12:40:04.022_-_Decisão_(Decisão).txt",
+    "processo": "50042177620184036102005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "ANTONIO MARCON COSTA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "ANTONIO MARCON COSTA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: EZEQUIEL GONCALVES DE SOUSA - SP251801-A\nADVOGADO do(a) APELANTE: DEBORA LUCIANO DE ALMEIDA - SP384759-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: EZEQUIEL GONCALVES DE SOUSA - SP251801-A\n",
+      "terceiro_interessado": "JUIZO RECORRENTE: 7ª VARA FEDERAL DE RIBEIRÃO PRETO/SP\nJUIZO RECORRENTE: 7ª VARA FEDERAL DE RIBEIRÃO PRETO/SP\n"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004217-76.2018.4.03.6102",
+    "polo_ativo": "ANTONIO MARCON COSTA, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, ANTONIO MARCON COSTA",
+    "advogado": "EZEQUIEL GONCALVES DE SOUSA - SP251801-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

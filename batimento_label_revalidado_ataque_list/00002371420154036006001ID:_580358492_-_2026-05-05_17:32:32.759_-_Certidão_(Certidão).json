@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "00002371420154036006001ID:_580358492_-_2026-05-05_17:32:32.759_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00002371420154036006001ID:_580358492_-_2026-05-05_17:32:32.759_-_Certidão_(Certidão).txt",
+    "processo": "00002371420154036006001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MARIA DE LOURDES TEIXEIRA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: GUILHERME SAKEMI OZOMO - MS14237\nADVOGADO do(a) SUCESSOR: DANIEL MORETTO CARDOZO SIQUEIRA - MS21470\nADVOGADO do(a) SUCESSOR: MILENA FERNANDES DANTAS - MS28217\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000237-14.2015.4.03.6006",
+    "polo_ativo": "MARIA DE LOURDES TEIXEIRA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "GUILHERME SAKEMI OZOMO - MS14237",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

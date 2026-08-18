@@ -1,0 +1,71 @@
+{
+  "arquivo_origem": "00015271020154036121004ID:_586030902_-_2026-05-27_10:11:07.58_-_Termo_de_penhora_(Termo_de_penhora).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00015271020154036121004ID:_586030902_-_2026-05-27_10:11:07.58_-_Termo_de_penhora_(Termo_de_penhora).txt",
+    "processo": "00015271020154036121004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "TEREZINHA DOS SANTOS",
+            "LUCIANO FERREIRA DOS SANTOS"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "GILVANI FERREIRA DOS SANTOS",
+            "LYDIANE FERREIRA DOS SANTOS",
+            "SILVANA DOMENEGHI",
+            "RICHARD DOS SANTOS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: RODOLFO NASCIMENTO FIOREZI - SP184479\nADVOGADO do(a) SUCESSOR: ELISANGELA RUBACK COURBASSIER - SP260585\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001527-10.2015.4.03.6121",
+    "polo_ativo": "TEREZINHA DOS SANTOS, LUCIANO FERREIRA DOS SANTOS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "RODOLFO NASCIMENTO FIOREZI - SP184479",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

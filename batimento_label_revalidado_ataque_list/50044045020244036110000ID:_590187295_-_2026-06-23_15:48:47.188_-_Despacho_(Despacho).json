@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "50044045020244036110000ID:_590187295_-_2026-06-23_15:48:47.188_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50044045020244036110000ID:_590187295_-_2026-06-23_15:48:47.188_-_Despacho_(Despacho).txt",
+    "processo": "50044045020244036110000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "OSLEY JOSE VIARO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "GERENTE EXECUTIVO DO INSS EM SÃO PAULO"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: PAULO CESAR FERREIRA PONTES - SP363040\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004404-50.2024.4.03.6110",
+    "polo_ativo": "OSLEY JOSE VIARO",
+    "polo_passivo": "GERENTE EXECUTIVO DO INSS EM SÃO PAULO",
+    "advogado": "PAULO CESAR FERREIRA PONTES - SP363040",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

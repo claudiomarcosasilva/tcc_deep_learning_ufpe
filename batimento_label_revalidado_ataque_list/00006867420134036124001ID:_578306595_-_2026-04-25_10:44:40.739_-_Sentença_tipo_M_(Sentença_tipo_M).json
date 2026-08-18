@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "00006867420134036124001ID:_578306595_-_2026-04-25_10:44:40.739_-_Sentença_tipo_M_(Sentença_tipo_M).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00006867420134036124001ID:_578306595_-_2026-04-25_10:44:40.739_-_Sentença_tipo_M_(Sentença_tipo_M).txt",
+    "processo": "00006867420134036124001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "IVANI COVA DE AZEVEDO"
+          ]
+        },
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "ANTONIO PINHEIRO DE AZEVEDO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: CELIA ZAFALOM DE FREITAS RODRIGUES - SP98647\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "TERCEIRO INTERESSADO: DANIEL TADEU CABRAL DELEGA\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000686-74.2013.4.03.6124",
+    "polo_ativo": "IVANI COVA DE AZEVEDO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "CELIA ZAFALOM DE FREITAS RODRIGUES - SP98647",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

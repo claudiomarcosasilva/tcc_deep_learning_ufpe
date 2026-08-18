@@ -1,0 +1,66 @@
+{
+  "arquivo_origem": "50073248820244036306003ID:_447974229_-_2025-11-10_20:21:08.755_-_Sentença_(Sentença).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50073248820244036306003ID:_447974229_-_2025-11-10_20:21:08.755_-_Sentença_(Sentença).txt",
+    "processo": "50073248820244036306003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": false,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "K. M. O. M."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "ELIETE ORTIZ"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CRIANÇA INTERESSADA: MARCOS VINICIUS DE OLIVEIRA COSTA - CE28531\nADVOGADO do(a) CRIANÇA INTERESSADA: BRUNO HENRIQUE VAZ CARVALHO - CE19341\nREPRESENTANTE do(a) CRIANÇA INTERESSADA: ELIETE ORTIZ\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\nFISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\nFISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\nFISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\nFISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5007324-88.2024.4.03.6306",
+    "polo_ativo": "K. M. O. M.",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "MARCOS VINICIUS DE OLIVEIRA COSTA - CE28531",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

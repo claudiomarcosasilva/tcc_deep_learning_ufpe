@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50041213920204036119005ID:_591463402_-_2025-12-18_18:07:21.852_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50041213920204036119005ID:_591463402_-_2025-12-18_18:07:21.852_-_Despacho_(Despacho).txt",
+    "processo": "50041213920204036119005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "JENIVALDO MOREIRA SANTOS",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "JENIVALDO MOREIRA SANTOS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: ELIANA REGINA CARDOSO - SP179347-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: ELIANA REGINA CARDOSO - SP179347-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004121-39.2020.4.03.6119",
+    "polo_ativo": "JENIVALDO MOREIRA SANTOS, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, JENIVALDO MOREIRA SANTOS",
+    "advogado": "ELIANA REGINA CARDOSO - SP179347-A",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

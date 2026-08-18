@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "00009122620194036203001ID:_470802974_-_2025-11-26_16:17:27.911_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00009122620194036203001ID:_470802974_-_2025-11-26_16:17:27.911_-_Despacho_(Despacho).txt",
+    "processo": "00009122620194036203001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "JOAO BATISTA GOIZ"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "LAZARA REGINA COSTA SOARES GOIZ"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: SIMONE MARTIN QUEIROZ - MS16097\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000912-26.2019.4.03.6203",
+    "polo_ativo": "JOAO BATISTA GOIZ",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "SIMONE MARTIN QUEIROZ - MS16097",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

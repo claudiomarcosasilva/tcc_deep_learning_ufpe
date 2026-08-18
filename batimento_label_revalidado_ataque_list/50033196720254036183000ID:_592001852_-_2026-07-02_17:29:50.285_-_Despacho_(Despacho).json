@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "50033196720254036183000ID:_592001852_-_2026-07-02_17:29:50.285_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50033196720254036183000ID:_592001852_-_2026-07-02_17:29:50.285_-_Despacho_(Despacho).txt",
+    "processo": "50033196720254036183000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "MANOEL LINO DOS REIS BELICO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "SUPERINTENDENTE REGIONAL DA CENTRAL DE ANÁLISE DE BENEFÍCIOS - SUDESTE I (CEABSRI)"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: CAROLINA HERRERO MAGRIN ANECHINI - SP154230\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: JULIO CESAR MOREIRA - SP219438\n",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5003319-67.2025.4.03.6183",
+    "polo_ativo": "MANOEL LINO DOS REIS BELICO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, SUPERINTENDENTE REGIONAL DA CENTRAL DE ANÁLISE DE BENEFÍCIOS - SUDESTE I (CEABSRI)",
+    "advogado": "CAROLINA HERRERO MAGRIN ANECHINI - SP154230",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

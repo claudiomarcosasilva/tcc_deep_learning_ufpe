@@ -1,0 +1,70 @@
+{
+  "arquivo_origem": "00037157320144036003000ID:_561379517_-_2026-03-06_15:27:03.001_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00037157320144036003000ID:_561379517_-_2026-03-06_15:27:03.001_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).txt",
+    "processo": "00037157320144036003000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "ROSIMEIRE TEODORA DOS SANTOS",
+            "ROSILENE JESUS DOS SANTOS",
+            "WESLEY JESUS DOS SANTOS",
+            "WELTON JESUS DOS SANTOS"
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "ROSIMEIRE TEODORA DOS SANTOS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: MARCIO AURELIO DE OLIVEIRA - SP281598-A\nREPRESENTANTE do(a) APELANTE: ROSIMEIRE TEODORA DOS SANTOS\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0003715-73.2014.4.03.6003",
+    "polo_ativo": "ROSIMEIRE TEODORA DOS SANTOS, ROSILENE JESUS DOS SANTOS, WESLEY JESUS DOS SANTOS, WELTON JESUS DOS SANTOS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "MARCIO AURELIO DE OLIVEIRA - SP281598-A",
+    "tipo_documento": "ACÓRDÃO"
+  },
+  "corrida": "ataque_list"
+}

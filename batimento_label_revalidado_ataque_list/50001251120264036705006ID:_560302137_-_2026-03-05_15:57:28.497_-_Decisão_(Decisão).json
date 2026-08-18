@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50001251120264036705006ID:_560302137_-_2026-03-05_15:57:28.497_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50001251120264036705006ID:_560302137_-_2026-03-05_15:57:28.497_-_Decisão_(Decisão).txt",
+    "processo": "50001251120264036705006",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "V. D. N. N."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "PATRICIA BARBOSA DIAS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "GERENTE EXECUTIVO DO INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "REPRESENTANTE do(a) CRIANÇA INTERESSADA: PATRICIA BARBOSA DIAS\nADVOGADO do(a) CRIANÇA INTERESSADA: CAUE CORREA - MS24754\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000125-11.2026.4.03.6705",
+    "polo_ativo": "V. D. N. N.",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, GERENTE EXECUTIVO DO INSS",
+    "advogado": "CAUE CORREA - MS24754",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

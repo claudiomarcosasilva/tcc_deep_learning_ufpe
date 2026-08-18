@@ -1,0 +1,65 @@
+{
+  "arquivo_origem": "50108348920224036303001ID:_590353431_-_2026-05-08_14:54:27.227_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50108348920224036303001ID:_590353431_-_2026-05-08_14:54:27.227_-_Acórdão_(Acórdão).txt",
+    "processo": "50108348920224036303001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "RECORRENTE",
+          "partes": [
+            "DALVACI APARECIDA TOFOLE",
+            "LELIANA DE ARAUJO",
+            "EMERSON DALIRIO DE ARAUJO",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "RECORRIDO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "DALVACI APARECIDA TOFOLE"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) RECORRENTE: CLARICE PATRICIA MAURO - SP276277-A\nADVOGADO do(a) RECORRENTE: PEDRO RAMOS DOS SANTOS - SP338263-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) RECORRIDO: CLARICE PATRICIA MAURO - SP276277-A\nADVOGADO do(a) RECORRIDO: PEDRO RAMOS DOS SANTOS - SP338263-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5010834-89.2022.4.03.6303",
+    "polo_ativo": "DALVACI APARECIDA TOFOLE, LELIANA DE ARAUJO, EMERSON DALIRIO DE ARAUJO, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "CLARICE PATRICIA MAURO - SP276277-A",
+    "advogado": "CLARICE PATRICIA MAURO - SP276277-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

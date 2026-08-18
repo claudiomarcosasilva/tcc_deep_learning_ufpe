@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50001107620204036115004ID:_586472794_-_2026-03-30_18:01:09.497_-_Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito_(Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50001107620204036115004ID:_586472794_-_2026-03-30_18:01:09.497_-_Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito_(Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito).txt",
+    "processo": "50001107620204036115004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": false,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "ALMIR MONTEIRO DO PINHO"
+          ]
+        }
+      ],
+      "terceiro_interessado": "JUIZO RECORRENTE: JUIZ 2ª VARA FEDERAL DE SÃO CARLOS/SP\n",
+      "representante_terceiro_interessado": "",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: MARIA TERESA FIORINDO - SP270530-A\nADVOGADO do(a) APELADO: SUSIMARA REGINA ZORZO - SP335198-A\n",
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "ALMIR MONTEIRO DO PINHO",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: SUSIMARA REGINA ZORZO - SP335198-A\nADVOGADO do(a) APELANTE: MARIA TERESA FIORINDO - SP270530-A\n"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000110-76.2020.4.03.6115",
+    "polo_ativo": "ALMIR MONTEIRO DO PINHO, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, ALMIR MONTEIRO DO PINHO",
+    "advogado": "SUSIMARA REGINA ZORZO - SP335198-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

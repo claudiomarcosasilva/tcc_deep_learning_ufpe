@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "00004693620194036313000ID:_591954669_-_2026-07-02_15:26:54.133_-_Ato_Ordinatório_(Ato_Ordinatório).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00004693620194036313000ID:_591954669_-_2026-07-02_15:26:54.133_-_Ato_Ordinatório_(Ato_Ordinatório).txt",
+    "processo": "00004693620194036313000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "JOSUE XAVIER DE FARIA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "RENAN JESUS DE FARIA BEZERRA",
+            "FABIO ALVES FARIA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: JESSICA LOURENCO CASTANO - SP161576\nADVOGADO do(a) SUCESSOR: ANA CLAUDIA SOARES - SP212696\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000469-36.2019.4.03.6313",
+    "polo_ativo": "JOSUE XAVIER DE FARIA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "JESSICA LOURENCO CASTANO - SP161576",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

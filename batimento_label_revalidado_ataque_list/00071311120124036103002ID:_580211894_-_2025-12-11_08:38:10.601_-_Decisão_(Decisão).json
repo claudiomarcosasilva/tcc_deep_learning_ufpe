@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "00071311120124036103002ID:_580211894_-_2025-12-11_08:38:10.601_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00071311120124036103002ID:_580211894_-_2025-12-11_08:38:10.601_-_Decisão_(Decisão).txt",
+    "processo": "00071311120124036103002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "JOAO BATISTA ROSA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: LUCILENE QUEIROZ O DONNELL ALVAN - SP234568-N\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: CELSO RIBEIRO DIAS - SP193956-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0007131-11.2012.4.03.6103",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "JOAO BATISTA ROSA",
+    "advogado": "LUCILENE QUEIROZ O DONNELL ALVAN - SP234568-N",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

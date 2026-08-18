@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50041236020204036102002ID:_578004374_-_2026-02-12_16:14:38.521_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50041236020204036102002ID:_578004374_-_2026-02-12_16:14:38.521_-_Acórdão_(Acórdão).txt",
+    "processo": "50041236020204036102002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": false
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "CLAUDINEI DOS SANTOS ALVES",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "CLAUDINEI DOS SANTOS ALVES"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: ADEMAR PEREIRA COSTA - SP426615-N\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: ADEMAR PEREIRA COSTA - SP426615-N\n",
+      "terceiro_interessado": "JUIZO RECORRENTE: 7ª VARA FEDERAL DE RIBEIRÃO PRETO\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004123-60.2020.4.03.6102",
+    "polo_ativo": "CLAUDINEI DOS SANTOS ALVES, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, CLAUDINEI DOS SANTOS ALVES",
+    "advogado": "ADEMAR PEREIRA COSTA - SP426615-N",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

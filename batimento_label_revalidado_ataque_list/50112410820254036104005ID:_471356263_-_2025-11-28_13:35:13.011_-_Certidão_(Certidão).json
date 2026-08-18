@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50112410820254036104005ID:_471356263_-_2025-11-28_13:35:13.011_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50112410820254036104005ID:_471356263_-_2025-11-28_13:35:13.011_-_Certidão_(Certidão).txt",
+    "processo": "50112410820254036104005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "I. S. B. M."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "JAQUELINE SANTOS BENTO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "IMPETRADO",
+          "partes": [
+            "\"GERENTE EXECUTIVO INSS SANTOS\"",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CRIANÇA INTERESSADA: MAYARA LINDARTEVIZE - SP477206-S\nREPRESENTANTE do(a) CRIANÇA INTERESSADA: JAQUELINE SANTOS BENTO\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5011241-08.2025.4.03.6104",
+    "polo_ativo": "I. S. B. M.",
+    "polo_passivo": "\"GERENTE EXECUTIVO INSS SANTOS\", INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "MAYARA LINDARTEVIZE - SP477206-S",
+    "tipo_documento": "MANDADO"
+  },
+  "corrida": "ataque_list"
+}

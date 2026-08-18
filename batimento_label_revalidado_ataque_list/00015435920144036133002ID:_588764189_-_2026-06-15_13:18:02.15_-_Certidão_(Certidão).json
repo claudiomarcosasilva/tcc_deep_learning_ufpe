@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "00015435920144036133002ID:_588764189_-_2026-06-15_13:18:02.15_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00015435920144036133002ID:_588764189_-_2026-06-15_13:18:02.15_-_Certidão_(Certidão).txt",
+    "processo": "00015435920144036133002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "ANTONIO ARRUDA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MARCELO ARRUDA",
+            "MARCOS ANTONIO ARRUDA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: CLAITON LUIS BORK - SP303899-A\nADVOGADO do(a) SUCEDIDO: CLAUDIO DE CARVALHO RODRIGUES SETH - SP507221\nADVOGADO do(a) SUCEDIDO: MILENA RIBEIRO FARIA ROMERO - SP400530\nADVOGADO do(a) SUCESSOR: CARLOS ROBERTO RODRIGUES - SP117931\nADVOGADO do(a) SUCESSOR: MURILO HENRIQUE GONCALVES RODRIGUES - SP501176\nADVOGADO do(a) SUCESSOR: ALANE MARIA DE CAMARGO RODRIGUES - SP501177\nADVOGADO do(a) SUCESSOR: LUCAS DIAS BORNHOLDT - SP501173\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "TERCEIRO INTERESSADO: BALKO - ASSESSORAMENTO FINANCEIRO E INTERMEDIACAO DE NEGOCIOS LTDA\n",
+      "representante_terceiro_interessado": "REPRESENTANTE(S) do OUTRO INTERESSADO BALKO - ASSESSORAMENTO FINANCEIRO E INTERMEDIACAO DE NEGOCIOS LTDA: MATEUS NOBRE GRANJO LELLI - SP418335"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001543-59.2014.4.03.6133",
+    "polo_ativo": "ANTONIO ARRUDA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "CLAITON LUIS BORK - SP303899-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

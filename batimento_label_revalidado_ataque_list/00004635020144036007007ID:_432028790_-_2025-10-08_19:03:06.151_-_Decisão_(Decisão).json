@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "00004635020144036007007ID:_432028790_-_2025-10-08_19:03:06.151_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00004635020144036007007ID:_432028790_-_2025-10-08_19:03:06.151_-_Decisão_(Decisão).txt",
+    "processo": "00004635020144036007007",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "ASSISTENTE",
+          "partes": [
+            "ERZIO CLEMENTE DA CONCEICAO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "ASSISTENTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) ASSISTENTE: ARTHUR NEPOMUCENO DA COSTA - MS17283\nADVOGADO do(a) ASSISTENTE: DARCI CRISTIANO DE OLIVEIRA - MS7313\nADVOGADO do(a) ASSISTENTE: JEAN CLETO NEPOMUCENO CAVALCANTE - MS12872\nADVOGADO do(a) ASSISTENTE: ANGELA APARECIDA BONATTI - MT9644\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000463-50.2014.4.03.6007",
+    "polo_ativo": "ERZIO CLEMENTE DA CONCEICAO",
+    "polo_passivo": null,
+    "advogado": "ARTHUR NEPOMUCENO DA COSTA - MS17283",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

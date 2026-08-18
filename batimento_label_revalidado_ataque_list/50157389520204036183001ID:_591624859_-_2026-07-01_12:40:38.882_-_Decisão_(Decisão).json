@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "50157389520204036183001ID:_591624859_-_2026-07-01_12:40:38.882_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50157389520204036183001ID:_591624859_-_2026-07-01_12:40:38.882_-_Decisão_(Decisão).txt",
+    "processo": "50157389520204036183001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": false
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MARLENE SILVA CARBONE"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: PAULO ROBERTO GOMES - PR26446-A\nADVOGADO do(a) SUCESSOR: DOUGLAS JANISKI - PR67171\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5015738-95.2020.4.03.6183",
+    "polo_ativo": "MARLENE SILVA CARBONE",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "PAULO ROBERTO GOMES - PR26446-A",
+    "tipo_documento": "TIPO NÃO IDENTIFICADO"
+  },
+  "corrida": "ataque_list"
+}

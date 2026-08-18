@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "50537548420224036301001ID:_592308431_-_2026-05-25_21:02:54.088_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50537548420224036301001ID:_592308431_-_2026-05-25_21:02:54.088_-_Acórdão_(Acórdão).txt",
+    "processo": "50537548420224036301001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "RECORRENTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "RECORRIDO",
+          "partes": [
+            "MARIA CRISTINA DA SILVA ALVES BARBOSA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) RECORRIDO: JOSE NIVALDO DE OLIVEIRA JUNIOR - SP469493-A\nADVOGADO do(a) RECORRIDO: MARIANO MASAYUKI TANAKA - SP236437-A\nADVOGADO do(a) RECORRIDO: DANIELA MIGUEL DE OLIVEIRA - SP431843-A\n",
+      "terceiro_interessado": "ASSISTENTE: EXCELENCE SERVICOS DE MAO-DE-OBRA ESPECIALIZADA LTDA.\n",
+      "representante_terceiro_interessado": "REPRESENTANTE(S) do OUTRO INTERESSADO EXCELENCE SERVICOS DE MAO-DE-OBRA ESPECIALIZADA LTDA.: VIVIANE DOS REIS PASCUCCI - SP253055-A"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5053754-84.2022.4.03.6301",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "JOSE NIVALDO DE OLIVEIRA JUNIOR - SP469493-A",
+    "advogado": "JOSE NIVALDO DE OLIVEIRA JUNIOR - SP469493-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

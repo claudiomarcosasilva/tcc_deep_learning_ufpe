@@ -1,0 +1,60 @@
+{
+  "arquivo_origem": "00016763520164036003001ID:_561209496_-_2025-11-24_14:30:51.607_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00016763520164036003001ID:_561209496_-_2025-11-24_14:30:51.607_-_Acórdão_(Acórdão).txt",
+    "processo": "00016763520164036003001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": false,
+      "titulo": false
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "NELSON VENANCIO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: IZABELLY STAUT - MS13557-A\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001676-35.2016.4.03.6003",
+    "polo_ativo": "NELSON VENANCIO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL",
+    "advogado": "IZABELLY STAUT - MS13557-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

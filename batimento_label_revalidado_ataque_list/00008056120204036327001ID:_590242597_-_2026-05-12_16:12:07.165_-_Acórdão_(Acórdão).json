@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "00008056120204036327001ID:_590242597_-_2026-05-12_16:12:07.165_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00008056120204036327001ID:_590242597_-_2026-05-12_16:12:07.165_-_Acórdão_(Acórdão).txt",
+    "processo": "00008056120204036327001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "RECORRENTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "RECORRIDO",
+          "partes": [
+            "MARIA CELIA MORA FLORENTINO"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) RECORRIDO: CRISTIANO CESAR DE ANDRADE DE ASSIS - SP225216-A\nADVOGADO do(a) RECORRIDO: JOAQUIM RICARDO DO AMARAL ANDRADE - SP152341-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000805-61.2020.4.03.6327",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "CRISTIANO CESAR DE ANDRADE DE ASSIS - SP225216-A",
+    "advogado": "CRISTIANO CESAR DE ANDRADE DE ASSIS - SP225216-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

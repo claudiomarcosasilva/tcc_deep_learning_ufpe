@@ -1,0 +1,79 @@
+{
+  "arquivo_origem": "50042071820224036126003ID:_433525053_-_2025-10-10_16:24:53.928_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50042071820224036126003ID:_433525053_-_2025-10-10_16:24:53.928_-_Certidão_(Certidão).txt",
+    "processo": "50042071820224036126003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "R. M. D. S."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "BEATRIZ MONTEIRO DA SILVA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        },
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "B. A. F."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "BIBIANA MONTEMURRO DE ALVARENGA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CRIANÇA INTERESSADA: RUSLAN STUCHI - SP256767\nREPRESENTANTE do(a) CRIANÇA INTERESSADA: BEATRIZ MONTEIRO DA SILVA\n",
+      "representante_polo_passivo": "ADVOGADO do(a) REU: JULIO CESAR MOREIRA - SP219438\nREPRESENTANTE do(a) CRIANÇA INTERESSADA: BIBIANA MONTEMURRO DE ALVARENGA\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004207-18.2022.4.03.6126",
+    "polo_ativo": "R. M. D. S.",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "RUSLAN STUCHI - SP256767",
+    "tipo_documento": "TIPO NÃO IDENTIFICADO"
+  },
+  "corrida": "ataque_list"
+}

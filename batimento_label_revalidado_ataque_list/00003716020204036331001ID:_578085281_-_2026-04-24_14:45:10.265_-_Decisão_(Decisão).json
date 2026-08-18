@@ -1,0 +1,73 @@
+{
+  "arquivo_origem": "00003716020204036331001ID:_578085281_-_2026-04-24_14:45:10.265_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00003716020204036331001ID:_578085281_-_2026-04-24_14:45:10.265_-_Decisão_(Decisão).txt",
+    "processo": "00003716020204036331001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "ELIANE APARECIDA DE SOUZA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "ROBERTO CESAR TEIXEIRA",
+            "BRUNO CESAR DE SOUZA TEIXEIRA",
+            "MARIA EDUARDA DE SOUZA TEIXEIRA",
+            "LUANA CRISTINA DE SOUZA TEIXEIRA",
+            "LUCAS MATEUS DE SOUZA TEIXEIRA",
+            "JULIANA DE SOUZA TEIXEIRA",
+            "JOAO VITOR DE SOUZA TEIXEIRA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: NAYARA DE CASSIA NOVELI ALVES - SP395065\nADVOGADO do(a) SUCEDIDO: RODOLFO VALADAO AMBROSIO - SP184842\nADVOGADO do(a) SUCEDIDO: MARCIO JOSE DOS REIS PINTO - SP153052\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000371-60.2020.4.03.6331",
+    "polo_ativo": "ELIANE APARECIDA DE SOUZA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "NAYARA DE CASSIA NOVELI ALVES - SP395065",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

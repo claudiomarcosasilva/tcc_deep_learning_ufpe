@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "50062266120224036331005ID:_546190781_-_2026-01-29_17:25:15.124_-_Ato_Ordinatório_(Ato_Ordinatório).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50062266120224036331005ID:_546190781_-_2026-01-29_17:25:15.124_-_Ato_Ordinatório_(Ato_Ordinatório).txt",
+    "processo": "50062266120224036331005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "ADRIELY PASSOS MACHADO",
+            "IVANI CARLOS PASSOS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: ALEX JOSE COELHO - SP455761\nADVOGADO do(a) SUCESSOR: CAIO DE CARVALHO DOS SANTOS - SP447143\nADVOGADO do(a) SUCESSOR: KARLA CRISTINA RIBEIRO DE PAULA CURADO BROM - GO69944\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5006226-61.2022.4.03.6331",
+    "polo_ativo": "ADRIELY PASSOS MACHADO, IVANI CARLOS PASSOS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ALEX JOSE COELHO - SP455761",
+    "tipo_documento": "ATO ORDINATÓRIO"
+  },
+  "corrida": "ataque_list"
+}

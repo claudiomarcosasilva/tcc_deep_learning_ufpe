@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50019906420204036128002ID:_593170402_-_2026-05-14_15:59:52.085_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50019906420204036128002ID:_593170402_-_2026-05-14_15:59:52.085_-_Decisão_(Decisão).txt",
+    "processo": "50019906420204036128002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        },
+        {
+          "tipo": "PROCURADOR",
+          "partes": [
+            "PROCURADORIA-REGIONAL FEDERAL DA 3ª REGIÃO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "ENICIO FELIX DA SILVA FILHO"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: RODRIGO DE OLIVEIRA CEVALLOS - SP265041-N\nADVOGADO do(a) APELADO: SALVIANO SANTANA DE OLIVEIRA NETO - SP377497-N\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5001990-64.2020.4.03.6128",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "ENICIO FELIX DA SILVA FILHO",
+    "advogado": "RODRIGO DE OLIVEIRA CEVALLOS - SP265041-N",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

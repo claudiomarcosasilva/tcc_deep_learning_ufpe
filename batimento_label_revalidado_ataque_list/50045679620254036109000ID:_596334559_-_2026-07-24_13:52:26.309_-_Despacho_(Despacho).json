@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50045679620254036109000ID:_596334559_-_2026-07-24_13:52:26.309_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50045679620254036109000ID:_596334559_-_2026-07-24_13:52:26.309_-_Despacho_(Despacho).txt",
+    "processo": "50045679620254036109000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "RUHAN FELIPE BARBOSA BATISTA"
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "PAULA BARBOSA RODRIGUES DA COSTA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "CHEFE DA AGENCIA DO INSS DE PIRACICABA - SP",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: JESSICA APARECIDA DANTAS - SP343001\nREPRESENTANTE do(a) APELANTE: PAULA BARBOSA RODRIGUES DA COSTA\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004567-96.2025.4.03.6109",
+    "polo_ativo": "RUHAN FELIPE BARBOSA BATISTA",
+    "polo_passivo": "CHEFE DA AGENCIA DO INSS DE PIRACICABA - SP, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "JESSICA APARECIDA DANTAS - SP343001",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

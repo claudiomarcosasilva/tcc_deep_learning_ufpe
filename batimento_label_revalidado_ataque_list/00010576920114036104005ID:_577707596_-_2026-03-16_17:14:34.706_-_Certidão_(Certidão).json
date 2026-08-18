@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "00010576920114036104005ID:_577707596_-_2026-03-16_17:14:34.706_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00010576920114036104005ID:_577707596_-_2026-03-16_17:14:34.706_-_Certidão_(Certidão).txt",
+    "processo": "00010576920114036104005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "ISNALDO DA SILVA MARCOLINO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: SERGIO HENRIQUE PARDAL BACELLAR FREUDENTHAL - SP85715-A\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001057-69.2011.4.03.6104",
+    "polo_ativo": "ISNALDO DA SILVA MARCOLINO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "SERGIO HENRIQUE PARDAL BACELLAR FREUDENTHAL - SP85715-A",
+    "tipo_documento": "TIPO NÃO IDENTIFICADO"
+  },
+  "corrida": "ataque_list"
+}

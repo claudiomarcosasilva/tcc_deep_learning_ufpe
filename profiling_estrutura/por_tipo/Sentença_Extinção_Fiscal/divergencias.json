@@ -1,0 +1,32 @@
+[
+  {
+    "item": "el:div.bd-cabecalho.bd-rop@data-mostrar@style",
+    "suporte_tipo": 0.8625,
+    "suporte_global": 0.1974,
+    "delta": 0.6651
+  },
+  {
+    "item": "class:bd-assinatura",
+    "suporte_tipo": 0.8625,
+    "suporte_global": 0.3331,
+    "delta": 0.5294
+  },
+  {
+    "item": "el:div.bd-assinatura.bd-rop@style",
+    "suporte_tipo": 0.8625,
+    "suporte_global": 0.3331,
+    "delta": 0.5294
+  },
+  {
+    "item": "class:bd-def-pp",
+    "suporte_tipo": 0.8625,
+    "suporte_global": 0.3716,
+    "delta": 0.4909
+  },
+  {
+    "item": "el:p.bd-def-pp@style",
+    "suporte_tipo": 0.8625,
+    "suporte_global": 0.3716,
+    "delta": 0.4909
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50046636920254036317001ID:_590403925_-_2026-06-25_09:48:22.248_-_Sentença_(Sentença).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50046636920254036317001ID:_590403925_-_2026-06-25_09:48:22.248_-_Sentença_(Sentença).txt",
+    "processo": "50046636920254036317001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "A. L. S. S."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "ZORAIDE SOUZA ALVES SANTANA SOUZA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "COAUTOR",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CRIANÇA INTERESSADA: ROSELI POGGERE DA ROSA - SP328056\nREPRESENTANTE do(a) CRIANÇA INTERESSADA: ZORAIDE SOUZA ALVES SANTANA SOUZA\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004663-69.2025.4.03.6317",
+    "polo_ativo": "A. L. S. S.",
+    "polo_passivo": null,
+    "advogado": "ROSELI POGGERE DA ROSA - SP328056",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

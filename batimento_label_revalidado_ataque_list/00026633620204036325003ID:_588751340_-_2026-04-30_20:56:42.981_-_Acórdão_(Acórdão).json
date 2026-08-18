@@ -1,0 +1,75 @@
+{
+  "arquivo_origem": "00026633620204036325003ID:_588751340_-_2026-04-30_20:56:42.981_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00026633620204036325003ID:_588751340_-_2026-04-30_20:56:42.981_-_Acórdão_(Acórdão).txt",
+    "processo": "00026633620204036325003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "RECORRENTE",
+          "partes": [
+            "EZEQUIEL PEREIRA DA ROCHA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        },
+        {
+          "tipo": "PROCURADOR",
+          "partes": [
+            "PROCURADORIA-REGIONAL FEDERAL DA 3ª REGIÃO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "RECORRIDO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "EZEQUIEL PEREIRA DA ROCHA"
+          ]
+        },
+        {
+          "tipo": "PROCURADOR",
+          "partes": [
+            "PROCURADORIA-REGIONAL FEDERAL DA 3ª REGIÃO"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) RECORRENTE: FRANCO VALENTIM PEREIRA - SP341525-A\nADVOGADO do(a) RECORRENTE: OSCAR KIYOSHI MITIUE - SP339824-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) RECORRIDO: OSCAR KIYOSHI MITIUE - SP339824-A\nADVOGADO do(a) RECORRIDO: FRANCO VALENTIM PEREIRA - SP341525-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0002663-36.2020.4.03.6325",
+    "polo_ativo": "EZEQUIEL PEREIRA DA ROCHA, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "OSCAR KIYOSHI MITIUE - SP339824-A",
+    "advogado": "FRANCO VALENTIM PEREIRA - SP341525-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

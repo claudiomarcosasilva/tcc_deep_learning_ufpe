@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "00002726420114036183001ID:_576759722_-_2026-04-15_07:22:10.602_-_Retificação_da_autuação_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00002726420114036183001ID:_576759722_-_2026-04-15_07:22:10.602_-_Retificação_da_autuação_(Certidão).txt",
+    "processo": "00002726420114036183001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "EXEQUENTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "VIVALDO OLIVEIRA ROCHA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "NEUZA OLIVEIRA ROCHA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) SUCEDIDO: EDIMAR HIDALGO RUIZ - SP206941-E\nADVOGADO do(a) SUCEDIDO: ALEX FABIANO ALVES DA SILVA - SP246919\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000272-64.2011.4.03.6183",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": null,
+    "advogado": "EDIMAR HIDALGO RUIZ - SP206941-E",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

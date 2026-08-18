@@ -1,0 +1,70 @@
+{
+  "arquivo_origem": "00006040520154036114009ID:_581750348_-_2026-05-12_13:26:51.596_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00006040520154036114009ID:_581750348_-_2026-05-12_13:26:51.596_-_Decisão_(Decisão).txt",
+    "processo": "00006040520154036114009",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "JOANA YAEMI FUJITA KOYAMA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "IVANI REIMI KOYAMA SOUSA",
+            "SUELI SATOMI KOYAMA",
+            "ACACIO HIROSHI SIMOES",
+            "GERSON SILVA SIMOES"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: RODOLFO NASCIMENTO FIOREZI - SP184479\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000604-05.2015.4.03.6114",
+    "polo_ativo": "JOANA YAEMI FUJITA KOYAMA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "RODOLFO NASCIMENTO FIOREZI - SP184479",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

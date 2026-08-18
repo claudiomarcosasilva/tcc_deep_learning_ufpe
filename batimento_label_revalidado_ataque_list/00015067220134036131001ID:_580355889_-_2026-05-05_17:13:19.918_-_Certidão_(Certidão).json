@@ -1,0 +1,70 @@
+{
+  "arquivo_origem": "00015067220134036131001ID:_580355889_-_2026-05-05_17:13:19.918_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00015067220134036131001ID:_580355889_-_2026-05-05_17:13:19.918_-_Certidão_(Certidão).txt",
+    "processo": "00015067220134036131001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "MARIA LUZINETE DA SILVA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "AMARILDO DA SILVA",
+            "APARECIDO DA SILVA",
+            "SONILDA DA SILVA ROSA",
+            "SONIA MARIA DA SILVA FRANCISCO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: ODENEY KLEFENS - SP21350\nADVOGADO do(a) SUCEDIDO: GLENDA ISABELLE KLEFENS - SP222155\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001506-72.2013.4.03.6131",
+    "polo_ativo": "MARIA LUZINETE DA SILVA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ODENEY KLEFENS - SP21350",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

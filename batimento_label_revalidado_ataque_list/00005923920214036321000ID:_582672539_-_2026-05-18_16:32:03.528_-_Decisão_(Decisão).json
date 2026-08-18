@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "00005923920214036321000ID:_582672539_-_2026-05-18_16:32:03.528_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00005923920214036321000ID:_582672539_-_2026-05-18_16:32:03.528_-_Decisão_(Decisão).txt",
+    "processo": "00005923920214036321000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "FRANCISCA IVANA GONCALVES DE ALMEIDA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "JOAO BATISTA DE CARVALHO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: MARIANNE HELENA DURVAL SOARES - SP410367\nADVOGADO do(a) SUCESSOR: CAROLINA DA SILVA GARCIA - SP233993\nADVOGADO do(a) SUCESSOR: FABIO GOMES PONTES - SP295848\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000592-39.2021.4.03.6321",
+    "polo_ativo": "FRANCISCA IVANA GONCALVES DE ALMEIDA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "MARIANNE HELENA DURVAL SOARES - SP410367",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50138368420194036105001ID:_589528045_-_2026-05-25_17:47:57.211_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50138368420194036105001ID:_589528045_-_2026-05-25_17:47:57.211_-_Decisão_(Decisão).txt",
+    "processo": "50138368420194036105001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "JURANDIR SIMAO CAMPOS",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "JURANDIR SIMAO CAMPOS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: ANDRE JOSE DE PAULA JUNIOR - SP377953-N\nADVOGADO do(a) APELANTE: THAIS DIAS FLAUSINO - SP266876-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: ANDRE JOSE DE PAULA JUNIOR - SP377953-N\nADVOGADO do(a) APELADO: THAIS DIAS FLAUSINO - SP266876-A\n",
+      "terceiro_interessado": "JUIZO RECORRENTE: 4ª VARA FEDERAL DE CAMPINAS/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5013836-84.2019.4.03.6105",
+    "polo_ativo": "JURANDIR SIMAO CAMPOS, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, JURANDIR SIMAO CAMPOS",
+    "advogado": "ANDRE JOSE DE PAULA JUNIOR - SP377953-N",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

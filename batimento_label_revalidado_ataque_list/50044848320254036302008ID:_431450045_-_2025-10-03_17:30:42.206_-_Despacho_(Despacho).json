@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50044848320254036302008ID:_431450045_-_2025-10-03_17:30:42.206_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50044848320254036302008ID:_431450045_-_2025-10-03_17:30:42.206_-_Despacho_(Despacho).txt",
+    "processo": "50044848320254036302008",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "J. M. D. S. B."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "MARTA APARECIDA DE BRITTO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "REPRESENTANTE do(a) CRIANÇA INTERESSADA: MARTA APARECIDA DE BRITTO\nADVOGADO do(a) CRIANÇA INTERESSADA: CARLOS ANTONIO NOGUEIRA ANDRADE - SP459112\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004484-83.2025.4.03.6302",
+    "polo_ativo": "J. M. D. S. B.",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "CARLOS ANTONIO NOGUEIRA ANDRADE - SP459112",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

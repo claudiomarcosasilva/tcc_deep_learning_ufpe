@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50037045920204036128005ID:_578273458_-_2026-02-03_13:25:01.145_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50037045920204036128005ID:_578273458_-_2026-02-03_13:25:01.145_-_Decisão_(Decisão).txt",
+    "processo": "50037045920204036128005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "LUIS CARVALHO DE SOUSA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "LUIS CARVALHO DE SOUSA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: CELSO DE SOUSA BRITO - SP240574-A\nADVOGADO do(a) APELANTE: RENATO DE OLIVEIRA RIBEIRO - SP279387-N\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: RENATO DE OLIVEIRA RIBEIRO - SP279387-N\nADVOGADO do(a) APELADO: CELSO DE SOUSA BRITO - SP240574-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5003704-59.2020.4.03.6128",
+    "polo_ativo": "LUIS CARVALHO DE SOUSA, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, LUIS CARVALHO DE SOUSA",
+    "advogado": "CELSO DE SOUSA BRITO - SP240574-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

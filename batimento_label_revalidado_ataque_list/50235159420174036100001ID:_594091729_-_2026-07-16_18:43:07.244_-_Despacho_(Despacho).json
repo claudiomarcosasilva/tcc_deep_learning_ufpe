@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50235159420174036100001ID:_594091729_-_2026-07-16_18:43:07.244_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50235159420174036100001ID:_594091729_-_2026-07-16_18:43:07.244_-_Despacho_(Despacho).txt",
+    "processo": "50235159420174036100001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "ELISETE SEVERINA DANTAS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "UNIÃO FEDERAL",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "COMPANHIA PAULISTA DE TRENS METROPOLITANOS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: JOSE CARLOS DE ASSIS PINTO - SP96958\nADVOGADO do(a) APELANTE: PAULO ROBERTO COUTO - SP95592\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: DIONISIO DE JESUS CHICANATO - SP128883\nADVOGADO do(a) APELADO: DEBORA NOBRE - SP165077\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5023515-94.2017.4.03.6100",
+    "polo_ativo": "ELISETE SEVERINA DANTAS",
+    "polo_passivo": "UNIÃO FEDERAL, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, COMPANHIA PAULISTA DE TRENS METROPOLITANOS",
+    "advogado": "JOSE CARLOS DE ASSIS PINTO - SP96958",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

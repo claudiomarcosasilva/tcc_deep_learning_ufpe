@@ -1,0 +1,72 @@
+{
+  "arquivo_origem": "00012748420024036183001ID:_426400029_-_2025-09-12_14:37:22.615_-_Ato_Ordinatório_(Ato_Ordinatório).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00012748420024036183001ID:_426400029_-_2025-09-12_14:37:22.615_-_Ato_Ordinatório_(Ato_Ordinatório).txt",
+    "processo": "00012748420024036183001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": false,
+      "representante_terceiro_interessado": false,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "PORCINA AMORIM DE ARAUJO",
+            "DAGOBERTO AMORIM DE ARAUJO",
+            "DOUGLAS AMORIM DE ARAUJO",
+            "DIMAS AMORIM DE ARAUJO",
+            "DINARTE AMORIM DE ARAUJO",
+            "ELISABETE AMORIM DE ARAUJO",
+            "ELIZETE AMORIM DE ARAUJO",
+            "JOSE AMORIM DE ARAUJO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        },
+        {
+          "tipo": "LITISCONSORTE",
+          "partes": [
+            "UNIÃO FEDERAL"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: JOSE BARTOLOMEU DE SOUSA LIMA - SP67925\n",
+      "representante_polo_passivo": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001274-84.2002.4.03.6183",
+    "polo_ativo": "PORCINA AMORIM DE ARAUJO, DAGOBERTO AMORIM DE ARAUJO, DOUGLAS AMORIM DE ARAUJO, DIMAS AMORIM DE ARAUJO, DINARTE AMORIM DE ARAUJO, ELISABETE AMORIM DE ARAUJO, ELIZETE AMORIM DE ARAUJO, JOSE AMORIM DE ARAUJO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "JOSE BARTOLOMEU DE SOUSA LIMA - SP67925",
+    "tipo_documento": "ATO ORDINATÓRIO"
+  },
+  "corrida": "ataque_list"
+}

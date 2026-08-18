@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50093638920184036105004ID:_557628738_-_2025-11-12_13:09:20.91_-_Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito_(Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50093638920184036105004ID:_557628738_-_2025-11-12_13:09:20.91_-_Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito_(Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito).txt",
+    "processo": "50093638920184036105004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL",
+            "PAULO ANTONIO FELICE THOMASIN"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "PAULO ANTONIO FELICE THOMASIN",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: VANESSA DA SILVA SOUSA - SP330575-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: VANESSA DA SILVA SOUSA - SP330575-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5009363-89.2018.4.03.6105",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL, PAULO ANTONIO FELICE THOMASIN",
+    "polo_passivo": "PAULO ANTONIO FELICE THOMASIN, INSTITUTO NACIONAL DO SEGURO SOCIAL",
+    "advogado": "VANESSA DA SILVA SOUSA - SP330575-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

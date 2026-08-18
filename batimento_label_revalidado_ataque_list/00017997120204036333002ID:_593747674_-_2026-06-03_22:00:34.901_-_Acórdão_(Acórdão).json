@@ -1,0 +1,75 @@
+{
+  "arquivo_origem": "00017997120204036333002ID:_593747674_-_2026-06-03_22:00:34.901_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00017997120204036333002ID:_593747674_-_2026-06-03_22:00:34.901_-_Acórdão_(Acórdão).txt",
+    "processo": "00017997120204036333002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "RECORRENTE",
+          "partes": [
+            "ISAEL GONCALVES DE OLIVEIRA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        },
+        {
+          "tipo": "PROCURADOR",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "RECORRIDO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "ISAEL GONCALVES DE OLIVEIRA"
+          ]
+        },
+        {
+          "tipo": "PROCURADOR",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) RECORRENTE: ERICA CILENE MARTINS - SP247653-N\nADVOGADO do(a) RECORRENTE: DIEGO DE TOLEDO MELO - SP322749-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) RECORRIDO: ERICA CILENE MARTINS - SP247653-N\nADVOGADO do(a) RECORRIDO: DIEGO DE TOLEDO MELO - SP322749-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001799-71.2020.4.03.6333",
+    "polo_ativo": "ISAEL GONCALVES DE OLIVEIRA, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "ERICA CILENE MARTINS - SP247653-N",
+    "advogado": "ERICA CILENE MARTINS - SP247653-N",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

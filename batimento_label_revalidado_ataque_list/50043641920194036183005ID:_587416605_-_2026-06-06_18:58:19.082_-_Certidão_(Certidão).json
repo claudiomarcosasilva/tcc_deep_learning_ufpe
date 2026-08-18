@@ -1,0 +1,70 @@
+{
+  "arquivo_origem": "50043641920194036183005ID:_587416605_-_2026-06-06_18:58:19.082_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50043641920194036183005ID:_587416605_-_2026-06-06_18:58:19.082_-_Certidão_(Certidão).txt",
+    "processo": "50043641920194036183005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MARIA ZUCICLEIDE ALVES DE SOUZA FERREIRA",
+            "LUCAS FERREIRA",
+            "EDUARDO FERREIRA",
+            "MARIANA FERREIRA"
+          ]
+        },
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "EDVALDO FERREIRA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "SUCEDIDO do(a) SUCESSOR: EDVALDO FERREIRA\nADVOGADO do(a) SUCESSOR: JULIANA MIGUEL ZERBINI - SP213911\nADVOGADO do(a) SUCESSOR: FERNANDO PIRES ABRAO - SP162163\nADVOGADO do(a) SUCESSOR: WILSON MIGUEL - SP99858\nADVOGADO do(a) SUCESSOR: LETICIA MESSIAS - SP365485\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "TERCEIRO INTERESSADO: MTR CREDITOS SELECIONADOS II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS - RESPONSABILIDADE LIMITA\n",
+      "representante_terceiro_interessado": "REPRESENTANTE(S) do OUTRO INTERESSADO MTR CREDITOS SELECIONADOS II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS - RESPONSABILIDADE LIMITA: LETICIA MESSIAS - SP365485"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004364-19.2019.4.03.6183",
+    "polo_ativo": "MARIA ZUCICLEIDE ALVES DE SOUZA FERREIRA, LUCAS FERREIRA, EDUARDO FERREIRA, MARIANA FERREIRA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "JULIANA MIGUEL ZERBINI - SP213911",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

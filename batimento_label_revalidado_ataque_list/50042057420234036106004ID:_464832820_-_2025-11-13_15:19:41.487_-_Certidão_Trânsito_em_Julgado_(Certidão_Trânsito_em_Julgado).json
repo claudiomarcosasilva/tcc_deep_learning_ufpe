@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "50042057420234036106004ID:_464832820_-_2025-11-13_15:19:41.487_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50042057420234036106004ID:_464832820_-_2025-11-13_15:19:41.487_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).txt",
+    "processo": "50042057420234036106004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "ROBSON MENDES SAMBRANA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "GERENTE DA CENTRAL REGIONAL DE ANALISE DE BENEFICIOS PARA RECONHECIMENTO DE DIREITOS DA SUPERINTENDENCIA REGIONAL - SR SUDESTE I",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: ANDRE LUIS GASQUES VIOLIN - SP368063-N\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\nJUIZO RECORRENTE: SUBSEÇÃO JUDICIÁRIA DE RIBEIRÃO PRETO/SP - 1ª VARA FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004205-74.2023.4.03.6106",
+    "polo_ativo": "ROBSON MENDES SAMBRANA",
+    "polo_passivo": "GERENTE DA CENTRAL REGIONAL DE ANALISE DE BENEFICIOS PARA RECONHECIMENTO DE DIREITOS DA SUPERINTENDENCIA REGIONAL - SR SUDESTE I, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ANDRE LUIS GASQUES VIOLIN - SP368063-N",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

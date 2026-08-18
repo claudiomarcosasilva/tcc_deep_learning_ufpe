@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50153214520204036183001ID:_595212034_-_2026-05-18_07:51:03.263_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50153214520204036183001ID:_595212034_-_2026-05-18_07:51:03.263_-_Acórdão_(Acórdão).txt",
+    "processo": "50153214520204036183001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "CLAUDIA APARECIDA OLIVEIRA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "CLAUDIA APARECIDA OLIVEIRA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: BRENO BORGES DE CAMARGO - SP231498-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: BRENO BORGES DE CAMARGO - SP231498-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5015321-45.2020.4.03.6183",
+    "polo_ativo": "CLAUDIA APARECIDA OLIVEIRA, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "BRENO BORGES DE CAMARGO - SP231498-A",
+    "advogado": "BRENO BORGES DE CAMARGO - SP231498-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

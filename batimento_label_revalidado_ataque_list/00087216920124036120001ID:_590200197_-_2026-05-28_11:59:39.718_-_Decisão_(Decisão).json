@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "00087216920124036120001ID:_590200197_-_2026-05-28_11:59:39.718_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00087216920124036120001ID:_590200197_-_2026-05-28_11:59:39.718_-_Decisão_(Decisão).txt",
+    "processo": "00087216920124036120001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "OSVALDO MONTEIRO",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "OSVALDO MONTEIRO",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: RICARDO KADECAWA - SP263507-N\nADVOGADO do(a) APELANTE: LUIS SOTELO CALVO - SP163382-N\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: RICARDO KADECAWA - SP263507-N\nADVOGADO do(a) APELADO: LUIS SOTELO CALVO - SP163382-N\n",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0008721-69.2012.4.03.6120",
+    "polo_ativo": "OSVALDO MONTEIRO, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "OSVALDO MONTEIRO, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "RICARDO KADECAWA - SP263507-N",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

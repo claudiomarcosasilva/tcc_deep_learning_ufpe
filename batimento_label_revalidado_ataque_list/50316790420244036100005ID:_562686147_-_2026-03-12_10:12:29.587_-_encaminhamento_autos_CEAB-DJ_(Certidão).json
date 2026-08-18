@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "50316790420244036100005ID:_562686147_-_2026-03-12_10:12:29.587_-_encaminhamento_autos_CEAB-DJ_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50316790420244036100005ID:_562686147_-_2026-03-12_10:12:29.587_-_encaminhamento_autos_CEAB-DJ_(Certidão).txt",
+    "processo": "50316790420244036100005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "AMANDA MARCOS PINHEIRO TRINDADE"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "GERENTE EXECUTIVO EM SÃO PAULO - LESTE",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: ERIKA CARVALHO - SP425952\nADVOGADO do(a) APELANTE: ALESSANDRA DO PRADO FERREIRA GOMES - SP477800\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5031679-04.2024.4.03.6100",
+    "polo_ativo": "AMANDA MARCOS PINHEIRO TRINDADE",
+    "polo_passivo": "GERENTE EXECUTIVO EM SÃO PAULO - LESTE, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ERIKA CARVALHO - SP425952",
+    "tipo_documento": "MANDADO"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "00026583420164036202006ID:_581540202_-_2025-09-19_18:31:31.438_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00026583420164036202006ID:_581540202_-_2025-09-19_18:31:31.438_-_Decisão_(Decisão).txt",
+    "processo": "00026583420164036202006",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "MURILO DO VALE"
+          ]
+        },
+        {
+          "tipo": "PROCURADOR",
+          "partes": [
+            "PROCURADORIA-REGIONAL FEDERAL DA 3ª REGIÃO"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "PROCURADOR do(a) APELANTE: PROCURADORIA-REGIONAL FEDERAL DA 3ª REGIÃO\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: JOAO WAIMER MOREIRA FILHO - MS13295-A\nADVOGADO do(a) APELADO: JORGE LAPEZACK BANHOS JUNIOR - MS21442-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0002658-34.2016.4.03.6202",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "MURILO DO VALE",
+    "advogado": "JOAO WAIMER MOREIRA FILHO - MS13295-A",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

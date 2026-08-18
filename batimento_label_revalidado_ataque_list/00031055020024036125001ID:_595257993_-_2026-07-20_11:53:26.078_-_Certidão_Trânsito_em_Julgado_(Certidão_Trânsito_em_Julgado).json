@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "00031055020024036125001ID:_595257993_-_2026-07-20_11:53:26.078_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00031055020024036125001ID:_595257993_-_2026-07-20_11:53:26.078_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).txt",
+    "processo": "00031055020024036125001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "COARACY ANTONIO LAS CASAS DE MOURA LACERDA COSTA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: CARLOS DANIEL PIOL TAQUES - SP208071-N\n",
+      "terceiro_interessado": "TERCEIRO INTERESSADO: JUIZO FEDERAL DA 1 VARA DE OURINHOS - 25ª SSJ - SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0003105-50.2002.4.03.6125",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "COARACY ANTONIO LAS CASAS DE MOURA LACERDA COSTA",
+    "advogado": "CARLOS DANIEL PIOL TAQUES - SP208071-N",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

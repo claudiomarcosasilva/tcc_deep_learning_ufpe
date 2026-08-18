@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "50091430720254036183005ID:_541777880_-_2026-01-23_17:03:44.242_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50091430720254036183005ID:_541777880_-_2026-01-23_17:03:44.242_-_Despacho_(Despacho).txt",
+    "processo": "50091430720254036183005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "AUTOR",
+          "partes": [
+            "MATHEUS CAETANO DE SOUZA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "RECONVINDO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) AUTOR: KAROL LUCY DELPHIM PEREIRA MENEZES - SP399616\nADVOGADO do(a) AUTOR: THIAGO CASAGRANDI COSTA - SP513304\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5009143-07.2025.4.03.6183",
+    "polo_ativo": "MATHEUS CAETANO DE SOUZA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "KAROL LUCY DELPHIM PEREIRA MENEZES - SP399616",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,71 @@
+{
+  "arquivo_origem": "50117796420264036100005ID:_576716504_-_2026-04-14_18:56:15.406_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50117796420264036100005ID:_576716504_-_2026-04-14_18:56:15.406_-_Certidão_(Certidão).txt",
+    "processo": "50117796420264036100005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "ESPÓLIO",
+          "partes": [
+            "FRANCISCO APARECIDO"
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "BRUNA BARBOSA APARECIDO",
+            "FABIANO BARBOSA APARECIDO",
+            "FABIO BARBOSA APARECIDO",
+            "ROSANA BARBOSA APARECIDO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "IMPETRADO",
+          "partes": [
+            "CHEFE DO SETOR DE SERVIÇO DE CENTRALIZAÇÃO DA ANÁLISE DE RECONHECIMENTO DE DIREITOS SRSEI",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) ESPÓLIO: ANA PAULA CAVALCANTE SBIZERA DASSISTI - SP381169\nREPRESENTANTE do(a) ESPÓLIO: BRUNA BARBOSA APARECIDO\nREPRESENTANTE do(a) ESPÓLIO: FABIO BARBOSA APARECIDO\nREPRESENTANTE do(a) ESPÓLIO: FABIANO BARBOSA APARECIDO\nREPRESENTANTE do(a) ESPÓLIO: ROSANA BARBOSA APARECIDO\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5011779-64.2026.4.03.6100",
+    "polo_ativo": "FRANCISCO APARECIDO",
+    "polo_passivo": "CHEFE DO SETOR DE SERVIÇO DE CENTRALIZAÇÃO DA ANÁLISE DE RECONHECIMENTO DE DIREITOS SRSEI, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ANA PAULA CAVALCANTE SBIZERA DASSISTI - SP381169",
+    "tipo_documento": "MANDADO"
+  },
+  "corrida": "ataque_list"
+}

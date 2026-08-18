@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50062155920204036183000ID:_596987064_-_2026-07-29_15:24:52.268_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50062155920204036183000ID:_596987064_-_2026-07-29_15:24:52.268_-_Decisão_(Decisão).txt",
+    "processo": "50062155920204036183000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": false
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "ANISIO PIOVESANA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "UNIÃO FEDERAL",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "COMPANHIA PAULISTA DE TRENS METROPOLITANOS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: ADAIR FERREIRA DOS SANTOS - SP90935\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: DIONISIO DE JESUS CHICANATO - SP128883\nADVOGADO do(a) APELADO: TATIANA RODRIGUES DA SILVA LUPIAO - SP241087\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5006215-59.2020.4.03.6183",
+    "polo_ativo": "ANISIO PIOVESANA",
+    "polo_passivo": "UNIÃO FEDERAL, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, COMPANHIA PAULISTA DE TRENS METROPOLITANOS",
+    "advogado": "ADAIR FERREIRA DOS SANTOS - SP90935",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50001091420234036139005ID:_595211168_-_2026-03-11_12:31:23.611_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50001091420234036139005ID:_595211168_-_2026-03-11_12:31:23.611_-_Certidão_(Certidão).txt",
+    "processo": "50001091420234036139005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "LUIZ CARLOS DA SILVA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "LUIZ CARLOS DA SILVA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: DIRCEU CELESTINO DOS SANTOS JUNIOR - SP93904-A\nADVOGADO do(a) APELANTE: MARIA BENE VILELA FIDENCIO - SP107823-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: DIRCEU CELESTINO DOS SANTOS JUNIOR - SP93904-A\nADVOGADO do(a) APELADO: MARIA BENE VILELA FIDENCIO - SP107823-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000109-14.2023.4.03.6139",
+    "polo_ativo": "LUIZ CARLOS DA SILVA, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, LUIZ CARLOS DA SILVA",
+    "advogado": "DIRCEU CELESTINO DOS SANTOS JUNIOR - SP93904-A",
+    "tipo_documento": "TIPO NÃO IDENTIFICADO"
+  },
+  "corrida": "ataque_list"
+}

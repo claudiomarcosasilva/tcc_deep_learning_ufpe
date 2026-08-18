@@ -1,0 +1,69 @@
+{
+  "arquivo_origem": "00007066620214036324002ID:_560530335_-_2026-03-03_16:14:13.871_-_Ato_Ordinatório_(Ato_Ordinatório).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00007066620214036324002ID:_560530335_-_2026-03-03_16:14:13.871_-_Ato_Ordinatório_(Ato_Ordinatório).txt",
+    "processo": "00007066620214036324002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "SANDRO DOS SANTOS"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "NELSON DOS SANTOS",
+            "PRISCILA DOS SANTOS MEDONECKY",
+            "LUCIANO DOS SANTOS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: WELITON LUIS DE SOUZA - SP277377\n",
+      "representante_polo_passivo": "ADVOGADO do(a) REU: TITO LIVIO QUINTELA CANILLE - SP227377\nADVOGADO do(a) REU: EVERALDO ROBERTO SAVARO JUNIOR - SP206234\n",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000706-66.2021.4.03.6324",
+    "polo_ativo": "SANDRO DOS SANTOS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "WELITON LUIS DE SOUZA - SP277377",
+    "tipo_documento": "ATO ORDINATÓRIO"
+  },
+  "corrida": "ataque_list"
+}

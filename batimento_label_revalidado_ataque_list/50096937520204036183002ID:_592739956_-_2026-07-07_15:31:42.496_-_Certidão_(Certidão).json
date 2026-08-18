@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50096937520204036183002ID:_592739956_-_2026-07-07_15:31:42.496_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50096937520204036183002ID:_592739956_-_2026-07-07_15:31:42.496_-_Certidão_(Certidão).txt",
+    "processo": "50096937520204036183002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "PAULO LOPES COSTA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "SARAH CARDOSO LOPES"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: ALINNE POLYANE GOMES LUZ - SP394680\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "TERCEIRO INTERESSADO: MTR CREDITOS SELECIONADOS I FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA\n",
+      "representante_terceiro_interessado": "REPRESENTANTE(S) do OUTRO INTERESSADO MTR CREDITOS SELECIONADOS I FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA: LETICIA MESSIAS - SP365485"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5009693-75.2020.4.03.6183",
+    "polo_ativo": "PAULO LOPES COSTA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ALINNE POLYANE GOMES LUZ - SP394680",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

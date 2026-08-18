@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "00061465920134036183003ID:_585440988_-_2026-03-26_11:21:33.463_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00061465920134036183003ID:_585440988_-_2026-03-26_11:21:33.463_-_Acórdão_(Acórdão).txt",
+    "processo": "00061465920134036183003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": false,
+      "polo_passivo": true,
+      "representante_polo_passivo": false,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "ANTONIO SAULO NETO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "ANTONIO SAULO NETO"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: ANDREA CARNEIRO ALENCAR - SP256821-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: ANDREA CARNEIRO ALENCAR - SP256821-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0006146-59.2013.4.03.6183",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, ANTONIO SAULO NETO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, ANTONIO SAULO NETO",
+    "advogado": "ANDREA CARNEIRO ALENCAR - SP256821-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

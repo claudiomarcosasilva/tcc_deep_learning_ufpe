@@ -1,0 +1,71 @@
+{
+  "arquivo_origem": "50000715120224036134007ID:_552214953_-_2026-02-05_16:59:54.305_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50000715120224036134007ID:_552214953_-_2026-02-05_16:59:54.305_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).txt",
+    "processo": "50000715120224036134007",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "LUIZ ALVES DE SOUZA"
+          ]
+        },
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "RENAN WILIAN DE SOUZA",
+            "RAPHAEL ALEXANDRE DE SOUZA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "RENAN WILIAN DE SOUZA",
+            "RAPHAEL ALEXANDRE DE SOUZA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: BRUNA FURLAN GALLO - SP369435-A\nADVOGADO do(a) APELANTE: CRISTINA DOS SANTOS REZENDE - SP198643-A\nADVOGADO do(a) APELANTE: MARCELA JACOB - SP282165-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: BRUNA FURLAN GALLO - SP369435-A\nADVOGADO do(a) APELADO: CRISTINA DOS SANTOS REZENDE - SP198643-A\nADVOGADO do(a) APELADO: MARCELA JACOB - SP282165-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000071-51.2022.4.03.6134",
+    "polo_ativo": "LUIZ ALVES DE SOUZA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, RENAN WILIAN DE SOUZA, RAPHAEL ALEXANDRE DE SOUZA",
+    "advogado": "BRUNA FURLAN GALLO - SP369435-A",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

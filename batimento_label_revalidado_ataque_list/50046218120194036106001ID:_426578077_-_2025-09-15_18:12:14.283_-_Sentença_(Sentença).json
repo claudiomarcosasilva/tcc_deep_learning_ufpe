@@ -1,0 +1,65 @@
+{
+  "arquivo_origem": "50046218120194036106001ID:_426578077_-_2025-09-15_18:12:14.283_-_Sentença_(Sentença).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50046218120194036106001ID:_426578077_-_2025-09-15_18:12:14.283_-_Sentença_(Sentença).txt",
+    "processo": "50046218120194036106001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "IVETE DA SILVA REGO"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "FRANCISCO MARTINEZ"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: RODRIGO DE OLIVEIRA CEVALLOS - SP265041\nADVOGADO do(a) SUCEDIDO: SALVIANO SANTANA DE OLIVEIRA NETO - SP377497\n",
+      "representante_polo_passivo": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004621-81.2019.4.03.6106",
+    "polo_ativo": "IVETE DA SILVA REGO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "RODRIGO DE OLIVEIRA CEVALLOS - SP265041",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

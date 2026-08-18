@@ -1,0 +1,69 @@
+{
+  "arquivo_origem": "50175978320194036183000ID:_595333564_-_2026-07-20_15:18:04.383_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50175978320194036183000ID:_595333564_-_2026-07-20_15:18:04.383_-_Certidão_(Certidão).txt",
+    "processo": "50175978320194036183000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "AMARA MARIA DA CONCEICAO"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MARIA JOSE DA SILVA",
+            "JOSEMAR MIRANDA RIBEIRO",
+            "SARA MARIA REZENDE DA SILVA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: ROQUE RIBEIRO DOS SANTOS JUNIOR - SP89472\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "TERCEIRO INTERESSADO: MTR CREDITOS SELECIONADOS I FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA, MTR CREDITOS SELECIONADOS II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS - RESPONSABILIDADE LIMITA\nTERCEIRO INTERESSADO: MTR CREDITOS SELECIONADOS I FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA, MTR CREDITOS SELECIONADOS II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS - RESPONSABILIDADE LIMITA\n",
+      "representante_terceiro_interessado": "REPRESENTANTE(S) do OUTRO INTERESSADO MTR CREDITOS SELECIONADOS I FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA: LETICIA MESSIAS - SP365485, BRUNA DO FORTE MANARIN - SP380803\nREPRESENTANTE(S) do OUTRO INTERESSADO MTR CREDITOS SELECIONADOS II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS - RESPONSABILIDADE LIMITA: LETICIA MESSIAS - SP365485"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5017597-83.2019.4.03.6183",
+    "polo_ativo": "AMARA MARIA DA CONCEICAO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ROQUE RIBEIRO DOS SANTOS JUNIOR - SP89472",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

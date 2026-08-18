@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50020962720224036202002ID:_570902184_-_2025-12-19_18:55:10.975_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50020962720224036202002ID:_570902184_-_2025-12-19_18:55:10.975_-_Acórdão_(Acórdão).txt",
+    "processo": "50020962720224036202002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": false
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "E. F. R. E."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "MARLENE ROSA LOPES"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "GERENTE EXECUTIVO DA AGÊNCIA DA PREVIDENCIA SOCIAL DE DOURADOS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: LUCI MARA TAMISARI ARECO - MS13186-A\nREPRESENTANTE do(a) APELANTE: MARLENE ROSA LOPES\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\nFISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5002096-27.2022.4.03.6202",
+    "polo_ativo": "E. F. R. E.",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, GERENTE EXECUTIVO DA AGÊNCIA DA PREVIDENCIA SOCIAL DE DOURADOS",
+    "advogado": "LUCI MARA TAMISARI ARECO - MS13186-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,311 @@
+{
+  "dir_batimento": "/srv/cursor/trabalho_tcc_deep/batimento_label",
+  "dir_complemento": "/srv/cursor/trabalho_tcc_deep/batimento_label_complemento",
+  "dir_contra": "/srv/cursor/trabalho_tcc_deep/batimento_label_contra",
+  "dir_saida": "/srv/cursor/trabalho_tcc_deep/batimento_label_revalidado_ataque_list",
+  "filtro": [
+    "(False, False, True)",
+    "(False, True, True)",
+    "(True, False, True)"
+  ],
+  "filtro_nota": "Default = FFT+FTT+TFT (cluster recuperável via reparse). De fora: TTF (adv ausente no texto), FTF/TFF (lixo/incompleto).",
+  "fora_filtro_por_detalhes": {
+    "(True, True, False)": 4133,
+    "(False, True, False)": 86,
+    "(True, False, False)": 21
+  },
+  "n_fora_filtro": 4240,
+  "contadores": {
+    "stems_list_universo": 12628,
+    "melhoraram": 7594,
+    "promovidos_match_total": 7301,
+    "processados": 8388,
+    "iguais": 773,
+    "permaneceram_parcial": 1087,
+    "ignorados_fora_filtro": 4240,
+    "pioraram": 21
+  },
+  "status_depois": {
+    "MATCH_TOTAL": 7301,
+    "MATCH_PARCIAL": 1087
+  },
+  "transicoes": {
+    "MATCH_PARCIAL->MATCH_TOTAL": 7301,
+    "MATCH_PARCIAL->MATCH_PARCIAL": 1087
+  },
+  "detalhes_antes": {
+    "(False, False, True)": 5041,
+    "(True, False, True)": 806,
+    "(False, True, True)": 2541
+  },
+  "detalhes_depois": {
+    "(True, True, True)": 7301,
+    "(True, False, True)": 1025,
+    "(False, False, True)": 39,
+    "(False, True, True)": 23
+  },
+  "residual_detalhes": {
+    "(True, False, True)": 1025,
+    "(False, False, True)": 39,
+    "(False, True, True)": 23
+  },
+  "residual_roles_ativo": [
+    [
+      "RECORRENTE",
+      667
+    ],
+    [
+      "APELANTE",
+      181
+    ],
+    [
+      "PROCURADOR",
+      76
+    ],
+    [
+      "EXEQUENTE",
+      40
+    ],
+    [
+      "REPRESENTANTE",
+      40
+    ],
+    [
+      "SUCESSOR",
+      40
+    ],
+    [
+      "INTERESSADO",
+      35
+    ],
+    [
+      "SUCEDIDO",
+      33
+    ],
+    [
+      "AUTOR",
+      25
+    ],
+    [
+      "ASSISTENTE",
+      22
+    ],
+    [
+      "LITISCONSORTE",
+      15
+    ],
+    [
+      "CEDENTE",
+      12
+    ],
+    [
+      "CURADOR",
+      8
+    ],
+    [
+      "RECONVINTE",
+      8
+    ],
+    [
+      "CESSIONÁRIO",
+      8
+    ],
+    [
+      "CRIANÇA INTERESSADA",
+      7
+    ],
+    [
+      "ESPÓLIO",
+      6
+    ],
+    [
+      "IMPETRANTE",
+      6
+    ],
+    [
+      "INVENTARIANTE",
+      4
+    ],
+    [
+      "PARTE AUTORA",
+      2
+    ]
+  ],
+  "residual_roles_passivo": [
+    [
+      "RECORRIDO",
+      652
+    ],
+    [
+      "APELADO",
+      176
+    ],
+    [
+      "REPRESENTANTE",
+      74
+    ],
+    [
+      "SUCESSOR",
+      54
+    ],
+    [
+      "SUCEDIDO",
+      45
+    ],
+    [
+      "EXECUTADO",
+      35
+    ],
+    [
+      "PROCURADOR",
+      33
+    ],
+    [
+      "REU",
+      26
+    ],
+    [
+      "ASSISTENTE",
+      22
+    ],
+    [
+      "ESPÓLIO",
+      17
+    ],
+    [
+      "LITISCONSORTE",
+      15
+    ],
+    [
+      "INVENTARIANTE",
+      15
+    ],
+    [
+      "COAUTOR",
+      8
+    ],
+    [
+      "RECONVINDO",
+      8
+    ],
+    [
+      "IMPETRADO",
+      6
+    ],
+    [
+      "CURADOR",
+      6
+    ],
+    [
+      "DENUNCIADO",
+      3
+    ],
+    [
+      "PARTE RE",
+      2
+    ],
+    [
+      "SUSCITADO",
+      1
+    ]
+  ],
+  "erros_amostra": [],
+  "n_erros": 0,
+  "placar_global_26510": {
+    "batimento_original": 26510,
+    "match_total_antes_desta_corrida": 13849,
+    "promovidos_nesta_corrida_list": 7301,
+    "match_total_acumulado": 21150,
+    "ainda_parcial": 5360,
+    "componentes_ainda_parcial": {
+      "total": 5360,
+      "ataque_dict_estrutural_33": 33,
+      "ataque_list_residual_processado": 1087,
+      "list_nao_processado_fora_filtro": 4240,
+      "breakdown_fora_filtro": {
+        "(True, True, False)": 4133,
+        "(False, True, False)": 86,
+        "(True, False, False)": 21
+      },
+      "breakdown_residual_list_processado": {
+        "(True, False, True)": 1025,
+        "(False, False, True)": 39,
+        "(False, True, True)": 23
+      },
+      "soma_check": 5360
+    }
+  },
+  "placar_global_26510_detalhado": {
+    "batimento_original_MATCH_PARCIAL": 26510,
+    "match_total_acumulado": {
+      "revalidado_dict": 12031,
+      "ataque_dict": 1818,
+      "ataque_list_esta_corrida": 7301,
+      "soma": 21150
+    },
+    "ainda_MATCH_PARCIAL": {
+      "total": 5360,
+      "ataque_dict_estrutural_33": 33,
+      "ataque_list_residual_processado": 1087,
+      "list_nao_processado_fora_filtro": 4240,
+      "breakdown_fora_filtro": {
+        "(True, True, False)": 4133,
+        "(False, True, False)": 86,
+        "(True, False, False)": 21
+      },
+      "breakdown_residual_list_processado": {
+        "(True, False, True)": 1025,
+        "(False, False, True)": 39,
+        "(False, True, True)": 23
+      },
+      "soma_check": 5360
+    },
+    "promo_por_strata_antes": {
+      "(False, False, True)": {
+        "n": 5041,
+        "total": 4730,
+        "taxa_pct": 93.8,
+        "residual": 311
+      },
+      "(True, False, True)": {
+        "n": 806,
+        "total": 81,
+        "taxa_pct": 10.0,
+        "residual": 725
+      },
+      "(False, True, True)": {
+        "n": 2541,
+        "total": 2490,
+        "taxa_pct": 98.0,
+        "residual": 51
+      }
+    },
+    "comando": "python3 testa_revalida_batimento_ataque_list.py",
+    "paths": {
+      "script": "/srv/cursor/trabalho_tcc_deep/testa_revalida_batimento_ataque_list.py",
+      "saida": "/srv/cursor/trabalho_tcc_deep/batimento_label_revalidado_ataque_list",
+      "resumo": "/srv/cursor/trabalho_tcc_deep/batimento_label_revalidado_ataque_list/_resumo_ataque_list.json",
+      "relatorio": "/srv/cursor/trabalho_tcc_deep/corpus_processado/relatorios/ataque_list_resultado.md"
+    }
+  },
+  "promo_por_strata_antes": {
+    "(False, False, True)": {
+      "n": 5041,
+      "total": 4730,
+      "taxa_pct": 93.8,
+      "residual": 311
+    },
+    "(True, False, True)": {
+      "n": 806,
+      "total": 81,
+      "taxa_pct": 10.0,
+      "residual": 725
+    },
+    "(False, True, True)": {
+      "n": 2541,
+      "total": 2490,
+      "taxa_pct": 98.0,
+      "residual": 51
+    }
+  }
+}

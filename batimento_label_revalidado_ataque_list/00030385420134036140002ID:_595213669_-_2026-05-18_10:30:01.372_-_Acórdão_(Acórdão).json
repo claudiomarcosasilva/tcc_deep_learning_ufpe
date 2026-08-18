@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "00030385420134036140002ID:_595213669_-_2026-05-18_10:30:01.372_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00030385420134036140002ID:_595213669_-_2026-05-18_10:30:01.372_-_Acórdão_(Acórdão).txt",
+    "processo": "00030385420134036140002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": false,
+      "polo_passivo": true,
+      "representante_polo_passivo": false,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "JOAO DA ROCHA NETO",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "JOAO DA ROCHA NETO"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: FERNANDO PIRES ABRAO - SP162163-A\nADVOGADO do(a) APELANTE: JULIANA MIGUEL ZERBINI - SP213911-A\nADVOGADO do(a) APELANTE: LUCIANO PALHANO GUEDES - RJ158957\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: LUCIANO PALHANO GUEDES - RJ158957\nADVOGADO do(a) APELADO: JULIANA MIGUEL ZERBINI - SP213911-A\nADVOGADO do(a) APELADO: FERNANDO PIRES ABRAO - SP162163-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0003038-54.2013.4.03.6140",
+    "polo_ativo": "JOAO DA ROCHA NETO, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "LUCIANO PALHANO GUEDES - RJ158957",
+    "advogado": "FERNANDO PIRES ABRAO - SP162163-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

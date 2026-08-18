@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "00011240420214036324001ID:_590287540_-_2026-05-08_19:09:16.449_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00011240420214036324001ID:_590287540_-_2026-05-08_19:09:16.449_-_Acórdão_(Acórdão).txt",
+    "processo": "00011240420214036324001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": false,
+      "polo_passivo": true,
+      "representante_polo_passivo": false,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "RECORRENTE",
+          "partes": [
+            "DENIVALDO PIVARO",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "RECORRIDO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "DENIVALDO PIVARO"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) RECORRENTE: PEDRO HENRIQUE TAUBER ARAUJO - SP330527-N\nADVOGADO do(a) RECORRENTE: TITO LIVIO QUINTELA CANILLE - SP227377-N\nADVOGADO do(a) RECORRENTE: EVERALDO ROBERTO SAVARO JUNIOR - SP206234-N\n",
+      "representante_polo_passivo": "ADVOGADO do(a) RECORRIDO: TITO LIVIO QUINTELA CANILLE - SP227377-N\nADVOGADO do(a) RECORRIDO: EVERALDO ROBERTO SAVARO JUNIOR - SP206234-N\nADVOGADO do(a) RECORRIDO: PEDRO HENRIQUE TAUBER ARAUJO - SP330527-N\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001124-04.2021.4.03.6324",
+    "polo_ativo": "DENIVALDO PIVARO, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "TITO LIVIO QUINTELA CANILLE - SP227377-N",
+    "advogado": "PEDRO HENRIQUE TAUBER ARAUJO - SP330527-N",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

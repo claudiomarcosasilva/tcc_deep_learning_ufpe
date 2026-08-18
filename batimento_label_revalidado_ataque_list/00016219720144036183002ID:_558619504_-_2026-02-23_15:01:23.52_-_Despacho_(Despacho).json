@@ -1,0 +1,65 @@
+{
+  "arquivo_origem": "00016219720144036183002ID:_558619504_-_2026-02-23_15:01:23.52_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00016219720144036183002ID:_558619504_-_2026-02-23_15:01:23.52_-_Despacho_(Despacho).txt",
+    "processo": "00016219720144036183002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "PAULO MACIEL",
+            "ALEXANDRE AUGUSTO MACIEL",
+            "ESTELA MARIS MACIEL PASSARELLI",
+            "PAULA DANIELA MACIEL",
+            "ANDREIA APARECIDA MACIEL"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: BERNARDO RUCKER - SP308435-A\nADVOGADO do(a) APELANTE: ANTONIO NARCELIO MEDEIROS - SP362031\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "TERCEIRO INTERESSADO: VERITAS APOGEU I FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO PADRONIZADO\n",
+      "representante_terceiro_interessado": "REPRESENTANTE(S) do OUTRO INTERESSADO VERITAS APOGEU I FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS NAO PADRONIZADO: ROSA MARIA NEVES ABADE - SP109664, ALTEMAR BENJAMIN MARCONDES CHAGAS - SP255022, THIAGO DE MORAES ABADE - SP254716"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001621-97.2014.4.03.6183",
+    "polo_ativo": "PAULO MACIEL, ALEXANDRE AUGUSTO MACIEL, ESTELA MARIS MACIEL PASSARELLI, PAULA DANIELA MACIEL, ANDREIA APARECIDA MACIEL",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "BERNARDO RUCKER - SP308435-A",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

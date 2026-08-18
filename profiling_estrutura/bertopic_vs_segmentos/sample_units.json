@@ -1,0 +1,58 @@
+[
+  {
+    "gold": "cabecalho",
+    "topic": 15,
+    "mapped": "cabecalho",
+    "text": "Autos 0001226-58.2017.4.03.6003",
+    "doc": "00012265820174036003011ID:_24792635_-_2019-11-18_10:07:43.336_-_Despacho_(Despac"
+  },
+  {
+    "gold": "cabecalho",
+    "topic": -1,
+    "mapped": "cabecalho",
+    "text": "PROCEDIMENTO COMUM CÍVEL (7) Nº 5000109-41.2019.4.03.6143 /2ª Vara Federal de Limeira",
+    "doc": "50001094120194036143006ID:_26683261_-_2020-05-15_18:55:09.134_-_Sentença_(Decisã"
+  },
+  {
+    "gold": "corpo",
+    "topic": 17,
+    "mapped": "cabecalho",
+    "text": "12/03/2024 às 16h00min - PRISCILA MARTINS DE ALBUQUERQUE GODOY - Assistente Social",
+    "doc": "50121782020224036105011ID:_315004368_-_2024-02-19_15:03:09.685_-_Perícia_social_"
+  },
+  {
+    "gold": "corpo",
+    "topic": 0,
+    "mapped": "corpo",
+    "text": "e) eventual pedido de renúncia ao crédito excedente a 60 (sessenta) salários-mínimos deverá vir acompanhado de instrumento de mandato com poderes expressos para tanto.",
+    "doc": "50184201820234036183003ID:_363708243_-_2025-05-13_15:27:03.543_-_Art._534_+_docu"
+  },
+  {
+    "gold": "assinatura",
+    "topic": 2,
+    "mapped": "assinatura",
+    "text": "https://pje1g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam",
+    "doc": "50066543620214036183006ID:_587995025_-_2026-05-11_16:44:47.868_-_Despacho_(Decis"
+  },
+  {
+    "gold": "assinatura",
+    "topic": 3,
+    "mapped": "assinatura",
+    "text": "26052616372890100000564771570",
+    "doc": "50172865320234036183001ID:_585756223_-_2026-05-26_16:37:28.988_-_Decisão_Termina"
+  },
+  {
+    "gold": "footer",
+    "topic": 3,
+    "mapped": "assinatura",
+    "text": "24032013463888900000307732178",
+    "doc": "00001093220144036134014ID:_318503338_-_2024-03-20_13:46:38.993_-_Despacho_(Despa"
+  },
+  {
+    "gold": "footer",
+    "topic": 4,
+    "mapped": "assinatura",
+    "text": "ID do documento:\n 338208176",
+    "doc": "50002627720224036302005ID:_338208176_-_2024-05-08_18:09:27.573_-_Despacho_de_Ins"
+  }
+]

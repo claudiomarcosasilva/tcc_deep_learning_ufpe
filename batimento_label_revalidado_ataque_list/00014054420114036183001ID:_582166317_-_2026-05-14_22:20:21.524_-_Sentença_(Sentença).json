@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "00014054420114036183001ID:_582166317_-_2026-05-14_22:20:21.524_-_Sentença_(Sentença).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00014054420114036183001ID:_582166317_-_2026-05-14_22:20:21.524_-_Sentença_(Sentença).txt",
+    "processo": "00014054420114036183001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "VALDEMAR FRANCISCO"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "EUNICE JOSE DO NASCIMENTO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: CARMEN LUCIA PASSERI VILLANOVA - SP34466\nADVOGADO do(a) SUCESSOR: VANESSA VILAS BOAS PEIXOTO - SP291243-A\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001405-44.2011.4.03.6183",
+    "polo_ativo": "VALDEMAR FRANCISCO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "CARMEN LUCIA PASSERI VILLANOVA - SP34466",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

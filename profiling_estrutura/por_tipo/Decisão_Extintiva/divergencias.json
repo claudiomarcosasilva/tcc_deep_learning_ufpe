@@ -1,0 +1,86 @@
+[
+  {
+    "item": "class:bd-def-pcr",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.0433,
+    "delta": 0.9567
+  },
+  {
+    "item": "el:p.bd-def-pcr@style",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.0433,
+    "delta": 0.9567
+  },
+  {
+    "item": "class:bd-def-pctlz",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.1121,
+    "delta": 0.8879
+  },
+  {
+    "item": "el:p.bd-def-pctlz@style",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.1121,
+    "delta": 0.8879
+  },
+  {
+    "item": "class:bd-def-citacao",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.125,
+    "delta": 0.875
+  },
+  {
+    "item": "el:p.bd-def-citacao@style",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.125,
+    "delta": 0.875
+  },
+  {
+    "item": "tag:link",
+    "suporte_tipo": 0.975,
+    "suporte_global": 0.1333,
+    "delta": 0.8417
+  },
+  {
+    "item": "el:div.bd-cabecalho.bd-rop@data-mostrar@style",
+    "suporte_tipo": 0.975,
+    "suporte_global": 0.1974,
+    "delta": 0.7776
+  },
+  {
+    "item": "class:ProseMirror-trailingBreak",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.2823,
+    "delta": 0.7177
+  },
+  {
+    "item": "el:br.ProseMirror-trailingBreak",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.2823,
+    "delta": 0.7177
+  },
+  {
+    "item": "class:bd-def-pp",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.3716,
+    "delta": 0.6284
+  },
+  {
+    "item": "el:p.bd-def-pp@style",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.3716,
+    "delta": 0.6284
+  },
+  {
+    "item": "el:em",
+    "suporte_tipo": 0.875,
+    "suporte_global": 0.3059,
+    "delta": 0.5691
+  },
+  {
+    "item": "tag:em",
+    "suporte_tipo": 0.875,
+    "suporte_global": 0.3126,
+    "delta": 0.5624
+  }
+]

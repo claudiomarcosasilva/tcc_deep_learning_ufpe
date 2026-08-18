@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "00014121720034036183000ID:_591823448_-_2026-07-02_14:40:08.894_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00014121720034036183000ID:_591823448_-_2026-07-02_14:40:08.894_-_Despacho_(Despacho).txt",
+    "processo": "00014121720034036183000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "JOAO FERREIRA DOS SANTOS",
+            "MARINETE DA CONCEICAO FERREIRA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: MAISA CARMONA ZENNARO MARQUES - SP302658-E\nADVOGADO do(a) APELANTE: BRENO BORGES DE CAMARGO - SP231498-E\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "TERCEIRO INTERESSADO: BORGES CAMARGO ADVOGADOS ASSOCIADOS\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001412-17.2003.4.03.6183",
+    "polo_ativo": "JOAO FERREIRA DOS SANTOS, MARINETE DA CONCEICAO FERREIRA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "MAISA CARMONA ZENNARO MARQUES - SP302658-E",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

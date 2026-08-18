@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "00011069520024036114004ID:_473055777_-_2025-10-02_18:23:52.582_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00011069520024036114004ID:_473055777_-_2025-10-02_18:23:52.582_-_Decisão_(Decisão).txt",
+    "processo": "00011069520024036114004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "ANGELO BUFETI FILHO",
+            "MARIA CIOLA TRINDADE",
+            "ANTONIO PEREIRA ALVIM",
+            "NARCISO PINTO",
+            "NELSON JOSE CUNHA",
+            "MIRIAN CANDIDA FIDELIS DA SILVA",
+            "VALDEMAR QUADROS FERNANDES"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: CARLOS ROBERTO TADEU MONTEIRO - SP102423-A\nADVOGADO do(a) APELADO: ROBERTO MARCOS FRATI\nADVOGADO do(a) APELADO: EDUARDO OTAVIO ALBUQUERQUE DOS SANTOS\nADVOGADO do(a) APELADO: REGINA CELIA CONTE - SP131816-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001106-95.2002.4.03.6114",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "ANGELO BUFETI FILHO, MARIA CIOLA TRINDADE, ANTONIO PEREIRA ALVIM, NARCISO PINTO, NELSON JOSE CUNHA, MIRIAN CANDIDA FIDELIS DA SILVA, VALDEMAR QUADROS FERNANDES",
+    "advogado": "CARLOS ROBERTO TADEU MONTEIRO - SP102423-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

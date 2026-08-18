@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "00013000220204036329001ID:_581994977_-_2026-03-10_12:43:57.282_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00013000220204036329001ID:_581994977_-_2026-03-10_12:43:57.282_-_Acórdão_(Acórdão).txt",
+    "processo": "00013000220204036329001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": false,
+      "polo_passivo": true,
+      "representante_polo_passivo": false,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "ADELINO JOSE DE AGUIAR"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "ADELINO JOSE DE AGUIAR",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: JULIANE DONATO DA SILVA JARDIM - SP128055-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: JULIANE DONATO DA SILVA JARDIM - SP128055-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001300-02.2020.4.03.6329",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, ADELINO JOSE DE AGUIAR",
+    "polo_passivo": "ADELINO JOSE DE AGUIAR, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "JULIANE DONATO DA SILVA JARDIM - SP128055-A",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "50158090620214036105006ID:_539900321_-_2025-09-18_15:31:24.973_-_verificação_recursal_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50158090620214036105006ID:_539900321_-_2025-09-18_15:31:24.973_-_verificação_recursal_(Certidão).txt",
+    "processo": "50158090620214036105006",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "LUIS APARECIDO COUTO",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "LUIS APARECIDO COUTO"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: LARISSA MALUF VITORIA E SILVA - SP328759-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: LARISSA MALUF VITORIA E SILVA - SP328759-A\n"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5015809-06.2021.4.03.6105",
+    "polo_ativo": "LUIS APARECIDO COUTO, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, LUIS APARECIDO COUTO",
+    "advogado": "LARISSA MALUF VITORIA E SILVA - SP328759-A",
+    "tipo_documento": "TIPO NÃO IDENTIFICADO"
+  },
+  "corrida": "ataque_list"
+}

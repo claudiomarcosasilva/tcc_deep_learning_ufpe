@@ -1,0 +1,232 @@
+[
+  {
+    "item": "class:btn",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "class:btn-default",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "class:btn-sm",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "class:text-center",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:a#XXXXX@href@onclick",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:b",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:br",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:button.btn.btn-default.btn-sm@onclick",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:center",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:div#XXXXX",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:div#XXXXX@style",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:div#j_idXXXXX.container-fluid.content.impresso",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:div#j_idXXXXX.folha",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:form#j_idXXXXX@action",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:i.btn.btn-default.btn-sm",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:img#XXXXX@src",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:img@src",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:input#XXXXX@value",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:input@value",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:link@href",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:small",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:span#XXXXX",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:span.text-center",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:table",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:td",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:tr",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "selector:div.folha",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:a",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:b",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:br",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:button",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:center",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:div",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:form",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:i",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:img",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:input",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:p",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:small",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:span",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:table",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:td",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:tr",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "ui:Gerar PDF",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "ui:ID do documento:",
+    "docs": 59,
+    "suporte": 1.0
+  },
+  {
+    "item": "ui:Imprimir",
+    "docs": 59,
+    "suporte": 1.0
+  }
+]

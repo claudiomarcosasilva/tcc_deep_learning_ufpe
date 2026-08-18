@@ -1,0 +1,65 @@
+{
+  "arquivo_origem": "00037896320104036102003ID:_480135069_-_2025-10-13_15:12:48.017_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00037896320104036102003ID:_480135069_-_2025-10-13_15:12:48.017_-_Decisão_(Decisão).txt",
+    "processo": "00037896320104036102003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "ASSOCIACAO DOS FORNECEDORES DE CANA DA REGIAO DE BEBEDOURO",
+            "UNIAO FEDERAL - FAZENDA NACIONAL"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCACAO",
+            "ASSOCIACAO DOS FORNECEDORES DE CANA DA REGIAO DE BEBEDOURO",
+            "UNIAO FEDERAL - FAZENDA NACIONAL"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: JEFERSON DA ROCHA - SC21560-A\nADVOGADO do(a) APELANTE: LEANDRO RIBEIRO MACIEL - SC17849-A\nADVOGADO do(a) APELANTE: KARINA BERGER - SC31178-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: JEFERSON DA ROCHA - SC21560-A\nADVOGADO do(a) APELADO: LEANDRO RIBEIRO MACIEL - SC17849-A\nADVOGADO do(a) APELADO: KARINA BERGER - SC31178-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0003789-63.2010.4.03.6102",
+    "polo_ativo": "ASSOCIACAO DOS FORNECEDORES DE CANA DA REGIAO DE BEBEDOURO, UNIAO FEDERAL - FAZENDA NACIONAL",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCACAO, ASSOCIACAO DOS FORNECEDORES DE CANA DA REGIAO DE BEBEDOURO, UNIAO FEDERAL - FAZENDA NACIONAL",
+    "advogado": "JEFERSON DA ROCHA - SC21560-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

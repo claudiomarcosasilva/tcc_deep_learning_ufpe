@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "00017428220164036110002ID:_432312807_-_2025-10-09_17:16:10.574_-_Ato_Ordinatório_(Ato_Ordinatório).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00017428220164036110002ID:_432312807_-_2025-10-09_17:16:10.574_-_Ato_Ordinatório_(Ato_Ordinatório).txt",
+    "processo": "00017428220164036110002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "JOSE ANTONIO CORREA LOPES",
+            "VALDEMAR CORREA LOPES"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) SUCESSOR: CRISTIANE LYRA - SP83065\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": "REPRESENTANTE(S) do TERCEIRO INTERESSADO JOSE ANTONIO CORREA LOPES: CRISTIANE LYRA - SP83065\nREPRESENTANTE(S) do TERCEIRO INTERESSADO VALDEMAR CORREA LOPES: CRISTIANE LYRA - SP83065"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001742-82.2016.4.03.6110",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": null,
+    "advogado": "CRISTIANE LYRA - SP83065",
+    "tipo_documento": "ATO ORDINATÓRIO"
+  },
+  "corrida": "ataque_list"
+}

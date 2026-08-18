@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50322862720184036100004ID:_584762637_-_2026-03-25_14:12:56.229_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50322862720184036100004ID:_584762637_-_2026-03-25_14:12:56.229_-_Despacho_(Despacho).txt",
+    "processo": "50322862720184036100004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "FASTDOOR VIDROS E PORTAS AUTOMATICAS LTDA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "PARTE RE",
+          "partes": [
+            "BMX REALIZACOES IMOBILIARIAS E PARTICIPACOES S/A",
+            "ERNANE FREIRE DA SILVA"
+          ]
+        },
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: GUSTAVO SANTOS GERONIMO\n",
+      "representante_polo_passivo": "ADVOGADO do(a) PARTE RE: AURELIO FRANCO PETRICCIONE - SP217468-A\nADVOGADO do(a) PARTE RE: LUCIANA CRISTINA FERREIRA DE FREITAS - SP137978-A\nADVOGADO do(a) PARTE RE: MARCELLE GAGLIARDI PETRICCIONE - SP217234-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5032286-27.2018.4.03.6100",
+    "polo_ativo": "FASTDOOR VIDROS E PORTAS AUTOMATICAS LTDA",
+    "polo_passivo": "BMX REALIZACOES IMOBILIARIAS E PARTICIPACOES S/A, ERNANE FREIRE DA SILVA",
+    "advogado": "GUSTAVO SANTOS GERONIMO",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

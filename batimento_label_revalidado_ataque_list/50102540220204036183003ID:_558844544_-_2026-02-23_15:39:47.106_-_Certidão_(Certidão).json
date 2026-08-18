@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50102540220204036183003ID:_558844544_-_2026-02-23_15:39:47.106_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50102540220204036183003ID:_558844544_-_2026-02-23_15:39:47.106_-_Certidão_(Certidão).txt",
+    "processo": "50102540220204036183003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "EMANUEL DELY LACERDA LOPES"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "ANA APARECIDA DAMASIO PINTO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: OSMAR CONCEICAO DA CRUZ - SP127174\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5010254-02.2020.4.03.6183",
+    "polo_ativo": "EMANUEL DELY LACERDA LOPES",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "OSMAR CONCEICAO DA CRUZ - SP127174",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

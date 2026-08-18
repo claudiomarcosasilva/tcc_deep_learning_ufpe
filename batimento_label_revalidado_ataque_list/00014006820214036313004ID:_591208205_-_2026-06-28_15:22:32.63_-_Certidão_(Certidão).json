@@ -1,0 +1,73 @@
+{
+  "arquivo_origem": "00014006820214036313004ID:_591208205_-_2026-06-28_15:22:32.63_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00014006820214036313004ID:_591208205_-_2026-06-28_15:22:32.63_-_Certidão_(Certidão).txt",
+    "processo": "00014006820214036313004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "GENECY MOACIR BARBOSA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "ESPÓLIO DE GENECY MOACIR BARBOSA"
+          ]
+        },
+        {
+          "tipo": "INVENTARIANTE",
+          "partes": [
+            "ALDINEIDE DE LIMA SILVA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: MELANIA CHRISTIANINI NICACIO - SP193746-E\nADVOGADO do(a) SUCESSOR: FERNANDA CHRISTIANINI NICACIO - SP224550\nINVENTARIANTE do(a) SUCESSOR: ALDINEIDE DE LIMA SILVA\nADVOGADO do(a) SUCESSOR: MAYARA BARROS TOLEDO - SP440899\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001400-68.2021.4.03.6313",
+    "polo_ativo": "GENECY MOACIR BARBOSA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "MELANIA CHRISTIANINI NICACIO - SP193746-E",
+    "tipo_documento": "CITAÇÃO"
+  },
+  "corrida": "ataque_list"
+}

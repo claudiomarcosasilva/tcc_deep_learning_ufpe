@@ -1,0 +1,56 @@
+[
+  {
+    "item": "class:bd-def-psr",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.2725,
+    "delta": 0.7275
+  },
+  {
+    "item": "el:p.bd-def-psr@style",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.2725,
+    "delta": 0.7275
+  },
+  {
+    "item": "el:div.bd-cabecalho.bd-rop@data-mostrar@style",
+    "suporte_tipo": 0.8875,
+    "suporte_global": 0.1974,
+    "delta": 0.6901
+  },
+  {
+    "item": "class:bd-assinatura",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.3331,
+    "delta": 0.6669
+  },
+  {
+    "item": "el:div.bd-assinatura.bd-rop@style",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.3331,
+    "delta": 0.6669
+  },
+  {
+    "item": "el:em",
+    "suporte_tipo": 0.9125,
+    "suporte_global": 0.3059,
+    "delta": 0.6066
+  },
+  {
+    "item": "tag:em",
+    "suporte_tipo": 0.9125,
+    "suporte_global": 0.3126,
+    "delta": 0.5999
+  },
+  {
+    "item": "class:ProseMirror-trailingBreak",
+    "suporte_tipo": 0.825,
+    "suporte_global": 0.2823,
+    "delta": 0.5427
+  },
+  {
+    "item": "el:br.ProseMirror-trailingBreak",
+    "suporte_tipo": 0.825,
+    "suporte_global": 0.2823,
+    "delta": 0.5427
+  }
+]

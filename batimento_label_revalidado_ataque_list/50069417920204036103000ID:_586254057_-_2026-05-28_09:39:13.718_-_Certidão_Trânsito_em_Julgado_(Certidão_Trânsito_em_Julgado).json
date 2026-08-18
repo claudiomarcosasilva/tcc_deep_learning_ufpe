@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50069417920204036103000ID:_586254057_-_2026-05-28_09:39:13.718_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50069417920204036103000ID:_586254057_-_2026-05-28_09:39:13.718_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).txt",
+    "processo": "50069417920204036103000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "MARCELLO DA SILVA FONTELLA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "VALDIRENE PEREIRA GOMES"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: DEBORA DZIABAS PEREIRA - SP404728\nADVOGADO do(a) SUCEDIDO: CRISTIANE DE MATTOS CARREIRA - SP247622-E\nADVOGADO do(a) SUCEDIDO: JANAINA DA CUNHA CARRERA CAMPOS SANTOS - SP379148\nADVOGADO do(a) SUCEDIDO: RAFAEL FRANCO DE ALMEIDA - SP378286\nADVOGADO do(a) SUCEDIDO: FATIMA APARECIDA DA SILVA CARREIRA - SP151974\nADVOGADO do(a) SUCEDIDO: SARA CRISTINA PEREIRA DAS NEVES - SP284318\nADVOGADO do(a) SUCEDIDO: RODRIGO GOMES DE CARVALHO - SP281158-B\nADVOGADO do(a) SUCEDIDO: DANIELE DE MATTOS CARREIRA TURQUETI - SP315238\nADVOGADO do(a) SUCEDIDO: SUELI ABE - SP280637\nADVOGADO do(a) SUCEDIDO: RUDNEI FERREIRA RIBEIRO DOS SANTOS - SP345885\nADVOGADO do(a) SUCEDIDO: JEAN PAULO ARAUJO ALBERTO - SP415305\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5006941-79.2020.4.03.6103",
+    "polo_ativo": "MARCELLO DA SILVA FONTELLA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "DEBORA DZIABAS PEREIRA - SP404728",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

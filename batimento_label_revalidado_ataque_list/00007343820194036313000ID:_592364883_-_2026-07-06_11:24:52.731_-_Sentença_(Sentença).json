@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "00007343820194036313000ID:_592364883_-_2026-07-06_11:24:52.731_-_Sentença_(Sentença).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00007343820194036313000ID:_592364883_-_2026-07-06_11:24:52.731_-_Sentença_(Sentença).txt",
+    "processo": "00007343820194036313000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "JOSE AIRTON GREGORIO"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MARIA PEREIRA DE CASTRO GREGORIO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: WALLACE CLEMENTE BARROS DA SILVA - CE23690\nADVOGADO do(a) SUCEDIDO: FRANCISCO GREGORIO NETO - CE11442\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000734-38.2019.4.03.6313",
+    "polo_ativo": "JOSE AIRTON GREGORIO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "WALLACE CLEMENTE BARROS DA SILVA - CE23690",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

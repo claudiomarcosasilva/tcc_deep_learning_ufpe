@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "00001519120124036121003ID:_574544699_-_2026-03-31_17:05:30.497_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00001519120124036121003ID:_574544699_-_2026-03-31_17:05:30.497_-_Certidão_(Certidão).txt",
+    "processo": "00001519120124036121003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "LOURIVAL MARIANO DE LIMA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "ROSELI CARNEIRO BADARO",
+            "SIONI DAS GRACAS SILVA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: MAYARA MARTINS DONATTI - SP407362\nADVOGADO do(a) SUCESSOR: ROBERTO MONSON QUATRINI NETO - SP417641\nADVOGADO do(a) SUCESSOR: ELISANGELA RUBACK COURBASSIER - SP260585\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000151-91.2012.4.03.6121",
+    "polo_ativo": "LOURIVAL MARIANO DE LIMA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "MAYARA MARTINS DONATTI - SP407362",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

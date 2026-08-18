@@ -1,0 +1,75 @@
+{
+  "arquivo_origem": "00016658820184036341000ID:_581975570_-_2026-05-13_14:13:07.249_-_Ato_Ordinatório_(Ato_Ordinatório).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00016658820184036341000ID:_581975570_-_2026-05-13_14:13:07.249_-_Ato_Ordinatório_(Ato_Ordinatório).txt",
+    "processo": "00016658820184036341000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MARIA DE LOURDES MACIEL",
+            "JACKSON ALAN MACIEL"
+          ]
+        },
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "E. M.",
+            "K. M."
+          ]
+        },
+        {
+          "tipo": "CESSIONÁRIO",
+          "partes": [
+            "MTR CREDITOS SELECIONADOS II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS - RESPONSABILIDADE LIMITA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: FELIPE SIQUEIRA DE OLIVEIRA HERGESEL - SP416029\nADVOGADO do(a) SUCESSOR: MARCO ANTONIO FERREIRA DE ALMEIDA - SP405069\nCESSIONÁRIO do(a) SUCESSOR: MTR CREDITOS SELECIONADOS II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS - RESPONSABILIDADE LIMITA\nADVOGADO do(a) CESSIONÁRIO: LETICIA MESSIAS - SP365485\n",
+      "representante_polo_passivo": "ADVOGADO do(a) EXECUTADO: FABIO EDUARDO NEGRINI FERRO - SP163717\n",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001665-88.2018.4.03.6341",
+    "polo_ativo": "MARIA DE LOURDES MACIEL, JACKSON ALAN MACIEL",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "FELIPE SIQUEIRA DE OLIVEIRA HERGESEL - SP416029",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

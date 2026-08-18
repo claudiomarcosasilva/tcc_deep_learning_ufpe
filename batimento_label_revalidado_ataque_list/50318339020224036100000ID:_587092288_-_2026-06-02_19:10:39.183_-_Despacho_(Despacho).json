@@ -1,0 +1,73 @@
+{
+  "arquivo_origem": "50318339020224036100000ID:_587092288_-_2026-06-02_19:10:39.183_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50318339020224036100000ID:_587092288_-_2026-06-02_19:10:39.183_-_Despacho_(Despacho).txt",
+    "processo": "50318339020224036100000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "MARIA LUCIA TOGNAI"
+          ]
+        },
+        {
+          "tipo": "INVENTARIANTE",
+          "partes": [
+            "ARMANDO LOPES"
+          ]
+        },
+        {
+          "tipo": "ESPÓLIO",
+          "partes": [
+            "MARIA LUCIA TOGNAI"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "INVENTARIANTE do(a) SUCEDIDO: ARMANDO LOPES\nESPÓLIO do(a) SUCEDIDO: MARIA LUCIA TOGNAI\nADVOGADO do(a) INVENTARIANTE: MARIANA VIEIRA FERREIRA - SP477683\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5031833-90.2022.4.03.6100",
+    "polo_ativo": "MARIA LUCIA TOGNAI",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "MARIANA VIEIRA FERREIRA - SP477683",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50199608820254036100001ID:_559288186_-_2026-02-26_17:23:37.663_-_Sentença_(Sentença).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50199608820254036100001ID:_559288186_-_2026-02-26_17:23:37.663_-_Sentença_(Sentença).txt",
+    "processo": "50199608820254036100001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "G. H. V. P."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "FRANCIELE LUNA VIANA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "IMPETRADO",
+          "partes": [
+            "GERENTE EXECUTIVO DA APS SAO PAULO - FRANCA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CRIANÇA INTERESSADA: MARIANA MENEZES DE MEDEIROS SALERNO - SP436903\nREPRESENTANTE do(a) CRIANÇA INTERESSADA: FRANCIELE LUNA VIANA\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5019960-88.2025.4.03.6100",
+    "polo_ativo": "G. H. V. P.",
+    "polo_passivo": "GERENTE EXECUTIVO DA APS SAO PAULO - FRANCA, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "MARIANA MENEZES DE MEDEIROS SALERNO - SP436903",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

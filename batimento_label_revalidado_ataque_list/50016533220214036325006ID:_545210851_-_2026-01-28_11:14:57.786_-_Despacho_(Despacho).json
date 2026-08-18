@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "50016533220214036325006ID:_545210851_-_2026-01-28_11:14:57.786_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50016533220214036325006ID:_545210851_-_2026-01-28_11:14:57.786_-_Despacho_(Despacho).txt",
+    "processo": "50016533220214036325006",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "MARCOS MAURICIO CORREA",
+            "DANILO MAURICIO CORREA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: MARIANA DELAZARI SILVEIRA - SP168759\nADVOGADO do(a) SUCEDIDO: DALTON LUIS BOMBONATTI - SP170663\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5001653-32.2021.4.03.6325",
+    "polo_ativo": "MARCOS MAURICIO CORREA, DANILO MAURICIO CORREA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "MARIANA DELAZARI SILVEIRA - SP168759",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

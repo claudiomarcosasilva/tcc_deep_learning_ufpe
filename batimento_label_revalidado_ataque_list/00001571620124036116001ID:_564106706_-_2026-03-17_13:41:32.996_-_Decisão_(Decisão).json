@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "00001571620124036116001ID:_564106706_-_2026-03-17_13:41:32.996_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00001571620124036116001ID:_564106706_-_2026-03-17_13:41:32.996_-_Decisão_(Decisão).txt",
+    "processo": "00001571620124036116001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "ODEVAL PERDONATTI"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MARIA APARECIDA VIANA PERDONATTI"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: ALEXANDRE PIKEL GOMES EL KHOURI - SP405705\nADVOGADO do(a) SUCESSOR: MARCIA PIKEL GOMES - SP123177\nADVOGADO do(a) SUCESSOR: LAILA PIKEL GOMES EL KHOURI - SP388886\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "TERCEIRO INTERESSADO: PRECATO IV FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS DE RESPONSABILIDADE LIMITADA\n",
+      "representante_terceiro_interessado": "REPRESENTANTE(S) do OUTRO INTERESSADO PRECATO IV FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS DE RESPONSABILIDADE LIMITADA: MARIANA MORTAGO - SP219388, AIRTON CENA DA SILVA - SP413902"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000157-16.2012.4.03.6116",
+    "polo_ativo": "ODEVAL PERDONATTI",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ALEXANDRE PIKEL GOMES EL KHOURI - SP405705",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

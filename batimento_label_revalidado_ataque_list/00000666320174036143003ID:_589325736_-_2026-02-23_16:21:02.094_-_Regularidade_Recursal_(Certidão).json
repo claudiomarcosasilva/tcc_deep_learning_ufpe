@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "00000666320174036143003ID:_589325736_-_2026-02-23_16:21:02.094_-_Regularidade_Recursal_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00000666320174036143003ID:_589325736_-_2026-02-23_16:21:02.094_-_Regularidade_Recursal_(Certidão).txt",
+    "processo": "00000666320174036143003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "MUNICIPIO DE MOGI GUACU"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "PROGUACU S/A - EMPRESA MUNICIPAL DE DESENVOLVIMENTO E HABITACAO DE MOGI GUACU",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: DANILO ALVES FALSETTI\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000066-63.2017.4.03.6143",
+    "polo_ativo": "MUNICIPIO DE MOGI GUACU",
+    "polo_passivo": "PROGUACU S/A - EMPRESA MUNICIPAL DE DESENVOLVIMENTO E HABITACAO DE MOGI GUACU, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "DANILO ALVES FALSETTI",
+    "tipo_documento": "TIPO NÃO IDENTIFICADO"
+  },
+  "corrida": "ataque_list"
+}

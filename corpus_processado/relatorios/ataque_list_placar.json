@@ -1,0 +1,53 @@
+{
+  "batimento_original_MATCH_PARCIAL": 26510,
+  "match_total_acumulado": {
+    "revalidado_dict": 12031,
+    "ataque_dict": 1818,
+    "ataque_list_esta_corrida": 7301,
+    "soma": 21150
+  },
+  "ainda_MATCH_PARCIAL": {
+    "total": 5360,
+    "ataque_dict_estrutural_33": 33,
+    "ataque_list_residual_processado": 1087,
+    "list_nao_processado_fora_filtro": 4240,
+    "breakdown_fora_filtro": {
+      "(True, True, False)": 4133,
+      "(False, True, False)": 86,
+      "(True, False, False)": 21
+    },
+    "breakdown_residual_list_processado": {
+      "(True, False, True)": 1025,
+      "(False, False, True)": 39,
+      "(False, True, True)": 23
+    },
+    "soma_check": 5360
+  },
+  "promo_por_strata_antes": {
+    "(False, False, True)": {
+      "n": 5041,
+      "total": 4730,
+      "taxa_pct": 93.8,
+      "residual": 311
+    },
+    "(True, False, True)": {
+      "n": 806,
+      "total": 81,
+      "taxa_pct": 10.0,
+      "residual": 725
+    },
+    "(False, True, True)": {
+      "n": 2541,
+      "total": 2490,
+      "taxa_pct": 98.0,
+      "residual": 51
+    }
+  },
+  "comando": "python3 testa_revalida_batimento_ataque_list.py",
+  "paths": {
+    "script": "/srv/cursor/trabalho_tcc_deep/testa_revalida_batimento_ataque_list.py",
+    "saida": "/srv/cursor/trabalho_tcc_deep/batimento_label_revalidado_ataque_list",
+    "resumo": "/srv/cursor/trabalho_tcc_deep/batimento_label_revalidado_ataque_list/_resumo_ataque_list.json",
+    "relatorio": "/srv/cursor/trabalho_tcc_deep/corpus_processado/relatorios/ataque_list_resultado.md"
+  }
+}

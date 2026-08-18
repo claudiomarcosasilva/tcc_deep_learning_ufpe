@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "00121407920114036105004ID:_575668198_-_2026-01-26_11:51:37.369_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00121407920114036105004ID:_575668198_-_2026-01-26_11:51:37.369_-_Acórdão_(Acórdão).txt",
+    "processo": "00121407920114036105004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": false,
+      "polo_passivo": true,
+      "representante_polo_passivo": false,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "VERA LUCIA JACINTHO DA COSTA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "VERA LUCIA JACINTHO DA COSTA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: ANTONIO DONIZETE ALVES DE ARAUJO - SP187672-A\nADVOGADO do(a) APELANTE: DOMINGOS ANTONIO MONTEIRO - SP147871-N\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: ANTONIO DONIZETE ALVES DE ARAUJO - SP187672-A\nADVOGADO do(a) APELADO: DOMINGOS ANTONIO MONTEIRO - SP147871-N\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0012140-79.2011.4.03.6105",
+    "polo_ativo": "VERA LUCIA JACINTHO DA COSTA, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "VERA LUCIA JACINTHO DA COSTA, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ANTONIO DONIZETE ALVES DE ARAUJO - SP187672-A",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

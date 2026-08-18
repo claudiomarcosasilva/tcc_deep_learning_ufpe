@@ -1,0 +1,79 @@
+{
+  "arquivo_origem": "50066263920194036183003ID:_581970437_-_2026-05-13_13:59:31.023_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50066263920194036183003ID:_581970437_-_2026-05-13_13:59:31.023_-_Certidão_(Certidão).txt",
+    "processo": "50066263920194036183003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "LAURA CAIRES DE ARAUJO"
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "LUCIANO CAIRES DE ARAUJO"
+          ]
+        },
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "MAURILIO DE ARAUJO"
+          ]
+        },
+        {
+          "tipo": "ESPÓLIO",
+          "partes": [
+            "MAURILIO DE ARAUJO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: MARCUS ELY SOARES DOS REIS - PR20777-A\nREPRESENTANTE do(a) SUCESSOR: LUCIANO CAIRES DE ARAUJO\nSUCEDIDO do(a) SUCESSOR: MAURILIO DE ARAUJO\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5006626-39.2019.4.03.6183",
+    "polo_ativo": "LAURA CAIRES DE ARAUJO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "MARCUS ELY SOARES DOS REIS - PR20777-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

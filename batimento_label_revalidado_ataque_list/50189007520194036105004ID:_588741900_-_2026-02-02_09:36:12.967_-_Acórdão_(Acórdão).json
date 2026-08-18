@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "50189007520194036105004ID:_588741900_-_2026-02-02_09:36:12.967_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50189007520194036105004ID:_588741900_-_2026-02-02_09:36:12.967_-_Acórdão_(Acórdão).txt",
+    "processo": "50189007520194036105004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": false
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "ANTONIO ROBERTO DE ALCANTARA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "ANTONIO ROBERTO DE ALCANTARA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: CARLOS EDUARDO ZACCARO GABARRA - SP333911-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: CARLOS EDUARDO ZACCARO GABARRA - SP333911-A\n",
+      "terceiro_interessado": "JUIZO RECORRENTE: SUBSEÇÃO JUDICIÁRIA DE CAMPINAS/SP - 4ª VARA FEDERAL\nJUIZO RECORRENTE: SUBSEÇÃO JUDICIÁRIA DE CAMPINAS/SP - 4ª VARA FEDERAL\nJUIZO RECORRENTE: SUBSEÇÃO JUDICIÁRIA DE CAMPINAS/SP - 4ª VARA FEDERAL\nJUIZO RECORRENTE: SUBSEÇÃO JUDICIÁRIA DE CAMPINAS/SP - 4ª VARA FEDERAL\nJUIZO RECORRENTE: SUBSEÇÃO JUDICIÁRIA DE CAMPINAS/SP - 4ª VARA FEDERAL\n"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5018900-75.2019.4.03.6105",
+    "polo_ativo": "ANTONIO ROBERTO DE ALCANTARA, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, ANTONIO ROBERTO DE ALCANTARA",
+    "advogado": "CARLOS EDUARDO ZACCARO GABARRA - SP333911-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50036765720194036183003ID:_588663089_-_2026-03-13_14:56:18.5_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50036765720194036183003ID:_588663089_-_2026-03-13_14:56:18.5_-_Despacho_(Despacho).txt",
+    "processo": "50036765720194036183003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "JOSE PAULO DE OLIVEIRA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "JOSE PAULO DE OLIVEIRA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: SILAS MARIANO RODRIGUES - SP358829-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: SILAS MARIANO RODRIGUES - SP358829-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5003676-57.2019.4.03.6183",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, JOSE PAULO DE OLIVEIRA",
+    "polo_passivo": "JOSE PAULO DE OLIVEIRA, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "SILAS MARIANO RODRIGUES - SP358829-A",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

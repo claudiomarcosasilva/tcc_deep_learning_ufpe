@@ -1,0 +1,59 @@
+{
+  "arquivo_origem": "51024960920234036301005ID:_426356629_-_2025-09-12_10:31:42.507_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "51024960920234036301005ID:_426356629_-_2025-09-12_10:31:42.507_-_Certidão_(Certidão).txt",
+    "processo": "51024960920234036301005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "EXEQUENTE",
+          "partes": [
+            "JOSE MARIA CARNEIRO DA SILVA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) EXEQUENTE: FRANCISCO FERREIRA DOS SANTOS - SP268187\n",
+      "representante_polo_passivo": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5102496-09.2023.4.03.6301",
+    "polo_ativo": "FRANCISCO FERREIRA DOS SANTOS - SP268187",
+    "polo_passivo": null,
+    "advogado": "FRANCISCO FERREIRA DOS SANTOS - SP268187",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

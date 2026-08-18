@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50042504320214036108002ID:_582034072_-_2026-05-13_17:40:08.765_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50042504320214036108002ID:_582034072_-_2026-05-13_17:40:08.765_-_Despacho_(Despacho).txt",
+    "processo": "50042504320214036108002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "CAMILA LISBOA DA SILVA"
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "LUCIANA LISBOA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: ALBERIONE ARAUJO DA SILVA - SP297034\nREPRESENTANTE do(a) APELANTE: LUCIANA LISBOA\nADVOGADO do(a) APELANTE: JOSUE DE SOUZA MARCELINO - SP326505\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "TERCEIRO INTERESSADO: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004250-43.2021.4.03.6108",
+    "polo_ativo": "CAMILA LISBOA DA SILVA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ALBERIONE ARAUJO DA SILVA - SP297034",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,143 @@
+{
+  "arquivo_origem": "00000232920124036135001ID:_596598064_-_2026-06-03_11:49:43.354_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00000232920124036135001ID:_596598064_-_2026-06-03_11:49:43.354_-_Acórdão_(Acórdão).txt",
+    "processo": "00000232920124036135001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "MUNICIPIO DE CARAGUATATUBA",
+            "MARIO CASSIANO",
+            "LOCIDES DE PAULA CUNHA",
+            "OSWALDO CLARO",
+            "JARBAS PASTANA",
+            "RITCHERS SOARES DOS SANTOS",
+            "PEDRO VILLEGAS JUNIOR",
+            "SEBASTIAO VALERIANO",
+            "SEVERINO LUIZ DA SILVA",
+            "VANDERLI NUNES",
+            "JOAO BATISTA GONCALVES CESAR",
+            "JONAS BENEDITO DE OLIVEIRA",
+            "ANTONIO MARCOS MORAES DOS SANTOS",
+            "JOAO LINDOLFO SOARES",
+            "BENEDITO EMILIO DUARTE FILHO",
+            "CARLOS JOSE PEREIRA DE MOURA",
+            "MANOEL ALEXANDRE SOUZA",
+            "LUIZ HENRIQUE RESENDE VIEIRA",
+            "OTAVIO LUIZ SOARES",
+            "PAULO CESAR SALAMENE",
+            "ISLANDO RAMOS PESSOA",
+            "NIVALDO GARRIDO DO NASCIMENTO",
+            "BENEDITO DE SOUZA",
+            "MARIA APARECIDA DE LACERDA MEDEIROS",
+            "SELMA SUELI DA SILVA SANTOS",
+            "ROSANGELA DE OLIVEIRA",
+            "JANDIRA NOGUEIRA DE FREITAS",
+            "LEILA IZABEL DOS SANTOS",
+            "EFIGENIA VIEIRA DOS SANTOS",
+            "REGINA MARIA GOMES LEITE SALINAS",
+            "RITA DE CASSIA MALDANIS FERNANDES",
+            "LENITA GONCALVES LEITE",
+            "DULCINEIA APARECIDA VIEIRA GONCALVES",
+            "ELIANA FLORIANO DA SILVA",
+            "MARISA AURICCHIO ROJAS",
+            "MARINETI DA SILVA OLIVEIRA",
+            "NEIDE DOS SANTOS",
+            "MARGARIDA DE OLIVEIRA",
+            "CELDA APARECIDA DE FREITAS BARRUTIA",
+            "MARIA MARTA DOS SANTOS FERREIRA MARTINS",
+            "CLAUDIA FERZOLA SALGADO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "MUNICIPIO DE CARAGUATATUBA",
+            "MARIO CASSIANO",
+            "LOCIDES DE PAULA CUNHA",
+            "OSWALDO CLARO",
+            "JARBAS PASTANA",
+            "RITCHERS SOARES DOS SANTOS",
+            "PEDRO VILLEGAS JUNIOR",
+            "SEBASTIAO VALERIANO",
+            "SEVERINO LUIZ DA SILVA",
+            "VANDERLI NUNES",
+            "JOAO BATISTA GONCALVES CESAR",
+            "JONAS BENEDITO DE OLIVEIRA",
+            "ANTONIO MARCOS MORAES DOS SANTOS",
+            "JOAO LINDOLFO SOARES",
+            "BENEDITO EMILIO DUARTE FILHO",
+            "CARLOS JOSE PEREIRA DE MOURA",
+            "MANOEL ALEXANDRE SOUZA",
+            "LUIZ HENRIQUE RESENDE VIEIRA",
+            "OTAVIO LUIZ SOARES",
+            "PAULO CESAR SALAMENE",
+            "ISLANDO RAMOS PESSOA",
+            "NIVALDO GARRIDO DO NASCIMENTO",
+            "BENEDITO DE SOUZA",
+            "MARIA APARECIDA DE LACERDA MEDEIROS",
+            "SELMA SUELI DA SILVA SANTOS",
+            "ROSANGELA DE OLIVEIRA",
+            "JANDIRA NOGUEIRA DE FREITAS",
+            "LEILA IZABEL DOS SANTOS",
+            "EFIGENIA VIEIRA DOS SANTOS",
+            "REGINA MARIA GOMES LEITE SALINAS",
+            "RITA DE CASSIA MALDANIS FERNANDES",
+            "LENITA GONCALVES LEITE",
+            "DULCINEIA APARECIDA VIEIRA GONCALVES",
+            "ELIANA FLORIANO DA SILVA",
+            "MARISA AURICCHIO ROJAS",
+            "MARINETI DA SILVA OLIVEIRA",
+            "NEIDE DOS SANTOS",
+            "MARGARIDA DE OLIVEIRA",
+            "CELDA APARECIDA DE FREITAS BARRUTIA",
+            "MARIA MARTA DOS SANTOS FERREIRA MARTINS",
+            "CLAUDIA FERZOLA SALGADO",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "UNIAO FEDERAL - FAZENDA NACIONAL"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: CASSIANO RICARDO SILVA DE OLIVEIRA - SP152966-A\nADVOGADO do(a) APELANTE: ALVARO ALENCAR TRINDADE - SP93960-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: CASSIANO RICARDO SILVA DE OLIVEIRA - SP152966-A\nADVOGADO do(a) APELADO: ALVARO ALENCAR TRINDADE - SP93960-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000023-29.2012.4.03.6135",
+    "polo_ativo": "MUNICIPIO DE CARAGUATATUBA, MARIO CASSIANO, LOCIDES DE PAULA CUNHA, OSWALDO CLARO, JARBAS PASTANA, RITCHERS SOARES DOS SANTOS, PEDRO VILLEGAS JUNIOR, SEBASTIAO VALERIANO, SEVERINO LUIZ DA SILVA, VANDERLI NUNES, JOAO BATISTA GONCALVES CESAR, JONAS BENEDITO DE OLIVEIRA, ANTONIO MARCOS MORAES DOS SANTOS, JOAO LINDOLFO SOARES, BENEDITO EMILIO DUARTE FILHO, CARLOS JOSE PEREIRA DE MOURA, MANOEL ALEXANDRE SOUZA, LUIZ HENRIQUE RESENDE VIEIRA, OTAVIO LUIZ SOARES, PAULO CESAR SALAMENE, ISLANDO RAMOS PESSOA, NIVALDO GARRIDO DO NASCIMENTO, BENEDITO DE SOUZA, MARIA APARECIDA DE LACERDA MEDEIROS, SELMA SUELI DA SILVA SANTOS, ROSANGELA DE OLIVEIRA, JANDIRA NOGUEIRA DE FREITAS, LEILA IZABEL DOS SANTOS, EFIGENIA VIEIRA DOS SANTOS, REGINA MARIA GOMES LEITE SALINAS, RITA DE CASSIA MALDANIS FERNANDES, LENITA GONCALVES LEITE, DULCINEIA APARECIDA VIEIRA GONCALVES, ELIANA FLORIANO DA SILVA, MARISA AURICCHIO ROJAS, MARINETI DA SILVA OLIVEIRA, NEIDE DOS SANTOS, MARGARIDA DE OLIVEIRA, CELDA APARECIDA DE FREITAS BARRUTIA, MARIA MARTA DOS SANTOS FERREIRA MARTINS, CLAUDIA FERZOLA SALGADO",
+    "polo_passivo": "CASSIANO RICARDO SILVA DE OLIVEIRA - SP152966-A",
+    "advogado": "CASSIANO RICARDO SILVA DE OLIVEIRA - SP152966-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

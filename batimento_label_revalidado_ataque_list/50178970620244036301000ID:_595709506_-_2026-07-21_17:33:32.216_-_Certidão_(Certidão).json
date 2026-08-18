@@ -1,0 +1,69 @@
+{
+  "arquivo_origem": "50178970620244036301000ID:_595709506_-_2026-07-21_17:33:32.216_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50178970620244036301000ID:_595709506_-_2026-07-21_17:33:32.216_-_Certidão_(Certidão).txt",
+    "processo": "50178970620244036301000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "FRANCISCO KLEDSON DE OLIVEIRA SOUSA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MARIA ELIZELVANE DE SOUSA LIMA",
+            "CHARLES LIMA SOUSA",
+            "ANDRESSA LIMA SOUSA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: TATIANA ALVES MAGALHAES DA SILVA - SP435941\nADVOGADO do(a) SUCESSOR: GERALDINE MIEKO FRANCO DE ALMEIDA - MG185788\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5017897-06.2024.4.03.6301",
+    "polo_ativo": "FRANCISCO KLEDSON DE OLIVEIRA SOUSA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "TATIANA ALVES MAGALHAES DA SILVA - SP435941",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

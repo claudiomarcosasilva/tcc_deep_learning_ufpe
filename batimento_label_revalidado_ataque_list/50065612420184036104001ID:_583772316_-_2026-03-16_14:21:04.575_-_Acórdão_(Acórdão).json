@@ -1,0 +1,64 @@
+{
+  "arquivo_origem": "50065612420184036104001ID:_583772316_-_2026-03-16_14:21:04.575_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50065612420184036104001ID:_583772316_-_2026-03-16_14:21:04.575_-_Acórdão_(Acórdão).txt",
+    "processo": "50065612420184036104001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "BERNADETE GONCALVES DE SOUZA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "BERNADETE GONCALVES DE SOUZA",
+            "LOURDES FERREIRA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: PRISCILA FIGUEROA BREFERE - SP282218-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: PRISCILA FIGUEROA BREFERE - SP282218-A\nADVOGADO do(a) APELADO: SERGIO HENRIQUE PARDAL BACELLAR FREUDENTHAL - SP85715-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5006561-24.2018.4.03.6104",
+    "polo_ativo": "BERNADETE GONCALVES DE SOUZA, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, BERNADETE GONCALVES DE SOUZA, LOURDES FERREIRA",
+    "advogado": "PRISCILA FIGUEROA BREFERE - SP282218-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

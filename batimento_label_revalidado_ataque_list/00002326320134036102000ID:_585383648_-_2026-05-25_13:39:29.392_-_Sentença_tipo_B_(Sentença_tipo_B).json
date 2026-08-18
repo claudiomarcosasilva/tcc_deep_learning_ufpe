@@ -1,0 +1,69 @@
+{
+  "arquivo_origem": "00002326320134036102000ID:_585383648_-_2026-05-25_13:39:29.392_-_Sentença_tipo_B_(Sentença_tipo_B).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00002326320134036102000ID:_585383648_-_2026-05-25_13:39:29.392_-_Sentença_tipo_B_(Sentença_tipo_B).txt",
+    "processo": "00002326320134036102000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "PAULO CLODOMIR CASTRECHINI"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "LUCI APARECIDA FERREIRA CASTRECHINI",
+            "PAULO EDUARDO CASTRECHINI",
+            "ALINE PATRICIA CASTRECHINI"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: HILARIO BOCCHI JUNIOR - SP90916\nADVOGADO do(a) SUCEDIDO: ALVARO DONATO CARABOLANTE CANDIANI - SP346863\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000232-63.2013.4.03.6102",
+    "polo_ativo": "PAULO CLODOMIR CASTRECHINI",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "HILARIO BOCCHI JUNIOR - SP90916",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

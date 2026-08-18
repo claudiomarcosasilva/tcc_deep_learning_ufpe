@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50000694720264036003000ID:_545052807_-_2026-02-02_18:12:51.55_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50000694720264036003000ID:_545052807_-_2026-02-02_18:12:51.55_-_Decisão_(Decisão).txt",
+    "processo": "50000694720264036003000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "NAYARA PEREIRA BUENO"
+          ]
+        },
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "K. P. R."
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "IMPETRADO",
+          "partes": [
+            "GERENTE EXECUTIVO-INSS-UNIDADE DE CASSILÂNDIA-MS",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) REPRESENTANTE: MAYCON CARLOS CLARO - SC63908\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000069-47.2026.4.03.6003",
+    "polo_ativo": "NAYARA PEREIRA BUENO",
+    "polo_passivo": "GERENTE EXECUTIVO-INSS-UNIDADE DE CASSILÂNDIA-MS, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "MAYCON CARLOS CLARO - SC63908",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50256069220234036183001ID:_592049138_-_2026-05-05_16:18:47.855_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50256069220234036183001ID:_592049138_-_2026-05-05_16:18:47.855_-_Acórdão_(Acórdão).txt",
+    "processo": "50256069220234036183001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "MANOEL VIEIRA NETO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "MANOEL VIEIRA NETO",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: CRISTIANI BORGES DA SILVA - RS100922-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: CRISTIANI BORGES DA SILVA - RS100922-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5025606-92.2023.4.03.6183",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, MANOEL VIEIRA NETO",
+    "polo_passivo": "CRISTIANI BORGES DA SILVA - RS100922-A",
+    "advogado": "CRISTIANI BORGES DA SILVA - RS100922-A",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

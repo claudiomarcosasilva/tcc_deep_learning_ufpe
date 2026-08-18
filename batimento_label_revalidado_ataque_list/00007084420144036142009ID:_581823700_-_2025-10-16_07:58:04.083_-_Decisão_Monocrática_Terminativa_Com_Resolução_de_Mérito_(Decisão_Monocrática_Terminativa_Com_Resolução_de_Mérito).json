@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "00007084420144036142009ID:_581823700_-_2025-10-16_07:58:04.083_-_Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito_(Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00007084420144036142009ID:_581823700_-_2025-10-16_07:58:04.083_-_Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito_(Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito).txt",
+    "processo": "00007084420144036142009",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "JOAO DOS ANJOS",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "JOAO DOS ANJOS",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: JOAQUIM ALVES DE SANTANA - SP301307-N\nADVOGADO do(a) APELANTE: SHEILA ALVES DE ALMEIDA - PE31934-N\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: JOAQUIM ALVES DE SANTANA - SP301307-N\nADVOGADO do(a) APELADO: SHEILA ALVES DE ALMEIDA - PE31934-N\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000708-44.2014.4.03.6142",
+    "polo_ativo": "JOAO DOS ANJOS, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "JOAO DOS ANJOS, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "JOAQUIM ALVES DE SANTANA - SP301307-N",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

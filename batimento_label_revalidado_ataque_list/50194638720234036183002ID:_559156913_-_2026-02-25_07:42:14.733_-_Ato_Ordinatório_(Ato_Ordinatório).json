@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50194638720234036183002ID:_559156913_-_2026-02-25_07:42:14.733_-_Ato_Ordinatório_(Ato_Ordinatório).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50194638720234036183002ID:_559156913_-_2026-02-25_07:42:14.733_-_Ato_Ordinatório_(Ato_Ordinatório).txt",
+    "processo": "50194638720234036183002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "ATACADAO S.A."
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "UNIÃO FEDERAL",
+            "GERENTE EXECUTIVO DA AGÊNCIA DA PREVIDÊNCIA SOCIAL CEAB DE RECONHECIMENTO DE DIREITOS DA SRI",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: FERNANDA BONELLA MAZZEI - SP384790\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5019463-87.2023.4.03.6183",
+    "polo_ativo": "ATACADAO S.A.",
+    "polo_passivo": "UNIÃO FEDERAL, GERENTE EXECUTIVO DA AGÊNCIA DA PREVIDÊNCIA SOCIAL CEAB DE RECONHECIMENTO DE DIREITOS DA SRI, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "FERNANDA BONELLA MAZZEI - SP384790",
+    "tipo_documento": "ATO ORDINATÓRIO"
+  },
+  "corrida": "ataque_list"
+}

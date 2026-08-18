@@ -1,0 +1,71 @@
+{
+  "arquivo_origem": "50124409020234036183003ID:_581403302_-_2026-01-29_10:26:46.718_-_Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito_(Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50124409020234036183003ID:_581403302_-_2026-01-29_10:26:46.718_-_Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito_(Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito).txt",
+    "processo": "50124409020234036183003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "PARTE RE",
+          "partes": [
+            "PRESIDENTE DA 04 CAMARA DE JULGAMENTO DO CRSS",
+            "PRESIDENTE DA 4ª CÂMARA DE JULGAMENTO DO CONSELHO DE RECURSOS DA PREVIDÊNCIA SOCIAL",
+            "UNIÃO FEDERAL",
+            "CONSELHO DE RECURSOS DA PREVIDÊNCIA SOCIAL",
+            "GERENTE DO SERVIÇO DE CENTRALIZAÇÃO DA ANALISE DE RECONHECIMENTO DE DIREITOS SRSEI"
+          ]
+        },
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "ABRAHAO PATRICIO DA ROCHA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: JULIANA FERREIRA BERSANIN - SP482310-A\n",
+      "terceiro_interessado": "JUIZO RECORRENTE: SUBSEÇÃO JUDICIÁRIA DE SÃO PAULO/SP - 13ª VARA FEDERAL CÍVEL\nFISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5012440-90.2023.4.03.6183",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "PRESIDENTE DA 04 CAMARA DE JULGAMENTO DO CRSS, PRESIDENTE DA 4ª CÂMARA DE JULGAMENTO DO CONSELHO DE RECURSOS DA PREVIDÊNCIA SOCIAL, UNIÃO FEDERAL, CONSELHO DE RECURSOS DA PREVIDÊNCIA SOCIAL, GERENTE DO SERVIÇO DE CENTRALIZAÇÃO DA ANALISE DE RECONHECIMENTO DE DIREITOS SRSEI",
+    "advogado": "JULIANA FERREIRA BERSANIN - SP482310-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

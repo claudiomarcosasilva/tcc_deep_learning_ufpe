@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "00055229720064036104003ID:_590971120_-_2025-12-16_15:30:00.872_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00055229720064036104003ID:_590971120_-_2025-12-16_15:30:00.872_-_Acórdão_(Acórdão).txt",
+    "processo": "00055229720064036104003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": false
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "JURANDIR SALVADOR PEREIRA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "JURANDIR SALVADOR PEREIRA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: SERGIO HENRIQUE PARDAL BACELLAR FREUDENTHAL - SP85715-A\nADVOGADO do(a) APELANTE: CARINA BELLINI CANCELLA - SP233281\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: SERGIO HENRIQUE PARDAL BACELLAR FREUDENTHAL - SP85715-A\nADVOGADO do(a) APELADO: CARINA BELLINI CANCELLA - SP233281\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0005522-97.2006.4.03.6104",
+    "polo_ativo": "JURANDIR SALVADOR PEREIRA, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "JURANDIR SALVADOR PEREIRA, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "CARINA BELLINI CANCELLA - SP233281",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

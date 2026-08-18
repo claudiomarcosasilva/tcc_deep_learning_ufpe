@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "00006349420174036138000ID:_592468288_-_2026-07-06_13:25:05.212_-_Ato_Ordinatório_(Ato_Ordinatório).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00006349420174036138000ID:_592468288_-_2026-07-06_13:25:05.212_-_Ato_Ordinatório_(Ato_Ordinatório).txt",
+    "processo": "00006349420174036138000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": false
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "FAUSTINO DOS REIS SILVA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MARIA JOSE MARIANO SILVA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: PATRICIA BEATRIZ SOUZA MUNIZ PICCART - SP262438\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000634-94.2017.4.03.6138",
+    "polo_ativo": "FAUSTINO DOS REIS SILVA",
+    "polo_passivo": null,
+    "advogado": "PATRICIA BEATRIZ SOUZA MUNIZ PICCART - SP262438",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

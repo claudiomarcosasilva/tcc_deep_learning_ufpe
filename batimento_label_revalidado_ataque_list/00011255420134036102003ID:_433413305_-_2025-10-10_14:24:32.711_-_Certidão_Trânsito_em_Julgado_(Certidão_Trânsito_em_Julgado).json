@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "00011255420134036102003ID:_433413305_-_2025-10-10_14:24:32.711_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00011255420134036102003ID:_433413305_-_2025-10-10_14:24:32.711_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).txt",
+    "processo": "00011255420134036102003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "FLAVIO DE ALVARENGA RANGEL JR"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: ANA LUISA TEIXEIRA DAL FARRA BAVARESCO - SP116606-N\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: HILARIO BOCCHI JUNIOR - SP90916-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": "REPRESENTANTE(S) do TERCEIRO INTERESSADO FLAVIO DE ALVARENGA RANGEL JR: HILARIO BOCCHI JUNIOR - SP90916-A"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001125-54.2013.4.03.6102",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "FLAVIO DE ALVARENGA RANGEL JR",
+    "advogado": "ANA LUISA TEIXEIRA DAL FARRA BAVARESCO - SP116606-N",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

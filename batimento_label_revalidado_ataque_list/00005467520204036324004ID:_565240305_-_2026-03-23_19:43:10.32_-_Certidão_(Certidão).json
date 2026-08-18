@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "00005467520204036324004ID:_565240305_-_2026-03-23_19:43:10.32_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00005467520204036324004ID:_565240305_-_2026-03-23_19:43:10.32_-_Certidão_(Certidão).txt",
+    "processo": "00005467520204036324004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "LORIVAL NEVES"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MARIA DO SOCORRO BEZERRA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: LUCIANA MARIA GARCIA DA SILVA SANDRIN - SP264782\nADVOGADO do(a) SUCEDIDO: SANDRO GARCIA PEREIRA DA SILVA - SP218826\nADVOGADO do(a) SUCESSOR: EDUARDO GARCIA PEREIRA DA SILVA - SP138065\n",
+      "representante_polo_passivo": "ADVOGADO do(a) REU: TITO LIVIO QUINTELA CANILLE - SP227377\nADVOGADO do(a) REU: EVERALDO ROBERTO SAVARO JUNIOR - SP206234\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000546-75.2020.4.03.6324",
+    "polo_ativo": "LORIVAL NEVES",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "LUCIANA MARIA GARCIA DA SILVA SANDRIN - SP264782",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

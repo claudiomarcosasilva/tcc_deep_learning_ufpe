@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50030527520244036104001ID:_591536741_-_2026-04-30_07:53:03.394_-_Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito_(Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50030527520244036104001ID:_591536741_-_2026-04-30_07:53:03.394_-_Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito_(Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito).txt",
+    "processo": "50030527520244036104001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "DIRETOR PRESIDENTE DO INSS - INSTITUTO NACIONAL DO SEGURO SOCIAL",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "GERENTE EXECUTIVO DO INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "UBIRAJARA PEREIRA FERNANDES"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: RAPHAEL DE CASTRO SOUZA - SP271828-A\n",
+      "terceiro_interessado": "JUIZO RECORRENTE: SUBSEÇÃO JUDICIÁRIA DE SANTOS/SP - 3ª VARA FEDERAL\nFISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5003052-75.2024.4.03.6104",
+    "polo_ativo": "DIRETOR PRESIDENTE DO INSS - INSTITUTO NACIONAL DO SEGURO SOCIAL, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, GERENTE EXECUTIVO DO INSS",
+    "polo_passivo": "UBIRAJARA PEREIRA FERNANDES",
+    "advogado": "RAPHAEL DE CASTRO SOUZA - SP271828-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

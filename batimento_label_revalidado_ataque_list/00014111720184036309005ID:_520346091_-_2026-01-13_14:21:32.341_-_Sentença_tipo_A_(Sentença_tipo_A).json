@@ -1,0 +1,65 @@
+{
+  "arquivo_origem": "00014111720184036309005ID:_520346091_-_2026-01-13_14:21:32.341_-_Sentença_tipo_A_(Sentença_tipo_A).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00014111720184036309005ID:_520346091_-_2026-01-13_14:21:32.341_-_Sentença_tipo_A_(Sentença_tipo_A).txt",
+    "processo": "00014111720184036309005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "ALICE YOSHIKO ALVES DE CAMPOS",
+            "ANDREIA TSUKAHARA CAMPOS SILVA",
+            "ALEXANDRE ALVES DE CAMPOS",
+            "VICTOR ALVES DE CAMPOS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "CAIXA ECONOMICA FEDERAL - CEF"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: ANTONIO CARLOS LOURENCO BUGIGA - SP298316\n",
+      "representante_polo_passivo": "ADVOGADO do(a) REU: DIEGO MARTIGNONI - SP426247-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001411-17.2018.4.03.6309",
+    "polo_ativo": "ALICE YOSHIKO ALVES DE CAMPOS, ANDREIA TSUKAHARA CAMPOS SILVA, ALEXANDRE ALVES DE CAMPOS, VICTOR ALVES DE CAMPOS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, CAIXA ECONOMICA FEDERAL - CEF",
+    "advogado": "ANTONIO CARLOS LOURENCO BUGIGA - SP298316",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

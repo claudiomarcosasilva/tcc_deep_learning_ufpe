@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50002047820264036126000ID:_582887750_-_2026-05-19_11:24:25.244_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50002047820264036126000ID:_582887750_-_2026-05-19_11:24:25.244_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).txt",
+    "processo": "50002047820264036126000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "M. D. D. O."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "MARCIA GABRIELA DIAS FREITAS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "IMPETRADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "GERENTE DA AGÊNCIA DA PREVIDÊNCIA SOCIAL DIGITAL DE CURITIBA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CRIANÇA INTERESSADA: RENAN PEREIRA BRAGA - PR91279\nREPRESENTANTE do(a) CRIANÇA INTERESSADA: MARCIA GABRIELA DIAS FREITAS\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000204-78.2026.4.03.6126",
+    "polo_ativo": "M. D. D. O.",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, GERENTE DA AGÊNCIA DA PREVIDÊNCIA SOCIAL DIGITAL DE CURITIBA",
+    "advogado": "RENAN PEREIRA BRAGA - PR91279",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

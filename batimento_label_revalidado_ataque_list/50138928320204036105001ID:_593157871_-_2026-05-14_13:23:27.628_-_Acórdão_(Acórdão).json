@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50138928320204036105001ID:_593157871_-_2026-05-14_13:23:27.628_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50138928320204036105001ID:_593157871_-_2026-05-14_13:23:27.628_-_Acórdão_(Acórdão).txt",
+    "processo": "50138928320204036105001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "VALDIR DE JESUS ALVES DE OLIVEIRA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "VALDIR DE JESUS ALVES DE OLIVEIRA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: ANDREIA MARIA MARTINS - SP218687-N\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: ANDREIA MARIA MARTINS - SP218687-N\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5013892-83.2020.4.03.6105",
+    "polo_ativo": "VALDIR DE JESUS ALVES DE OLIVEIRA, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "ANDREIA MARIA MARTINS - SP218687-N",
+    "advogado": "ANDREIA MARIA MARTINS - SP218687-N",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

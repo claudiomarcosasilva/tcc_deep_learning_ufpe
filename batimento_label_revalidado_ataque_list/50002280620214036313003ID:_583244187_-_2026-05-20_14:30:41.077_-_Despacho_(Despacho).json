@@ -1,0 +1,71 @@
+{
+  "arquivo_origem": "50002280620214036313003ID:_583244187_-_2026-05-20_14:30:41.077_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50002280620214036313003ID:_583244187_-_2026-05-20_14:30:41.077_-_Despacho_(Despacho).txt",
+    "processo": "50002280620214036313003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "JOAO RODRIGUES DE CARVALHO"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "EDER DOS SANTOS CARVALHO",
+            "EDVALDO RENATO DE CARVALHO",
+            "FERNANDO SANTOS DE CARVALHO",
+            "RENATA DOS SANTOS CARVALHO",
+            "HELENA APARECIDA DE CARVALHO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: FERNANDA ALVES DE GODOI - SP302850\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000228-06.2021.4.03.6313",
+    "polo_ativo": "JOAO RODRIGUES DE CARVALHO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "FERNANDA ALVES DE GODOI - SP302850",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,84 @@
+{
+  "arquivo_origem": "50072739720204036183007ID:_481374505_-_2025-12-15_20:09:02.259_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50072739720204036183007ID:_481374505_-_2025-12-15_20:09:02.259_-_Despacho_(Despacho).txt",
+    "processo": "50072739720204036183007",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "MARCOS FELICIANO DE OLIVEIRA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "ELIZABETE MARQUES FELICIANO",
+            "ROSEMEIRE GARCIA DE OLIVEIRA",
+            "MARCOS VINICIUS DE OLIVEIRA",
+            "MICHELI GARCIA SILVA",
+            "B. G. S.",
+            "GABRIELE OLIVEIRA SILVA"
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "SINVAL PEREIRA DA SILVA"
+          ]
+        },
+        {
+          "tipo": "PROCURADOR",
+          "partes": [
+            "MICHELI GARCIA SILVA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: SEBASTIAO DE PAULA RODRIGUES - SP54459\nADVOGADO do(a) SUCEDIDO: RAFAELA DE PAULA RODRIGUES - SP449977\nREPRESENTANTE do(a) SUCESSOR: SINVAL PEREIRA DA SILVA\nPROCURADOR do(a) SUCESSOR: MICHELI GARCIA SILVA\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "SUCEDIDO: RICARDO GARCIA DE OLIVEIRA\nFISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\n",
+      "representante_terceiro_interessado": "REPRESENTANTE(S) do OUTRO INTERESSADO RICARDO GARCIA DE OLIVEIRA: SEBASTIAO DE PAULA RODRIGUES - SP54459"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5007273-97.2020.4.03.6183",
+    "polo_ativo": "MARCOS FELICIANO DE OLIVEIRA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "SEBASTIAO DE PAULA RODRIGUES - SP54459",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

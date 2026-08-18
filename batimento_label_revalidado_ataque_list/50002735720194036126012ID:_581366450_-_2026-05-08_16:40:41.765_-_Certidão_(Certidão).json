@@ -1,0 +1,78 @@
+{
+  "arquivo_origem": "50002735720194036126012ID:_581366450_-_2026-05-08_16:40:41.765_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50002735720194036126012ID:_581366450_-_2026-05-08_16:40:41.765_-_Certidão_(Certidão).txt",
+    "processo": "50002735720194036126012",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "DENIS LEONARDO FAVERO",
+            "DEIVID APARECIDO FAVERO",
+            "ERIKA MARIA FAVERO",
+            "WALTER FAVERO JUNIOR",
+            "WLADIMIR OLIVEIRA FAVERO",
+            "MARCELO FAVERO",
+            "CLEIDE MARCAL FAVERO",
+            "ROMULO GARIBALDI DE OLIVEIRA",
+            "FLORIVAN JOSE FAVERO DE OLIVEIRA",
+            "PAULO GARIBALDI DE OLIVEIRA",
+            "CLEBER JOSE DE OLIVEIRA",
+            "ANA PAULA FAVERO DE OLIVEIRA",
+            "NEUZA APARECIDA FAVERO",
+            "NELSON FAVERO SOBRINHO",
+            "WALKIRIA CHARALLO SOUZA",
+            "VANIA APARECIDA CHARALLO",
+            "FIORAVANTE CHARALLO JUNIOR",
+            "VALDIRENE CHARALLO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: SUELI APARECIDA PEREIRA MENOSI - SP127125\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000273-57.2019.4.03.6126",
+    "polo_ativo": "DENIS LEONARDO FAVERO, DEIVID APARECIDO FAVERO, ERIKA MARIA FAVERO, WALTER FAVERO JUNIOR, WLADIMIR OLIVEIRA FAVERO, MARCELO FAVERO, CLEIDE MARCAL FAVERO, ROMULO GARIBALDI DE OLIVEIRA, FLORIVAN JOSE FAVERO DE OLIVEIRA, PAULO GARIBALDI DE OLIVEIRA, CLEBER JOSE DE OLIVEIRA, ANA PAULA FAVERO DE OLIVEIRA, NEUZA APARECIDA FAVERO, NELSON FAVERO SOBRINHO, WALKIRIA CHARALLO SOUZA, VANIA APARECIDA CHARALLO, FIORAVANTE CHARALLO JUNIOR, VALDIRENE CHARALLO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "SUELI APARECIDA PEREIRA MENOSI - SP127125",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

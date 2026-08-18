@@ -1,0 +1,92 @@
+{
+  "universo": 12661,
+  "list": 12628,
+  "estrutural_33": 33,
+  "rematch_contra_promo": 0,
+  "est_reparse_promo": 7180,
+  "est_reparse_promo_pct": 56.7,
+  "est_falha_real_list": 5448,
+  "clusters": [
+    {
+      "cluster": "A_reparse_recupera_polos",
+      "qtd": 7180,
+      "pct": 56.7,
+      "natureza": "Falso negativo operacional: contra antigo sem polos; regex atual recupera",
+      "acao": "Rodar ataque/reparse list→saída nova"
+    },
+    {
+      "cluster": "B_ttf_adv_ausente_texto",
+      "qtd": 4133,
+      "pct": 32.6,
+      "natureza": "Polos ok; advogado só no Base64/label ou sem padrão Advogado:",
+      "acao": "Não forçar TOTAL; NER via label; matcher opcional skip adv"
+    },
+    {
+      "cluster": "C_tft_passivo_eq_adv",
+      "qtd": 766,
+      "pct": 6.1,
+      "natureza": "Regex passivo captura advogado (RE: curto / 1ª ocorrência errada)",
+      "acao": "Endurecer PADRAO_PASSIVO; validar OAB≠parte; finditer+score"
+    },
+    {
+      "cluster": "D_fft_reparse_residual",
+      "qtd": 378,
+      "pct": 3.0,
+      "natureza": "Mesmo com regex ampliada, polos não batem / layout atípico",
+      "acao": "Auditoria HTML + papéis fora do padrão"
+    },
+    {
+      "cluster": "E_ftt_reparse_residual",
+      "qtd": 64,
+      "pct": 0.5,
+      "natureza": "Ativo ainda null/errado pós-reparse",
+      "acao": "Cobrir marcadores Juízo/Subseção vs parte real"
+    },
+    {
+      "cluster": "F_ftf_tff_lixo",
+      "qtd": 107,
+      "pct": 0.8,
+      "natureza": "Capturas lixo (prazo, cláusula) ou 1 polo só",
+      "acao": "Filtros anti-lixo no parser"
+    },
+    {
+      "cluster": "G_estrutural_33",
+      "qtd": 33,
+      "pct": 0.3,
+      "natureza": "Roles LITISCONSORTE/ASSISTENTE/SUCEDIDO no passivo excluídos do regex de propósito",
+      "acao": "Canal multi-parte / papéis estruturais; não misturar com TOTAL frágil"
+    }
+  ],
+  "strata_reparse": {
+    "(False, False, True)": {
+      "n": 5041,
+      "rate": 0.925,
+      "est_promo": 4663
+    },
+    "(False, True, True)": {
+      "n": 2541,
+      "rate": 0.975,
+      "est_promo": 2477
+    },
+    "(True, False, True)": {
+      "n": 806,
+      "rate": 0.05,
+      "est_promo": 40
+    },
+    "(True, True, False)": {
+      "n": 4133,
+      "rate": 0.0,
+      "est_promo": 0
+    },
+    "(False, True, False)": {
+      "n": 86,
+      "rate": 0.0,
+      "est_promo": 0
+    },
+    "(True, False, False)": {
+      "n": 21,
+      "rate": 0.0,
+      "est_promo": 0
+    }
+  }
+}

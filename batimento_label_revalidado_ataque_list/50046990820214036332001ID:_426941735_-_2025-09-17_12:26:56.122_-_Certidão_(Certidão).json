@@ -1,0 +1,65 @@
+{
+  "arquivo_origem": "50046990820214036332001ID:_426941735_-_2025-09-17_12:26:56.122_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50046990820214036332001ID:_426941735_-_2025-09-17_12:26:56.122_-_Certidão_(Certidão).txt",
+    "processo": "50046990820214036332001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "ILZA MARIA DOS SANTOS CARLOS"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MAURICIO DOS SANTOS CARLOS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: DENIS SILVA LOPES DE SOUZA - SP413942\nADVOGADO do(a) SUCEDIDO: ADRIANO ALVES DE ARAUJO - SP299525\n",
+      "representante_polo_passivo": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004699-08.2021.4.03.6332",
+    "polo_ativo": "ILZA MARIA DOS SANTOS CARLOS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "DENIS SILVA LOPES DE SOUZA - SP413942",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

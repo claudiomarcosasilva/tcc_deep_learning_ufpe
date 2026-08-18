@@ -1,0 +1,58 @@
+{
+  "titulo": "Relatório final — conformidade dos pseudo-labels NER",
+  "universo_batimento_label": 26510,
+  "pergunta": "Quantos pseudo-labels estão inadequados em relação aos que agora têm MATCH_TOTAL",
+  "tabela_principal": {
+    "adequado_MATCH_TOTAL": {"qtd": 21150, "pct_26510": 79.8},
+    "inadequado_MATCH_PARCIAL": {"qtd": 5360, "pct_26510": 20.2},
+    "total": {"qtd": 26510, "pct_26510": 100.0}
+  },
+  "resposta_direta": {
+    "pseudo_labels_adequados": 21150,
+    "pseudo_labels_inadequados": 5360
+  },
+  "match_total_por_fase": {
+    "revalidado_dict": 12031,
+    "ataque_dict": 1818,
+    "ataque_list": 7301,
+    "soma": 21150
+  },
+  "inadequado_breakdown": {
+    "total": 5360,
+    "por_origem": {
+      "list_fora_filtro_TTF_FTF_TFF": 4240,
+      "list_residual_processado": 1087,
+      "dict_estrutural_33": 33
+    },
+    "por_cluster": {
+      "B_TTF_adv_ausente": {"detalhes": "(True, True, False)", "qtd": 4133, "pct_5360": 77.1},
+      "C_TFT_residual_list": {"detalhes": "(True, False, True)", "qtd": 1025, "pct_5360": 19.1},
+      "F_FTF_TFF_lixo": {"detalhes": ["(False, True, False)", "(True, False, False)"], "qtd": 107, "pct_5360": 2.0},
+      "D_E_FFT_FTT_residual": {"detalhes": ["(False, False, True)", "(False, True, True)"], "qtd": 62, "pct_5360": 1.2},
+      "G_estrutural_dict": {"qtd": 33, "pct_5360": 0.6}
+    },
+    "fora_filtro_detalhe": {
+      "(True, True, False)": 4133,
+      "(False, True, False)": 86,
+      "(True, False, False)": 21
+    },
+    "residual_list_processado_detalhe": {
+      "(True, False, True)": 1025,
+      "(False, False, True)": 39,
+      "(False, True, True)": 23
+    },
+    "soma_check": 5360
+  },
+  "check": {
+    "21150_mais_5360": 26510,
+    "fases_soma": 21150
+  },
+  "fontes": [
+    "batimento_label_revalidado/_resumo_revalidacao.json",
+    "batimento_label_revalidado_ataque/_resumo_ataque.json",
+    "batimento_label_revalidado_ataque_list/_resumo_ataque_list.json",
+    "corpus_processado/relatorios/ataque_list_placar.json",
+    "corpus_processado/relatorios/ataque_list_resultado.md",
+    "corpus_processado/relatorios/diagnostico_match_parcial_12661.md"
+  ]
+}

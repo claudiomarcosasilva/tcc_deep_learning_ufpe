@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "00018665720144036006002ID:_577799821_-_2026-04-22_18:07:57.695_-_Ato_Ordinatório_(Ato_Ordinatório).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00018665720144036006002ID:_577799821_-_2026-04-22_18:07:57.695_-_Ato_Ordinatório_(Ato_Ordinatório).txt",
+    "processo": "00018665720144036006002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "ROSELI GABRIELA BENITES ESPINDOLA",
+            "FABIANA ESPINDOLA CARVALHO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: ERVINO JOAO FACCIONI - MS9295\nADVOGADO do(a) APELANTE: TAISE SIMPLICIO RECH BARBOSA - MS18066\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "TERCEIRO INTERESSADO: ROSELI GABRIELA BENITES ESPINDOLA\nFISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/MS\n",
+      "representante_terceiro_interessado": "REPRESENTANTE(S) do OUTRO INTERESSADO ROSELI GABRIELA BENITES ESPINDOLA: RUDIMAR JOSE RECH - MS3909, ERVINO JOAO FACCIONI - MS9295, TAISE SIMPLICIO RECH BARBOSA - MS18066"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001866-57.2014.4.03.6006",
+    "polo_ativo": "ROSELI GABRIELA BENITES ESPINDOLA, FABIANA ESPINDOLA CARVALHO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ERVINO JOAO FACCIONI - MS9295",
+    "tipo_documento": "ATO ORDINATÓRIO"
+  },
+  "corrida": "ataque_list"
+}

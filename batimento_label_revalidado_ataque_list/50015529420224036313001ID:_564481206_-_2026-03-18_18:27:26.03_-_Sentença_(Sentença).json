@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50015529420224036313001ID:_564481206_-_2026-03-18_18:27:26.03_-_Sentença_(Sentença).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50015529420224036313001ID:_564481206_-_2026-03-18_18:27:26.03_-_Sentença_(Sentença).txt",
+    "processo": "50015529420224036313001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "P. H. S. S."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "GLAUCIMARA CRISTINA SOUZA SANTOS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CRIANÇA INTERESSADA: CLAUDIA CELESTE MAIA SANTOS - SP296589\nREPRESENTANTE do(a) CRIANÇA INTERESSADA: GLAUCIMARA CRISTINA SOUZA SANTOS\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5001552-94.2022.4.03.6313",
+    "polo_ativo": "P. H. S. S.",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "CLAUDIA CELESTE MAIA SANTOS - SP296589",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

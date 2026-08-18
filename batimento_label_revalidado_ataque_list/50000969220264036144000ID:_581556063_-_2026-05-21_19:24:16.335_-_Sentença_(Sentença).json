@@ -1,0 +1,73 @@
+{
+  "arquivo_origem": "50000969220264036144000ID:_581556063_-_2026-05-21_19:24:16.335_-_Sentença_(Sentença).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50000969220264036144000ID:_581556063_-_2026-05-21_19:24:16.335_-_Sentença_(Sentença).txt",
+    "processo": "50000969220264036144000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "M. M. P. M."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "ARIADNA MAIA NERI"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "IMPETRADO",
+          "partes": [
+            "GERENTE EXECUTIVO DA AGENCIA DA PREVIDÊNCIA SOCIAL DE BARUERI"
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CRIANÇA INTERESSADA: RENAN PEREIRA BRAGA - PR91279\nREPRESENTANTE do(a) CRIANÇA INTERESSADA: ARIADNA MAIA NERI\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000096-92.2026.4.03.6144",
+    "polo_ativo": "M. M. P. M.",
+    "polo_passivo": "GERENTE EXECUTIVO DA AGENCIA DA PREVIDÊNCIA SOCIAL DE BARUERI",
+    "advogado": "RENAN PEREIRA BRAGA - PR91279",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

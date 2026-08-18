@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "00029576020154036003001ID:_578688304_-_2026-05-04_17:20:22.303_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00029576020154036003001ID:_578688304_-_2026-05-04_17:20:22.303_-_Decisão_(Decisão).txt",
+    "processo": "00029576020154036003001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "E. G. N. D. O.",
+            "AMABILY VICTORIA NERY DE OLIVEIRA",
+            "FARRELHOSSON ALLICKS NERY DE OLIVEIRA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) REPRESENTANTE: WILLEN SILVA ALVES - MS12795-A\nADVOGADO do(a) REPRESENTANTE: ELDER ISSAMU NODA - PR41793\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "TERCEIRO INTERESSADO: PATRICIA NERY ANDRADE\nFISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/MS\n",
+      "representante_terceiro_interessado": "REPRESENTANTE(S) do OUTRO INTERESSADO PATRICIA NERY ANDRADE: WILLEN SILVA ALVES - MS12795-A"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0002957-60.2015.4.03.6003",
+    "polo_ativo": "E. G. N. D. O., AMABILY VICTORIA NERY DE OLIVEIRA, FARRELHOSSON ALLICKS NERY DE OLIVEIRA",
+    "polo_passivo": "PATRICIA NERY ANDRADE",
+    "advogado": "WILLEN SILVA ALVES - MS12795-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

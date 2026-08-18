@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50177557520184036183005ID:_441960319_-_2025-10-21_18:19:32.539_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50177557520184036183005ID:_441960319_-_2025-10-21_18:19:32.539_-_Despacho_(Despacho).txt",
+    "processo": "50177557520184036183005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "EXEQUENTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "INVENTARIANTE",
+          "partes": [
+            "RODRIGO CANTUSIO SEGURADO"
+          ]
+        },
+        {
+          "tipo": "ESPÓLIO",
+          "partes": [
+            "LEDA APPARECIDA CANTUSIO SEGURADO"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) ESPÓLIO: MAYRCON CARDOSO SOUSA - SP395041\nINVENTARIANTE do(a) ESPÓLIO: RODRIGO CANTUSIO SEGURADO\nADVOGADO do(a) ESPÓLIO: JOSE BALDUINO DOS SANTOS - SP120301\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5017755-75.2018.4.03.6183",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": null,
+    "advogado": "MAYRCON CARDOSO SOUSA - SP395041",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50008321120234036114003ID:_588341343_-_2026-04-12_15:42:15.411_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50008321120234036114003ID:_588341343_-_2026-04-12_15:42:15.411_-_Decisão_(Decisão).txt",
+    "processo": "50008321120234036114003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "MANUEL ANTONIO DE JESUS BISPO",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "MANUEL ANTONIO DE JESUS BISPO"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: ROSENILDA PEREIRA DE SOUSA - SP198578-A\nADVOGADO do(a) APELANTE: JANUARIO ALVES - SP31526-A\nADVOGADO do(a) APELANTE: ALEXANDRE SABARIEGO ALVES - SP177942-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: ROSENILDA PEREIRA DE SOUSA - SP198578-A\nADVOGADO do(a) APELADO: ALEXANDRE SABARIEGO ALVES - SP177942-A\nADVOGADO do(a) APELADO: JANUARIO ALVES - SP31526-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000832-11.2023.4.03.6114",
+    "polo_ativo": "MANUEL ANTONIO DE JESUS BISPO, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, MANUEL ANTONIO DE JESUS BISPO",
+    "advogado": "ROSENILDA PEREIRA DE SOUSA - SP198578-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

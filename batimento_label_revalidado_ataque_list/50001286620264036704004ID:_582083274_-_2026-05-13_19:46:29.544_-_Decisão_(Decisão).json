@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50001286620264036704004ID:_582083274_-_2026-05-13_19:46:29.544_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50001286620264036704004ID:_582083274_-_2026-05-13_19:46:29.544_-_Decisão_(Decisão).txt",
+    "processo": "50001286620264036704004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "A. R. C. D. P."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "LUARA GUIMARAES RIES COELHO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "IMPETRADO",
+          "partes": [
+            "CHEFE/GERENTE EXECUTIVO INSS CAMPO GRANDE MS",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CRIANÇA INTERESSADA: MATHEUS FERREIRA DE LACERDA - MS23514\nREPRESENTANTE do(a) CRIANÇA INTERESSADA: LUARA GUIMARAES RIES COELHO\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000128-66.2026.4.03.6704",
+    "polo_ativo": "A. R. C. D. P.",
+    "polo_passivo": "CHEFE/GERENTE EXECUTIVO INSS CAMPO GRANDE MS, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "MATHEUS FERREIRA DE LACERDA - MS23514",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "00004825720074036183002ID:_565015201_-_2026-03-23_14:18:45.015_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00004825720074036183002ID:_565015201_-_2026-03-23_14:18:45.015_-_Despacho_(Despacho).txt",
+    "processo": "00004825720074036183002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "ELISIO AYRES FERNANDES"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "SHEILA APARECIDA TURISCO FERNANDES"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: WILSON MIGUEL - SP99858\nADVOGADO do(a) SUCESSOR: VICTOR ADOLFO POSTIGO - SP240908\nADVOGADO do(a) SUCESSOR: JULIANA MIGUEL ZERBINI - SP213911\nADVOGADO do(a) SUCESSOR: FERNANDO PIRES ABRAO - SP162163\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000482-57.2007.4.03.6183",
+    "polo_ativo": "ELISIO AYRES FERNANDES",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "WILSON MIGUEL - SP99858",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

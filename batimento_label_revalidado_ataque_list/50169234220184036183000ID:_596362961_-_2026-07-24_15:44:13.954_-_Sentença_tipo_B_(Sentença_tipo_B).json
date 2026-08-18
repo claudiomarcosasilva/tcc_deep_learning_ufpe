@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50169234220184036183000ID:_596362961_-_2026-07-24_15:44:13.954_-_Sentença_tipo_B_(Sentença_tipo_B).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50169234220184036183000ID:_596362961_-_2026-07-24_15:44:13.954_-_Sentença_tipo_B_(Sentença_tipo_B).txt",
+    "processo": "50169234220184036183000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "JUSSARA APARECIDA DE AZEVEDO BARROS DE OLIVEIRA",
+            "CRISTINA CLAUDIA DE AZEVEDO BARROS"
+          ]
+        },
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "EDUARDO LAZARO DE BARROS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: FERNANDA SILVEIRA DOS SANTOS - SP303448-A\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5016923-42.2018.4.03.6183",
+    "polo_ativo": "JUSSARA APARECIDA DE AZEVEDO BARROS DE OLIVEIRA, CRISTINA CLAUDIA DE AZEVEDO BARROS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "FERNANDA SILVEIRA DOS SANTOS - SP303448-A",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

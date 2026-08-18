@@ -1,0 +1,74 @@
+{
+  "arquivo_origem": "50042372020224036331000ID:_590504533_-_2026-06-25_17:22:30.382_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50042372020224036331000ID:_590504533_-_2026-06-25_17:22:30.382_-_Decisão_(Decisão).txt",
+    "processo": "50042372020224036331000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "CLAUDIONOR DE OLIVEIRA PEREIRA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "RAYANE TEIXEIRA DA CRUZ",
+            "C. T. D. O."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "RAYANE TEIXEIRA DA CRUZ"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: JEFERSON DE SOUZA RODRIGUES - SP414393\nADVOGADO do(a) SUCEDIDO: REINALDO DANIEL RIGOBELLI - SP283124\nADVOGADO do(a) SUCEDIDO: THAINA CARMELLO DE CASTRO - SP479800\nREPRESENTANTE do(a) SUCESSOR: RAYANE TEIXEIRA DA CRUZ\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004237-20.2022.4.03.6331",
+    "polo_ativo": "CLAUDIONOR DE OLIVEIRA PEREIRA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "JEFERSON DE SOUZA RODRIGUES - SP414393",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

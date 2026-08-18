@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50040965320244036000000ID:_578434291_-_2026-05-12_22:00:23.629_-_Decisão_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50040965320244036000000ID:_578434291_-_2026-05-12_22:00:23.629_-_Decisão_(Despacho).txt",
+    "processo": "50040965320244036000000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "ESPÓLIO",
+          "partes": [
+            "NILO NUNES NOGUEIRA"
+          ]
+        },
+        {
+          "tipo": "INVENTARIANTE",
+          "partes": [
+            "MARLI PORTO NOGUEIRA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "INVENTARIANTE do(a) ESPÓLIO: MARLI PORTO NOGUEIRA\nADVOGADO do(a) ESPÓLIO: PAULO INSFRAN PERCIANY - MS19455\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004096-53.2024.4.03.6000",
+    "polo_ativo": "NILO NUNES NOGUEIRA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "PAULO INSFRAN PERCIANY - MS19455",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

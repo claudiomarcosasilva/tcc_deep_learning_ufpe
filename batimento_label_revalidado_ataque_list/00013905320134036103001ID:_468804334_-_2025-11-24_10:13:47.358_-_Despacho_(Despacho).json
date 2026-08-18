@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "00013905320134036103001ID:_468804334_-_2025-11-24_10:13:47.358_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00013905320134036103001ID:_468804334_-_2025-11-24_10:13:47.358_-_Despacho_(Despacho).txt",
+    "processo": "00013905320134036103001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "RUBENS SOUZA MAIA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MARIA MIRTHE DA SILVEIRA MAIA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: ROSANE MAIA OLIVEIRA - SP157417\nADVOGADO do(a) SUCEDIDO: MARILENE OLIVEIRA TERRELL DE CAMARGO - SP322509\nADVOGADO do(a) SUCESSOR: EVANDRO LIMA PEDROSA - SP384044-A\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001390-53.2013.4.03.6103",
+    "polo_ativo": "RUBENS SOUZA MAIA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ROSANE MAIA OLIVEIRA - SP157417",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

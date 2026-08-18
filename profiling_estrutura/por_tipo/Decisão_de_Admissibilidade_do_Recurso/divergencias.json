@@ -1,0 +1,38 @@
+[
+  {
+    "item": "el:blockquote",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.0256,
+    "delta": 0.9744
+  },
+  {
+    "item": "tag:blockquote",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.0256,
+    "delta": 0.9744
+  },
+  {
+    "item": "el:em",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.3059,
+    "delta": 0.6941
+  },
+  {
+    "item": "tag:em",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.3126,
+    "delta": 0.6874
+  },
+  {
+    "item": "el:p",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.3877,
+    "delta": 0.6123
+  },
+  {
+    "item": "el:img@src@style",
+    "suporte_tipo": 0.8,
+    "suporte_global": 0.4125,
+    "delta": 0.3875
+  }
+]

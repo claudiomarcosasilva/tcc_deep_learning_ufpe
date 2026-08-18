@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50186581320184036183003ID:_574953247_-_2026-04-06_18:19:34.313_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50186581320184036183003ID:_574953247_-_2026-04-06_18:19:34.313_-_Certidão_(Certidão).txt",
+    "processo": "50186581320184036183003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "JOSE MAURICIO GUIMARAES BARBOSA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MAYARA FAZIO BARBOSA",
+            "MARCELO FABBRI FAZIO GUIMARAES BARBOSA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: CLEONICE MONTENEGRO SOARES ABBATEPIETRO MORALES - SP194729\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5018658-13.2018.4.03.6183",
+    "polo_ativo": "JOSE MAURICIO GUIMARAES BARBOSA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "CLEONICE MONTENEGRO SOARES ABBATEPIETRO MORALES - SP194729",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

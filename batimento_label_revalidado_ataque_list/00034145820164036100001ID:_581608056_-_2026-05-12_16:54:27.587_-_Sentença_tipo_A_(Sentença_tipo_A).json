@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "00034145820164036100001ID:_581608056_-_2026-05-12_16:54:27.587_-_Sentença_tipo_A_(Sentença_tipo_A).json",
+  "detalhes_antes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00034145820164036100001ID:_581608056_-_2026-05-12_16:54:27.587_-_Sentença_tipo_A_(Sentença_tipo_A).txt",
+    "processo": "00034145820164036100001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "AUTOR",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "ESPÓLIO",
+          "partes": [
+            "BADYA MUSSI NASSIF"
+          ]
+        },
+        {
+          "tipo": "INVENTARIANTE",
+          "partes": [
+            "FAUZI NACLE HAMUCHE"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) ESPÓLIO: JORGE FERES GOMES UEQUED - RS52474\nADVOGADO do(a) ESPÓLIO: GABRIELA FLORES UEQUED - RS107424\nINVENTARIANTE do(a) ESPÓLIO: FAUZI NACLE HAMUCHE\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0003414-58.2016.4.03.6100",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": null,
+    "advogado": "JORGE FERES GOMES UEQUED - RS52474",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

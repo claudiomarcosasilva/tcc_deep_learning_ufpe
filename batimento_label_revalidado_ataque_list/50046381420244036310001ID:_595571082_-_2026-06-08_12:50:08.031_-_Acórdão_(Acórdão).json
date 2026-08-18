@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "50046381420244036310001ID:_595571082_-_2026-06-08_12:50:08.031_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50046381420244036310001ID:_595571082_-_2026-06-08_12:50:08.031_-_Acórdão_(Acórdão).txt",
+    "processo": "50046381420244036310001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "RECORRENTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "RECORRIDO",
+          "partes": [
+            "ADRIANA RODRIGUES BOMFIM"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) RECORRIDO: JULIO CESAR DE OLIVEIRA - SP299659-A\nADVOGADO do(a) RECORRIDO: MARCO ANTONIO DE SOUZA SALUSTIANO - SP343816-A\nADVOGADO do(a) RECORRIDO: MARY HELLEN MACEDO TOSTA GARCIA - SP437986-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004638-14.2024.4.03.6310",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "JULIO CESAR DE OLIVEIRA - SP299659-A",
+    "advogado": "JULIO CESAR DE OLIVEIRA - SP299659-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

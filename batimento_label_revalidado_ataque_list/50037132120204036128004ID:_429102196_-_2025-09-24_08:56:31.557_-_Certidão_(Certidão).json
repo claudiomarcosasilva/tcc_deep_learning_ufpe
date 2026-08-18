@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50037132120204036128004ID:_429102196_-_2025-09-24_08:56:31.557_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50037132120204036128004ID:_429102196_-_2025-09-24_08:56:31.557_-_Certidão_(Certidão).txt",
+    "processo": "50037132120204036128004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "VALTER PEREIRA DOS SANTOS"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MARIA DAS DORES TENORIO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: HELENA GUAGLIANONE FLEURY - SP405926\nADVOGADO do(a) SUCEDIDO: ERAZE SUTTI - SP146298\nADVOGADO do(a) SUCEDIDO: ARETA FERNANDA DA CAMARA - SP289649\nADVOGADO do(a) SUCEDIDO: THAIS MELLO CARDOSO - SP159484\nADVOGADO do(a) SUCEDIDO: KAREN NICIOLI VAZ DE LIMA - SP303511\nADVOGADO do(a) SUCEDIDO: RAFAELA DE OLIVEIRA CÓRDOBA - SP341088\nADVOGADO do(a) SUCEDIDO: LARISSA SCRICCO BRANDAO - SP440839\nADVOGADO do(a) SUCEDIDO: LETICIA TARANTO BOTELHO - SP418469\nADVOGADO do(a) SUCEDIDO: JESIEL VELOSO DOS SANTOS - SP483101\nADVOGADO do(a) SUCEDIDO: ANDRE GUSTAVO BASSO CHELEGUINI - SP459374\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "TERCEIRO INTERESSADO: PERITO JUDICIAL FABIO ROBERTO ZIAUGRA\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5003713-21.2020.4.03.6128",
+    "polo_ativo": "VALTER PEREIRA DOS SANTOS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "HELENA GUAGLIANONE FLEURY - SP405926",
+    "tipo_documento": "TIPO NÃO IDENTIFICADO"
+  },
+  "corrida": "ataque_list"
+}

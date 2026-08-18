@@ -1,0 +1,919 @@
+{
+  "Acórdão": [
+    {
+      "item": "tag:hr",
+      "suporte_tipo": 0.85,
+      "suporte_global": 0.0468,
+      "delta": 0.8032
+    },
+    {
+      "item": "el:hr@style",
+      "suporte_tipo": 0.825,
+      "suporte_global": 0.0287,
+      "delta": 0.7963
+    },
+    {
+      "item": "el:p",
+      "suporte_tipo": 0.975,
+      "suporte_global": 0.3877,
+      "delta": 0.5873
+    },
+    {
+      "item": "class:bold-smaller",
+      "suporte_tipo": 0.95,
+      "suporte_global": 0.385,
+      "delta": 0.565
+    },
+    {
+      "item": "el:p.bold-smaller@style",
+      "suporte_tipo": 0.95,
+      "suporte_global": 0.385,
+      "delta": 0.565
+    },
+    {
+      "item": "el:img@src@style",
+      "suporte_tipo": 0.95,
+      "suporte_global": 0.4125,
+      "delta": 0.5375
+    }
+  ],
+  "Admissibilidade_do_Pedido_de_Uniformização": [],
+  "Ato_Ordinatório": [],
+  "Certidão": [],
+  "Certidão_Trânsito_em_Julgado": [],
+  "Certidão_de_Correição": [
+    {
+      "item": "class:bold-smaller",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.385,
+      "delta": 0.615
+    },
+    {
+      "item": "el:p.bold-smaller@style",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.385,
+      "delta": 0.615
+    },
+    {
+      "item": "el:img@src@style",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.4125,
+      "delta": 0.5875
+    }
+  ],
+  "Certidão_de_Inspeção": [],
+  "Certidão_de_Intimação_por_Aplicativo_Whatsapp": [],
+  "Certidão_de_levantamento_de_sobrestamento": [],
+  "Certidão_de_movimentação_processual_-_Sobrestamento": [],
+  "Certidão_de_transmissão_de_ofício_requisitório": [
+    {
+      "item": "class:bold-smaller",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.385,
+      "delta": 0.615
+    },
+    {
+      "item": "el:p.bold-smaller@style",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.385,
+      "delta": 0.615
+    },
+    {
+      "item": "el:p",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3877,
+      "delta": 0.6123
+    },
+    {
+      "item": "el:img@src@style",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.4125,
+      "delta": 0.5875
+    }
+  ],
+  "Decisão": [],
+  "Decisão_Extintiva": [
+    {
+      "item": "class:bd-def-pcr",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0433,
+      "delta": 0.9567
+    },
+    {
+      "item": "el:p.bd-def-pcr@style",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0433,
+      "delta": 0.9567
+    },
+    {
+      "item": "class:bd-def-pctlz",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.1121,
+      "delta": 0.8879
+    },
+    {
+      "item": "el:p.bd-def-pctlz@style",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.1121,
+      "delta": 0.8879
+    },
+    {
+      "item": "class:bd-def-citacao",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.125,
+      "delta": 0.875
+    },
+    {
+      "item": "el:p.bd-def-citacao@style",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.125,
+      "delta": 0.875
+    },
+    {
+      "item": "tag:link",
+      "suporte_tipo": 0.975,
+      "suporte_global": 0.1333,
+      "delta": 0.8417
+    },
+    {
+      "item": "el:div.bd-cabecalho.bd-rop@data-mostrar@style",
+      "suporte_tipo": 0.975,
+      "suporte_global": 0.1974,
+      "delta": 0.7776
+    },
+    {
+      "item": "class:ProseMirror-trailingBreak",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.2823,
+      "delta": 0.7177
+    },
+    {
+      "item": "el:br.ProseMirror-trailingBreak",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.2823,
+      "delta": 0.7177
+    },
+    {
+      "item": "class:bd-def-pp",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3716,
+      "delta": 0.6284
+    },
+    {
+      "item": "el:p.bd-def-pp@style",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3716,
+      "delta": 0.6284
+    },
+    {
+      "item": "el:em",
+      "suporte_tipo": 0.875,
+      "suporte_global": 0.3059,
+      "delta": 0.5691
+    },
+    {
+      "item": "tag:em",
+      "suporte_tipo": 0.875,
+      "suporte_global": 0.3126,
+      "delta": 0.5624
+    }
+  ],
+  "Decisão_Extintiva_em_Recurso_Inominado": [
+    {
+      "item": "el:a@href",
+      "suporte_tipo": 0.9875,
+      "suporte_global": 0.1046,
+      "delta": 0.8829
+    },
+    {
+      "item": "tag:link",
+      "suporte_tipo": 0.9125,
+      "suporte_global": 0.1333,
+      "delta": 0.7792
+    },
+    {
+      "item": "el:div.bd-cabecalho.bd-rop@data-mostrar@style",
+      "suporte_tipo": 0.9125,
+      "suporte_global": 0.1974,
+      "delta": 0.7151
+    },
+    {
+      "item": "class:ProseMirror-trailingBreak",
+      "suporte_tipo": 0.9875,
+      "suporte_global": 0.2823,
+      "delta": 0.7052
+    },
+    {
+      "item": "el:br.ProseMirror-trailingBreak",
+      "suporte_tipo": 0.9875,
+      "suporte_global": 0.2823,
+      "delta": 0.7052
+    },
+    {
+      "item": "el:em",
+      "suporte_tipo": 0.9875,
+      "suporte_global": 0.3059,
+      "delta": 0.6816
+    },
+    {
+      "item": "tag:em",
+      "suporte_tipo": 0.9875,
+      "suporte_global": 0.3126,
+      "delta": 0.6749
+    },
+    {
+      "item": "class:bd-def-pp",
+      "suporte_tipo": 0.9875,
+      "suporte_global": 0.3716,
+      "delta": 0.6159
+    },
+    {
+      "item": "el:p.bd-def-pp@style",
+      "suporte_tipo": 0.9875,
+      "suporte_global": 0.3716,
+      "delta": 0.6159
+    }
+  ],
+  "Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito": [
+    {
+      "item": "class:bd-assinatura",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3331,
+      "delta": 0.6669
+    },
+    {
+      "item": "el:div.bd-assinatura.bd-rop@style",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3331,
+      "delta": 0.6669
+    },
+    {
+      "item": "attr:data-polo",
+      "suporte_tipo": 0.975,
+      "suporte_global": 0.3291,
+      "delta": 0.6459
+    },
+    {
+      "item": "el:div.bd-cabecalho.bd-rop@data-mostrar@data-polo@style",
+      "suporte_tipo": 0.975,
+      "suporte_global": 0.3291,
+      "delta": 0.6459
+    },
+    {
+      "item": "class:bd-def-pp",
+      "suporte_tipo": 0.9,
+      "suporte_global": 0.3716,
+      "delta": 0.5284
+    },
+    {
+      "item": "el:p.bd-def-pp@style",
+      "suporte_tipo": 0.9,
+      "suporte_global": 0.3716,
+      "delta": 0.5284
+    }
+  ],
+  "Decisão_Monocrática_Terminativa_Sem_Resolução_de_Mérito": [
+    {
+      "item": "class:bd-assinatura",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3331,
+      "delta": 0.6669
+    },
+    {
+      "item": "el:div.bd-assinatura.bd-rop@style",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3331,
+      "delta": 0.6669
+    },
+    {
+      "item": "attr:data-polo",
+      "suporte_tipo": 0.9875,
+      "suporte_global": 0.3291,
+      "delta": 0.6584
+    },
+    {
+      "item": "el:div.bd-cabecalho.bd-rop@data-mostrar@data-polo@style",
+      "suporte_tipo": 0.9875,
+      "suporte_global": 0.3291,
+      "delta": 0.6584
+    },
+    {
+      "item": "class:bd-def-pp",
+      "suporte_tipo": 0.8,
+      "suporte_global": 0.3716,
+      "delta": 0.4284
+    },
+    {
+      "item": "el:p.bd-def-pp@style",
+      "suporte_tipo": 0.8,
+      "suporte_global": 0.3716,
+      "delta": 0.4284
+    }
+  ],
+  "Despacho": [],
+  "Despacho_de_Inspeção": [],
+  "Despacho_de_Prevenção": [],
+  "Informação_de_Irregularidade": [],
+  "Intimação_de_Pauta": [
+    {
+      "item": "el:p",
+      "suporte_tipo": 0.8375,
+      "suporte_global": 0.3877,
+      "delta": 0.4498
+    }
+  ],
+  "Sentença": [],
+  "Sentença_Extintiva": [
+    {
+      "item": "class:bd-def-psr",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.2725,
+      "delta": 0.7275
+    },
+    {
+      "item": "el:p.bd-def-psr@style",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.2725,
+      "delta": 0.7275
+    },
+    {
+      "item": "el:div.bd-cabecalho.bd-rop@data-mostrar@style",
+      "suporte_tipo": 0.8875,
+      "suporte_global": 0.1974,
+      "delta": 0.6901
+    },
+    {
+      "item": "class:bd-assinatura",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3331,
+      "delta": 0.6669
+    },
+    {
+      "item": "el:div.bd-assinatura.bd-rop@style",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3331,
+      "delta": 0.6669
+    },
+    {
+      "item": "el:em",
+      "suporte_tipo": 0.9125,
+      "suporte_global": 0.3059,
+      "delta": 0.6066
+    },
+    {
+      "item": "tag:em",
+      "suporte_tipo": 0.9125,
+      "suporte_global": 0.3126,
+      "delta": 0.5999
+    },
+    {
+      "item": "class:ProseMirror-trailingBreak",
+      "suporte_tipo": 0.825,
+      "suporte_global": 0.2823,
+      "delta": 0.5427
+    },
+    {
+      "item": "el:br.ProseMirror-trailingBreak",
+      "suporte_tipo": 0.825,
+      "suporte_global": 0.2823,
+      "delta": 0.5427
+    }
+  ],
+  "Sentença_Extinção_Fiscal": [
+    {
+      "item": "el:div.bd-cabecalho.bd-rop@data-mostrar@style",
+      "suporte_tipo": 0.8625,
+      "suporte_global": 0.1974,
+      "delta": 0.6651
+    },
+    {
+      "item": "class:bd-assinatura",
+      "suporte_tipo": 0.8625,
+      "suporte_global": 0.3331,
+      "delta": 0.5294
+    },
+    {
+      "item": "el:div.bd-assinatura.bd-rop@style",
+      "suporte_tipo": 0.8625,
+      "suporte_global": 0.3331,
+      "delta": 0.5294
+    },
+    {
+      "item": "class:bd-def-pp",
+      "suporte_tipo": 0.8625,
+      "suporte_global": 0.3716,
+      "delta": 0.4909
+    },
+    {
+      "item": "el:p.bd-def-pp@style",
+      "suporte_tipo": 0.8625,
+      "suporte_global": 0.3716,
+      "delta": 0.4909
+    }
+  ],
+  "Sentença_tipo_A": [
+    {
+      "item": "attr:data-polo",
+      "suporte_tipo": 0.9,
+      "suporte_global": 0.3291,
+      "delta": 0.5709
+    },
+    {
+      "item": "el:div.bd-cabecalho.bd-rop@data-mostrar@data-polo@style",
+      "suporte_tipo": 0.9,
+      "suporte_global": 0.3291,
+      "delta": 0.5709
+    },
+    {
+      "item": "class:bd-assinatura",
+      "suporte_tipo": 0.9,
+      "suporte_global": 0.3331,
+      "delta": 0.5669
+    },
+    {
+      "item": "el:div.bd-assinatura.bd-rop@style",
+      "suporte_tipo": 0.9,
+      "suporte_global": 0.3331,
+      "delta": 0.5669
+    },
+    {
+      "item": "el:em",
+      "suporte_tipo": 0.8,
+      "suporte_global": 0.3059,
+      "delta": 0.4941
+    },
+    {
+      "item": "tag:em",
+      "suporte_tipo": 0.8,
+      "suporte_global": 0.3126,
+      "delta": 0.4874
+    },
+    {
+      "item": "class:bd-def-pp",
+      "suporte_tipo": 0.8125,
+      "suporte_global": 0.3716,
+      "delta": 0.4409
+    },
+    {
+      "item": "el:p.bd-def-pp@style",
+      "suporte_tipo": 0.8125,
+      "suporte_global": 0.3716,
+      "delta": 0.4409
+    }
+  ],
+  "Sentença_tipo_B": [
+    {
+      "item": "class:bd-assinatura",
+      "suporte_tipo": 0.95,
+      "suporte_global": 0.3331,
+      "delta": 0.6169
+    },
+    {
+      "item": "el:div.bd-assinatura.bd-rop@style",
+      "suporte_tipo": 0.95,
+      "suporte_global": 0.3331,
+      "delta": 0.6169
+    }
+  ],
+  "Sentença_tipo_C": [
+    {
+      "item": "class:bd-assinatura",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3331,
+      "delta": 0.6669
+    },
+    {
+      "item": "el:div.bd-assinatura.bd-rop@style",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3331,
+      "delta": 0.6669
+    },
+    {
+      "item": "class:bd-def-pp",
+      "suporte_tipo": 0.8875,
+      "suporte_global": 0.3716,
+      "delta": 0.5159
+    },
+    {
+      "item": "el:p.bd-def-pp@style",
+      "suporte_tipo": 0.8875,
+      "suporte_global": 0.3716,
+      "delta": 0.5159
+    }
+  ],
+  "Sentença_tipo_M": [
+    {
+      "item": "attr:data-polo",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3291,
+      "delta": 0.6709
+    },
+    {
+      "item": "el:div.bd-cabecalho.bd-rop@data-mostrar@data-polo@style",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3291,
+      "delta": 0.6709
+    },
+    {
+      "item": "class:bd-assinatura",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3331,
+      "delta": 0.6669
+    },
+    {
+      "item": "el:div.bd-assinatura.bd-rop@style",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3331,
+      "delta": 0.6669
+    },
+    {
+      "item": "class:bd-def-pp",
+      "suporte_tipo": 0.8875,
+      "suporte_global": 0.3716,
+      "delta": 0.5159
+    },
+    {
+      "item": "el:p.bd-def-pp@style",
+      "suporte_tipo": 0.8875,
+      "suporte_global": 0.3716,
+      "delta": 0.5159
+    }
+  ],
+  "Termo_de_audiência": [],
+  "Decisão_Terminativa": [],
+  "Certidão_de_retificação_de_movimentação_processual": [],
+  "Juízo_de_Admissibilidade_de_Recurso_Extraordinário": [
+    {
+      "item": "class:bd-def-citacao",
+      "suporte_tipo": 0.8824,
+      "suporte_global": 0.125,
+      "delta": 0.7574
+    },
+    {
+      "item": "el:p.bd-def-citacao@style",
+      "suporte_tipo": 0.8824,
+      "suporte_global": 0.125,
+      "delta": 0.7574
+    },
+    {
+      "item": "class:bd-assinatura",
+      "suporte_tipo": 0.9412,
+      "suporte_global": 0.3331,
+      "delta": 0.6081
+    },
+    {
+      "item": "el:div.bd-assinatura.bd-rop@style",
+      "suporte_tipo": 0.9412,
+      "suporte_global": 0.3331,
+      "delta": 0.6081
+    },
+    {
+      "item": "class:bd-def-pp",
+      "suporte_tipo": 0.9412,
+      "suporte_global": 0.3716,
+      "delta": 0.5696
+    },
+    {
+      "item": "el:p.bd-def-pp@style",
+      "suporte_tipo": 0.9412,
+      "suporte_global": 0.3716,
+      "delta": 0.5696
+    }
+  ],
+  "Certidão_de_Intimação": [],
+  "Certidão_de_Decurso_de_Prazo": [
+    {
+      "item": "class:bold-smaller",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.385,
+      "delta": 0.615
+    },
+    {
+      "item": "el:p.bold-smaller@style",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.385,
+      "delta": 0.615
+    },
+    {
+      "item": "el:p",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3877,
+      "delta": 0.6123
+    },
+    {
+      "item": "el:img@src@style",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.4125,
+      "delta": 0.5875
+    }
+  ],
+  "Despacho_de_mero_expediente": [
+    {
+      "item": "el:p",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3877,
+      "delta": 0.6123
+    }
+  ],
+  "Termo_de_penhora": [],
+  "Certidão_de_Autoinspeção": [
+    {
+      "item": "el:strong@style",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0908,
+      "delta": 0.9092
+    },
+    {
+      "item": "class:bold-smaller",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.385,
+      "delta": 0.615
+    },
+    {
+      "item": "el:p.bold-smaller@style",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.385,
+      "delta": 0.615
+    },
+    {
+      "item": "el:img@src@style",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.4125,
+      "delta": 0.5875
+    }
+  ],
+  "Certidão_de_Baixa_em_Diligência_Conciliação": [
+    {
+      "item": "class:bold-smaller",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.385,
+      "delta": 0.615
+    },
+    {
+      "item": "el:p.bold-smaller@style",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.385,
+      "delta": 0.615
+    },
+    {
+      "item": "el:p",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3877,
+      "delta": 0.6123
+    },
+    {
+      "item": "el:img@src@style",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.4125,
+      "delta": 0.5875
+    }
+  ],
+  "Decisão_de_Admissibilidade_do_Recurso": [
+    {
+      "item": "el:blockquote",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0256,
+      "delta": 0.9744
+    },
+    {
+      "item": "tag:blockquote",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0256,
+      "delta": 0.9744
+    },
+    {
+      "item": "el:em",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3059,
+      "delta": 0.6941
+    },
+    {
+      "item": "tag:em",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3126,
+      "delta": 0.6874
+    },
+    {
+      "item": "el:p",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3877,
+      "delta": 0.6123
+    },
+    {
+      "item": "el:img@src@style",
+      "suporte_tipo": 0.8,
+      "suporte_global": 0.4125,
+      "delta": 0.3875
+    }
+  ],
+  "Interlocutória": [
+    {
+      "item": "el:dd",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0083,
+      "delta": 0.9917
+    },
+    {
+      "item": "el:linha",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0083,
+      "delta": 0.9917
+    },
+    {
+      "item": "el:title",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0083,
+      "delta": 0.9917
+    },
+    {
+      "item": "tag:dd",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0083,
+      "delta": 0.9917
+    },
+    {
+      "item": "tag:linha",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0083,
+      "delta": 0.9917
+    },
+    {
+      "item": "tag:title",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0083,
+      "delta": 0.9917
+    },
+    {
+      "item": "el:meta",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0087,
+      "delta": 0.9913
+    },
+    {
+      "item": "tag:meta",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0087,
+      "delta": 0.9913
+    },
+    {
+      "item": "el:i",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.011,
+      "delta": 0.989
+    },
+    {
+      "item": "el:font",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0122,
+      "delta": 0.9878
+    },
+    {
+      "item": "tag:font",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0122,
+      "delta": 0.9878
+    },
+    {
+      "item": "el:hr",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0201,
+      "delta": 0.9799
+    },
+    {
+      "item": "tag:hr",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0468,
+      "delta": 0.9532
+    },
+    {
+      "item": "tag:link",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.1333,
+      "delta": 0.8667
+    },
+    {
+      "item": "el:p",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3877,
+      "delta": 0.6123
+    }
+  ],
+  "Certidão_de_Traslado": [
+    {
+      "item": "attr:data-polo",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3291,
+      "delta": 0.6709
+    },
+    {
+      "item": "el:div.bd-cabecalho.bd-rop@data-mostrar@data-polo@style",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3291,
+      "delta": 0.6709
+    },
+    {
+      "item": "class:bd-def-pp",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3716,
+      "delta": 0.6284
+    },
+    {
+      "item": "el:p.bd-def-pp@style",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3716,
+      "delta": 0.6284
+    }
+  ],
+  "Juízo_de_Admissibilidade_de_Recurso_Especial": [
+    {
+      "item": "el:dd",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0083,
+      "delta": 0.9917
+    },
+    {
+      "item": "el:linha",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0083,
+      "delta": 0.9917
+    },
+    {
+      "item": "el:title",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0083,
+      "delta": 0.9917
+    },
+    {
+      "item": "tag:dd",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0083,
+      "delta": 0.9917
+    },
+    {
+      "item": "tag:linha",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0083,
+      "delta": 0.9917
+    },
+    {
+      "item": "tag:title",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0083,
+      "delta": 0.9917
+    },
+    {
+      "item": "el:meta",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0087,
+      "delta": 0.9913
+    },
+    {
+      "item": "tag:meta",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0087,
+      "delta": 0.9913
+    },
+    {
+      "item": "el:i",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.011,
+      "delta": 0.989
+    },
+    {
+      "item": "el:font",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0122,
+      "delta": 0.9878
+    },
+    {
+      "item": "tag:font",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0122,
+      "delta": 0.9878
+    },
+    {
+      "item": "el:hr",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0201,
+      "delta": 0.9799
+    },
+    {
+      "item": "tag:hr",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.0468,
+      "delta": 0.9532
+    },
+    {
+      "item": "tag:link",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.1333,
+      "delta": 0.8667
+    },
+    {
+      "item": "el:p",
+      "suporte_tipo": 1.0,
+      "suporte_global": 0.3877,
+      "delta": 0.6123
+    }
+  ]
+}

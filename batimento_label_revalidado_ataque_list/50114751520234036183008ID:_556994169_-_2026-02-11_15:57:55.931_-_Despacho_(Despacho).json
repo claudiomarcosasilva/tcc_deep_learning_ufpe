@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50114751520234036183008ID:_556994169_-_2026-02-11_15:57:55.931_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50114751520234036183008ID:_556994169_-_2026-02-11_15:57:55.931_-_Despacho_(Despacho).txt",
+    "processo": "50114751520234036183008",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "DILMA MARTINS DE JESUS",
+            "MILENA SILVA ROLDAN",
+            "MURILO DA SILVA PRAZERES",
+            "ANDERSON MARTINS DOS REIS",
+            "TIAGO MARTINS DOS REIS",
+            "WILSON MARTINS DOS REIS",
+            "AMANDA BARBOSA DA SILVA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: LUCAS MARCELO DE MEDEIROS - SP298424\nADVOGADO do(a) SUCESSOR: FABIANA SILVA CAMPOS FERREIRA - SP336261\nADVOGADO do(a) SUCESSOR: JULIA CAMPOS FREZARINI - SP514523\nADVOGADO do(a) SUCESSOR: ROGERIO MARCIO BONIZZONI SERRA - SP261456\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "SUCEDIDO: JOSEFA MARTINS DA SILVA\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5011475-15.2023.4.03.6183",
+    "polo_ativo": "DILMA MARTINS DE JESUS, MILENA SILVA ROLDAN, MURILO DA SILVA PRAZERES, ANDERSON MARTINS DOS REIS, TIAGO MARTINS DOS REIS, WILSON MARTINS DOS REIS, AMANDA BARBOSA DA SILVA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "LUCAS MARCELO DE MEDEIROS - SP298424",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

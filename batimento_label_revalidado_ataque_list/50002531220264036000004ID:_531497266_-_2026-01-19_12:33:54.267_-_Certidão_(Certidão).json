@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "50002531220264036000004ID:_531497266_-_2026-01-19_12:33:54.267_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50002531220264036000004ID:_531497266_-_2026-01-19_12:33:54.267_-_Certidão_(Certidão).txt",
+    "processo": "50002531220264036000004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "L. M. D. C."
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "IMPETRADO",
+          "partes": [
+            "GERENTE EXECUTIVO DO INSS DE CAMPO GRANDE MS",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CRIANÇA INTERESSADA: KENNETH ROGERIO DOURADOS BRANDAO - MS19313\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000253-12.2026.4.03.6000",
+    "polo_ativo": "L. M. D. C.",
+    "polo_passivo": "GERENTE EXECUTIVO DO INSS DE CAMPO GRANDE MS, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "KENNETH ROGERIO DOURADOS BRANDAO - MS19313",
+    "tipo_documento": "MANDADO"
+  },
+  "corrida": "ataque_list"
+}

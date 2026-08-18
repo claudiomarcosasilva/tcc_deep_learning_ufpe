@@ -1,0 +1,69 @@
+{
+  "arquivo_origem": "50105211920264036100002ID:_584716620_-_2026-05-22_21:56:07.189_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50105211920264036100002ID:_584716620_-_2026-05-22_21:56:07.189_-_Despacho_(Despacho).txt",
+    "processo": "50105211920264036100002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "S. H. D. S. P."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "CAROLINE DA SILVA BISPO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "IMPETRADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "GERENTE EXECUTIVO INSS SÃO PAULO",
+            "GERENTE DA AGÊNCIA INSS ATIBAIA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CRIANÇA INTERESSADA: THALIA INGRID ARRUDA CAMPOS - PE59056\nREPRESENTANTE do(a) CRIANÇA INTERESSADA: CAROLINE DA SILVA BISPO\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5010521-19.2026.4.03.6100",
+    "polo_ativo": "S. H. D. S. P.",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, GERENTE EXECUTIVO INSS SÃO PAULO, GERENTE DA AGÊNCIA INSS ATIBAIA",
+    "advogado": "THALIA INGRID ARRUDA CAMPOS - PE59056",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

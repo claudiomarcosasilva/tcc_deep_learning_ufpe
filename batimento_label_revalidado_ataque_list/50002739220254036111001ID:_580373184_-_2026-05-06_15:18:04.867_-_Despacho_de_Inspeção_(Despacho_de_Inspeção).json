@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "50002739220254036111001ID:_580373184_-_2026-05-06_15:18:04.867_-_Despacho_de_Inspeção_(Despacho_de_Inspeção).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50002739220254036111001ID:_580373184_-_2026-05-06_15:18:04.867_-_Despacho_de_Inspeção_(Despacho_de_Inspeção).txt",
+    "processo": "50002739220254036111001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "GERENTE EXECUTIVO INSS MARÍLIA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "PAULO SERGIO SCORSATO"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: RENATA REIS ESTEVES - PR97300\n",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000273-92.2025.4.03.6111",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, GERENTE EXECUTIVO INSS MARÍLIA",
+    "polo_passivo": "PAULO SERGIO SCORSATO",
+    "advogado": "RENATA REIS ESTEVES - PR97300",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

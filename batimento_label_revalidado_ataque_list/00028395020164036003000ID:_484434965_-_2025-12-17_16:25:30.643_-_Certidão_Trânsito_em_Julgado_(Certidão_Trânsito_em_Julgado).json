@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "00028395020164036003000ID:_484434965_-_2025-12-17_16:25:30.643_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00028395020164036003000ID:_484434965_-_2025-12-17_16:25:30.643_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).txt",
+    "processo": "00028395020164036003000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "JORGE LUIZ GELALETI"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: LUIZ ANTONIO MIRANDA MELLO - SP80581-A\nADVOGADO do(a) APELADO: RAFAEL PATRICK FRANCISCO - MS13782-A\nADVOGADO do(a) APELADO: ANTONIO ANGELO BOTTARO - SP78992-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0002839-50.2016.4.03.6003",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL",
+    "polo_passivo": "JORGE LUIZ GELALETI",
+    "advogado": "LUIZ ANTONIO MIRANDA MELLO - SP80581-A",
+    "tipo_documento": "ACÓRDÃO"
+  },
+  "corrida": "ataque_list"
+}

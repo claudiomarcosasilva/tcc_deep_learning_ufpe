@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50046367920214036106002ID:_434846700_-_2025-10-14_19:26:17.685_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50046367920214036106002ID:_434846700_-_2025-10-14_19:26:17.685_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).txt",
+    "processo": "50046367920214036106002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": false
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "VANIA MARCIA SALVI DE OLIVEIRA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "VANIA MARCIA SALVI DE OLIVEIRA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: BRUNO NOBORU MOTOMATSU DE OLIVEIRA - SP413384-N\nADVOGADO do(a) APELANTE: LUCIANO DAVID HERCULANI - SP416412-A\nADVOGADO do(a) APELANTE: AMANDA AKEMI MOTOMATSU DE OLIVEIRA - SP433729-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: BRUNO NOBORU MOTOMATSU DE OLIVEIRA - SP413384-N\nADVOGADO do(a) APELADO: LUCIANO DAVID HERCULANI - SP416412-A\nADVOGADO do(a) APELADO: AMANDA AKEMI MOTOMATSU DE OLIVEIRA - SP433729-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": "REPRESENTANTE(S) do TERCEIRO INTERESSADO VANIA MARCIA SALVI DE OLIVEIRA: BRUNO NOBORU MOTOMATSU DE OLIVEIRA - SP413384-N, LUCIANO DAVID HERCULANI - SP416412-A, AMANDA AKEMI MOTOMATSU DE OLIVEIRA - SP433729-A"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004636-79.2021.4.03.6106",
+    "polo_ativo": "VANIA MARCIA SALVI DE OLIVEIRA, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, VANIA MARCIA SALVI DE OLIVEIRA",
+    "advogado": "BRUNO NOBORU MOTOMATSU DE OLIVEIRA - SP413384-N",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

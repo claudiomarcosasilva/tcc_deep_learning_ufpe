@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "00006816920194036309003ID:_561879843_-_2026-03-10_12:09:59.82_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00006816920194036309003ID:_561879843_-_2026-03-10_12:09:59.82_-_Certidão_(Certidão).txt",
+    "processo": "00006816920194036309003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MARCELINA DIAS DO PRADO NASCIMENTO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: MARIA CRISTINA DEGASPARE PATTO - SP177197\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "TERCEIRO INTERESSADO: PRECATO IV FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS DE RESPONSABILIDADE LIMITADA\n",
+      "representante_terceiro_interessado": "REPRESENTANTE(S) do OUTRO INTERESSADO PRECATO IV FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS DE RESPONSABILIDADE LIMITADA: TAG INVESTIMENTOS LTDA., AIRTON CENA DA SILVA - SP413902"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000681-69.2019.4.03.6309",
+    "polo_ativo": "MARCELINA DIAS DO PRADO NASCIMENTO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "MARIA CRISTINA DEGASPARE PATTO - SP177197",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

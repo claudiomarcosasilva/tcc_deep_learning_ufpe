@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "00009486320084036103000ID:_592549526_-_2026-07-07_10:55:55.894_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00009486320084036103000ID:_592549526_-_2026-07-07_10:55:55.894_-_Decisão_(Decisão).txt",
+    "processo": "00009486320084036103000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "HELIO FERREIRA DA SILVA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "NEIDE MENDROT DA SILVA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: RICARDO SANTOS FERREIRA - SP185362\nADVOGADO do(a) SUCEDIDO: ROSELAINE PAN - SP198857\nADVOGADO do(a) SUCEDIDO: SILVANA PENTEADO CORREA RENNO - SP125557\nADVOGADO do(a) SUCESSOR: CLEIDIANE VIANA DOS SANTOS - MG167173-B\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000948-63.2008.4.03.6103",
+    "polo_ativo": "HELIO FERREIRA DA SILVA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "RICARDO SANTOS FERREIRA - SP185362",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

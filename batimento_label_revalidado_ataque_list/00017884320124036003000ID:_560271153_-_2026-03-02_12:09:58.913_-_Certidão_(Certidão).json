@@ -1,0 +1,79 @@
+{
+  "arquivo_origem": "00017884320124036003000ID:_560271153_-_2026-03-02_12:09:58.913_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00017884320124036003000ID:_560271153_-_2026-03-02_12:09:58.913_-_Certidão_(Certidão).txt",
+    "processo": "00017884320124036003000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "JOSE NOGUEIRA DA SILVA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "NILSA NOGUEIRA DA SILVA",
+            "NIVALDO SERGIO NOGUEIRA DA SILVA",
+            "Y. N.",
+            "NILSON NOGUEIRA DA SILVA",
+            "NIVALDO EDUARDO DA SILVA",
+            "NILDO EDUARDO DA SILVA",
+            "G. N. D. S. F. D. G."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "NATALIA DA SILVA MORAES"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: GUSTAVO BASSOLI GANARANI - MS10554-A\nADVOGADO do(a) SUCEDIDO: EDVALDO APARECIDO CARVALHO - SP157613\nREPRESENTANTE do(a) SUCESSOR: NATALIA DA SILVA MORAES\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001788-43.2012.4.03.6003",
+    "polo_ativo": "JOSE NOGUEIRA DA SILVA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "GUSTAVO BASSOLI GANARANI - MS10554-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

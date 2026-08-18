@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "00013858220154036128005ID:_576672266_-_2026-01-20_06:56:02.988_-_Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito_(Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00013858220154036128005ID:_576672266_-_2026-01-20_06:56:02.988_-_Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito_(Decisão_Monocrática_Terminativa_Com_Resolução_de_Mérito).txt",
+    "processo": "00013858220154036128005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": false,
+      "representante_terceiro_interessado": false,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "TADEU REIS DOS SANTOS"
+          ]
+        }
+      ],
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": "",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: CARLOS EDUARDO ZACCARO GABARRA - SP333911-A\n",
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001385-82.2015.4.03.6128",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "TADEU REIS DOS SANTOS",
+    "advogado": "CARLOS EDUARDO ZACCARO GABARRA - SP333911-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

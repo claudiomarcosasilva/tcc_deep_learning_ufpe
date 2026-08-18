@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50045327520224036325000ID:_583671277_-_2026-05-21_18:18:27.114_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50045327520224036325000ID:_583671277_-_2026-05-21_18:18:27.114_-_Despacho_(Despacho).txt",
+    "processo": "50045327520224036325000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "PAMELA BARBOSA RODRIGUES"
+          ]
+        },
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "H. P. B."
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) REPRESENTANTE: LARISSA BORETTI MORESSI - SP188752\nADVOGADO do(a) REPRESENTANTE: GUSTAVO MARTIN TEIXEIRA PINTO - SP206949\nADVOGADO do(a) REPRESENTANTE: JESSICA FERNANDA PEREIRA DA SILVA - SP452745\nADVOGADO do(a) REPRESENTANTE: MARIA FERNANDA ALBIERO FERREIRA RIGATTO - SP225794\nADVOGADO do(a) REPRESENTANTE: CASSIA MARTUCCI MELILLO BERTOZO - SP211735-E\nADVOGADO do(a) REPRESENTANTE: RAFAEL AUGUSTO DE PIERE - SP331120\nREPRESENTANTE do(a) CRIANÇA INTERESSADA: PAMELA BARBOSA RODRIGUES\nADVOGADO do(a) CRIANÇA INTERESSADA: ANA CLAUDIA DE MORAES BARDELLA - SP318500\nADVOGADO do(a) CRIANÇA INTERESSADA: CINTHIA FERNANDA DOS SANTOS REIS - SP161103-E\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004532-75.2022.4.03.6325",
+    "polo_ativo": "PAMELA BARBOSA RODRIGUES",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "LARISSA BORETTI MORESSI - SP188752",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

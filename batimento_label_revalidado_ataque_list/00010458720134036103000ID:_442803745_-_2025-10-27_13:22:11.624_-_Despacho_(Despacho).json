@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "00010458720134036103000ID:_442803745_-_2025-10-27_13:22:11.624_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00010458720134036103000ID:_442803745_-_2025-10-27_13:22:11.624_-_Despacho_(Despacho).txt",
+    "processo": "00010458720134036103000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "INVENTARIANTE",
+          "partes": [
+            "LUCAS DONIZETTI MACIEL"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "INVENTARIANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) INVENTARIANTE: APARECIDA FATIMA DE OLIVEIRA ANSELMO - SP100041\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001045-87.2013.4.03.6103",
+    "polo_ativo": null,
+    "polo_passivo": null,
+    "advogado": "APARECIDA FATIMA DE OLIVEIRA ANSELMO - SP100041",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

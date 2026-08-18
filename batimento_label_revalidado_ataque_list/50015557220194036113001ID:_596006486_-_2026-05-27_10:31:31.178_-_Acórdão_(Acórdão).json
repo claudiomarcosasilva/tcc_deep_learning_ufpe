@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50015557220194036113001ID:_596006486_-_2026-05-27_10:31:31.178_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50015557220194036113001ID:_596006486_-_2026-05-27_10:31:31.178_-_Acórdão_(Acórdão).txt",
+    "processo": "50015557220194036113001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "IVAIR CARDOSO NAVES",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "IVAIR CARDOSO NAVES"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: ALINE DE OLIVEIRA PINTO E AGUILAR - SP238574-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: ALINE DE OLIVEIRA PINTO E AGUILAR - SP238574-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5001555-72.2019.4.03.6113",
+    "polo_ativo": "IVAIR CARDOSO NAVES, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "ALINE DE OLIVEIRA PINTO E AGUILAR - SP238574-A",
+    "advogado": "ALINE DE OLIVEIRA PINTO E AGUILAR - SP238574-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

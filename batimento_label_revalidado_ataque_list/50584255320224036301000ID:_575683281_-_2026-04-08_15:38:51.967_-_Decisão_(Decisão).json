@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "50584255320224036301000ID:_575683281_-_2026-04-08_15:38:51.967_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50584255320224036301000ID:_575683281_-_2026-04-08_15:38:51.967_-_Decisão_(Decisão).txt",
+    "processo": "50584255320224036301000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "EXEQUENTE",
+          "partes": [
+            ""
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) EXEQUENTE: SILVANA CAMILO PINHEIRO - SP158335\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5058425-53.2022.4.03.6301",
+    "polo_ativo": "ADVOGADO do(a) EXEQUENTE: SILVANA CAMILO PINHEIRO - SP158335",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "SILVANA CAMILO PINHEIRO - SP158335",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

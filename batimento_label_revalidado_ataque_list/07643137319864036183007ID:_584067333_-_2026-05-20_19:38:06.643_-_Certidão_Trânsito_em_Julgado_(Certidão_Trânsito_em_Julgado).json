@@ -1,0 +1,115 @@
+{
+  "arquivo_origem": "07643137319864036183007ID:_584067333_-_2026-05-20_19:38:06.643_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).json",
+  "detalhes_antes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "07643137319864036183007ID:_584067333_-_2026-05-20_19:38:06.643_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).txt",
+    "processo": "07643137319864036183007",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "PARTE AUTORA",
+          "partes": [
+            "GERALDO LAVECKAS",
+            "EFIGENIA FERREIRA DE PAULA",
+            "ROZI APARECIDA TREVISAN RINALDI",
+            "JOSE ALCIDES TREVISAN",
+            "MARLENE PARRA FRADA",
+            "DAVILSON PARRA",
+            "ROSANGELA APARECIDA PARRA SILVA",
+            "ROSEMEIRI CONCEICAO PARRA LUNARDI",
+            "EVANDRO JOZIAS PARRA",
+            "MARISA PEREIRA DA MATA SANTOS",
+            "MATUZALEM PEREIRA DA MATA",
+            "MILTON PEREIRA DA MATA",
+            "MARCOS PEREIRA DA MATA",
+            "MARCIA PEREIRA DA MATA",
+            "CARLOS AFONSO SALLES",
+            "MARILENE PEREIRA DA MATA",
+            "APARICIO CARLOS DO NASCIMENTO",
+            "LAZARA APARECIDA NASCIMENTO DE AQUINO",
+            "MARIA LUIZA DO NASCIMENTO SOARES",
+            "MARIO LUIZ DO NASCIMENTO",
+            "MARIA JOSE LIMA DIAS",
+            "SUELI GONCALVES",
+            "JOSE TADEU GONCALVES",
+            "NILA DA SILVA JANUARIO",
+            "ODETE ROSA VILLAR MALHEIROS",
+            "ORLANDO ROSA VILAR",
+            "VIOLANDA MORELATTO ZANELATTO",
+            "GUILHERME NANTES",
+            "JURACY BRIGIDA NANTES",
+            "ZALDISON SALGADO NANTES",
+            "ADEMAR BIAGIO PANTAROTTO",
+            "MARTA MARIA PANTAROTO DA COSTA",
+            "JOSE ANTONIO PANTAROTO",
+            "FELIPE DE PENIDO COSTA SILVA",
+            "RAFAEL RODRIGUES PENIDO"
+          ]
+        },
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "AMELIA MARIA CALARGA PANTAROTO",
+            "CONCEICAO EVARISTO GONCALVES",
+            "OSVALDINO FRANCISCO DA SILVA"
+          ]
+        },
+        {
+          "tipo": "ESPOLIO",
+          "partes": [
+            "OSVALDINO FRANCISCO SILVA JUNIOR"
+          ]
+        },
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "ESPÓLIO DE OSVALDINO FRANCISCO SILVA JUNIOR - CPF 991.198.548-20"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) PARTE AUTORA: DARMY MENDONCA - SP13630-A\nADVOGADO do(a) PARTE AUTORA: HELDER ROLLER MENDONCA - SP84728-A\nADVOGADO do(a) PARTE AUTORA: DANIEL ZAMPOLLI PIERRI - SP206924-A\nADVOGADO do(a) PARTE AUTORA: MARCIA APARECIDA BRANDAO REGO - SP92532-A\nADVOGADO do(a) PARTE AUTORA: LUIZA SUMITOMO - SP166899-A\nADVOGADO do(a) PARTE AUTORA: EDILAINE BIAGIO PANTAROTTO - SP124829-A\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0764313-73.1986.4.03.6183",
+    "polo_ativo": "GERALDO LAVECKAS, EFIGENIA FERREIRA DE PAULA, ROZI APARECIDA TREVISAN RINALDI, JOSE ALCIDES TREVISAN, MARLENE PARRA FRADA, DAVILSON PARRA, ROSANGELA APARECIDA PARRA SILVA, ROSEMEIRI CONCEICAO PARRA LUNARDI, EVANDRO JOZIAS PARRA, MARISA PEREIRA DA MATA SANTOS, MATUZALEM PEREIRA DA MATA, MILTON PEREIRA DA MATA, MARCOS PEREIRA DA MATA, MARCIA PEREIRA DA MATA, CARLOS AFONSO SALLES, MARILENE PEREIRA DA MATA, APARICIO CARLOS DO NASCIMENTO, LAZARA APARECIDA NASCIMENTO DE AQUINO, MARIA LUIZA DO NASCIMENTO SOARES, MARIO LUIZ DO NASCIMENTO, MARIA JOSE LIMA DIAS, SUELI GONCALVES, JOSE TADEU GONCALVES, NILA DA SILVA JANUARIO, ODETE ROSA VILLAR MALHEIROS, ORLANDO ROSA VILAR, VIOLANDA MORELATTO ZANELATTO, GUILHERME NANTES, JURACY BRIGIDA NANTES, ZALDISON SALGADO NANTES, ADEMAR BIAGIO PANTAROTTO, MARTA MARIA PANTAROTO DA COSTA, JOSE ANTONIO PANTAROTO, FELIPE DE PENIDO COSTA SILVA, RAFAEL RODRIGUES PENIDO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "DARMY MENDONCA - SP13630-A",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

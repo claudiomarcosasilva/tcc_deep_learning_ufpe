@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50260745620234036183002ID:_472932463_-_2025-12-01_22:27:34.883_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50260745620234036183002ID:_472932463_-_2025-12-01_22:27:34.883_-_Despacho_(Despacho).txt",
+    "processo": "50260745620234036183002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "L. V. R. D. S. M."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "LUCIANA RODRIGUES DE JESUS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CRIANÇA INTERESSADA: WALISSON IGOR VELLOSO EUZEBIO ABADIA - SP375170\nREPRESENTANTE do(a) CRIANÇA INTERESSADA: LUCIANA RODRIGUES DE JESUS\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5026074-56.2023.4.03.6183",
+    "polo_ativo": "L. V. R. D. S. M.",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "WALISSON IGOR VELLOSO EUZEBIO ABADIA - SP375170",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

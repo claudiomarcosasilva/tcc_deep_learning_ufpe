@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50045215020234036183002ID:_596099134_-_2026-07-23_09:35:18.435_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50045215020234036183002ID:_596099134_-_2026-07-23_09:35:18.435_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).txt",
+    "processo": "50045215020234036183002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "ROBERTO BRAZIL ESTEVES SANT ANNA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "ROBERTO BRAZIL ESTEVES SANT ANNA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: ROSANA PEREIRA SAVIETTO - SP85837-A\nADVOGADO do(a) APELANTE: VALERIA MARIA DI TOTA - SP273730-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: ROSANA PEREIRA SAVIETTO - SP85837-A\nADVOGADO do(a) APELADO: VALERIA MARIA DI TOTA - SP273730-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004521-50.2023.4.03.6183",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, ROBERTO BRAZIL ESTEVES SANT ANNA",
+    "polo_passivo": "ROBERTO BRAZIL ESTEVES SANT ANNA, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ROSANA PEREIRA SAVIETTO - SP85837-A",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

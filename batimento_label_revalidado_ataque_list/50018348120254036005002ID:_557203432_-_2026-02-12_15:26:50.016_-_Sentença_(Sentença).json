@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50018348120254036005002ID:_557203432_-_2026-02-12_15:26:50.016_-_Sentença_(Sentença).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50018348120254036005002ID:_557203432_-_2026-02-12_15:26:50.016_-_Sentença_(Sentença).txt",
+    "processo": "50018348120254036005002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "A. D. A. D. A."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "LUZCINEIDE ACHUCARRO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "IMPETRADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "CHEFE/GERENTE EXECUTIVO INSS CAMPO GRANDE MS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "REPRESENTANTE do(a) CRIANÇA INTERESSADA: LUZCINEIDE ACHUCARRO\nADVOGADO do(a) CRIANÇA INTERESSADA: ROSIMAR FERREIRA BRANDAO - MS28120\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5001834-81.2025.4.03.6005",
+    "polo_ativo": "A. D. A. D. A.",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, CHEFE/GERENTE EXECUTIVO INSS CAMPO GRANDE MS",
+    "advogado": "ROSIMAR FERREIRA BRANDAO - MS28120",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

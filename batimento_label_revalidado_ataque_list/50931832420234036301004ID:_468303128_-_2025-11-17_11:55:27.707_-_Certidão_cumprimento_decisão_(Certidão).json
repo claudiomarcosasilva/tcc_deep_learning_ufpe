@@ -1,0 +1,69 @@
+{
+  "arquivo_origem": "50931832420234036301004ID:_468303128_-_2025-11-17_11:55:27.707_-_Certidão_cumprimento_decisão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50931832420234036301004ID:_468303128_-_2025-11-17_11:55:27.707_-_Certidão_cumprimento_decisão_(Certidão).txt",
+    "processo": "50931832420234036301004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "VANESSA PANOZO KASHIWANY"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "VICENTE TORRICO ORELLANA",
+            "S. K. T.",
+            "V. K. T."
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: ELLEN LAYANA AMORIM SOUZA DANTAS - SP407907\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5093183-24.2023.4.03.6301",
+    "polo_ativo": "VANESSA PANOZO KASHIWANY",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ELLEN LAYANA AMORIM SOUZA DANTAS - SP407907",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50044448520234036330002ID:_576781725_-_2026-04-15_14:25:05.026_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50044448520234036330002ID:_576781725_-_2026-04-15_14:25:05.026_-_Despacho_(Despacho).txt",
+    "processo": "50044448520234036330002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "MARIA MADALENA ROSA DE ASSIS"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "PEDRO DE ASSIS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: GABRIELA GARCIA VIEIRA - SP365441\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004444-85.2023.4.03.6330",
+    "polo_ativo": "MARIA MADALENA ROSA DE ASSIS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "GABRIELA GARCIA VIEIRA - SP365441",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50001757120164036128000ID:_433407295_-_2025-10-10_18:12:41.685_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50001757120164036128000ID:_433407295_-_2025-10-10_18:12:41.685_-_Despacho_(Despacho).txt",
+    "processo": "50001757120164036128000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "CARLOS ALBERTO CANTARIM"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "VERA LUCIA VALENTIN CANTARIM"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: ANDREA EVELI SOARES MAGNANI - SP139941\nADVOGADO do(a) SUCEDIDO: ALINE SOARES MAGNANI - SP203911-E\n",
+      "representante_polo_passivo": "ADVOGADO do(a) EXECUTADO: EDUARDO FORTUNATO BIM - SP184326\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000175-71.2016.4.03.6128",
+    "polo_ativo": "CARLOS ALBERTO CANTARIM",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ANDREA EVELI SOARES MAGNANI - SP139941",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

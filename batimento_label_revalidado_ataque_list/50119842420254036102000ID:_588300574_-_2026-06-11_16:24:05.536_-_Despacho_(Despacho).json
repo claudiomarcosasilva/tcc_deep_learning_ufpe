@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "50119842420254036102000ID:_588300574_-_2026-06-11_16:24:05.536_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50119842420254036102000ID:_588300574_-_2026-06-11_16:24:05.536_-_Despacho_(Despacho).txt",
+    "processo": "50119842420254036102000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "CLEIDIMARA APARECIDA RODRIGUES"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "CHEFE DA AGÊNCIA DA PREVIDÊNCIA SOCIAL DE RIBEIRÃO PRETO/SP",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: ADRIELLY KALINE VELOSO DO NASCIMENTO - AL19256\nADVOGADO do(a) APELANTE: MACSUEL DA SILVA MENEZES - AL9000\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5011984-24.2025.4.03.6102",
+    "polo_ativo": "CLEIDIMARA APARECIDA RODRIGUES",
+    "polo_passivo": "CHEFE DA AGÊNCIA DA PREVIDÊNCIA SOCIAL DE RIBEIRÃO PRETO/SP, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ADRIELLY KALINE VELOSO DO NASCIMENTO - AL19256",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

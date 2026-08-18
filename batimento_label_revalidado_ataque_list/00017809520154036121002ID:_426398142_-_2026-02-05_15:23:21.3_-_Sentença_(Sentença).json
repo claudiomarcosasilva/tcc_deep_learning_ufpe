@@ -1,0 +1,59 @@
+{
+  "arquivo_origem": "00017809520154036121002ID:_426398142_-_2026-02-05_15:23:21.3_-_Sentença_(Sentença).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00017809520154036121002ID:_426398142_-_2026-02-05_15:23:21.3_-_Sentença_(Sentença).txt",
+    "processo": "00017809520154036121002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": false,
+      "representante_terceiro_interessado": false,
+      "titulo": false
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "ISAIAS ALVES DE OLIVEIRA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: ANDREA CRUZ - SP126984\nADVOGADO do(a) SUCESSOR: FELIPE MOREIRA DE SOUZA - SP226562-E\n",
+      "representante_polo_passivo": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001780-95.2015.4.03.6121",
+    "polo_ativo": "ISAIAS ALVES DE OLIVEIRA",
+    "polo_passivo": null,
+    "advogado": "ANDREA CRUZ - SP126984",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

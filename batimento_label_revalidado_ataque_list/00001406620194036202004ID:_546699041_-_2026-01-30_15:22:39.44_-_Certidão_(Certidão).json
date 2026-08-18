@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "00001406620194036202004ID:_546699041_-_2026-01-30_15:22:39.44_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00001406620194036202004ID:_546699041_-_2026-01-30_15:22:39.44_-_Certidão_(Certidão).txt",
+    "processo": "00001406620194036202004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CEDENTE",
+          "partes": [
+            "GERSINO RODRIGUES ALVES"
+          ]
+        },
+        {
+          "tipo": "LITISCONSORTE",
+          "partes": [
+            "FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS PRECATORIOS BRASIL",
+            "PABLO JOSE DE BARROS LOPES REGISTRADO(A) CIVILMENTE COMO PABLO JOSE DE BARROS LOPES"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CEDENTE: SILMARA NASCIMENTO MEDINA - MS23033\nADVOGADO do(a) CEDENTE: LUANA CARLOS FRAGA - MS18886\nADVOGADO do(a) CEDENTE: GABRIELA CARLOS FRAGA - MS14799\nADVOGADO do(a) LITISCONSORTE: OSMAR VAZ DE MELLO DA FONSECA NETO - SP450370\nADVOGADO do(a) LITISCONSORTE: PABLO JOSE DE BARROS LOPES - PR35040\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000140-66.2019.4.03.6202",
+    "polo_ativo": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS PRECATORIOS BRASIL, PABLO JOSE DE BARROS LOPES REGISTRADO(A) CIVILMENTE COMO PABLO JOSE DE BARROS LOPES",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "SILMARA NASCIMENTO MEDINA - MS23033",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

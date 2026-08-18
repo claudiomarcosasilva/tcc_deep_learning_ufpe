@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50016671020204036112011ID:_558396127_-_2026-02-19_12:24:38.129_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50016671020204036112011ID:_558396127_-_2026-02-19_12:24:38.129_-_Certidão_(Certidão).txt",
+    "processo": "50016671020204036112011",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "ESPÓLIO",
+          "partes": [
+            "JULIO CESAR NASCIMENTO"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "DALVA CORTES REAL BARBOSA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) ESPÓLIO: SEBASTIAO DA SILVA - SP351680\nADVOGADO do(a) ESPÓLIO: RHOBSON LUIZ ALVES - SP275223\nADVOGADO do(a) ESPÓLIO: GIOVANNA RIBEIRO MENDONCA - SP391965\nADVOGADO do(a) ESPÓLIO: ROSINALDO APARECIDO RAMOS - SP170780\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "TERCEIRO INTERESSADO: MTR CREDITOS SELECIONADOS II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS - RESPONSABILIDADE LIMITA\n",
+      "representante_terceiro_interessado": "REPRESENTANTE(S) do OUTRO INTERESSADO MTR CREDITOS SELECIONADOS II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS - RESPONSABILIDADE LIMITA: LETICIA MESSIAS - SP365485"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5001667-10.2020.4.03.6112",
+    "polo_ativo": "JULIO CESAR NASCIMENTO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "SEBASTIAO DA SILVA - SP351680",
+    "tipo_documento": "ACÓRDÃO"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "51034790820234036301005ID:_468393344_-_2025-11-17_17:53:23.054_-_Sentença_tipo_A_(Sentença_tipo_A).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "51034790820234036301005ID:_468393344_-_2025-11-17_17:53:23.054_-_Sentença_tipo_A_(Sentença_tipo_A).txt",
+    "processo": "51034790820234036301005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "A. S. C."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "EDILAINE CATARINA ABEL"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CRIANÇA INTERESSADA: ANA PAULA DE ALMEIDA BORGES TREVISAN - SP452580\nREPRESENTANTE do(a) CRIANÇA INTERESSADA: EDILAINE CATARINA ABEL\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5103479-08.2023.4.03.6301",
+    "polo_ativo": "A. S. C.",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ANA PAULA DE ALMEIDA BORGES TREVISAN - SP452580",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "00010016120154036115011ID:_483295225_-_2025-09-29_17:28:24.941_-_Anotações_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00010016120154036115011ID:_483295225_-_2025-09-29_17:28:24.941_-_Anotações_(Certidão).txt",
+    "processo": "00010016120154036115011",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "TOP SERVICE SERVICOS E SISTEMAS S/A"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "ISS SERVISYSTEM DO BRASIL LTDA.",
+            "TECUMSEH DO BRASIL LTDA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: ALIPIO MARIA JUNIOR - SP389824\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: RICARDO JEREMIAS - SP218144\nADVOGADO do(a) APELADO: SAMUEL DOUGLAS OLIVEIRA BARROS - SP226277\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": "REPRESENTANTE(S) do TERCEIRO INTERESSADO ISS SERVISYSTEM DO BRASIL LTDA.: RICARDO JEREMIAS, SAMUEL DOUGLAS OLIVEIRA BARROS"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001001-61.2015.4.03.6115",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, TOP SERVICE SERVICOS E SISTEMAS S/A",
+    "polo_passivo": "ISS SERVISYSTEM DO BRASIL LTDA., TECUMSEH DO BRASIL LTDA",
+    "advogado": "ALIPIO MARIA JUNIOR - SP389824",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

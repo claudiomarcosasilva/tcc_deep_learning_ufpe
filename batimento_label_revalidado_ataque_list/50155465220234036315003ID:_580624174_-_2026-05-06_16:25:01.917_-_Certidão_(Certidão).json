@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50155465220234036315003ID:_580624174_-_2026-05-06_16:25:01.917_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50155465220234036315003ID:_580624174_-_2026-05-06_16:25:01.917_-_Certidão_(Certidão).txt",
+    "processo": "50155465220234036315003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "CAMILA DE OLIVEIRA TAVARES"
+          ]
+        },
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "E. K. D. O. P."
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CRIANÇA INTERESSADA: MARIA INEZ FERREIRA GARAVELLO - SP265415\nREPRESENTANTE do(a) CRIANÇA INTERESSADA: CAMILA DE OLIVEIRA TAVARES\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5015546-52.2023.4.03.6315",
+    "polo_ativo": "CAMILA DE OLIVEIRA TAVARES",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "MARIA INEZ FERREIRA GARAVELLO - SP265415",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

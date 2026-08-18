@@ -1,0 +1,65 @@
+{
+  "arquivo_origem": "00008024220214036337003ID:_426357551_-_2025-09-12_10:31:13.659_-_Ato_Ordinatório_(Ato_Ordinatório).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00008024220214036337003ID:_426357551_-_2025-09-12_10:31:13.659_-_Ato_Ordinatório_(Ato_Ordinatório).txt",
+    "processo": "00008024220214036337003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "EXEQUENTE",
+          "partes": [
+            "EUGENIO SILVESTRINI"
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "TERESA DE JESUS SILVESTRINI"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) EXEQUENTE: MARCELO LARIDONDO BARBIZANI - SP414768\nREPRESENTANTE do(a) EXEQUENTE: TERESA DE JESUS SILVESTRINI\n",
+      "representante_polo_passivo": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000802-42.2021.4.03.6337",
+    "polo_ativo": "MARCELO LARIDONDO BARBIZANI - SP414768",
+    "polo_passivo": null,
+    "advogado": "MARCELO LARIDONDO BARBIZANI - SP414768",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

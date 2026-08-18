@@ -1,0 +1,26 @@
+[
+  {
+    "item": "el:strong@style",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.0908,
+    "delta": 0.9092
+  },
+  {
+    "item": "class:bold-smaller",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.385,
+    "delta": 0.615
+  },
+  {
+    "item": "el:p.bold-smaller@style",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.385,
+    "delta": 0.615
+  },
+  {
+    "item": "el:img@src@style",
+    "suporte_tipo": 1.0,
+    "suporte_global": 0.4125,
+    "delta": 0.5875
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50216797620234036100003ID:_478055205_-_2025-09-26_19:38:39.582_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50216797620234036100003ID:_478055205_-_2025-09-26_19:38:39.582_-_Decisão_(Decisão).txt",
+    "processo": "50216797620234036100003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "ANA MARIA FRANCO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "(GERENTE EXECUTIVO DO INSS EM SÃO PAULO/LESTE/ARICANDUVA/SP",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "CONSELHO DE RECURSOS DA PREVIDÊNCIA SOCIAL"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: SILVIO VITOR DONATI - SP141754-A\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5021679-76.2023.4.03.6100",
+    "polo_ativo": "ANA MARIA FRANCO",
+    "polo_passivo": "(GERENTE EXECUTIVO DO INSS EM SÃO PAULO/LESTE/ARICANDUVA/SP, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, CONSELHO DE RECURSOS DA PREVIDÊNCIA SOCIAL",
+    "advogado": "SILVIO VITOR DONATI - SP141754-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

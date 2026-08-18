@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "00000735520214036324002ID:_588859564_-_2026-06-16_18:19:24.549_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00000735520214036324002ID:_588859564_-_2026-06-16_18:19:24.549_-_Despacho_(Despacho).txt",
+    "processo": "00000735520214036324002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "ADEMILTON BORGES DA COSTA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "ELIANA DE FATIMA VILELA DA COSTA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: THAIS OLIVEIRA PULICI - SP310768-D\nADVOGADO do(a) SUCEDIDO: ROSANA DE CASSIA OLIVEIRA ANDRADE - SP87868-D\n",
+      "representante_polo_passivo": "ADVOGADO do(a) REU: TITO LIVIO QUINTELA CANILLE - SP227377\nADVOGADO do(a) REU: EVERALDO ROBERTO SAVARO JUNIOR - SP206234\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000073-55.2021.4.03.6324",
+    "polo_ativo": "ADEMILTON BORGES DA COSTA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "THAIS OLIVEIRA PULICI - SP310768-D",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

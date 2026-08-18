@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "50359510720254036100003ID:_560943632_-_2026-03-05_16:30:54.091_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50359510720254036100003ID:_560943632_-_2026-03-05_16:30:54.091_-_Certidão_(Certidão).txt",
+    "processo": "50359510720254036100003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "AUTOR",
+          "partes": [
+            "GILBERTO GRACHET JUNIOR"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "RECONVINDO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) AUTOR: RICARDO AUGUSTO BALSALOBRE - SP300530\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5035951-07.2025.4.03.6100",
+    "polo_ativo": "GILBERTO GRACHET JUNIOR",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "RICARDO AUGUSTO BALSALOBRE - SP300530",
+    "tipo_documento": "TIPO NÃO IDENTIFICADO"
+  },
+  "corrida": "ataque_list"
+}

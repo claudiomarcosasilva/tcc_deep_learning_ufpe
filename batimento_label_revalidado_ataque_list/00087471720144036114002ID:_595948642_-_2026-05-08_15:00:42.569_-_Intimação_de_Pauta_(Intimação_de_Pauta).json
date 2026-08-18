@@ -1,0 +1,64 @@
+{
+  "arquivo_origem": "00087471720144036114002ID:_595948642_-_2026-05-08_15:00:42.569_-_Intimação_de_Pauta_(Intimação_de_Pauta).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00087471720144036114002ID:_595948642_-_2026-05-08_15:00:42.569_-_Intimação_de_Pauta_(Intimação_de_Pauta).txt",
+    "processo": "00087471720144036114002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "JACY GEJUIBA LEITE PIROZELLI",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "OS MESMOS",
+            "JACY GEJUIBA LEITE PIROZELLI"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: RODOLFO NASCIMENTO FIOREZI - SP184479-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: RODOLFO NASCIMENTO FIOREZI - SP184479-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0008747-17.2014.4.03.6114",
+    "polo_ativo": "JACY GEJUIBA LEITE PIROZELLI, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, OS MESMOS, JACY GEJUIBA LEITE PIROZELLI",
+    "advogado": "RODOLFO NASCIMENTO FIOREZI - SP184479-A",
+    "tipo_documento": "INTIMAÇÃO"
+  },
+  "corrida": "ataque_list"
+}

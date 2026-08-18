@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "50250586720234036183012ID:_430302786_-_2025-09-30_14:25:03.494_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50250586720234036183012ID:_430302786_-_2025-09-30_14:25:03.494_-_Decisão_(Decisão).txt",
+    "processo": "50250586720234036183012",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": false
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "NICOLY VITORIA BEZERRA SILVA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CRIANÇA INTERESSADA: SERGIO RICARDO MARTINS - SP416939\nADVOGADO do(a) CRIANÇA INTERESSADA: ERICA BEZERRA DOS SANTOS - SP383012\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5025058-67.2023.4.03.6183",
+    "polo_ativo": "NICOLY VITORIA BEZERRA SILVA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "SERGIO RICARDO MARTINS - SP416939",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

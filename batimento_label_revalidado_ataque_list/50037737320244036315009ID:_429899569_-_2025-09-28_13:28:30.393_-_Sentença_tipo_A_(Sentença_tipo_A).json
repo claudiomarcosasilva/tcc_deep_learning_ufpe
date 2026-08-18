@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50037737320244036315009ID:_429899569_-_2025-09-28_13:28:30.393_-_Sentença_tipo_A_(Sentença_tipo_A).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50037737320244036315009ID:_429899569_-_2025-09-28_13:28:30.393_-_Sentença_tipo_A_(Sentença_tipo_A).txt",
+    "processo": "50037737320244036315009",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "I. T. F. D. A."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "TELMA FREIRE DOS SANTOS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CRIANÇA INTERESSADA: CRISTIANE APARECIDA ZACARIAS INOCENCIO - SP283720\nADVOGADO do(a) CRIANÇA INTERESSADA: CLAUDINEI JOSE MARCHIOLI - SP129198\nREPRESENTANTE do(a) CRIANÇA INTERESSADA: TELMA FREIRE DOS SANTOS\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5003773-73.2024.4.03.6315",
+    "polo_ativo": "I. T. F. D. A.",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "CRISTIANE APARECIDA ZACARIAS INOCENCIO - SP283720",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

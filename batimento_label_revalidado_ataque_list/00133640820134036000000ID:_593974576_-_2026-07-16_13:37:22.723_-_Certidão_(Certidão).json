@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "00133640820134036000000ID:_593974576_-_2026-07-16_13:37:22.723_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00133640820134036000000ID:_593974576_-_2026-07-16_13:37:22.723_-_Certidão_(Certidão).txt",
+    "processo": "00133640820134036000000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "OTACILIO PRATES DE JESUS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) REPRESENTANTE: NILSON DA SILVA FEITOSA - MS14387\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0013364-08.2013.4.03.6000",
+    "polo_ativo": "OTACILIO PRATES DE JESUS",
+    "polo_passivo": null,
+    "advogado": "NILSON DA SILVA FEITOSA - MS14387",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

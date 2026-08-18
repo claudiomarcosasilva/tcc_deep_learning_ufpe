@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "50046991520184036105008ID:_587435225_-_2025-09-17_18:47:32.405_-_Ato_ordinatório_(Ato_Ordinatório).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50046991520184036105008ID:_587435225_-_2025-09-17_18:47:32.405_-_Ato_ordinatório_(Ato_Ordinatório).txt",
+    "processo": "50046991520184036105008",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "SINVAL DIAS DE SOUZA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL",
+            "SINVAL DIAS DE SOUZA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: FERNANDO GONCALVES DIAS - SP286841-S\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: FERNANDO GONCALVES DIAS - SP286841-S\n"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004699-15.2018.4.03.6105",
+    "polo_ativo": "SINVAL DIAS DE SOUZA, INSTITUTO NACIONAL DO SEGURO SOCIAL",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL, SINVAL DIAS DE SOUZA",
+    "advogado": "FERNANDO GONCALVES DIAS - SP286841-S",
+    "tipo_documento": "ATO ORDINATÓRIO"
+  },
+  "corrida": "ataque_list"
+}

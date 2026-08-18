@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "00003552920124036124002ID:_460902072_-_2025-11-12_12:25:13.526_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00003552920124036124002ID:_460902072_-_2025-11-12_12:25:13.526_-_Despacho_(Despacho).txt",
+    "processo": "00003552920124036124002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "B. D. O. S."
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: JORGE RAIMUNDO DE BRITO - SP184388\nADVOGADO do(a) APELANTE: ANDRE LUIZ LOPES - SP467897\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "TERCEIRO INTERESSADO: VALQUIRIA SOUZA LIMA DE OLIVEIRA\n",
+      "representante_terceiro_interessado": "REPRESENTANTE(S) do OUTRO INTERESSADO VALQUIRIA SOUZA LIMA DE OLIVEIRA: JORGE RAIMUNDO DE BRITO - SP184388"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000355-29.2012.4.03.6124",
+    "polo_ativo": "B. D. O. S.",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "JORGE RAIMUNDO DE BRITO - SP184388",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

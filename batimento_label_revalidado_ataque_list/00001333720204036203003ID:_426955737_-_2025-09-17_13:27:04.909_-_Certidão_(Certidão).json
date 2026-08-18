@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "00001333720204036203003ID:_426955737_-_2025-09-17_13:27:04.909_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00001333720204036203003ID:_426955737_-_2025-09-17_13:27:04.909_-_Certidão_(Certidão).txt",
+    "processo": "00001333720204036203003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "APARECIDA GONCALES"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "ADRIELE EMILIA LOPES",
+            "LUCAS FRANCISCO LOPES",
+            "JOAO VITOR GONCALES SOARES"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: CICERO RUFINO DE SENA - MS18621\n",
+      "representante_polo_passivo": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000133-37.2020.4.03.6203",
+    "polo_ativo": "APARECIDA GONCALES",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "CICERO RUFINO DE SENA - MS18621",
+    "tipo_documento": "TIPO NÃO IDENTIFICADO"
+  },
+  "corrida": "ataque_list"
+}

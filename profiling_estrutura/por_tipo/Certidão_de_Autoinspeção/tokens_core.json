@@ -1,0 +1,272 @@
+[
+  {
+    "item": "class:bold-smaller",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "class:btn",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "class:btn-default",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "class:btn-sm",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "class:text-center",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:a#XXXXX@href@onclick",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:b",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:br",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:button.btn.btn-default.btn-sm@onclick",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:center",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:div#XXXXX",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:div#XXXXX@style",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:div#j_idXXXXX.container-fluid.content.impresso",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:div#j_idXXXXX.folha",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:div@style",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:form#j_idXXXXX@action",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:i.btn.btn-default.btn-sm",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:img#XXXXX@src",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:img@src",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:img@src@style",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:input#XXXXX@value",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:input@value",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:link@href",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:p.bold-smaller@style",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:p@style",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:small",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:span#XXXXX",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:span.text-center",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:span@style",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:strong@style",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:table",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:td",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "el:tr",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "selector:div.folha",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:a",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:b",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:br",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:button",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:center",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:div",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:form",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:i",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:img",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:input",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:p",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:small",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:span",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:strong",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:table",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:td",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "tag:tr",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "ui:Gerar PDF",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "ui:ID do documento:",
+    "docs": 7,
+    "suporte": 1.0
+  },
+  {
+    "item": "ui:Imprimir",
+    "docs": 7,
+    "suporte": 1.0
+  }
+]

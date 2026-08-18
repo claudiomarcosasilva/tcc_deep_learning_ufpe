@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "00005614220144036134000ID:_431431283_-_2025-10-03_17:57:58.656_-_Despacho_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00005614220144036134000ID:_431431283_-_2025-10-03_17:57:58.656_-_Despacho_(Decisão).txt",
+    "processo": "00005614220144036134000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "NILDO FERREIRA DA COSTA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) REPRESENTANTE: HILARIO BOCCHI JUNIOR - SP90916\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000561-42.2014.4.03.6134",
+    "polo_ativo": "NILDO FERREIRA DA COSTA",
+    "polo_passivo": null,
+    "advogado": "HILARIO BOCCHI JUNIOR - SP90916",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

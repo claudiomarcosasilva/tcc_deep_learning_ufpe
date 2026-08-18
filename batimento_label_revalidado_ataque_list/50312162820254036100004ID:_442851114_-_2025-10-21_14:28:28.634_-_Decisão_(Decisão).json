@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50312162820254036100004ID:_442851114_-_2025-10-21_14:28:28.634_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50312162820254036100004ID:_442851114_-_2025-10-21_14:28:28.634_-_Decisão_(Decisão).txt",
+    "processo": "50312162820254036100004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "M. J. D. A."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "ADRIANA BRITO DE ALMEIDA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "IMPETRADO",
+          "partes": [
+            "GERENTE DA CENTRAL REGIONAL DE ANÁLISE PARA RECONHECIMENTO DE DIREITOS DA SUPERINTENDÊNCIA REGIONAL - SR SUDESTE I",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CRIANÇA INTERESSADA: CELSO DE SOUSA BRITO - SP240574\nADVOGADO do(a) CRIANÇA INTERESSADA: AGATA CUNHA SANTOS FAGUNDES - SP394664\nREPRESENTANTE do(a) CRIANÇA INTERESSADA: ADRIANA BRITO DE ALMEIDA\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5031216-28.2025.4.03.6100",
+    "polo_ativo": "M. J. D. A.",
+    "polo_passivo": "GERENTE DA CENTRAL REGIONAL DE ANÁLISE PARA RECONHECIMENTO DE DIREITOS DA SUPERINTENDÊNCIA REGIONAL - SR SUDESTE I, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "CELSO DE SOUSA BRITO - SP240574",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

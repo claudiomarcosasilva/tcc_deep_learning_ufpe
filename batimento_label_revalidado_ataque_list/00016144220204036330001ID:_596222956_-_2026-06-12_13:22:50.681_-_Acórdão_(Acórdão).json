@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "00016144220204036330001ID:_596222956_-_2026-06-12_13:22:50.681_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00016144220204036330001ID:_596222956_-_2026-06-12_13:22:50.681_-_Acórdão_(Acórdão).txt",
+    "processo": "00016144220204036330001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "RECORRENTE",
+          "partes": [
+            "JOSE LUIZ FERNANDES SOBRINHO",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "RECORRIDO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "JOSE LUIZ FERNANDES SOBRINHO"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) RECORRENTE: EDIMAR HIDALGO RUIZ - SP206941-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) RECORRIDO: EDIMAR HIDALGO RUIZ - SP206941-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001614-42.2020.4.03.6330",
+    "polo_ativo": "JOSE LUIZ FERNANDES SOBRINHO, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "EDIMAR HIDALGO RUIZ - SP206941-A",
+    "advogado": "EDIMAR HIDALGO RUIZ - SP206941-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

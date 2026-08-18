@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50044477120224036331003ID:_576720111_-_2026-04-14_19:04:35.186_-_RETIFICADO_POLO_ATIVO_HABILITAÇÃO_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50044477120224036331003ID:_576720111_-_2026-04-14_19:04:35.186_-_RETIFICADO_POLO_ATIVO_HABILITAÇÃO_(Certidão).txt",
+    "processo": "50044477120224036331003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "LUIZ EDUARDO ARAUJO"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "IZABEL CRISTINA MUNIZ ARAUJO",
+            "M. M. A."
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: AMANDA AKEMI MOTOMATSU DE OLIVEIRA - SP433729\nADVOGADO do(a) SUCEDIDO: LUCIANO DAVID HERCULANI - SP416412\nADVOGADO do(a) SUCESSOR: BRUNO NOBORU MOTOMATSU DE OLIVEIRA - SP413384\nREPRESENTANTE do(a) SUCESSOR: IZABEL CRISTINA MUNIZ ARAUJO\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004447-71.2022.4.03.6331",
+    "polo_ativo": "LUIZ EDUARDO ARAUJO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "AMANDA AKEMI MOTOMATSU DE OLIVEIRA - SP433729",
+    "tipo_documento": "TIPO NÃO IDENTIFICADO"
+  },
+  "corrida": "ataque_list"
+}

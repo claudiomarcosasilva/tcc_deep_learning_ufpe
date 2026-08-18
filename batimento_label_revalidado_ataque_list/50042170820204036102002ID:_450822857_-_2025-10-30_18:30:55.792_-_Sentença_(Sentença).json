@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50042170820204036102002ID:_450822857_-_2025-10-30_18:30:55.792_-_Sentença_(Sentença).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50042170820204036102002ID:_450822857_-_2025-10-30_18:30:55.792_-_Sentença_(Sentença).txt",
+    "processo": "50042170820204036102002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": false,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "HERVELINO PEREIRA ALUGENA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "IVANETE PEREIRA DE MELO ALUCENA",
+            "VITOR DE MELO ALUCENA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: HILARIO BOCCHI JUNIOR - SP90916\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004217-08.2020.4.03.6102",
+    "polo_ativo": "HERVELINO PEREIRA ALUGENA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "HILARIO BOCCHI JUNIOR - SP90916",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

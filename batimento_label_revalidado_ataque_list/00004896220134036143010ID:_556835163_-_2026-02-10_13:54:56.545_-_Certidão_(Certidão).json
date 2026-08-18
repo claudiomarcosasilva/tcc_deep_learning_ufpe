@@ -1,0 +1,71 @@
+{
+  "arquivo_origem": "00004896220134036143010ID:_556835163_-_2026-02-10_13:54:56.545_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00004896220134036143010ID:_556835163_-_2026-02-10_13:54:56.545_-_Certidão_(Certidão).txt",
+    "processo": "00004896220134036143010",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "ZENIRA SAPATERRA DE SOUZA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "EDNA CRISTINA DE SOUZA ARAUJO",
+            "MARIA ELIZABETH DE SOUZA DE AGUIAR",
+            "TEREZINHA SAPATERRA DE SOUZA",
+            "WILLIAM JOSE DE SOUZA",
+            "LILIAN CRISTINA JARDIM"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: EVELISE SIMONE DE MELO ANDREASSA - SP135328\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "TERCEIRO INTERESSADO: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000489-62.2013.4.03.6143",
+    "polo_ativo": "ZENIRA SAPATERRA DE SOUZA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "EVELISE SIMONE DE MELO ANDREASSA - SP135328",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

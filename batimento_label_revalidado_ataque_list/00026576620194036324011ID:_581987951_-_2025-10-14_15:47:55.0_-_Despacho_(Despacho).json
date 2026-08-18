@@ -1,0 +1,70 @@
+{
+  "arquivo_origem": "00026576620194036324011ID:_581987951_-_2025-10-14_15:47:55.0_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00026576620194036324011ID:_581987951_-_2025-10-14_15:47:55.0_-_Despacho_(Despacho).txt",
+    "processo": "00026576620194036324011",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "A. G. D. P. L.",
+            "DRUSCILA LIMA ROCHA DA SILVA",
+            "J. A. D. P. S. J.",
+            "MARIA LUIZA DE PAULA LIMA"
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "DRUSCILA LIMA ROCHA DA SILVA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: DANIELLE CRISTINA GONCALVES PELICERI - SP301592-A\nREPRESENTANTE do(a) APELADO: DRUSCILA LIMA ROCHA DA SILVA\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0002657-66.2019.4.03.6324",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "A. G. D. P. L., DRUSCILA LIMA ROCHA DA SILVA, J. A. D. P. S. J., MARIA LUIZA DE PAULA LIMA",
+    "advogado": "DANIELLE CRISTINA GONCALVES PELICERI - SP301592-A",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50001465020224036115000ID:_586079665_-_2026-05-27_13:22:49.19_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50001465020224036115000ID:_586079665_-_2026-05-27_13:22:49.19_-_Certidão_(Certidão).txt",
+    "processo": "50001465020224036115000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "MARIA LUIZA ANVERSA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "JOSIANE BARBOSA LIMA",
+            "JEFFERSON LUIZ BARBOSA LIMA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: CASSIO AURELIO LAVORATO - SP249938\nADVOGADO do(a) SUCEDIDO: LUCIANE DE CASTRO MOREIRA - SP150011\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000146-50.2022.4.03.6115",
+    "polo_ativo": "MARIA LUIZA ANVERSA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "CASSIO AURELIO LAVORATO - SP249938",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

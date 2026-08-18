@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "00017115920214036313000ID:_592534768_-_2026-07-06_16:52:22.436_-_Ato_Ordinatório_(Ato_Ordinatório).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00017115920214036313000ID:_592534768_-_2026-07-06_16:52:22.436_-_Ato_Ordinatório_(Ato_Ordinatório).txt",
+    "processo": "00017115920214036313000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "JOSE DOS ANJOS"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "JESSICA SILVA DOS ANJOS",
+            "MICHELLY SILVA DOS ANJOS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: FERNANDO LACERDA - SP129580\nADVOGADO do(a) SUCESSOR: BRUNA KOSEL MELO DE CARVALHO - SP200022\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001711-59.2021.4.03.6313",
+    "polo_ativo": "JOSE DOS ANJOS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "FERNANDO LACERDA - SP129580",
+    "tipo_documento": "ATO ORDINATÓRIO"
+  },
+  "corrida": "ataque_list"
+}

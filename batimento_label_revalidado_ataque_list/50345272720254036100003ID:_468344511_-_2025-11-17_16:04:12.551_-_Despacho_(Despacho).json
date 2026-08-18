@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50345272720254036100003ID:_468344511_-_2025-11-17_16:04:12.551_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50345272720254036100003ID:_468344511_-_2025-11-17_16:04:12.551_-_Despacho_(Despacho).txt",
+    "processo": "50345272720254036100003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "J. M. D. S. D. O."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "ALANA MARIA DOS SANTOS SILVA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "IMPETRADO",
+          "partes": [
+            "CHEFE DA GERÊNCIA REGIONAL DO INSS",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "REPRESENTANTE do(a) CRIANÇA INTERESSADA: ALANA MARIA DOS SANTOS SILVA\nADVOGADO do(a) CRIANÇA INTERESSADA: REBEKA DE SOUZA CIRILO - AL22111\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5034527-27.2025.4.03.6100",
+    "polo_ativo": "J. M. D. S. D. O.",
+    "polo_passivo": "CHEFE DA GERÊNCIA REGIONAL DO INSS, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "REBEKA DE SOUZA CIRILO - AL22111",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

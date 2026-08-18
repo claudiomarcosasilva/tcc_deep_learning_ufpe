@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "00009404820214036324001ID:_587460768_-_2026-04-28_13:08:11.849_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00009404820214036324001ID:_587460768_-_2026-04-28_13:08:11.849_-_Acórdão_(Acórdão).txt",
+    "processo": "00009404820214036324001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "RECORRENTE",
+          "partes": [
+            "DALVA APARECIDA MARQUES"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "RECORRIDO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) RECORRENTE: JULIANA EDUARDO DA SILVA CABRAL - SP359476-N\n",
+      "representante_polo_passivo": "ADVOGADO do(a) RECORRIDO: EVERALDO ROBERTO SAVARO JUNIOR - SP206234-N\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000940-48.2021.4.03.6324",
+    "polo_ativo": "DALVA APARECIDA MARQUES",
+    "polo_passivo": "EVERALDO ROBERTO SAVARO JUNIOR - SP206234-N",
+    "advogado": "JULIANA EDUARDO DA SILVA CABRAL - SP359476-N",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

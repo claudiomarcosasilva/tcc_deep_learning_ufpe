@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "00023954320204036337002ID:_587178464_-_2026-06-03_12:57:44.653_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00023954320204036337002ID:_587178464_-_2026-06-03_12:57:44.653_-_Certidão_(Certidão).txt",
+    "processo": "00023954320204036337002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "ESPÓLIO",
+          "partes": [
+            "SERGIO DE AZEVEDO ROSA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "IZABEL AMELIA DE AZEVEDO ROSA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) ESPÓLIO: NAYARA MARQUES MACIEL - SP348108\nADVOGADO do(a) ESPÓLIO: DANIELA ALVES DE LIMA - SP189982\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0002395-43.2020.4.03.6337",
+    "polo_ativo": "SERGIO DE AZEVEDO ROSA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "NAYARA MARQUES MACIEL - SP348108",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

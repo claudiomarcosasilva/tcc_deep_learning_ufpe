@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "50118080620194036183005ID:_570883003_-_2025-12-05_14:33:57.469_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50118080620194036183005ID:_570883003_-_2025-12-05_14:33:57.469_-_Acórdão_(Acórdão).txt",
+    "processo": "50118080620194036183005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": false
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "MARTA FERREIRA DE MORAES NUNES",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "MARTA FERREIRA DE MORAES NUNES"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: PAULO ROGERIO SCORZA POLETTO - SP282378-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: PAULO ROGERIO SCORZA POLETTO - SP282378-A\n",
+      "terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5011808-06.2019.4.03.6183",
+    "polo_ativo": "MARTA FERREIRA DE MORAES NUNES, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, MARTA FERREIRA DE MORAES NUNES",
+    "advogado": "PAULO ROGERIO SCORZA POLETTO - SP282378-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

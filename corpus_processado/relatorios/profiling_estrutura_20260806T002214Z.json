@@ -1,0 +1,862 @@
+{
+  "meta": {
+    "raiz": "/srv/cursor/trabalho_tcc_deep/documentos_processos",
+    "saida": "/srv/cursor/trabalho_tcc_deep/corpus_processado/relatorios",
+    "modo": "sample",
+    "tipos": [
+      "Despacho",
+      "Ato_Ordinatório",
+      "Certidão"
+    ],
+    "n_por_tipo": 5,
+    "seed": 42,
+    "workers": 2,
+    "checkpoint": "/srv/cursor/trabalho_tcc_deep/corpus_processado/relatorios/fingerprints_sample_20260806T002214Z.jsonl",
+    "n_paths_selecionados": 15,
+    "contagens_index": {
+      "Certidão": 25326,
+      "Despacho": 24404,
+      "Ato_Ordinatório": 22294
+    },
+    "elapsed_s": 1.29,
+    "timestamp_utc": "20260806T002214Z"
+  },
+  "agregado": {
+    "n_fingerprints": 15,
+    "n_erros": 0,
+    "selector_teor_global": {
+      "div.folha": {
+        "count": 15,
+        "suporte": 1.0
+      }
+    },
+    "tipos": {
+      "Ato_Ordinatório": {
+        "n": 5,
+        "fracao_base64": 0.8,
+        "fracao_html": 1.0,
+        "selector_teor": {
+          "div.folha": {
+            "count": 5,
+            "suporte": 1.0
+          }
+        },
+        "top_shallow_sig_hash": [
+          {
+            "hash": "fdf5c2360cd7",
+            "count": 2,
+            "suporte": 0.4,
+            "exemplo_norm": "div:-|table:print-only|table:-"
+          },
+          {
+            "hash": "fb24ef4e4494",
+            "count": 1,
+            "suporte": 0.2,
+            "exemplo_norm": "div:-*8|p:bold-smaller*9|p:-|p:bold-smaller|p:-*2|p:MsoNormal*6|table:-"
+          },
+          {
+            "hash": "5070bcc3e64f",
+            "count": 1,
+            "suporte": 0.2,
+            "exemplo_norm": "div:-*3|p:bold-smaller*8|p:-*2|p:MsoNormal*8|div:-|table:-"
+          },
+          {
+            "hash": "1e5d293d6cc8",
+            "count": 1,
+            "suporte": 0.2,
+            "exemplo_norm": "div:-*3|p:bold-smaller*18|p:-|p:bold-smaller|p:-|p:bold-smaller|p:-|p:MsoNormal*3|p:-*7|table:-"
+          }
+        ],
+        "titulos_espacados": [
+          {
+            "titulo": "A T O O R D I N A T Ó R I O",
+            "count": 2,
+            "suporte": 0.4
+          }
+        ],
+        "marcadores": [],
+        "classes_doc_freq": [
+          {
+            "classe": "btn",
+            "docs": 5,
+            "suporte": 1.0
+          },
+          {
+            "classe": "btn-default",
+            "docs": 5,
+            "suporte": 1.0
+          },
+          {
+            "classe": "btn-sm",
+            "docs": 5,
+            "suporte": 1.0
+          },
+          {
+            "classe": "text-center",
+            "docs": 5,
+            "suporte": 1.0
+          },
+          {
+            "classe": "bold-smaller",
+            "docs": 3,
+            "suporte": 0.6
+          },
+          {
+            "classe": "MsoNormal",
+            "docs": 3,
+            "suporte": 0.6
+          },
+          {
+            "classe": "bold-larger",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "pje-polo",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "bd-def-pp",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "print-only",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "header-space",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "content",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "bd-ens",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "ProseMirror-widget",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "header-print",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "footer-print",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "ProseMirror",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "bd-hide-on-print",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "bd-cabecalho",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "bd-rop",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "bd-doc-titulo",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "bd-doc-subtitulo",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "footer-space",
+            "docs": 2,
+            "suporte": 0.4
+          }
+        ],
+        "tags_media": {
+          "span": 41.8,
+          "p": 20.0,
+          "div": 12.2,
+          "br": 5.6,
+          "td": 5.2,
+          "strong": 3.4,
+          "img": 2.8,
+          "tr": 2.2,
+          "b": 2.0,
+          "input": 2.0,
+          "table": 1.4,
+          "small": 1.0,
+          "center": 1.0,
+          "form": 1.0,
+          "button": 1.0,
+          "a": 1.0,
+          "i": 1.0,
+          "em": 1.0,
+          "thead": 0.4,
+          "tbody": 0.4
+        },
+        "quantis_n_chars_teor": {
+          "p50": 992.0,
+          "p90": 1796.0,
+          "p99": 1796.0,
+          "mean": 1266.4
+        },
+        "quantis_n_p": {
+          "p50": 18.0,
+          "p90": 33.0,
+          "p99": 33.0,
+          "mean": 20.0
+        },
+        "quantis_depth_max": {
+          "p50": 11.0,
+          "p90": 12.0,
+          "p99": 12.0,
+          "mean": 10.8
+        }
+      },
+      "Certidão": {
+        "n": 5,
+        "fracao_base64": 0.8,
+        "fracao_html": 1.0,
+        "selector_teor": {
+          "div.folha": {
+            "count": 5,
+            "suporte": 1.0
+          }
+        },
+        "top_shallow_sig_hash": [
+          {
+            "hash": "fdf5c2360cd7",
+            "count": 2,
+            "suporte": 0.4,
+            "exemplo_norm": "div:-|table:print-only|table:-"
+          },
+          {
+            "hash": "e08dec87fc26",
+            "count": 1,
+            "suporte": 0.2,
+            "exemplo_norm": "div:-*3|p:bold-smaller*8|p:-*10|table:-"
+          },
+          {
+            "hash": "0cc84338f710",
+            "count": 1,
+            "suporte": 0.2,
+            "exemplo_norm": "div:-*3|p:bold-smaller*7|div:-|p:-*9|table:-"
+          },
+          {
+            "hash": "9824503badfd",
+            "count": 1,
+            "suporte": 0.2,
+            "exemplo_norm": "div:-*3|p:-*6|table:-"
+          }
+        ],
+        "titulos_espacados": [
+          {
+            "titulo": "C E R T I D Ã O",
+            "count": 2,
+            "suporte": 0.4
+          },
+          {
+            "titulo": "C E R T I D Ã O D E J U N T A D A",
+            "count": 1,
+            "suporte": 0.2
+          }
+        ],
+        "marcadores": [
+          {
+            "marcador": "CERTIFICO",
+            "count": 5,
+            "suporte": 1.0
+          },
+          {
+            "marcador": "Certifico",
+            "count": 5,
+            "suporte": 1.0
+          }
+        ],
+        "classes_doc_freq": [
+          {
+            "classe": "btn",
+            "docs": 5,
+            "suporte": 1.0
+          },
+          {
+            "classe": "btn-default",
+            "docs": 5,
+            "suporte": 1.0
+          },
+          {
+            "classe": "btn-sm",
+            "docs": 5,
+            "suporte": 1.0
+          },
+          {
+            "classe": "text-center",
+            "docs": 5,
+            "suporte": 1.0
+          },
+          {
+            "classe": "bold-smaller",
+            "docs": 3,
+            "suporte": 0.6
+          },
+          {
+            "classe": "pje-polo",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "bd-def-pp",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "print-only",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "header-space",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "content",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "bd-ens",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "ProseMirror-widget",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "header-print",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "footer-print",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "ProseMirror",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "bd-hide-on-print",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "bd-cabecalho",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "bd-rop",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "bd-doc-titulo",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "bd-doc-subtitulo",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "footer-space",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "bd-def-psr",
+            "docs": 1,
+            "suporte": 0.2
+          },
+          {
+            "classe": "bd-def-pctlz",
+            "docs": 1,
+            "suporte": 0.2
+          },
+          {
+            "classe": "ProseMirror-trailingBreak",
+            "docs": 1,
+            "suporte": 0.2
+          }
+        ],
+        "tags_media": {
+          "span": 31.0,
+          "p": 18.8,
+          "div": 8.8,
+          "br": 5.8,
+          "td": 5.2,
+          "strong": 4.6,
+          "img": 3.2,
+          "tr": 2.2,
+          "b": 2.0,
+          "input": 2.0,
+          "table": 1.4,
+          "small": 1.0,
+          "center": 1.0,
+          "form": 1.0,
+          "button": 1.0,
+          "a": 1.0,
+          "i": 1.0,
+          "thead": 0.4,
+          "tbody": 0.4,
+          "tfoot": 0.4
+        },
+        "quantis_n_chars_teor": {
+          "p50": 857.0,
+          "p90": 1774.0,
+          "p99": 1774.0,
+          "mean": 1036.2
+        },
+        "quantis_n_p": {
+          "p50": 18.0,
+          "p90": 21.0,
+          "p99": 21.0,
+          "mean": 18.8
+        },
+        "quantis_depth_max": {
+          "p50": 10.0,
+          "p90": 10.0,
+          "p99": 10.0,
+          "mean": 8.6
+        }
+      },
+      "Despacho": {
+        "n": 5,
+        "fracao_base64": 1.0,
+        "fracao_html": 1.0,
+        "selector_teor": {
+          "div.folha": {
+            "count": 5,
+            "suporte": 1.0
+          }
+        },
+        "top_shallow_sig_hash": [
+          {
+            "hash": "a219e05ea939",
+            "count": 1,
+            "suporte": 0.2,
+            "exemplo_norm": "p:-|div:-*3|p:bold-smaller*8|p:-|p:bold-smaller|p:-*10|table:-"
+          },
+          {
+            "hash": "d2db0521e499",
+            "count": 1,
+            "suporte": 0.2,
+            "exemplo_norm": "p:-|div:-*3|p:bold-smaller*8|p:-|p:bold-smaller|p:-*4|p:MsoNormal*8|p:-*3|table:-"
+          },
+          {
+            "hash": "fdf5c2360cd7",
+            "count": 1,
+            "suporte": 0.2,
+            "exemplo_norm": "div:-|table:print-only|table:-"
+          },
+          {
+            "hash": "e769ecdfb015",
+            "count": 1,
+            "suporte": 0.2,
+            "exemplo_norm": "div:-*3|p:bold-smaller*9|p:-*5|p:MsoNormal*13|p:-|p:MsoNormal|p:-|table:-"
+          },
+          {
+            "hash": "40da4493369a",
+            "count": 1,
+            "suporte": 0.2,
+            "exemplo_norm": "div:-*3|p:bold-smaller*8|p:-|p:bold-smaller|p:-*18|table:-"
+          }
+        ],
+        "titulos_espacados": [
+          {
+            "titulo": "D E S P A C H O",
+            "count": 3,
+            "suporte": 0.6
+          }
+        ],
+        "marcadores": [
+          {
+            "marcador": "Int.",
+            "count": 4,
+            "suporte": 0.8
+          },
+          {
+            "marcador": "INTIME-SE",
+            "count": 3,
+            "suporte": 0.6
+          },
+          {
+            "marcador": "Intime-se",
+            "count": 3,
+            "suporte": 0.6
+          },
+          {
+            "marcador": "Cumpra-se",
+            "count": 1,
+            "suporte": 0.2
+          }
+        ],
+        "classes_doc_freq": [
+          {
+            "classe": "btn",
+            "docs": 5,
+            "suporte": 1.0
+          },
+          {
+            "classe": "btn-default",
+            "docs": 5,
+            "suporte": 1.0
+          },
+          {
+            "classe": "btn-sm",
+            "docs": 5,
+            "suporte": 1.0
+          },
+          {
+            "classe": "text-center",
+            "docs": 5,
+            "suporte": 1.0
+          },
+          {
+            "classe": "bold-smaller",
+            "docs": 4,
+            "suporte": 0.8
+          },
+          {
+            "classe": "MsoNormal",
+            "docs": 2,
+            "suporte": 0.4
+          },
+          {
+            "classe": "bd-def-pp",
+            "docs": 1,
+            "suporte": 0.2
+          },
+          {
+            "classe": "pje-polo",
+            "docs": 1,
+            "suporte": 0.2
+          },
+          {
+            "classe": "bd-def-pctlz",
+            "docs": 1,
+            "suporte": 0.2
+          },
+          {
+            "classe": "bd-rop",
+            "docs": 1,
+            "suporte": 0.2
+          },
+          {
+            "classe": "ProseMirror-trailingBreak",
+            "docs": 1,
+            "suporte": 0.2
+          },
+          {
+            "classe": "print-only",
+            "docs": 1,
+            "suporte": 0.2
+          },
+          {
+            "classe": "header-space",
+            "docs": 1,
+            "suporte": 0.2
+          },
+          {
+            "classe": "content",
+            "docs": 1,
+            "suporte": 0.2
+          },
+          {
+            "classe": "bd-ens",
+            "docs": 1,
+            "suporte": 0.2
+          },
+          {
+            "classe": "ProseMirror-widget",
+            "docs": 1,
+            "suporte": 0.2
+          },
+          {
+            "classe": "header-print",
+            "docs": 1,
+            "suporte": 0.2
+          },
+          {
+            "classe": "footer-print",
+            "docs": 1,
+            "suporte": 0.2
+          },
+          {
+            "classe": "ProseMirror",
+            "docs": 1,
+            "suporte": 0.2
+          },
+          {
+            "classe": "bd-hide-on-print",
+            "docs": 1,
+            "suporte": 0.2
+          },
+          {
+            "classe": "bd-cabecalho",
+            "docs": 1,
+            "suporte": 0.2
+          },
+          {
+            "classe": "bd-doc-titulo",
+            "docs": 1,
+            "suporte": 0.2
+          },
+          {
+            "classe": "bd-doc-subtitulo",
+            "docs": 1,
+            "suporte": 0.2
+          },
+          {
+            "classe": "bd-assinatura",
+            "docs": 1,
+            "suporte": 0.2
+          },
+          {
+            "classe": "footer-space",
+            "docs": 1,
+            "suporte": 0.2
+          }
+        ],
+        "tags_media": {
+          "span": 34.2,
+          "p": 26.4,
+          "div": 11.0,
+          "br": 6.6,
+          "strong": 5.0,
+          "td": 4.6,
+          "img": 3.0,
+          "b": 2.0,
+          "input": 2.0,
+          "tr": 1.6,
+          "table": 1.2,
+          "small": 1.0,
+          "center": 1.0,
+          "form": 1.0,
+          "button": 1.0,
+          "a": 1.0,
+          "i": 1.0,
+          "thead": 0.2,
+          "tbody": 0.2,
+          "em": 0.2
+        },
+        "quantis_n_chars_teor": {
+          "p50": 1674.0,
+          "p90": 3485.0,
+          "p99": 3485.0,
+          "mean": 1757.4
+        },
+        "quantis_n_p": {
+          "p50": 27.0,
+          "p90": 30.0,
+          "p99": 30.0,
+          "mean": 26.4
+        },
+        "quantis_depth_max": {
+          "p50": 10.0,
+          "p90": 18.0,
+          "p99": 18.0,
+          "mean": 11.4
+        }
+      }
+    }
+  },
+  "padroes": [
+    {
+      "tipo": "*",
+      "kind": "selector",
+      "evidencia": "div.folha",
+      "suporte": 1.0,
+      "especificidade": 1.0,
+      "uso_sugerido": "extracao"
+    },
+    {
+      "tipo": "Certidão",
+      "kind": "marcador",
+      "evidencia": "CERTIFICO",
+      "suporte": 1.0,
+      "especificidade": 1.0,
+      "uso_sugerido": "segmentacao"
+    },
+    {
+      "tipo": "Certidão",
+      "kind": "marcador",
+      "evidencia": "Certifico",
+      "suporte": 1.0,
+      "especificidade": 1.0,
+      "uso_sugerido": "segmentacao"
+    },
+    {
+      "tipo": "Despacho",
+      "kind": "marcador",
+      "evidencia": "Int.",
+      "suporte": 0.8,
+      "especificidade": 1.0,
+      "uso_sugerido": "segmentacao"
+    },
+    {
+      "tipo": "Despacho",
+      "kind": "marcador",
+      "evidencia": "INTIME-SE",
+      "suporte": 0.6,
+      "especificidade": 1.0,
+      "uso_sugerido": "segmentacao"
+    },
+    {
+      "tipo": "Despacho",
+      "kind": "marcador",
+      "evidencia": "Intime-se",
+      "suporte": 0.6,
+      "especificidade": 1.0,
+      "uso_sugerido": "segmentacao"
+    },
+    {
+      "tipo": "Despacho",
+      "kind": "titulo",
+      "evidencia": "D E S P A C H O",
+      "suporte": 0.6,
+      "especificidade": 1.0,
+      "uso_sugerido": "inventario"
+    },
+    {
+      "tipo": "Ato_Ordinatório",
+      "kind": "assinatura",
+      "evidencia": "fdf5c2360cd7 :: div:-|table:print-only|table:-",
+      "suporte": 0.4,
+      "especificidade": 0.0,
+      "uso_sugerido": "segmentacao"
+    },
+    {
+      "tipo": "Certidão",
+      "kind": "assinatura",
+      "evidencia": "fdf5c2360cd7 :: div:-|table:print-only|table:-",
+      "suporte": 0.4,
+      "especificidade": 0.0,
+      "uso_sugerido": "segmentacao"
+    },
+    {
+      "tipo": "Ato_Ordinatório",
+      "kind": "assinatura",
+      "evidencia": "fb24ef4e4494 :: div:-*8|p:bold-smaller*9|p:-|p:bold-smaller|p:-*2|p:MsoNormal*6|table:-",
+      "suporte": 0.2,
+      "especificidade": 0.0,
+      "uso_sugerido": "segmentacao"
+    },
+    {
+      "tipo": "Ato_Ordinatório",
+      "kind": "assinatura",
+      "evidencia": "5070bcc3e64f :: div:-*3|p:bold-smaller*8|p:-*2|p:MsoNormal*8|div:-|table:-",
+      "suporte": 0.2,
+      "especificidade": 0.0,
+      "uso_sugerido": "segmentacao"
+    },
+    {
+      "tipo": "Ato_Ordinatório",
+      "kind": "assinatura",
+      "evidencia": "1e5d293d6cc8 :: div:-*3|p:bold-smaller*18|p:-|p:bold-smaller|p:-|p:bold-smaller|p:-|p:MsoNormal*3|p:-*7|table:-",
+      "suporte": 0.2,
+      "especificidade": 0.0,
+      "uso_sugerido": "segmentacao"
+    },
+    {
+      "tipo": "Certidão",
+      "kind": "assinatura",
+      "evidencia": "e08dec87fc26 :: div:-*3|p:bold-smaller*8|p:-*10|table:-",
+      "suporte": 0.2,
+      "especificidade": 0.0,
+      "uso_sugerido": "segmentacao"
+    },
+    {
+      "tipo": "Certidão",
+      "kind": "assinatura",
+      "evidencia": "0cc84338f710 :: div:-*3|p:bold-smaller*7|div:-|p:-*9|table:-",
+      "suporte": 0.2,
+      "especificidade": 0.0,
+      "uso_sugerido": "segmentacao"
+    },
+    {
+      "tipo": "Certidão",
+      "kind": "assinatura",
+      "evidencia": "9824503badfd :: div:-*3|p:-*6|table:-",
+      "suporte": 0.2,
+      "especificidade": 0.0,
+      "uso_sugerido": "segmentacao"
+    },
+    {
+      "tipo": "Despacho",
+      "kind": "assinatura",
+      "evidencia": "a219e05ea939 :: p:-|div:-*3|p:bold-smaller*8|p:-|p:bold-smaller|p:-*10|table:-",
+      "suporte": 0.2,
+      "especificidade": 0.0,
+      "uso_sugerido": "segmentacao"
+    },
+    {
+      "tipo": "Despacho",
+      "kind": "assinatura",
+      "evidencia": "d2db0521e499 :: p:-|div:-*3|p:bold-smaller*8|p:-|p:bold-smaller|p:-*4|p:MsoNormal*8|p:-*3|table:-",
+      "suporte": 0.2,
+      "especificidade": 0.0,
+      "uso_sugerido": "segmentacao"
+    },
+    {
+      "tipo": "Despacho",
+      "kind": "assinatura",
+      "evidencia": "fdf5c2360cd7 :: div:-|table:print-only|table:-",
+      "suporte": 0.2,
+      "especificidade": 0.0,
+      "uso_sugerido": "segmentacao"
+    },
+    {
+      "tipo": "Despacho",
+      "kind": "assinatura",
+      "evidencia": "e769ecdfb015 :: div:-*3|p:bold-smaller*9|p:-*5|p:MsoNormal*13|p:-|p:MsoNormal|p:-|table:-",
+      "suporte": 0.2,
+      "especificidade": 0.0,
+      "uso_sugerido": "segmentacao"
+    },
+    {
+      "tipo": "Despacho",
+      "kind": "assinatura",
+      "evidencia": "40da4493369a :: div:-*3|p:bold-smaller*8|p:-|p:bold-smaller|p:-*18|table:-",
+      "suporte": 0.2,
+      "especificidade": 0.0,
+      "uso_sugerido": "segmentacao"
+    }
+  ]
+}

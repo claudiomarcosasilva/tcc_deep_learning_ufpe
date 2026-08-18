@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "00009725320214036324001ID:_590196273_-_2026-05-08_11:14:30.832_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00009725320214036324001ID:_590196273_-_2026-05-08_11:14:30.832_-_Acórdão_(Acórdão).txt",
+    "processo": "00009725320214036324001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "RECORRENTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "RECORRIDO",
+          "partes": [
+            "VALDECIR ANTONIO DA SILVA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) RECORRENTE: TITO LIVIO QUINTELA CANILLE - SP227377-N\nADVOGADO do(a) RECORRENTE: EVERALDO ROBERTO SAVARO JUNIOR - SP206234-N\n",
+      "representante_polo_passivo": "ADVOGADO do(a) RECORRIDO: DANIELLE CRISTINA GONCALVES PELICERI - SP301592-A\nADVOGADO do(a) RECORRIDO: HELEN CARLA TIENI - SP283049-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000972-53.2021.4.03.6324",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "DANIELLE CRISTINA GONCALVES PELICERI - SP301592-A",
+    "advogado": "TITO LIVIO QUINTELA CANILLE - SP227377-N",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

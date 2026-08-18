@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50106768020214036105001ID:_591692061_-_2026-05-04_14:13:08.365_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50106768020214036105001ID:_591692061_-_2026-05-04_14:13:08.365_-_Acórdão_(Acórdão).txt",
+    "processo": "50106768020214036105001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "FRANCISCO DE ASSIS MOREIRA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "FRANCISCO DE ASSIS MOREIRA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: GUSTAVO FERRAZ DE OLIVEIRA - SP261638-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: GUSTAVO FERRAZ DE OLIVEIRA - SP261638-A\n",
+      "terceiro_interessado": "JUIZO RECORRENTE: SUBSEÇÃO JUDICIÁRIA DE CAMPINAS/SP - 4ª VARA FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5010676-80.2021.4.03.6105",
+    "polo_ativo": "FRANCISCO DE ASSIS MOREIRA, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "GUSTAVO FERRAZ DE OLIVEIRA - SP261638-A",
+    "advogado": "GUSTAVO FERRAZ DE OLIVEIRA - SP261638-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

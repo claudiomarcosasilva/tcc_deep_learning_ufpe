@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "50192481420234036183000ID:_552148741_-_2026-02-06_12:27:18.315_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50192481420234036183000ID:_552148741_-_2026-02-06_12:27:18.315_-_Despacho_(Despacho).txt",
+    "processo": "50192481420234036183000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "ELOISA BRASIL DE MORAES"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "GERENTE DO INSS - AGÊNCIA DE PINHEIROS/SP"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: ALINE BRASIL DE MORAES MATHIAS\nADVOGADO do(a) APELANTE: ANETE BRASIL DE MORAES MATHIAS - SP367928\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5019248-14.2023.4.03.6183",
+    "polo_ativo": "ELOISA BRASIL DE MORAES",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, GERENTE DO INSS - AGÊNCIA DE PINHEIROS/SP",
+    "advogado": "ALINE BRASIL DE MORAES MATHIAS",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50046882020264036100000ID:_590613265_-_2026-06-25_16:24:13.051_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50046882020264036100000ID:_590613265_-_2026-06-25_16:24:13.051_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).txt",
+    "processo": "50046882020264036100000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "VANESSA LUCIA DA SILVA"
+          ]
+        },
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "H. D. S. R."
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "IMPETRADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "CHEFE GERENTE DA AGÊNCIA DA PREVIDÊNCIA SOCIAL SÃO PAULO"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CRIANÇA INTERESSADA: RENATA SAMPAIO DE ALENCAR - BA49735\nREPRESENTANTE do(a) CRIANÇA INTERESSADA: VANESSA LUCIA DA SILVA\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004688-20.2026.4.03.6100",
+    "polo_ativo": "VANESSA LUCIA DA SILVA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, CHEFE GERENTE DA AGÊNCIA DA PREVIDÊNCIA SOCIAL SÃO PAULO",
+    "advogado": "RENATA SAMPAIO DE ALENCAR - BA49735",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

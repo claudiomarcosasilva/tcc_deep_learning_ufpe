@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "50003166620254036131006ID:_586151566_-_2025-10-28_08:07:04.729_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50003166620254036131006ID:_586151566_-_2025-10-28_08:07:04.729_-_Certidão_(Certidão).txt",
+    "processo": "50003166620254036131006",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": false,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "CONSELHO DE RECURSOS DA PREVIDÊNCIA SOCIAL",
+            "PRESIDENTE DA CRPS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "SIDNEY APARECIDO RODRIGUES"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: BRUNO HENRIQUE MARTINS PIROLO - SP351450-A\n",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\nJUIZO RECORRENTE: SUBSEÇÃO JUDICIÁRIA DE BOTUCATU/SP - 1ª VARA FEDERAL\nFISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\nJUIZO RECORRENTE: SUBSEÇÃO JUDICIÁRIA DE BOTUCATU/SP - 1ª VARA FEDERAL\nFISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\nJUIZO RECORRENTE: SUBSEÇÃO JUDICIÁRIA DE BOTUCATU/SP - 1ª VARA FEDERAL\nFISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\nJUIZO RECORRENTE: SUBSEÇÃO JUDICIÁRIA DE BOTUCATU/SP - 1ª VARA FEDERAL\nFISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\nJUIZO RECORRENTE: SUBSEÇÃO JUDICIÁRIA DE BOTUCATU/SP - 1ª VARA FEDERAL\n"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000316-66.2025.4.03.6131",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, CONSELHO DE RECURSOS DA PREVIDÊNCIA SOCIAL, PRESIDENTE DA CRPS",
+    "polo_passivo": "SIDNEY APARECIDO RODRIGUES",
+    "advogado": "BRUNO HENRIQUE MARTINS PIROLO - SP351450-A",
+    "tipo_documento": "TIPO NÃO IDENTIFICADO"
+  },
+  "corrida": "ataque_list"
+}

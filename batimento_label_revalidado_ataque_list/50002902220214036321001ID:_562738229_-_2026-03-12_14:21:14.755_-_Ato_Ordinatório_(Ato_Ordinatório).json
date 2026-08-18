@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50002902220214036321001ID:_562738229_-_2026-03-12_14:21:14.755_-_Ato_Ordinatório_(Ato_Ordinatório).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50002902220214036321001ID:_562738229_-_2026-03-12_14:21:14.755_-_Ato_Ordinatório_(Ato_Ordinatório).txt",
+    "processo": "50002902220214036321001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "FABRICIO DE ARAUJO CASTRO"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "K. E. D. D. C."
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: MICHELLE POITENA DE LEMOS - SP377716\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000290-22.2021.4.03.6321",
+    "polo_ativo": "FABRICIO DE ARAUJO CASTRO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "MICHELLE POITENA DE LEMOS - SP377716",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

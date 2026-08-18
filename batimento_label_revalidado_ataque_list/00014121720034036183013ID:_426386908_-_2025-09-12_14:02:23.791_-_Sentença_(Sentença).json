@@ -1,0 +1,65 @@
+{
+  "arquivo_origem": "00014121720034036183013ID:_426386908_-_2025-09-12_14:02:23.791_-_Sentença_(Sentença).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00014121720034036183013ID:_426386908_-_2025-09-12_14:02:23.791_-_Sentença_(Sentença).txt",
+    "processo": "00014121720034036183013",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "ESPÓLIO",
+          "partes": [
+            "JOAO FERREIRA DOS SANTOS"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MARINETE DA CONCEICAO FERREIRA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) ESPÓLIO: MAISA CARMONA ZENNARO MARQUES - SP302658-E\nADVOGADO do(a) ESPÓLIO: BRENO BORGES DE CAMARGO - SP231498\n",
+      "representante_polo_passivo": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001412-17.2003.4.03.6183",
+    "polo_ativo": "JOAO FERREIRA DOS SANTOS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "MAISA CARMONA ZENNARO MARQUES - SP302658-E",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,70 @@
+{
+  "arquivo_origem": "00002025720154036102005ID:_565190144_-_2026-03-23_16:31:25.286_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00002025720154036102005ID:_565190144_-_2026-03-23_16:31:25.286_-_Certidão_(Certidão).txt",
+    "processo": "00002025720154036102005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "ESPÓLIO",
+          "partes": [
+            "HERMOGENES ARAGON"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "CARLOS AUGUSTO ARAGON",
+            "MARIA GORETT ARAGON PARADA",
+            "PAULO SERGIO ARAGON",
+            "ANA CLAUDIA ARAGON DA SILVA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) ESPÓLIO: EVANDRO JOSE LAGO - SP214055-A\nADVOGADO do(a) ESPÓLIO: JULIANA DE SOUZA CARNEIRO DEMARTINI - SP298756-B\nADVOGADO do(a) ESPÓLIO: VALERIA OSORIO ARAGON - SP421109\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000202-57.2015.4.03.6102",
+    "polo_ativo": "HERMOGENES ARAGON",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "EVANDRO JOSE LAGO - SP214055-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

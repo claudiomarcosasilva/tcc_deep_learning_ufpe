@@ -1,0 +1,14 @@
+[
+  {
+    "item": "class:bd-assinatura",
+    "suporte_tipo": 0.95,
+    "suporte_global": 0.3331,
+    "delta": 0.6169
+  },
+  {
+    "item": "el:div.bd-assinatura.bd-rop@style",
+    "suporte_tipo": 0.95,
+    "suporte_global": 0.3331,
+    "delta": 0.6169
+  }
+]

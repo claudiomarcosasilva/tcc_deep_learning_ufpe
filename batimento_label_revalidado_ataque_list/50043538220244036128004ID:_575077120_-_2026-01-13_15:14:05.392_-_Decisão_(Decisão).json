@@ -1,0 +1,73 @@
+{
+  "arquivo_origem": "50043538220244036128004ID:_575077120_-_2026-01-13_15:14:05.392_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50043538220244036128004ID:_575077120_-_2026-01-13_15:14:05.392_-_Decisão_(Decisão).txt",
+    "processo": "50043538220244036128004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "ESPOLIO",
+          "partes": [
+            "SIDINEI TERRADAS BUENO"
+          ]
+        },
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "SONIA DA SILVA BUENO",
+            "ROZECLER TERRADAS DOS SANTOS",
+            "JOSE TERRADAS BUENO",
+            "FRANCISCO TERRADAS BUENO",
+            "EDINA TERRADAS BUENO CREPALDI",
+            "APARECIDA SILVA TERRADAS DE AZEVEDO",
+            "CARLOS ROBERTO TERRADAS BUENO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) ESPOLIO: FERNANDO BIRAL - SP349633-A\nADVOGADO do(a) ESPOLIO: CARLA FERNANDA GALDINO - SP374396-A\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004353-82.2024.4.03.6128",
+    "polo_ativo": "SIDINEI TERRADAS BUENO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "FERNANDO BIRAL - SP349633-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

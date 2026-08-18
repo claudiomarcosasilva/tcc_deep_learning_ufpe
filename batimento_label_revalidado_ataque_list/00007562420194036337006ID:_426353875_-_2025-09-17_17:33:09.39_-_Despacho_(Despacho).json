@@ -1,0 +1,65 @@
+{
+  "arquivo_origem": "00007562420194036337006ID:_426353875_-_2025-09-17_17:33:09.39_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00007562420194036337006ID:_426353875_-_2025-09-17_17:33:09.39_-_Despacho_(Despacho).txt",
+    "processo": "00007562420194036337006",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "EXEQUENTE",
+          "partes": [
+            "ALESSANDRO APARECIDO SOARES"
+          ]
+        },
+        {
+          "tipo": "CURADOR",
+          "partes": [
+            "ALICE APARECIDA DOS REIS SOARES"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) EXEQUENTE: TIAGO HENRIQUE RIBEIRO ARGENAU - SP363123\nCURADOR do(a) EXEQUENTE: ALICE APARECIDA DOS REIS SOARES\n",
+      "representante_polo_passivo": "ADVOGADO do(a) EXECUTADO: CARLA CRUZ MURTA DE CASTRO - SP172776\n"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000756-24.2019.4.03.6337",
+    "polo_ativo": "TIAGO HENRIQUE RIBEIRO ARGENAU - SP363123",
+    "polo_passivo": "CARLA CRUZ MURTA DE CASTRO - SP172776",
+    "advogado": "TIAGO HENRIQUE RIBEIRO ARGENAU - SP363123",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

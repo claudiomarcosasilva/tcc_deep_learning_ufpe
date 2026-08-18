@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50015791120244036183003ID:_576523601_-_2026-01-30_12:02:29.48_-_Decisão_Monocrática_Terminativa_Sem_Resolução_de_Mérito_(Decisão_Monocrática_Terminativa_Sem_Resolução_de_Mérito).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50015791120244036183003ID:_576523601_-_2026-01-30_12:02:29.48_-_Decisão_Monocrática_Terminativa_Sem_Resolução_de_Mérito_(Decisão_Monocrática_Terminativa_Sem_Resolução_de_Mérito).txt",
+    "processo": "50015791120244036183003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "GERENTE DA AGÊNCIA DA PREVIDÊNCIA SOCIAL DA CENTRAL REGIONAL DE ANÁLISE DE BENEFÍCIO PARA RECONHECIMENTO DE DIREITOS DA SUPERINTENDÊNCIA REGIONAL - SR SUDESTE I - CEAB/RD/SRI SÃO PAULO/SP",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "CONSELHO DE RECURSOS DA PREVIDÊNCIA SOCIAL",
+            "SONIA REGINA DA SILVA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: VICTORIA HELENA MASCHIO\n",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\nJUIZO RECORRENTE: SUBSEÇÃO JUDICIÁRIA DE SÃO PAULO/SP - 1ª VARA FEDERAL CÍVEL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5001579-11.2024.4.03.6183",
+    "polo_ativo": "GERENTE DA AGÊNCIA DA PREVIDÊNCIA SOCIAL DA CENTRAL REGIONAL DE ANÁLISE DE BENEFÍCIO PARA RECONHECIMENTO DE DIREITOS DA SUPERINTENDÊNCIA REGIONAL - SR SUDESTE I - CEAB/RD/SRI SÃO PAULO/SP, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "CONSELHO DE RECURSOS DA PREVIDÊNCIA SOCIAL, SONIA REGINA DA SILVA",
+    "advogado": "VICTORIA HELENA MASCHIO",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

@@ -1,0 +1,61 @@
+{
+  "arquivo_origem": "00013947420214036341002ID:_595325777_-_2026-06-03_18:37:10.805_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00013947420214036341002ID:_595325777_-_2026-06-03_18:37:10.805_-_Acórdão_(Acórdão).txt",
+    "processo": "00013947420214036341002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "RECORRENTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "RECORRIDO",
+          "partes": [
+            "ERICA BONRRUQUE DE JESUS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) RECORRENTE: FABIO EDUARDO NEGRINI FERRO - SP163717-N\nADVOGADO do(a) RECORRENTE: CARLOS ALBERTO HEILMANN - SP244883-N\n",
+      "representante_polo_passivo": "ADVOGADO do(a) RECORRIDO: LUIZ ANTONIO BELUZZI - SP70069-N\n",
+      "terceiro_interessado": "ASSISTENTE: GERMANO RIBEIRO DE FREITAS SOBRINHO, JOAO CARLOS SOUZA, SUELLEM DE CAMARGO GARCEZ\nASSISTENTE: GERMANO RIBEIRO DE FREITAS SOBRINHO, JOAO CARLOS SOUZA, SUELLEM DE CAMARGO GARCEZ\nASSISTENTE: GERMANO RIBEIRO DE FREITAS SOBRINHO, JOAO CARLOS SOUZA, SUELLEM DE CAMARGO GARCEZ\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0001394-74.2021.4.03.6341",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "LUIZ ANTONIO BELUZZI - SP70069-N",
+    "advogado": "FABIO EDUARDO NEGRINI FERRO - SP163717-N",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

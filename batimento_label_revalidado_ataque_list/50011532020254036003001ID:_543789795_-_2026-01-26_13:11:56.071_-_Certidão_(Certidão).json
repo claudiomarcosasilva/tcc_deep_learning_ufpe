@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50011532020254036003001ID:_543789795_-_2026-01-26_13:11:56.071_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50011532020254036003001ID:_543789795_-_2026-01-26_13:11:56.071_-_Certidão_(Certidão).txt",
+    "processo": "50011532020254036003001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "D. P. D. B."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "KATIUCE CANDIDA LOPO PEREIRA DE BRITO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "IMPETRADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "GERENTE EXECUTIVO DO INSS EM CAMPO GRANDE MS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) CRIANÇA INTERESSADA: TAYLA CRISTIAN MARINO SANCHES - PR84057\nREPRESENTANTE do(a) CRIANÇA INTERESSADA: KATIUCE CANDIDA LOPO PEREIRA DE BRITO\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5001153-20.2025.4.03.6003",
+    "polo_ativo": "D. P. D. B.",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, GERENTE EXECUTIVO DO INSS EM CAMPO GRANDE MS",
+    "advogado": "TAYLA CRISTIAN MARINO SANCHES - PR84057",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

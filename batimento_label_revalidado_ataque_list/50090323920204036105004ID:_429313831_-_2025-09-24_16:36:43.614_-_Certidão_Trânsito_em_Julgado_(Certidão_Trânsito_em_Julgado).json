@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50090323920204036105004ID:_429313831_-_2025-09-24_16:36:43.614_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50090323920204036105004ID:_429313831_-_2025-09-24_16:36:43.614_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).txt",
+    "processo": "50090323920204036105004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "MARIA DO CARMO SOARES SANTOS",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "MARIA DO CARMO SOARES SANTOS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: VALBER ESTEVES DOS SANTOS - SP355904-N\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: VALBER ESTEVES DOS SANTOS - SP355904-N\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": "REPRESENTANTE(S) do TERCEIRO INTERESSADO MARIA DO CARMO SOARES SANTOS: VALBER ESTEVES DOS SANTOS"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5009032-39.2020.4.03.6105",
+    "polo_ativo": "MARIA DO CARMO SOARES SANTOS, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, MARIA DO CARMO SOARES SANTOS",
+    "advogado": "VALBER ESTEVES DOS SANTOS - SP355904-N",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

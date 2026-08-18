@@ -1,0 +1,74 @@
+{
+  "arquivo_origem": "51068499220234036301000ID:_592488772_-_2026-07-06_19:34:17.775_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "51068499220234036301000ID:_592488772_-_2026-07-06_19:34:17.775_-_Despacho_(Despacho).txt",
+    "processo": "51068499220234036301000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "GILMAR VALERIANO DO NASCIMENTO"
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "MARCIANE VALERIANO DO NASCIMENTO DE JESUS"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MARIA NATIVIDADE DA LUZ VALERIANO",
+            "GILSON ARAUJO DO NASCIMENTO"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REU",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: RAQUEL TRAVASSOS ACCACIO - SP253127\nADVOGADO do(a) SUCEDIDO: DIONISIO FERREIRA DE OLIVEIRA - SP306759\nADVOGADO do(a) SUCEDIDO: RODRIGO JOSE ACCACIO - SP239813\nADVOGADO do(a) SUCEDIDO: GRACILEIDE FERREIRA CAPETINE - SP409111\nADVOGADO do(a) SUCEDIDO: JESSICA KAROLINE LOPES TRAVASSOS - SP416062\nREPRESENTANTE do(a) SUCEDIDO: MARCIANE VALERIANO DO NASCIMENTO DE JESUS\nADVOGADO do(a) SUCESSOR: TARCILA LORENE AMANCIO DE SA PARENTE - PE39826\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL - PR/SP\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5106849-92.2023.4.03.6301",
+    "polo_ativo": "GILMAR VALERIANO DO NASCIMENTO",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "RAQUEL TRAVASSOS ACCACIO - SP253127",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

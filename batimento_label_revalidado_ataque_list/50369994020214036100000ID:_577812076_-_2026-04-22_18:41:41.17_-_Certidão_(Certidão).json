@@ -1,0 +1,75 @@
+{
+  "arquivo_origem": "50369994020214036100000ID:_577812076_-_2026-04-22_18:41:41.17_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50369994020214036100000ID:_577812076_-_2026-04-22_18:41:41.17_-_Certidão_(Certidão).txt",
+    "processo": "50369994020214036100000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "DANIEL ANASTACIO DA SILVA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "MARIA DE FATIMA LINHARES ANASTACIO DA SILVA",
+            "LILIANA DA SILVA LOPES",
+            "DOUGLAS ALMEIDA ANASTACIO DA SILVA"
+          ]
+        },
+        {
+          "tipo": "LITISCONSORTE",
+          "partes": [
+            "MOTA & ADVOGADOS ASSOCIADOS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "REQUERIDO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCESSOR: FRANCISCO EDIO MOTA TORRES - SP443256\nADVOGADO do(a) LITISCONSORTE: MARIANA PRADO GARCIA DE QUEIROZ VELHO - DF16362\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5036999-40.2021.4.03.6100",
+    "polo_ativo": "DANIEL ANASTACIO DA SILVA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "FRANCISCO EDIO MOTA TORRES - SP443256",
+    "tipo_documento": "TIPO NÃO IDENTIFICADO"
+  },
+  "corrida": "ataque_list"
+}

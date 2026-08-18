@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "00001627520154036102003ID:_431966675_-_2025-10-08_08:57:31.469_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "00001627520154036102003ID:_431966675_-_2025-10-08_08:57:31.469_-_Certidão_Trânsito_em_Julgado_(Certidão_Trânsito_em_Julgado).txt",
+    "processo": "00001627520154036102003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "FRANCISCO DE ASSIS SOUZA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "FRANCISCO DE ASSIS SOUZA",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: ANA CAROLINA COSTA MOSSIN - SP214450\nADVOGADO do(a) APELANTE: MARCO ANTONIO STOFFELS - SP158556-N\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: ANA CAROLINA COSTA MOSSIN - SP214450\nADVOGADO do(a) APELADO: MARCO ANTONIO STOFFELS - SP158556-N\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": "REPRESENTANTE(S) do TERCEIRO INTERESSADO FRANCISCO DE ASSIS SOUZA: ANA CAROLINA COSTA MOSSIN - SP214450\nREPRESENTANTE(S) do TERCEIRO INTERESSADO INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS: MARCO ANTONIO STOFFELS - SP158556-N"
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "0000162-75.2015.4.03.6102",
+    "polo_ativo": "FRANCISCO DE ASSIS SOUZA, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "FRANCISCO DE ASSIS SOUZA, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "ANA CAROLINA COSTA MOSSIN - SP214450",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

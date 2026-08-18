@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "50301622720254036100000ID:_595282589_-_2026-07-20_16:27:06.301_-_Despacho_(Despacho).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50301622720254036100000ID:_595282589_-_2026-07-20_16:27:06.301_-_Despacho_(Despacho).txt",
+    "processo": "50301622720254036100000",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "ANA LUCIA MOREIRA DORNELLES"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "GERENTE EXECUTIVO DO INSS SAO PAULO - GLICERIO"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: AMANDA RODRIGUES TEIXEIRA - SP377133-E\nADVOGADO do(a) APELANTE: ANA PAULA DE ARAUJO WEY - SP479836\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5030162-27.2025.4.03.6100",
+    "polo_ativo": "ANA LUCIA MOREIRA DORNELLES",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, GERENTE EXECUTIVO DO INSS SAO PAULO - GLICERIO",
+    "advogado": "AMANDA RODRIGUES TEIXEIRA - SP377133-E",
+    "tipo_documento": "DESPACHO"
+  },
+  "corrida": "ataque_list"
+}

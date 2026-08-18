@@ -1,0 +1,68 @@
+{
+  "arquivo_origem": "50092891520254036000004ID:_547007404_-_2026-02-03_15:26:40.149_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50092891520254036000004ID:_547007404_-_2026-02-03_15:26:40.149_-_Decisão_(Decisão).txt",
+    "processo": "50092891520254036000004",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "CRIANÇA INTERESSADA",
+          "partes": [
+            "J. G. V."
+          ]
+        },
+        {
+          "tipo": "REPRESENTANTE",
+          "partes": [
+            "FATIMA REGINA DOS REIS DIAS VERA"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "IMPETRADO",
+          "partes": [
+            "GERENTE-EXECUTIVO DO INSS",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "REPRESENTANTE do(a) CRIANÇA INTERESSADA: FATIMA REGINA DOS REIS DIAS VERA\nADVOGADO do(a) CRIANÇA INTERESSADA: MARIA EDUARDA DE SOUZA FERREIRA - MS20141\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "FISCAL DA LEI: MINISTERIO PUBLICO FEDERAL\n",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5009289-15.2025.4.03.6000",
+    "polo_ativo": "J. G. V.",
+    "polo_passivo": "GERENTE-EXECUTIVO DO INSS, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "MARIA EDUARDA DE SOUZA FERREIRA - MS20141",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

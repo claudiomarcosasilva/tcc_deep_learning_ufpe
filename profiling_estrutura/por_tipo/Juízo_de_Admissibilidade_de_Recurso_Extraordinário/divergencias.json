@@ -1,0 +1,38 @@
+[
+  {
+    "item": "class:bd-def-citacao",
+    "suporte_tipo": 0.8824,
+    "suporte_global": 0.125,
+    "delta": 0.7574
+  },
+  {
+    "item": "el:p.bd-def-citacao@style",
+    "suporte_tipo": 0.8824,
+    "suporte_global": 0.125,
+    "delta": 0.7574
+  },
+  {
+    "item": "class:bd-assinatura",
+    "suporte_tipo": 0.9412,
+    "suporte_global": 0.3331,
+    "delta": 0.6081
+  },
+  {
+    "item": "el:div.bd-assinatura.bd-rop@style",
+    "suporte_tipo": 0.9412,
+    "suporte_global": 0.3331,
+    "delta": 0.6081
+  },
+  {
+    "item": "class:bd-def-pp",
+    "suporte_tipo": 0.9412,
+    "suporte_global": 0.3716,
+    "delta": 0.5696
+  },
+  {
+    "item": "el:p.bd-def-pp@style",
+    "suporte_tipo": 0.9412,
+    "suporte_global": 0.3716,
+    "delta": 0.5696
+  }
+]

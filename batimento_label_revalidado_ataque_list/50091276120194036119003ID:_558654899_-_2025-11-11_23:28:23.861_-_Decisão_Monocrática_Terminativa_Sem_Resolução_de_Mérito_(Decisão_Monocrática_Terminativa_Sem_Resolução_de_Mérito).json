@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "50091276120194036119003ID:_558654899_-_2025-11-11_23:28:23.861_-_Decisão_Monocrática_Terminativa_Sem_Resolução_de_Mérito_(Decisão_Monocrática_Terminativa_Sem_Resolução_de_Mérito).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50091276120194036119003ID:_558654899_-_2025-11-11_23:28:23.861_-_Decisão_Monocrática_Terminativa_Sem_Resolução_de_Mérito_(Decisão_Monocrática_Terminativa_Sem_Resolução_de_Mérito).txt",
+    "processo": "50091276120194036119003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": false,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "REINALDO GOMES DE MORAIS",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "REINALDO GOMES DE MORAIS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: OSMAR CONCEICAO DA CRUZ - SP127174-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: OSMAR CONCEICAO DA CRUZ - SP127174-A\n",
+      "terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5009127-61.2019.4.03.6119",
+    "polo_ativo": "REINALDO GOMES DE MORAIS, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, REINALDO GOMES DE MORAIS",
+    "advogado": "OSMAR CONCEICAO DA CRUZ - SP127174-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

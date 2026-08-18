@@ -1,0 +1,67 @@
+{
+  "arquivo_origem": "50912440920234036301003ID:_564874786_-_2026-03-19_19:55:57.976_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50912440920234036301003ID:_564874786_-_2026-03-19_19:55:57.976_-_Certidão_(Certidão).txt",
+    "processo": "50912440920234036301003",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "SUCEDIDO",
+          "partes": [
+            "ESMERALDA QUEIROZ MARQUES DE SOUZA"
+          ]
+        },
+        {
+          "tipo": "SUCESSOR",
+          "partes": [
+            "LUIS FABIANO DE JESUS GUIMARAES"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "EXECUTADO",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) SUCEDIDO: PAULO HUMBERTO CARBONE - SP174126\n",
+      "representante_polo_passivo": "",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5091244-09.2023.4.03.6301",
+    "polo_ativo": "ESMERALDA QUEIROZ MARQUES DE SOUZA",
+    "polo_passivo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "PAULO HUMBERTO CARBONE - SP174126",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

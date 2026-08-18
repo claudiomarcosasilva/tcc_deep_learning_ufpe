@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "50001644120214036201001ID:_591912877_-_2026-05-18_15:42:16.199_-_Acórdão_(Acórdão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50001644120214036201001ID:_591912877_-_2026-05-18_15:42:16.199_-_Acórdão_(Acórdão).txt",
+    "processo": "50001644120214036201001",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": false,
+      "polo_passivo": true,
+      "representante_polo_passivo": false,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "RECORRENTE",
+          "partes": [
+            "BANCO PAN S.A.",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "RECORRIDO",
+          "partes": [
+            "ANA LUCIA BENITES"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) RECORRENTE: BERNARDO BUOSI - SP227541-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) RECORRIDO: THAIS DE MORAES RIBEIRO FERREIRA MARTINS\nADVOGADO do(a) RECORRIDO: PAULO ROBERTO CANHETE DINIZ - MS11235-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5000164-41.2021.4.03.6201",
+    "polo_ativo": "BANCO PAN S.A., INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "polo_passivo": "THAIS DE MORAES RIBEIRO FERREIRA MARTINS",
+    "advogado": "BERNARDO BUOSI - SP227541-A",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}

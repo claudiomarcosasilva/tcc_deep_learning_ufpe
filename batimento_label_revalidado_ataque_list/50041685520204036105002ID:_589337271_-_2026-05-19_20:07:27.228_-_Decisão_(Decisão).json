@@ -1,0 +1,63 @@
+{
+  "arquivo_origem": "50041685520204036105002ID:_589337271_-_2026-05-19_20:07:27.228_-_Decisão_(Decisão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": true,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_TOTAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50041685520204036105002ID:_589337271_-_2026-05-19_20:07:27.228_-_Decisão_(Decisão).txt",
+    "processo": "50041685520204036105002",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "APELANTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "MARTA SUELI ACCIARI"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "APELADO",
+          "partes": [
+            "MARTA SUELI ACCIARI",
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) APELANTE: EDUARDO GALVAO GOMES PEREIRA - SP152968-A\nADVOGADO do(a) APELANTE: ANA PAULA SILVA OLIVEIRA - SP259024-A\nADVOGADO do(a) APELANTE: MATHEUS VINICIUS NAVAS BERGO - SP409297-N\nADVOGADO do(a) APELANTE: CLESSI BULGARELLI DE FREITAS GUIMARAES - SP258092-A\n",
+      "representante_polo_passivo": "ADVOGADO do(a) APELADO: MATHEUS VINICIUS NAVAS BERGO - SP409297-N\nADVOGADO do(a) APELADO: ANA PAULA SILVA OLIVEIRA - SP259024-A\nADVOGADO do(a) APELADO: CLESSI BULGARELLI DE FREITAS GUIMARAES - SP258092-A\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5004168-55.2020.4.03.6105",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, MARTA SUELI ACCIARI",
+    "polo_passivo": "MARTA SUELI ACCIARI, INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+    "advogado": "EDUARDO GALVAO GOMES PEREIRA - SP152968-A",
+    "tipo_documento": "DECISÃO"
+  },
+  "corrida": "ataque_list"
+}

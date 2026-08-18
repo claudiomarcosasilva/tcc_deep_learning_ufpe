@@ -1,0 +1,62 @@
+{
+  "arquivo_origem": "50295633020214036100005ID:_516649321_-_2026-01-12_16:35:32.236_-_Certidão_(Certidão).json",
+  "detalhes_antes": {
+    "match_polo_ativo": false,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "detalhes": {
+    "match_polo_ativo": true,
+    "match_polo_passivo": false,
+    "match_advogado": true
+  },
+  "status_auditoria_antes": "MATCH_PARCIAL",
+  "status_auditoria": "MATCH_PARCIAL",
+  "schema_polo": "list",
+  "fonte_metadata_parser": "complemento_reparse",
+  "valido": true,
+  "dados_validacao_pseudo_label": {
+    "nome": "50295633020214036100005ID:_516649321_-_2026-01-12_16:35:32.236_-_Certidão_(Certidão).txt",
+    "processo": "50295633020214036100005",
+    "data-mostrar": {
+      "polo_ativo": true,
+      "representante_polo_ativo": true,
+      "polo_passivo": true,
+      "representante_polo_passivo": true,
+      "terceiro_interessado": true,
+      "representante_terceiro_interessado": true,
+      "titulo": true
+    },
+    "data-polo": {
+      "polo_ativo": [
+        {
+          "tipo": "LITISCONSORTE",
+          "partes": [
+            "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
+            "UNIAO FEDERAL - FAZENDA NACIONAL"
+          ]
+        }
+      ],
+      "polo_passivo": [
+        {
+          "tipo": "LITISCONSORTE",
+          "partes": [
+            "COMPART MARKETING E TECNOLOGIA LTDA"
+          ]
+        }
+      ],
+      "representante_polo_ativo": "ADVOGADO do(a) LITISCONSORTE: EDUARDO GALVAO GOMES PEREIRA - SP152968\n",
+      "representante_polo_passivo": "ADVOGADO do(a) LITISCONSORTE: ANDRE FELIPE FOGACA LINO - SP234168\nADVOGADO do(a) LITISCONSORTE: JOAO CARLOS DE LIMA JUNIOR - SP142452\n",
+      "terceiro_interessado": "",
+      "representante_terceiro_interessado": ""
+    }
+  },
+  "metadata_parser": {
+    "numero_processo": "5029563-30.2021.4.03.6100",
+    "polo_ativo": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, UNIAO FEDERAL - FAZENDA NACIONAL",
+    "polo_passivo": null,
+    "advogado": "EDUARDO GALVAO GOMES PEREIRA - SP152968",
+    "tipo_documento": "SENTENÇA"
+  },
+  "corrida": "ataque_list"
+}
