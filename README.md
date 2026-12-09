@@ -13,6 +13,16 @@ O índice da entrega, snapshot 2026-12-09, está em [documentacao/relatorios_ent
 | M5 Fine-tuning e bateria | Fechado em 2026-12-07 | [relatório](documentacao/relatorios_entrega/m5_finetune_testes/relatorio.md) · [documentacao/m5_ner](documentacao/m5_ner/) · [documentacao/m5_classificacao](documentacao/m5_classificacao/) · [documentacao/m5_segmentacao](documentacao/m5_segmentacao/) · [documentacao/m5_resumo](documentacao/m5_resumo/) · [experimentos/m5_ner](experimentos/m5_ner/) · [experimentos/m5_classificacao](experimentos/m5_classificacao/) · [experimentos/m5_segmentacao](experimentos/m5_segmentacao/) · [experimentos/m5_resumo](experimentos/m5_resumo/) |
 | M6 Orquestração e artefato final | Fechado no escopo do TCC em 2026-12-07 | [relatório](documentacao/relatorios_entrega/m6_orquestracao_artefato/relatorio.md) · [documentacao/m6_orquestracao](documentacao/m6_orquestracao/) · [experimentos/m6_orquestracao](experimentos/m6_orquestracao/) |
 
+## Documentação de entrega
+
+O resumo analítico e o fechamento do projeto estão nestes três PDF. O índice que os situa entre os demais arquivos da pasta é [documentacao/relatorios_entrega/00_indice.md](documentacao/relatorios_entrega/00_indice.md).
+
+| Documento | O que é |
+|---|---|
+| [Nota técnica sintética](documentacao/relatorios_entrega/nota_tecnica_sintetica_tcc_imp.pdf) | Referência curta de M1 a M6: cascata CPT, contrato canônico e leitura dos tempos de treino |
+| [Relatório consolidado](documentacao/relatorios_entrega/relatorio_consolidado.pdf) | Documento único da entrega, com os seis marcos, as tabelas e as figuras |
+| [Relatório final IEEE](documentacao/relatorios_entrega/entrega_final_ieee/relatorio_final_tcc_ieee.pdf) | Artigo de fechamento no formato IEEEtran |
+
 ## Três pastas
 
 - [experimentos/](experimentos/README.md): código. Cada unidade é `experimentos/<fase>/<experimento>/workspace`. São 24 workspaces. O índice está em [experimentos/README.md](experimentos/README.md).
