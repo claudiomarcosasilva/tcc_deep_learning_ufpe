@@ -2,7 +2,7 @@
 
 Data da leitura: 2026-11-09. Hardware de treino: RTX 5060 Ti, cerca de 15,5 GB, em `192.168.15.15`. O corpus citado é `resumo_experimentos/base_comum/adaptacao/corpos_125000/`, produzido por `novos_experimentos/base_comum/adaptacao/08_amostra_corpos.py`.
 
-O performer de resumo e de NER abaixo segue o contrato dos chats [Datasets de experimento](7f0f450b-466c-4afa-8f39-389c2ddd1e77) e [Pontos de experimento](7dfd16c5-9e82-462f-9943-939df18d9cb9): piso das três frases, alvo prata, corte por processo e F1 só onde existe span ouro.
+O performer de resumo e de NER abaixo segue o contrato dos chats Datasets de experimento e Pontos de experimento: piso das três frases, alvo prata, corte por processo e F1 só onde existe span ouro.
 
 ## Veredito
 

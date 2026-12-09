@@ -13,7 +13,7 @@ O Demiurgo só confere. `--executar` recusa a GPU de 6 GB.
 O manifesto precisa existir. Se `--conferir` disser que falta `receita_manifesto.json`, o dataset ainda não foi gerado: rode o `dataset_creator_bert_mlm.py` no Neuron e volte a este fluxo. Não gere o corpus aqui.
 
 ```bash
-cd /srv/refator/tcc_deep_learning_ufpe
+cd $TCC_REPO
 
 python3 novos_experimentos/base_comum/dapt_bert/treinar_dapt_bert.py \
   --tokenizador $TCC_DEPOSITO/m2_vocabulario/tokenizer/vocab_stjiris \
@@ -64,7 +64,7 @@ Na máquina alugada, deixe assim:
 /workspace/dapt/saida/
 ```
 
-No Neuron o repositório já está em `/srv/refator/tcc_deep_learning_ufpe`. Use os caminhos do passo 1 e pule a cópia.
+No Neuron o repositório já está em `$TCC_REPO`. Use os caminhos do passo 1 e pule a cópia.
 
 ## 3. Pacotes na GPU
 
@@ -206,7 +206,7 @@ Não rode em mais de uma GPU. O script não reparte o lote.
 
 ```bash
 ssh 192.168.15.15
-cd /srv/refator/tcc_deep_learning_ufpe
+cd $TCC_REPO
 export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 export TOKENIZERS_PARALLELISM=false
 tmux new -s dapt

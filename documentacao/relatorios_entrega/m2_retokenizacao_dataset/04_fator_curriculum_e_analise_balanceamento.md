@@ -1,6 +1,6 @@
 # M2 — Desdobramento 4: Fator de Curriculum e Análise de Balanceamento
 
-Este documento apresenta de forma **isolada, matemática e aplicada** o mecanismo composto que governa tanto o **balanceamento e a ordenação curricular dos *buckets*** ([`_motor_buckets_dataset.py`](../../../novos_experimentos/base_comum/dataset_creator/_motor_buckets_dataset.py)) quanto os **redutores fiéis de escala** ([`subamostrar_massa_fiel.py`](../../../novos_experimentos/base_comum/dataset_creator/subamostrar_massa_fiel.py)) sobre os recortes gerados em [`resumo_experimentos/base_comum/dataset_creator/`](../../../resumo_experimentos/base_comum/dataset_creator/deduplicacao/manifesto_deduplicacao.json) (`deduplicacao`, `dapt_mlm_455953`, `250000`, `200000`, `150000`, `50000` e `25000`).
+Este documento apresenta de forma **isolada, matemática e aplicada** o mecanismo composto que governa tanto o **balanceamento e a ordenação curricular dos *buckets*** ([`_motor_buckets_dataset.py`](../../../experimentos/m2_dataset/dataset_creator/workspace/novos_experimentos/base_comum/dataset_creator/_motor_buckets_dataset.py)) quanto os **redutores fiéis de escala** ([`subamostrar_massa_fiel.py`](../../../experimentos/m2_dataset/dataset_creator/workspace/novos_experimentos/base_comum/dataset_creator/subamostrar_massa_fiel.py)) sobre os recortes gerados em [`resumo_experimentos/base_comum/dataset_creator/`](../../../estatisticas/m2_dataset/dataset_creator/deduplicacao/manifesto_deduplicacao.json) (`deduplicacao`, `dapt_mlm_455953`, `250000`, `200000`, `150000`, `50000` e `25000`).
 
 ---
 
@@ -12,7 +12,7 @@ Em um corpus processual como o do PJe TRF3 (`1.041.566` documentos após segment
 - Um currículo ingênuo baseado só em comprimento empurraria todas as certidões para o início da época e todas as sentenças/acórdãos para o fim, induzindo ***Distribution Shift*** e quebra da premissa **I.I.D.**
 - Uma redução de escala aleatória ou desbalanceada destruiria classes raras da cauda longa ou faria um *smoke test* / TAPT menor treinar majoritariamente em minutas fáceis, gigantescas ou repetidas.
 
-Por isso, o módulo [`03_profiling_corpus.py`](../../../novos_experimentos/base_comum/dataset_creator/03_profiling_corpus.py) constrói um **sistema composto em 6 blocos independentes**, combinando comprimento, riqueza vocabular de Guiraud, densidade de conteúdo, temperatura inter-classe/intra-classe, projeção *water-filling* com Método dos Maiores Restos de Hamilton e estratificação 3D:
+Por isso, o módulo [`03_profiling_corpus.py`](../../../experimentos/m2_dataset/dataset_creator/workspace/novos_experimentos/base_comum/dataset_creator/03_profiling_corpus.py) constrói um **sistema composto em 6 blocos independentes**, combinando comprimento, riqueza vocabular de Guiraud, densidade de conteúdo, temperatura inter-classe/intra-classe, projeção *water-filling* com Método dos Maiores Restos de Hamilton e estratificação 3D:
 
 ```mermaid
 flowchart TD
@@ -31,7 +31,7 @@ flowchart TD
 
 ### Bloco 1 — Normalização por Postos Estável a Empates (`_ranks_normalizados`)
 
-Antes de combinar grandezas em escalas incompatíveis (tokens de `10` a `>160.000`, índice de Guiraud e razão lexical em `[0, 1]`), [`_ranks_normalizados`](../../../novos_experimentos/base_comum/dataset_creator/03_profiling_corpus.py#L479-L496) converte cada métrica $x$ em percentil médio de empates no intervalo $[0, 1]$:
+Antes de combinar grandezas em escalas incompatíveis (tokens de `10` a `>160.000`, índice de Guiraud e razão lexical em `[0, 1]`), [`_ranks_normalizados`](../../../experimentos/m2_dataset/dataset_creator/workspace/novos_experimentos/base_comum/dataset_creator/03_profiling_corpus.py#L479-L496) converte cada métrica $x$ em percentil médio de empates no intervalo $[0, 1]$:
 
 $$r(x_i) = \frac{i_{\text{ini}} + i_{\text{fim}}}{2(N - 1)} \in [0, 1]$$
 
@@ -43,7 +43,7 @@ onde $[i_{\text{ini}}, i_{\text{fim}}]$ é o intervalo de índices ordenados ocu
 
 ### Bloco 2 — Fator Composto de Curriculum (`score_dificuldade` e `faixa_curriculum`)
 
-Em [`anexar_curriculum_global`](../../../novos_experimentos/base_comum/dataset_creator/03_profiling_corpus.py#L499-L520), o fator de dificuldade é definido como a combinação convexa de três dimensões normalizadas por posto:
+Em [`anexar_curriculum_global`](../../../experimentos/m2_dataset/dataset_creator/workspace/novos_experimentos/base_comum/dataset_creator/03_profiling_corpus.py#L499-L520), o fator de dificuldade é definido como a combinação convexa de três dimensões normalizadas por posto:
 
 $$\text{score\_dificuldade}(d) = 0{,}45 \cdot r(\text{tokens\_estimados\_mlm}_d) + 0{,}40 \cdot r(\text{guiraud\_doc}_d) + 0{,}15 \cdot r(\text{razao\_conteudo\_gt3}_d)$$
 
@@ -61,7 +61,7 @@ Em seguida, aplica-se um segundo ranqueamento (`percentil_dificuldade_global = _
 
 ### Bloco 3 — Balanceamento Inter-Classe (`03_profiling_corpus.py` e `_calcular_pesos_interclasse`)
 
-O código isola quatro formulações complementares para definir o peso de cada classe documental $c$, registradas em `perfil_classes.json` e selecionáveis em [`_calcular_pesos_interclasse`](../../../novos_experimentos/base_comum/dataset_creator/_motor_buckets_dataset.py#L472-L538):
+O código isola quatro formulações complementares para definir o peso de cada classe documental $c$, registradas em `perfil_classes.json` e selecionáveis em [`_calcular_pesos_interclasse`](../../../experimentos/m2_dataset/dataset_creator/workspace/novos_experimentos/base_comum/dataset_creator/_motor_buckets_dataset.py#L472-L538):
 
 1. **Temperatura autoral Guiraud-Heaps (`probabilidades_de_classe` / estratégia `guiraud_perfil`):** projeta a riqueza da classe via **Lei de Heaps** ($\beta_H = 0,52$) e pondera volume ($\alpha = 0,6$), riqueza ($\beta = 0,8$) e substância mediana ($\gamma = 0,4$):
    $$N_{\text{proj}, c} = N_{\text{med}, c}\cdot s_c, \quad V_{\text{proj}, c} = V_{\text{med}, c}\cdot s_c^{0,52}, \quad R_c = \frac{V_{\text{proj}, c}}{\sqrt{N_{\text{proj}, c}}}$$
@@ -94,7 +94,7 @@ Dentro de cada classe documental, três mecanismos evitam selecionar "sempre o m
 
 ### Bloco 5 — Redução Fiel de Escala: *Water-Filling* + Hamilton + Estratificação 3D (`subamostrar_massa_fiel.py`)
 
-Para extrair uma subamostra de tamanho arbitrário $M < N$ (como `250k`, `150k` ou `25k` a partir dos `455.953` únicos), [`subamostrar_massa_fiel.py`](../../../novos_experimentos/base_comum/dataset_creator/subamostrar_massa_fiel.py#L915-L1170) opera em **dois níveis em cascata**:
+Para extrair uma subamostra de tamanho arbitrário $M < N$ (como `250k`, `150k` ou `25k` a partir dos `455.953` únicos), [`subamostrar_massa_fiel.py`](../../../experimentos/m2_dataset/dataset_creator/workspace/novos_experimentos/base_comum/dataset_creator/subamostrar_massa_fiel.py#L915-L1170) opera em **dois níveis em cascata**:
 
 1. **Nível Macro — Projeção *Water-Filling* + Maiores Restos de Hamilton (`alocar_cotas_hamilton`):**
    - Impõe limite inferior $l_c = \min(n_c, 1)$ (piso unitário) e teto $u_c = n_c$ para **garantir que `100%` dos `139` tipos sobrevivam em qualquer escala**.
@@ -110,20 +110,20 @@ Para extrair uma subamostra de tamanho arbitrário $M < N$ (como `250k`, `150k` 
 
 ### Bloco 6 — Particionamento em Buckets e Mistura Curricular (`_motor_buckets_dataset.py`)
 
-Na construção dos *shards* binários (`buckets_treino/`), [`construir_buckets`](../../../novos_experimentos/base_comum/dataset_creator/_motor_buckets_dataset.py#L789-L915) resolve o conflito entre *Curriculum Learning* e convergência estocástica I.I.D.:
+Na construção dos *shards* binários (`buckets_treino/`), [`construir_buckets`](../../../experimentos/m2_dataset/dataset_creator/workspace/novos_experimentos/base_comum/dataset_creator/_motor_buckets_dataset.py#L789-L915) resolve o conflito entre *Curriculum Learning* e convergência estocástica I.I.D.:
 
 1. **Zero Data Leakage por `processo_id`:** treino e validação jamais compartilham documentos do mesmo processo.
 2. **Distribuição em Zigue-Zague (*Boustrophedon*) Intra-Classe:** dentro de cada classe ordenada por `(score_dificuldade, guiraud_doc, nome_do_arquivo)`, os documentos são distribuídos pelos $K=8$ buckets alternando sentido crescente e decrescente com deslocamento por índice de classe `c_idx`. Resultado: **todos os 8 buckets mantêm `TV_tipo` entre `0,00075` e `0,00093` frente à massa deduplicada** (ninguém fica só com atos ou só com sentenças).
 3. **Ordenação Interna `mista_adaptativa` (`FRACAO_WARMUP_MISTA = 0,15`):**
    - Os primeiros **`15%`** de cada bucket operam como aquecimento estratificado por classe ordenado pelos menores `score_dificuldade` (concentrando `44,3%` de faixa `facil` nos `bucket_000` e `bucket_001`).
-   - Os **`85%`** restantes passam por [`_intercalar_contraste_informacional`](../../../novos_experimentos/base_comum/dataset_creator/_motor_buckets_dataset.py#L679-L735): alternam documentos **densos** e **leves** de tipos distintos após embaralhamento local em janelas de `8`, amortecendo a variância de gradiente entre passos.
+   - Os **`85%`** restantes passam por [`_intercalar_contraste_informacional`](../../../experimentos/m2_dataset/dataset_creator/workspace/novos_experimentos/base_comum/dataset_creator/_motor_buckets_dataset.py#L679-L735): alternam documentos **densos** e **leves** de tipos distintos após embaralhamento local em janelas de `8`, amortecendo a variância de gradiente entre passos.
    - *(Para o formato físico desses shards `np.memmap`, os contratos `.bin`/`.len`/`.spans`/`.meta.json`, os Virtual Epoch Schedules `.npy` e sua inspiração em MosaicML MDS / MosaicBERT / Megatron-LM, consulte [05_pre_tokenizacao_e_shards.md](05_pre_tokenizacao_e_shards.md)).*
 
 ---
 
 ## 3. Auditoria Empírica das Reduções em `dataset_creator/` (`455.953 → 250k..25k`)
 
-Os resultados abaixo provêm diretamente de `auditoria_distribuicao.tv_por_dimensao` em cada `manifesto.json` e de `bert_profiling.json` nas pastas [`dapt_mlm_250000`](../../../resumo_experimentos/base_comum/dataset_creator/dapt_mlm_250000/manifesto.json) a [`dapt_mlm_25000`](../../../resumo_experimentos/base_comum/dataset_creator/dapt_mlm_25000/manifesto.json) (geradas em `2026-12-01` com `seed=42`, `faltantes=0`, `modo_distribuicao: proporcional`, `estrategia_intra: estratificada_proporcional`).
+Os resultados abaixo provêm diretamente de `auditoria_distribuicao.tv_por_dimensao` em cada `manifesto.json` e de `bert_profiling.json` nas pastas [`dapt_mlm_250000`](../../../estatisticas/m2_dataset/dataset_creator/dapt_mlm_250000/manifesto.json) a [`dapt_mlm_25000`](../../../estatisticas/m2_dataset/dataset_creator/dapt_mlm_25000/manifesto.json) (geradas em `2026-12-01` com `seed=42`, `faltantes=0`, `modo_distribuicao: proporcional`, `estrategia_intra: estratificada_proporcional`).
 
 ### 3.1. Paridade Multidimensional (`TVD` em 11 Dimensões contra `455.953`)
 

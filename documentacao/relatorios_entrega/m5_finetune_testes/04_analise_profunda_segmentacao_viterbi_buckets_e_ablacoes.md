@@ -1,8 +1,8 @@
 # M5.4 — Análise Profunda de Segmentação Estrutural (`3-Estados Denso`): Formato `np.memmap`, Reacerto de *Buckets* (`v1 → v2`), Viterbi Monotônico ($0 \to 1 \to 2$) e Confronto de Ablações
 
-Este documento consolida e aprofunda a frente de **Segmentação Estrutural de Peças Processuais** no módulo **M5 (`Fine-Tuning e Testes`)**, reunindo as especificações de `docs/experimentos/segmentacao/finetune/` (a fonte ficou no repositório de laboratório), os metadados físicos dos *shards* em [`resumo_experimentos/segmentacao/buckets_cnj20/`](../../../resumo_experimentos/segmentacao/buckets_cnj20/) e toda a telemetria e predições de teste cego (`n = 25.002` documentos) de [`resumo_experimentos/segmentacao/finetune/modelos_treinados/`](../../../resumo_experimentos/segmentacao/finetune/modelos_treinados/).
+Este documento consolida e aprofunda a frente de **Segmentação Estrutural de Peças Processuais** no módulo **M5 (`Fine-Tuning e Testes`)**, reunindo as especificações de `docs/experimentos/segmentacao/finetune/` (a fonte ficou no repositório de laboratório), os metadados físicos dos *shards* em [`resumo_experimentos/segmentacao/buckets_cnj20/`](../../../estatisticas/m5_segmentacao/dataset_cnj20/buckets_cnj20/) e toda a telemetria e predições de teste cego (`n = 25.002` documentos) de [`resumo_experimentos/segmentacao/finetune/modelos_treinados/`](../../../estatisticas/m5_segmentacao/finetune/modelos_treinados/).
 
-Para execução interativa no Google Colab com geração dinâmica de tabelas `pandas`, box plots, curvas de tolerância, testes exatos de McNemar e todas as figuras, abra o notebook autocontido [`analise_segmentacao_finetune_colab.ipynb`](analise_segmentacao_finetune_colab.ipynb).
+Para execução interativa no Google Colab com geração dinâmica de tabelas `pandas`, box plots, curvas de tolerância, testes exatos de McNemar e todas as figuras, abra o notebook autocontido [`analise_segmentacao_finetune_colab.ipynb`](../notebooks/analise_segmentacao_finetune_colab.ipynb).
 
 ---
 
@@ -17,12 +17,12 @@ flowchart LR
 ```
 
 ### 1.1 Contrato do Dataset `dataset_cnj20` (`SEG-D01`)
-Conforme registrado em [`manifesto_segmentacao_cnj20.json`](../../../resumo_experimentos/segmentacao/dataset_cnj20/manifesto_segmentacao_cnj20.json):
+Conforme registrado em [`manifesto_segmentacao_cnj20.json`](../../../estatisticas/m5_segmentacao/dataset_cnj20/manifesto_segmentacao_cnj20.json):
 - **Particionamento disjunto estrito por `CNJ-20`:** `250.000` documentos válidos provenientes de `90.401` processos únicos (`199.996` treino / `72.319` CNJ-20; `25.002` validação / `9.041` CNJ-20; `25.002` teste / `9.041` CNJ-20), com **`0` colisões de processo** entre splits e Distância de Variação Total ($TV$) `0,001065` em `tipo_documento` (`train` vs `test`).
 - **Texto plano limpo (`sem_marcas_no_texto: true`):** nenhuma tag artificial (`[CABECALHO]`, `[CORPO]`, `[ASSINATURA_RODAPE]`) é inserida no texto; o modelo aprende exclusivamente a partir de fronteiras contínuas em caracteres (`fronteiras_char = {"corpo": c1, "assinatura": c2}`) alinhadas com `0` desalinhamentos e `0` lacunas residuais.
 
 ### 1.2 Formato Binário `np.memmap` por Shard (`02_gerar_buckets_segmentacao.py`)
-Para evitar gargalo de CPU/RAM durante 3 épocas sobre centenas de milhões de tokens, [`02_gerar_buckets_segmentacao.py`](../../../novos_experimentos/segmentacao/dataset_segmentacao_cnj20/02_gerar_buckets_segmentacao.py) converte o texto e as fronteiras em **8 vetores binários mapeados em disco (`np.memmap`)** sincronizados por índice de janela dentro de cada shard `bucket_NNN`:
+Para evitar gargalo de CPU/RAM durante 3 épocas sobre centenas de milhões de tokens, [`02_gerar_buckets_segmentacao.py`](../../../experimentos/m5_segmentacao/dataset_cnj20/workspace/novos_experimentos/segmentacao/dataset_segmentacao_cnj20/02_gerar_buckets_segmentacao.py) converte o texto e as fronteiras em **8 vetores binários mapeados em disco (`np.memmap`)** sincronizados por índice de janela dentro de cada shard `bucket_NNN`:
 
 | Arquivo no Shard (`bucket_NNN.*`) | `dtype` / Shape | Conteúdo e Função Operacional |
 | :--- | :---: | :--- |
@@ -70,7 +70,7 @@ O vocabulário estendido do **`STJ-IRIS (67.212)`** reduz a carga total em **`-2
 
 ## 3. Importância do *Sequence Labeling* Monotônico de 3 Estados e Decodificação Viterbi ($0 \to 1 \to 2$)
 
-Em uma peça judicial válida, as macro-seções formam obrigatoriamente uma partição contígua não regressiva: `CABECALHO (0)` antecede `CORPO (1)`, que antecede `ASSINATURA (2)`. Ao formular o problema como **Rotulagem Densa em 3 Estados Contíguos** (`AutoModelForTokenClassification`, `num_labels = 3`, `CrossEntropyLoss(ignore_index=-100)` no treino) acoplada na inferência à função [`reconciliar_janelas_segmentacao`](../../../novos_experimentos/segmentacao/finetune/telemetria_segmentacao.py#L139) + [`viterbi_monotonico_3estados`](../../../novos_experimentos/segmentacao/finetune/telemetria_segmentacao.py#L34), obtêm-se três garantias decisivas:
+Em uma peça judicial válida, as macro-seções formam obrigatoriamente uma partição contígua não regressiva: `CABECALHO (0)` antecede `CORPO (1)`, que antecede `ASSINATURA (2)`. Ao formular o problema como **Rotulagem Densa em 3 Estados Contíguos** (`AutoModelForTokenClassification`, `num_labels = 3`, `CrossEntropyLoss(ignore_index=-100)` no treino) acoplada na inferência à função [`reconciliar_janelas_segmentacao`](../../../experimentos/m5_segmentacao/finetune/workspace/novos_experimentos/segmentacao/finetune/telemetria_segmentacao.py#L139) + [`viterbi_monotonico_3estados`](../../../experimentos/m5_segmentacao/finetune/workspace/novos_experimentos/segmentacao/finetune/telemetria_segmentacao.py#L34), obtêm-se três garantias decisivas:
 
 1. **Reconciliação triangular de janelas sobrepostas (`stride = 64`):** um token próximo à borda direita de uma janela sofre truncamento de contexto futuro; por isso, `reconciliar_janelas_segmentacao` pondera cada log-probabilidade pelo peso triangular $w_k = \max(1, \min(d_{\text{esq}}, d_{\text{dir}}))$ indexado pela chave exata `(char_start, char_end)` (mantendo peso pleno nas extremidades absolutas do documento `j_idx == 0` e `j_idx == n_janelas - 1`).
 2. **Programação Dinâmica Monotônica em $O(T)$ sem parâmetros extras:** sobre o vetor de log-emissões $E_{t,s}$ do documento inteiro, `viterbi_monotonico_3estados` restringe as transições permitidas a $\{0\to 0,\; 0\to 1,\; 1\to 1,\; 1\to 2,\; 2\to 2\}$:

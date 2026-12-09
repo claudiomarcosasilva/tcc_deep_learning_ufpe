@@ -52,7 +52,7 @@ Conforme detalhado em [00_refundacao_corpus_ner_segmentacao_e_pipeline.md](00_re
 
 ## 2. Esclarecimento Metodológico: `Drain + TF-IDF` vs. `MinHash LSH`
 
-Embora o memorial arquitetural de 25 de novembro de 2026 ([00_memoria_arquitetural.md](../00_memoria_arquitetural.md)) mencionasse `MinHash LSH`, o módulo efetivamente implementado e executado no repositório ([`06_deduplicacao_tfidf_template.py`](../../../novos_experimentos/base_comum/dataset_creator/06_deduplicacao_tfidf_template.py)) empregou **Template Masking inspirado em Drain (He et al., IEEE ICWS 2017) + TF-IDF L2 intra-classe + interpolação `corpo × cabecalho`**:
+Embora o memorial arquitetural de 25 de novembro de 2026 ([00_memoria_arquitetural.md](../00_memoria_arquitetural.md)) mencionasse `MinHash LSH`, o módulo efetivamente implementado e executado no repositório ([`06_deduplicacao_tfidf_template.py`](../../../experimentos/m2_dataset/dataset_creator/workspace/novos_experimentos/base_comum/dataset_creator/06_deduplicacao_tfidf_template.py)) empregou **Template Masking inspirado em Drain (He et al., IEEE ICWS 2017) + TF-IDF L2 intra-classe + interpolação `corpo × cabecalho`**:
 
 - **Por que `Drain + TF-IDF` é superior ao `MinHash LSH` no PJe:** o `MinHash LSH` (Broder, 1997; Lee et al., ACL 2022) detecta quase-duplicatas via *n*-gramas aleatórios em texto livre da web. Em sistemas processuais eletrônicos, atos ordinatórios, certidões de trânsito em julgado e intimações comportam-se como **logs estruturados** com variáveis dinâmicas (CNJ, CPF, CNPJ, OAB, datas, valores e partes embutidos em templates fixos). O *Template Masking* (`REGRAS_BASE_COMUNS` + `REGRAS_CABECALHO_PJE` preservando placeholders `<...>`) normaliza esses slots e o *leader clustering* intra-classe em blocos (`2.000`, limiar `0,8`) elimina redundâncias sem misturar tipos documentais distintos.
 - **Execução auditada (`manifesto_deduplicacao.json`, `2026-11-24`, `7.885,36 s`):** após `auditoria_morfologica` (`75,93%` redundância morfológica), `tfidf_corpo` comprimiu `1.040.778` docs para `348.638` templates (`66,50%`), `tfidf_cabecalho` comprimiu `1.028.669` para `75.441` (`92,67%`) e a `interpolacao` produziu **`455.953` documentos únicos** (`139` tipos, `104.254` processos únicos, fator **`2,28×`**) — atendendo o teto `< 500.000`. O desvio estrutural ($\text{TV}_{\text{tipo}} = 0,232433$) confirma a poda de minutas repetitivas (`_atoordinatorio` caiu `-53.692` docs frente à projeção proporcional) e a valorização relativa de `_despacho` (`16,85% → 23,85%`), `_decisao` (`12,72% → 18,02%`), `_sentenca` (`9,26% → 15,05%`) e `_acordao` (`3,70% → 7,03%`).
@@ -61,7 +61,7 @@ Embora o memorial arquitetural de 25 de novembro de 2026 ([00_memoria_arquitetur
 
 ## 3. Retokenização Cased e Inicialização Informada de Embeddings
 
-Conforme detalhado em [01_retokenizacao_e_expansao_vocabulario.md](01_retokenizacao_e_expansao_vocabulario.md) e implementado em [`scripts_experimentos/preparacao_modelo/01..04_*.py`](../../../scripts_experimentos/preparacao_modelo/03_estender_vocabulario.py), `BERTimbau-large` e `STJ-IRIS` partiam de **`29.794` peças** (`25.884` unidades semânticas) e fertilidade *cased* de **`2,0566` tokens/palavra** (`249,0` palavras em `512` tokens).
+Conforme detalhado em [01_retokenizacao_e_expansao_vocabulario.md](01_retokenizacao_e_expansao_vocabulario.md) e implementado em [`scripts_experimentos/preparacao_modelo/01..04_*.py`](../../../experimentos/m2_dataset/dataset_creator/workspace/scripts_experimentos/preparacao_modelo/03_estender_vocabulario.py), `BERTimbau-large` e `STJ-IRIS` partiam de **`29.794` peças** (`25.884` unidades semânticas) e fertilidade *cased* de **`2,0566` tokens/palavra** (`249,0` palavras em `512` tokens).
 
 | Tokenizador Avaliado | Vocabulário | Tokens / Palavra | Variação | Palavras em `512` |
 |---|---:|---:|---:|---:|
@@ -76,7 +76,7 @@ As `15.001` novas unidades semânticas (`>= 4` letras, `>= 20` ocorrências no c
 
 ## 4. Invariância Distribucional das Subamostras e *Total Variation Distance* (`TVD`)
 
-A partir de `corpus_deduplicado` (`455.953`), [`subamostrar_massa_fiel.py`](../../../novos_experimentos/base_comum/dataset_creator/subamostrar_massa_fiel.py) empregou alocação por ***water-filling* com piso unitário (`1`) + Método dos Maiores Restos de Hamilton** e estratificação multidimensional `(faixa_curriculum, classe_densidade, bucket_mlm_64)`, preservando **todas as `139 / 139` classes** e `faltantes = 0` ([02_deduplicacao_drain_tfidf_e_invariancia_tvd.md](02_deduplicacao_drain_tfidf_e_invariancia_tvd.md)). Medida pela Distância de Variação Total ($\text{TV}(P, Q) = \frac{1}{2} \sum_{k \in \mathcal{K}} |P(k) - Q(k)|$):
+A partir de `corpus_deduplicado` (`455.953`), [`subamostrar_massa_fiel.py`](../../../experimentos/m2_dataset/dataset_creator/workspace/novos_experimentos/base_comum/dataset_creator/subamostrar_massa_fiel.py) empregou alocação por ***water-filling* com piso unitário (`1`) + Método dos Maiores Restos de Hamilton** e estratificação multidimensional `(faixa_curriculum, classe_densidade, bucket_mlm_64)`, preservando **todas as `139 / 139` classes** e `faltantes = 0` ([02_deduplicacao_drain_tfidf_e_invariancia_tvd.md](02_deduplicacao_drain_tfidf_e_invariancia_tvd.md)). Medida pela Distância de Variação Total ($\text{TV}(P, Q) = \frac{1}{2} \sum_{k \in \mathcal{K}} |P(k) - Q(k)|$):
 
 - **`250k` (`1,82×` vs dedup):** $\text{TV}_{\text{tipo}} = \mathbf{0,000169}$ (resíduo máximo `0,0034 pp`, `90.401` processos únicos).
 - **`200k` (`2,28×` vs dedup):** $\text{TV}_{\text{tipo}} = \mathbf{0,000254}$ (resíduo máximo `0,0054 pp`, `83.760` processos únicos).
@@ -90,7 +90,7 @@ Entre subamostras adjacentes (`250k↔200k`, `250k↔150k`, etc.), $\text{TV}_{\
 
 ## 5. Salto Multi-Arquitetura (`IEOT`), Riqueza de Guiraud e Família de Buckets `np.memmap`
 
-Conforme detalhado em [03_profiling_ieot_curriculum_e_buckets.md](03_profiling_ieot_curriculum_e_buckets.md), o agregador [`03.1_profiling_corpus.py`](../../../novos_experimentos/base_comum/dataset_creator/03.1_profiling_corpus.py) mediu o ganho em três arquiteturas:
+Conforme detalhado em [03_profiling_ieot_curriculum_e_buckets.md](03_profiling_ieot_curriculum_e_buckets.md), o agregador [`03.1_profiling_corpus.py`](../../../experimentos/m2_dataset/dataset_creator/workspace/novos_experimentos/base_comum/dataset_creator/03.1_profiling_corpus.py) mediu o ganho em três arquiteturas:
 
 | Métrica / Arquitetura | `corpus_total` (Bruto `1,04M`) | `corpus_deduplicado` (`456k`) | Subamostra `150k` | Ganho / Efeito Prático |
 |---|---:|---:|---:|---|

@@ -20,14 +20,14 @@ Este documento apresenta, em **ordem cronológica**, a evolução metodológica 
 
 ## 1. Por que Heurísticas e Âncoras (`SEG-01`) São Insuficientes
 
-O script [`01_baseline_ancoras.py`](../../../../novos_experimentos/segmentacao/fronteira/01_baseline_ancoras.py) implementa o piso determinístico esperado antes de qualquer encoder neural:
+O script [`01_baseline_ancoras.py`](../../fronteira/workspace/novos_experimentos/segmentacao/fronteira/01_baseline_ancoras.py) implementa o piso determinístico esperado antes de qualquer encoder neural:
 - **Início de `CORPO`:** primeira linha iniciada por `"Vistos"`, `"VISTOS"`, `"RELATÓRIO"`, `"Relatório"`, `"Trata-se"` ou `"Cuida-se"`.
 - **Início de `ASSINATURA`:** última linha contendo `"Documento assinado eletronicamente"`, `"Assinado eletronicamente"`, `"Juiz Federal"`, `"Juíza Federal"`, `"Desembargador"` ou `"Desembargadora"`.
 - **Regra de descarte (`fallback`):** caso qualquer uma das duas marcas falte ou apareça invertida, o documento não recebe partição válida.
 
 *(Nota de contexto: conforme documentado no próprio cabeçalho de `SEG-01`, o experimento prévio com Sentence-BERT já havia demonstrado separação por layout com `k-NN = 0,8912`, porém sem capacidade de delimitar offsets de caractere.)*
 
-Aplicando [`01_baseline_ancoras.py`](../../../../novos_experimentos/segmentacao/fronteira/01_baseline_ancoras.py) diretamente sobre os **`25.002` documentos** do teste cego ([`dataset_cnj20/test.jsonl`](../../../../resumo_experimentos/segmentacao/dataset_cnj20/test.jsonl)), observa-se o abismo entre o piso simbólico e os encoders treinados:
+Aplicando [`01_baseline_ancoras.py`](../../fronteira/workspace/novos_experimentos/segmentacao/fronteira/01_baseline_ancoras.py) diretamente sobre os **`25.002` documentos** do teste cego (`dataset_cnj20/test.jsonl`), observa-se o abismo entre o piso simbólico e os encoders treinados:
 
 | Regime de Leitura sobre o Teste Cego (`N = 25.002`) | Documentos | `CORPO ±80` | `ASSINATURA ±80` | Ambas Fronteiras `±80` | `Span Exato` (match perfeito) |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -43,7 +43,7 @@ Aplicando [`01_baseline_ancoras.py`](../../../../novos_experimentos/segmentacao/
 
 ## 2. Engenharia do Dataset `dataset_cnj20` (`SEG-D01`): *Zero Leakage* e Estratificação
 
-O estágio [`01_preparar_dataset_segmentacao_cnj20.py`](../../../../novos_experimentos/segmentacao/dataset_segmentacao_cnj20/01_preparar_dataset_segmentacao_cnj20.py) gerou a massa canônica em [`resumo_experimentos/segmentacao/dataset_cnj20/`](../../../../resumo_experimentos/segmentacao/dataset_cnj20/) cruzando `dapt_mlm_250000` com `dados_experimentos/segmentados/posicoes` (ver [`manifesto_segmentacao_cnj20.json`](../../../../resumo_experimentos/segmentacao/dataset_cnj20/manifesto_segmentacao_cnj20.json)).
+O estágio [`01_preparar_dataset_segmentacao_cnj20.py`](../../dataset_cnj20/workspace/novos_experimentos/segmentacao/dataset_segmentacao_cnj20/01_preparar_dataset_segmentacao_cnj20.py) gerou a massa canônica em [`resumo_experimentos/segmentacao/dataset_cnj20/`](../../../../estatisticas/m5_segmentacao/dataset_cnj20/) cruzando `dapt_mlm_250000` com `dados_experimentos/segmentados/posicoes` (ver [`manifesto_segmentacao_cnj20.json`](../../../../estatisticas/m5_segmentacao/dataset_cnj20/manifesto_segmentacao_cnj20.json)).
 
 ### Garantias de integridade e isolamento
 - **Alinhamento geométrico integral:** `250.000` documentos lidos e `250.000` validados — **`0` duplicados**, **`0` posições ausentes**, **`0` desalinhamentos geométricos**, **`0` gaps ou bordas não residuais** e **`0` divergências de comprimento em caracteres**.
@@ -69,11 +69,11 @@ O estágio [`01_preparar_dataset_segmentacao_cnj20.py`](../../../../novos_experi
 
 ## 3. Engenharia de *Buckets* `np.memmap` (`SEG-D02`) e Auditoria do Bug em `old/`
 
-O gerador [`02_gerar_buckets_segmentacao.py`](../../../../novos_experimentos/segmentacao/dataset_segmentacao_cnj20/02_gerar_buckets_segmentacao.py) pré-tokeniza os `3` splits com `offset_mapping`, empacota em janelas deslizantes (`max_length = 512`, `stride = 64`, ordenamento `por_comprimento` em `8` *buckets* de treino + `2` de validação + `2` de teste) e grava os vetores `char_starts`, `char_ends`, `doc_idx`, `win_idx`, `labels` e `tem_fronteira` diretamente em disco via `np.memmap`.
+O gerador [`02_gerar_buckets_segmentacao.py`](../../dataset_cnj20/workspace/novos_experimentos/segmentacao/dataset_segmentacao_cnj20/02_gerar_buckets_segmentacao.py) pré-tokeniza os `3` splits com `offset_mapping`, empacota em janelas deslizantes (`max_length = 512`, `stride = 64`, ordenamento `por_comprimento` em `8` *buckets* de treino + `2` de validação + `2` de teste) e grava os vetores `char_starts`, `char_ends`, `doc_idx`, `win_idx`, `labels` e `tem_fronteira` diretamente em disco via `np.memmap`.
 
 ### 3.1 O Incidente `old/` e o Papel Decisivo do Smoke Test
 
-Na primeira geração preliminar dos *buckets* (registrada em [`dataset_segmentacao_cnj20/experimento_02.jsonl`](../../../../resumo_experimentos/segmentacao/dataset_segmentacao_cnj20/experimento_02.jsonl) às `2026-12-01T11:54:29Z`), cada modelo possuía apenas `289k–304k` janelas de treino (`289.298` `stjiris`, `293.950` `bertimbau_large`, `304.270` `stjiris_desotimizado`), indicando redução inicial de `7,33%`. Os *smoke tests* executados logo depois às `13:34 UTC` (hoje preservados para auditoria em [`modelos_treinados/old/`](../../../../resumo_experimentos/segmentacao/finetune/modelos_treinados/old/)) revelaram imediatamente uma **anomalia severa na fronteira de `ASSINATURA`**:
+Na primeira geração preliminar dos *buckets* (registrada em [`dataset_segmentacao_cnj20/experimento_02.jsonl`](../../../../estatisticas/m5_segmentacao/dataset_cnj20/experimento_02.jsonl) às `2026-12-01T11:54:29Z`), cada modelo possuía apenas `289k–304k` janelas de treino (`289.298` `stjiris`, `293.950` `bertimbau_large`, `304.270` `stjiris_desotimizado`), indicando redução inicial de `7,33%`. Os *smoke tests* executados logo depois às `13:34 UTC` (hoje preservados para auditoria em `modelos_treinados/old/`) revelaram imediatamente uma **anomalia severa na fronteira de `ASSINATURA`**:
 
 | Indicador no Teste Cego (`n = 25.002`) | Smoke `v1` (`old/seg_smoke_stjiris`) | Smoke `v2` Oficial (`seg_smoke_stjiris`) | Causa Diagnóstica |
 | --- | ---: | ---: | --- |
@@ -142,7 +142,7 @@ Durante a prospecção do projeto, cinco formulações alternativas foram contra
 
 ### 4.2 Formulação `3-Estados Denso` e Reconciliação Triangular
 
-Cada encoder (`AutoModelForTokenClassification`, `num_labels = 3`) é otimizado no treino com `CrossEntropyLoss(ignore_index = -100)` sobre tokens válidos (`[CLS]`, `[SEP]` e `[PAD]` mascarados). Como documentos longos atravessam múltiplas janelas de `512` tokens (`stride = 64`), a função `reconciliar_janelas_segmentacao()` em [`telemetria_segmentacao.py`](../../../../novos_experimentos/segmentacao/finetune/telemetria_segmentacao.py#L139-L260) agrega as log-probabilidades de todas as janelas sobrepostas para cada par único `(char_start, char_end)` usando **peso triangular**:
+Cada encoder (`AutoModelForTokenClassification`, `num_labels = 3`) é otimizado no treino com `CrossEntropyLoss(ignore_index = -100)` sobre tokens válidos (`[CLS]`, `[SEP]` e `[PAD]` mascarados). Como documentos longos atravessam múltiplas janelas de `512` tokens (`stride = 64`), a função `reconciliar_janelas_segmentacao()` em [`telemetria_segmentacao.py`](../../finetune/workspace/novos_experimentos/segmentacao/finetune/telemetria_segmentacao.py#L139-L260) agrega as log-probabilidades de todas as janelas sobrepostas para cada par único `(char_start, char_end)` usando **peso triangular**:
 
 $$w_k = \max\big(1,\ \min(d_{\text{esq},k},\ d_{\text{dir},k})\big)$$
 
@@ -165,7 +165,7 @@ Na prática sobre os `25.002` documentos de teste, o `argmax` cru ainda produz *
 
 ### 4.4 Posição Técnica sobre a Ablação *Label Shift* (`SEG-08`, Malik et al., 2022)
 
-O script [`05_treinar_avaliar_segmentacao.py`](../../../../novos_experimentos/segmentacao/finetune/05_treinar_avaliar_segmentacao.py) já contém implementada a ablação `--usar-label-shift` (cabeça binária auxiliar inspirada em Malik et al., NLLP/EMNLP 2022, com `lambda_shift = 0,5`, `pos_weight_shift = 15,0` e `peso_shift_viterbi = 1,0` somado aos arcos `0 → 1` e `1 → 2`). Contudo, após os resultados de `SEG-05..07`, **a execução completa de `SEG-08` tornou-se cientificamente redundante neste ciclo** por três evidências empíricas objetivas:
+O script [`05_treinar_avaliar_segmentacao.py`](../../finetune/workspace/novos_experimentos/segmentacao/finetune/05_treinar_avaliar_segmentacao.py) já contém implementada a ablação `--usar-label-shift` (cabeça binária auxiliar inspirada em Malik et al., NLLP/EMNLP 2022, com `lambda_shift = 0,5`, `pos_weight_shift = 15,0` e `peso_shift_viterbi = 1,0` somado aos arcos `0 → 1` e `1 → 2`). Contudo, após os resultados de `SEG-05..07`, **a execução completa de `SEG-08` tornou-se cientificamente redundante neste ciclo** por três evidências empíricas objetivas:
 1. **`ASSINATURA` já atingiu o teto absoluto (`1,00000`):** `25.002` de `25.002` documentos com `0` caracteres de erro em todos os três modelos base (`1 → 2` já saturado em `100%`).
 2. **`CORPO` já opera em `99,66%–99,69%` (`±80`) e `99,01%–99,04%` (`0 chars exato`):** margem restante inferior a `0,35 pp`.
 3. **Núcleo irredutível consensual:** dos `78–98` erros (`>80 chars`) por modelo, **`56` documentos falham simultaneamente nos 3 backbones distintos** (sobretudo `_termodeaudiencia`, `_certidao` e `_decisao` de estrutura atípica), indicando limite intrínseco da rotulação de referência (*label noise* / ambiguidade estrutural), não ausência de sinal de transição na cabeça classificadora.

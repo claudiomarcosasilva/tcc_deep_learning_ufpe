@@ -39,7 +39,7 @@ Antes de treinar qualquer modelo ou executar *smokes*, foram executadas avaliaç
 ### Por que `BIOES` é o melhor formato possível para o NER processual
 - Comparado ao `IO` (incapaz de separar entidades adjacentes do mesmo tipo, como dois autores ou dois advogados listados em sequência no cabeçalho do PJe) e ao `BIO` tradicional (no qual o término de uma entidade composta só é inferido implicitamente quando surge `O` ou novo `B-`), o esquema **`BIOES`** (*Begin / Inside / Outside / End / Single*) **ancora explicitamente as duas bordas** de entidades multi-palavra (`B-...` na abertura, `E-...` no fechamento) e isola entidades unitárias em tag dedicada (`S-...`).
 - Em peças jurídicas em que `ADVOGADO`, `OAB`, `POLO_ATIVO` e `ORGAO_JULGADOR` aparecem colados em blocos densos de cabeçalho ou qualificação, a supervisão explícita de `E-` reduz ambiguidade de limite (*exact span matching*).
-- Sobre as **11 classes de entidade** do PJe, foram observadas **`40` tags válidas** ([`label_map.json`](../../../../resumo_experimentos/ner/bioes_buckets/stjiris/label_map.json)): `O` (1), `B-/I-/E-` para todas as `11` classes ($3 \times 11 = 33$) e `S-` para as `6` classes que ocorrem em token lexical único (`OAB`, `POLO_ATIVO`, `POLO_PASSIVO`, `PRAZO`, `TERCEIRO`, `VALOR_CAUSA`), totalizando `1 + 33 + 6 = 40`.
+- Sobre as **11 classes de entidade** do PJe, foram observadas **`40` tags válidas** (`label_map.json`): `O` (1), `B-/I-/E-` para todas as `11` classes ($3 \times 11 = 33$) e `S-` para as `6` classes que ocorrem em token lexical único (`OAB`, `POLO_ATIVO`, `POLO_PASSIVO`, `PRAZO`, `TERCEIRO`, `VALOR_CAUSA`), totalizando `1 + 33 + 6 = 40`.
 
 ### Papel crítico do `ViterbiBIOES` (`40 × 40`)
 Em predições independentes por token (*argmax* cru), surgem transições sintaticamente impossíveis (ex.: `O → I-POLO_ATIVO` ou `B-ADVOGADO → E-OAB`):
@@ -52,7 +52,7 @@ Em predições independentes por token (*argmax* cru), surgem transições sinta
 ## 3. Preparação (`bioes_cnj20`) e Distribuição Detalhada dos *Buckets* (`bioes_buckets`)
 
 ### 3.1 Saneamento, *Zero Leakage* por `CNJ-20` e Balanceamento (`30/11 08:29 UTC`)
-Consolidado em `01_reorganizar_bioes_cnj20.py` ([`manifesto_bioes_cnj20.json`](../../../../resumo_experimentos/ner/bioes_cnj20/manifesto_bioes_cnj20.json)):
+Consolidado em `01_reorganizar_bioes_cnj20.py` ([`manifesto_bioes_cnj20.json`](../../../../estatisticas/m5_ner/dataset_bioes_cnj20/bioes_cnj20/manifesto_bioes_cnj20.json)):
 - **Universo:** **`279.323` documentos** em **`75.310` processos CNJ-20 únicos** (`0` colisões entre splits, `0` quebras `BIOES`, `0` tags OOV).
 - **Splits:** `train_balanceado.jsonl` (**`109.007`** docs / `53.078` `CNJ-20`, elevando peças deduplicadas de `49,51% → 66,09%`, peças longas `>400` tokens de `31,19% → 43,41%` e entropia de tipos de `0,5440 → 0,5578`), `validation.jsonl` (**`27.824`** docs / `7.531` `CNJ-20`), `test.jsonl` (**`28.012`** docs / `7.531` `CNJ-20`) e `ids_cnj20_livres.jsonl` (**`128.243`** docs / `34.235` `CNJ-20` reservados para DAPT/TAPT sem vazamento).
 

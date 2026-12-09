@@ -1,6 +1,6 @@
 # M6 — Objetivo
 
-Encerrar o escopo deste TCC na integração ponta a ponta dos 4 micro-modelos campeões ([`01_pipeline_4_modelos_pje.py`](../../../novos_experimentos/pipeline_completo/01_pipeline_4_modelos_pje.py)), emitindo um elemento JSON estruturado canônico por documento processado ([`run_150k/resposta.jsonl`](../../../resumo_experimentos/pipeline_completo/run_150k/resposta.jsonl)).
+Encerrar o escopo deste TCC na integração ponta a ponta dos 4 micro-modelos campeões ([`01_pipeline_4_modelos_pje.py`](../../../experimentos/m6_orquestracao/pipeline/workspace/novos_experimentos/pipeline_completo/01_pipeline_4_modelos_pje.py)), emitindo um elemento JSON estruturado canônico por documento processado (`run_150k/resposta.jsonl`).
 
 O documento entra nos 3 encoders locais (`NER`, `Segmentação`, `Classificação` sobre `secoes.corpo`) e segue em paralelo via HTTP para o sumarizador `s5-nano` (`GGUF Q4_K_M`). A camada de **micro-RAG diferencial** ($t$ vs. $t-1$) e a integração na malha de simulação do **gêmeo digital de processo** ficam explicitamente delimitadas para o ciclo seguinte (fora do escopo entregue neste TCC).
 

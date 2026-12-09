@@ -2,7 +2,7 @@
 
 Este documento aprofunda a frente **NER (Named Entity Recognition)** do módulo **M5 (`Fine-Tuning e Testes`)**, consolidando em um único estudo quantitativo todos os artefactos experimentais de `resumo_experimentos/ner/finetune/modelos_treinados/`, dos sondagens zero-shot em `resumo_experimentos/ner/ner10_zeroshot_legal_resultado/`, `resumo_experimentos/ner/ner11_zeroshot_lener_base/` e `novos_experimentos/ner/zeroshot/`, além da especificação e trilha de código em `docs/experimentos/ner/finetune/` e `novos_experimentos/ner/finetune/`.
 
-Para reprodução interativa, ordenação das tabelas e re-renderização dinâmica de todos os box plots, curvas sobrepostas e extrapolações no Google Colab, abra o notebook autocontido [`analise_ner_finetune_colab.ipynb`](analise_ner_finetune_colab.ipynb).
+Para reprodução interativa, ordenação das tabelas e re-renderização dinâmica de todos os box plots, curvas sobrepostas e extrapolações no Google Colab, abra o notebook autocontido [`analise_ner_finetune_colab.ipynb`](../notebooks/analise_ner_finetune_colab.ipynb).
 
 ---
 
@@ -35,9 +35,9 @@ flowchart LR
 
 | Experimento | Modelo Base | Universo Avaliado | `F1 Papel PJe` | `Recall (Overlap)` | `Precisão (Overlap)` | `F1 Menção (Overlap)` | `F1 Menção (Exact)` | `F1 LeNER` | Predições Totais | Fonte Primária |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
-| **`NER-10`** | `legal-BERT-NER` | `27.932` docs (`BIOES test`) | **`0,0000`** | `0,6663` | `0,2933` | `0,4073` | `0,1258` | `0,0363` | `2.234.983` | [`ner10_zeroshot_legal_resultado/sonda.json`](../../../resumo_experimentos/ner/ner10_zeroshot_legal_resultado/sonda.json) |
-| **`NER-11`** | `LeNER-base` | `27.932` docs (`BIOES test`) | **`0,0000`** | `0,7997` | `0,3661` | `0,5023` | `0,1243` | `0,0348` | `2.707.797` | [`ner11_zeroshot_lener_base/sonda.json`](../../../resumo_experimentos/ner/ner11_zeroshot_lener_base/sonda.json) |
-| **`NER-01`** | `LeNER-large` (Full) | `198.048` docs (`consolidado`) | **`0,0000`** | `0,8398` | `0,2959` | `0,4376` | `0,2124` | `0,3677` | `4.898.740` | [`RELATORIO_PERFORMANCE_NER.md`](../../../experimentos/experimento_ner/descoberta_zero_shot/RELATORIO_PERFORMANCE_NER.md) |
+| **`NER-10`** | `legal-BERT-NER` | `27.932` docs (`BIOES test`) | **`0,0000`** | `0,6663` | `0,2933` | `0,4073` | `0,1258` | `0,0363` | `2.234.983` | `ner10_zeroshot_legal_resultado/sonda.json` |
+| **`NER-11`** | `LeNER-base` | `27.932` docs (`BIOES test`) | **`0,0000`** | `0,7997` | `0,3661` | `0,5023` | `0,1243` | `0,0348` | `2.707.797` | `ner11_zeroshot_lener_base/sonda.json` |
+| **`NER-01`** | `LeNER-large` (Full) | `198.048` docs (`consolidado`) | **`0,0000`** | `0,8398` | `0,2959` | `0,4376` | `0,2124` | `0,3677` | `4.898.740` | `RELATORIO_PERFORMANCE_NER.md` |
 
 Os números demonstram por que nenhum modelo zero-shot do ecossistema LeNER substitui o SFT: mesmo atingindo `83,98%` de recall textual parcial (`LeNER-large`), a precisão despenca para `29,59%–36,61%` e **a distinção funcional processual (`POLO_ATIVO` vs. `POLO_PASSIVO` vs. `ADVOGADO` vs. `TERCEIRO` vs. `MAGISTRADO`) é estritamente nula (`0,0`)**.
 

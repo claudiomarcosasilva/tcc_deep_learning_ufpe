@@ -1,6 +1,6 @@
 # M6 — Relatório de Orquestração e do Artefato Final
 
-**Estado do Marco:** **Fechado no escopo do TCC** *(2026-12-07)* — os **4 micro-modelos campeões de M5** foram integrados em um **orquestrador único** ([`01_pipeline_4_modelos_pje.py`](../../../novos_experimentos/pipeline_completo/01_pipeline_4_modelos_pje.py)) e validados em escala sobre **`44.298` processos distintos CNJ-20** do PJe-TRF3 ([`run_150k/resposta.jsonl`](../../../resumo_experimentos/pipeline_completo/run_150k/resposta.jsonl)), com **zero erros de execução**.
+**Estado do Marco:** **Fechado no escopo do TCC** *(2026-12-07)* — os **4 micro-modelos campeões de M5** foram integrados em um **orquestrador único** ([`01_pipeline_4_modelos_pje.py`](../../../experimentos/m6_orquestracao/pipeline/workspace/novos_experimentos/pipeline_completo/01_pipeline_4_modelos_pje.py)) e validados em escala sobre **`44.298` processos distintos CNJ-20** do PJe-TRF3 (`run_150k/resposta.jsonl`), com **zero erros de execução**.
 
 Os módulos de **micro-RAG diferencial** (consulta entre fases sucessivas), **gêmeo digital de processo** e malhas `SUPE`/`TOC` permanecem explicitamente delimitados como **projeto futuro consumidor** deste artefato canônico.
 
@@ -8,7 +8,7 @@ Os módulos de **micro-RAG diferencial** (consulta entre fases sucessivas), **g�
 
 ## 1. Arquitetura do Orquestrador Único (`01_pipeline_4_modelos_pje.py`)
 
-O script [`01_pipeline_4_modelos_pje.py`](../../../novos_experimentos/pipeline_completo/01_pipeline_4_modelos_pje.py) consolida, em um único processo Python (`Neuron`, GPU RTX 5060 Ti `16 GB VRAM` + servidor HTTP local para o decoder quantizado), a execução em cadeia dos 4 motores sobre um objeto transiente em memória (`DocumentoTransiente`), persistindo linha a linha em `resposta.jsonl` com retomada automática por `id`.
+O script [`01_pipeline_4_modelos_pje.py`](../../../experimentos/m6_orquestracao/pipeline/workspace/novos_experimentos/pipeline_completo/01_pipeline_4_modelos_pje.py) consolida, em um único processo Python (`Neuron`, GPU RTX 5060 Ti `16 GB VRAM` + servidor HTTP local para o decoder quantizado), a execução em cadeia dos 4 motores sobre um objeto transiente em memória (`DocumentoTransiente`), persistindo linha a linha em `resposta.jsonl` com retomada automática por `id`.
 
 ```mermaid
 flowchart LR
@@ -23,17 +23,17 @@ flowchart LR
 
 ### Contratos Implementados em `01_pipeline_4_modelos_pje.py`
 
-- **Seleção anti-viés por processo (`selecionar_processos_cnj20`):** varreu todos os **`1.042.907` arquivos** em `dados_experimentos/textos_limpos_total/`, descartou apenas `3` arquivos abaixo de `200` bytes e selecionou **1 peça aleatória (`seed=42`) por `CNJ-20` distinto**, resultando em **`114.168` processos únicos** catalogados em [`selecao_processos.meta.json`](../../../resumo_experimentos/pipeline_completo/run_150k/selecao_processos.meta.json).
+- **Seleção anti-viés por processo (`selecionar_processos_cnj20`):** varreu todos os **`1.042.907` arquivos** em `dados_experimentos/textos_limpos_total/`, descartou apenas `3` arquivos abaixo de `200` bytes e selecionou **1 peça aleatória (`seed=42`) por `CNJ-20` distinto**, resultando em **`114.168` processos únicos** catalogados em [`selecao_processos.meta.json`](../../../estatisticas/m6_orquestracao/pipeline/run_150k/selecao_processos.meta.json).
 - **Três encoders simultâneos na GPU local (`FP16`/autocast) + decoder `Q4_K_M` via HTTP:** `MotorNER`, `MotorSegmentacao` e `MotorClassificacao` operam juntos com baixa pegada (`< 3 GB` em FP16) e janelamento em lote (`batch_janelas=32`), executando em **`~58 ms` medianos somados por documento**, enquanto o decoder `GGUF Q4_K_M` (`2,55 GiB`) roda em servidor HTTP externo/local separado (a soma `6,72 GiB` refere-se à pegada em disco do stack completo, não à VRAM de treino).
 - **Concorrência assíncrona no resumo (`ThreadPoolExecutor` + `ClienteResumoS5`):** enquanto a GPU local processa os 3 encoders do próximo documento, múltiplas *threads* despacham o recorte `corpo` + `[TIPO: ...]` via HTTP (`openai` / `ollama`) para o `s5-nano-pje`, removendo `<think>` se presente e elevando a vazão global para **`~2,35 docs/s`** (`~7,6×` mais rápido que a soma sequencial pura das latências médias).
 - **Controle de abstenção na classificação:** o limiar padrão (`--limiar-confianca 0.25` e `--margem-empate 0.05`) marca predições ambíguas como `NAO_CLASSIFICADO` (`rejeitado=true`), preservando ainda o `top_k` completo para auditoria posterior.
-- **Versão Colab unificada:** o mesmo fluxo foi empacotado com interface **Gradio** e retomada incremental em [`pipeline_completo_4_modelos_colab.ipynb`](../../../novos_experimentos/pipeline_completo/pipeline_completo_4_modelos_colab.ipynb) (Google Drive ID documentado em [`links_download_cadernos.md`](../links_download_cadernos.md)).
+- **Versão Colab unificada:** o mesmo fluxo foi empacotado com interface **Gradio** e retomada incremental em [`pipeline_completo_4_modelos_colab.ipynb`](../../../experimentos/m6_orquestracao/pipeline/workspace/novos_experimentos/pipeline_completo/pipeline_completo_4_modelos_colab.ipynb) (Google Drive ID documentado em [`links_download_cadernos.md`](../links_download_cadernos.md)).
 
 ---
 
 ## 2. Telemetria Auditada da Execução em Escala (`run_150k/resposta.jsonl`)
 
-A bateria gravada em [`run_150k/`](../../../resumo_experimentos/pipeline_completo/run_150k/selecao_processos.meta.json) rodou continuamente em **2026-12-07** (`08:46:17` às `13:59:52 -03:00`, **`~5,23 horas`**), alcançando **`44.298` documentos CNJ-20 distintos válidos** (`132,44 MB`), com **`0` registros em `erros.jsonl` (`0` bytes)** e `1` última linha parcial (`44.299`, bytes nulos de interrupção controlada perfeitamente retomável pelo mecanismo de checkpoint `id`).
+A bateria gravada em [`run_150k/`](../../../estatisticas/m6_orquestracao/pipeline/run_150k/selecao_processos.meta.json) rodou continuamente em **2026-12-07** (`08:46:17` às `13:59:52 -03:00`, **`~5,23 horas`**), alcançando **`44.298` documentos CNJ-20 distintos válidos** (`132,44 MB`), com **`0` registros em `erros.jsonl` (`0` bytes)** e `1` última linha parcial (`44.299`, bytes nulos de interrupção controlada perfeitamente retomável pelo mecanismo de checkpoint `id`).
 
 ### 2.1 Desempenho e Saída por Estágio (`N = 44.298` documentos reais)
 
@@ -112,16 +112,16 @@ O registro real abaixo (amostrado em regime estacionário de `run_150k/resposta.
 
 | Motor | Checkpoint / Artefato em Produção | DAPT Pai (`M3`) | TAPT (`M4`) | Massa / Semente | Telemetria Completa |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Segmentação** | [`seg_stjiris/melhor_checkpoint`](../../../resumo_experimentos/segmentacao/finetune/modelos_treinados/seg_stjiris/telemetria_completa_treino.json) | `modelo_stj` (`67,2k`) | Dispensado (`M4`) | `199.996` docs (`seed=42`) | [`estatisticas_treino.md`](../estatisticas_treino.md) |
-| **NER** | [`ner_stjiris/melhor_checkpoint`](../../../resumo_experimentos/ner/finetune/modelos_treinados/ner_stjiris/resumo_treino_ner.json) | `modelo_stj` (`67,2k`) | Dispensado (`M4`) | `109.007` docs (`seed=42`) | [`estatisticas_treino.md`](../estatisticas_treino.md) |
-| **Classificação** | [`stjiris_tapt/melhor_checkpoint`](../../../resumo_experimentos/classificacao/tipo_fino/treino_completo_5060/stjiris_tapt/relatorio_experimento.json) | `modelo_stj` (`67,2k`) | `modelo_tapt_stj` (`50k` corpo) | `198.755` docs (`4` ép.) | [`estatisticas_treino.md`](../estatisticas_treino.md) |
-| **Resumo** | [`s5-nano-pje-resumo-Q4_K_M.gguf`](../../../resumo_experimentos/resumo/finetune/s5-nano-pje-resumo-Q4_K_M.gguf) | `—` (`Qwen3.5-4B` híbrido) | `—` (Destilação *black-box*) | `30.000` pares `DeepSeek` | [`estatisticas_treino.md`](../estatisticas_treino.md) |
+| **Segmentação** | [`seg_stjiris/melhor_checkpoint`](../../../estatisticas/m5_segmentacao/finetune/modelos_treinados/seg_stjiris/telemetria_completa_treino.json) | `modelo_stj` (`67,2k`) | Dispensado (`M4`) | `199.996` docs (`seed=42`) | [`estatisticas_treino.md`](../estatisticas_treino.md) |
+| **NER** | [`ner_stjiris/melhor_checkpoint`](../../../estatisticas/m5_ner/finetune/modelos_treinados/ner_stjiris/resumo_treino_ner.json) | `modelo_stj` (`67,2k`) | Dispensado (`M4`) | `109.007` docs (`seed=42`) | [`estatisticas_treino.md`](../estatisticas_treino.md) |
+| **Classificação** | [`stjiris_tapt/melhor_checkpoint`](../../../estatisticas/m5_classificacao/tipo_fino/treino_completo_5060/stjiris_tapt/relatorio_experimento.json) | `modelo_stj` (`67,2k`) | `modelo_tapt_stj` (`50k` corpo) | `198.755` docs (`4` ép.) | [`estatisticas_treino.md`](../estatisticas_treino.md) |
+| **Resumo** | `s5-nano-pje-resumo-Q4_K_M.gguf` | `—` (`Qwen3.5-4B` híbrido) | `—` (Destilação *black-box*) | `30.000` pares `DeepSeek` | [`estatisticas_treino.md`](../estatisticas_treino.md) |
 
 ---
 
 ## 5. Fronteira de Escopo — Projeto Futuro (Fora do TCC Atual)
 
-Conforme definido no memorial de 25 de novembro de 2026 e no contrato de fechamento deste marco, permanecem explicitamente reservados para o **ciclo / tese seguinte**, consumindo diretamente o JSON emitido por [`01_pipeline_4_modelos_pje.py`](../../../novos_experimentos/pipeline_completo/01_pipeline_4_modelos_pje.py):
+Conforme definido no memorial de 25 de novembro de 2026 e no contrato de fechamento deste marco, permanecem explicitamente reservados para o **ciclo / tese seguinte**, consumindo diretamente o JSON emitido por [`01_pipeline_4_modelos_pje.py`](../../../experimentos/m6_orquestracao/pipeline/workspace/novos_experimentos/pipeline_completo/01_pipeline_4_modelos_pje.py):
 
 1. **Micro-RAG diferencial entre fases consecutivas:** comparação estruturada entre a peça $t$ e o registro imediatamente anterior $t-1$ do mesmo `cnj20` para emissão dos campos `fase_anterior_consultada`, `delta` (entradas, revogações, controles satisfeitos/violados) e tagueamento de domínio (`jurídico-processual`, `médico-pericial`, `administrativo-previdenciário`, `controle interno` — van der Aalst, 2016; Park & van der Aalst, 2020; evitando RAG sobre histórico bruto conforme Liu et al., 2023).
 2. **Gêmeo digital de processo, `SUPE` e `TOC`:** malha de simulação de fluxos processuais alimentada pela massa `40k+` já processada.

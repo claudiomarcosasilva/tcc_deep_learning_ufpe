@@ -71,7 +71,11 @@ class _Adiado:
         return self._valor
 
     def __truediv__(self, outro):
-        return self._resolver() / outro
+        return _Adiado(lambda: self._resolver() / outro)
+
+    @property
+    def parent(self):
+        return _Adiado(lambda: self._resolver().parent)
 
     def __fspath__(self):
         return os.fspath(self._resolver())

@@ -240,21 +240,29 @@ def _decidir_recomendacao(resultados: list[dict[str, Any]]) -> dict[str, Any]:
 
 
 def parse_args() -> argparse.Namespace:
-    def_mod, def_ds, def_out = _defaults_caminhos()
     parser = argparse.ArgumentParser(
         description="Smoke test automatizado de VRAM e ETA do TAPT BERT na RTX 5060."
     )
-    parser.add_argument("--modelo", type=Path, default=def_mod)
+    parser.add_argument("--modelo", type=Path, default=None, help="Pasta do modelo base (padrão: $TCC_DEPOSITO/m3_dapt/dapt_bert/modelo_stj).")
     parser.add_argument("--tokenizador", type=Path, default=None)
-    parser.add_argument("--dataset", type=Path, default=def_ds)
-    parser.add_argument("--saida-relatorio", type=Path, default=def_out)
+    parser.add_argument("--dataset", type=Path, default=None, help="Pasta do dataset/buckets TAPT (padrão: $TCC_DEPOSITO/m4_tapt/tapt_classificacao).")
+    parser.add_argument("--saida-relatorio", type=Path, default=None, help="Pasta de saída do relatório (padrão: $TCC_DEPOSITO/m4_tapt/tapt_classificacao/saida/smoke_5060).")
     parser.add_argument("--limite-janelas", type=int, default=128)
     parser.add_argument("--avaliar-inicio", type=int, default=2)
     parser.add_argument("--workers", type=int, default=2)
     parser.add_argument("--testar-todos", action="store_true")
     parser.add_argument("--perfis", default=None, help="Nomes separados por vírgula.")
     parser.add_argument("--conferir", action="store_true", help="Valida caminhos e plano sem GPU.")
-    return parser.parse_args()
+    args = parser.parse_args()
+    if args.modelo is None or args.dataset is None or args.saida_relatorio is None:
+        def_mod, def_ds, def_out = _defaults_caminhos()
+        if args.modelo is None:
+            args.modelo = def_mod
+        if args.dataset is None:
+            args.dataset = def_ds
+        if args.saida_relatorio is None:
+            args.saida_relatorio = def_out
+    return args
 
 
 def main() -> int:

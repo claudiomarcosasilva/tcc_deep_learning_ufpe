@@ -26,10 +26,13 @@ A trilha `01_coleta`, `02_ner_pseudo_label`, `03_segmentacao_estrutura`, `04_ext
 ```bash
 cd experimentos/<fase>/<experimento>/workspace
 export TCC_REPO="$PWD"
+export TCC_ACERVO=/caminho/para/dados_experimentos
+export TCC_DEPOSITO=/caminho/para/deposito_tcc
+git init -q && git add -A && git -c user.name=tcc -c user.email=tcc@local commit -qm "workspace"  # a telemetria registra o hash do commit
 python3 -m pip install -r requirements.txt
 ```
 
-A reprodução ainda exige a pasta do acervo e a pasta de depósito. Os scripts ainda trazem default antigo. Isso é pendência, registrada em [documentacao/MAPA_REPOSITORIO.md](documentacao/MAPA_REPOSITORIO.md).
+Os 24 workspaces já usam o contrato unificado `TCC_REPO`, `TCC_ACERVO` e `TCC_DEPOSITO` (sem seleção de disco por hostname) e trazem `INSUMOS.md` e `COMO_RODAR.md` com os argumentos de entrada e a pasta correspondente em `estatisticas/`. Veja os detalhes em [experimentos/README.md](experimentos/README.md) e [documentacao/MAPA_REPOSITORIO.md](documentacao/MAPA_REPOSITORIO.md).
 
 ## Trilha de leitura
 

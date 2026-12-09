@@ -4,7 +4,7 @@ Este documento aprofunda o comportamento granular da segmentação no teste cego
 
 ![Curvas de tolerância, fatias por comprimento e tipos documentais desafiadores](figuras/comparativo_fronteiras_tolerancias_seg.png)
 
-*(Cópia espelhada em [`resumo_experimentos/segmentacao/finetune/modelos_treinados/comparativo_fronteiras_tolerancias_seg.png`](../../../../resumo_experimentos/segmentacao/finetune/modelos_treinados/comparativo_fronteiras_tolerancias_seg.png).)*
+*(Cópia espelhada em [`resumo_experimentos/segmentacao/finetune/modelos_treinados/comparativo_fronteiras_tolerancias_seg.png`](../../../../estatisticas/m5_segmentacao/finetune/modelos_treinados/comparativo_fronteiras_tolerancias_seg.png).)*
 
 ---
 
@@ -79,7 +79,7 @@ Nota explicativa relevante: o gargalo relativo ocorre na faixa **`2.401–6.000`
 
 ### 3.3 Os `56` Erros Consensuais (`>80 chars` nos `3` Modelos Simultaneamente)
 
-Cruzando os erros individuais em [`predicoes_test.jsonl`](../../../../resumo_experimentos/segmentacao/finetune/modelos_treinados/seg_stjiris/predicoes_test.jsonl):
+Cruzando os erros individuais em `predicoes_test.jsonl`:
 - A união dos erros (`>80 chars`) em pelo menos um dos três modelos soma apenas **`124` documentos em `25.002` (`0,50%`)**.
 - Desse conjunto, **`56` documentos (`45,2%` da união, apenas `0,22%` do teste)** falham simultaneamente no `seg_stjiris`, no `seg_bert` e no `seg_stjiris_desotimizado` (`30` em `dificil`, `25` em `intermediario`, `1` em `facil`), concentrados em `_termodeaudiencia` (`13`), `_certidao` (`10`), `_decisao` (`10`), `_despacho` (`8`), `_sentenca` (`6`), `_atoordinatorio` (`5`) e `_acordao` (`4`).
 - Esse núcleo consensual de `0,22%` reflete fronteiras estruturalmente ambíguas na anotação original (e.g., atas de audiência onde dados qualificativos misturam-se à narração inicial), explicando por que aumentar épocas ou adicionar *Label Shift* não alteraria o teto prático.

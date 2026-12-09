@@ -6,7 +6,7 @@ Este desdobramento consolida os **resultados experimentais completos de M5** par
 
 ## 1. Segmentação Estrutural (`3-Estados Denso` + Viterbi Monotônico $0 \to 1 \to 2$)
 
-Fontes primárias: [`05_treinar_avaliar_segmentacao.py`](../../../novos_experimentos/segmentacao/finetune/05_treinar_avaliar_segmentacao.py), [`telemetria_segmentacao.py`](../../../novos_experimentos/segmentacao/finetune/telemetria_segmentacao.py), [`01_baseline_ancoras.py`](../../../novos_experimentos/segmentacao/fronteira/01_baseline_ancoras.py) e `relatorio_final_segmentacao_finetune.md` (a fonte ficou no repositório de laboratório).
+Fontes primárias: [`05_treinar_avaliar_segmentacao.py`](../../../experimentos/m5_segmentacao/finetune/workspace/novos_experimentos/segmentacao/finetune/05_treinar_avaliar_segmentacao.py), [`telemetria_segmentacao.py`](../../../experimentos/m5_segmentacao/finetune/workspace/novos_experimentos/segmentacao/finetune/telemetria_segmentacao.py), [`01_baseline_ancoras.py`](../../../experimentos/m5_segmentacao/fronteira/workspace/novos_experimentos/segmentacao/fronteira/01_baseline_ancoras.py) e `relatorio_final_segmentacao_finetune.md` (a fonte ficou no repositório de laboratório).
 
 ### 1.1 Formulação, Piso `SEG-01` e Salto Diagnóstico `Smoke v1 → v2`
 - **Formulação vencedora:** classificação densa subtoken a subtoken nos 3 estados contíguos `0: CABECALHO`, `1: CORPO`, `2: ASSINATURA`, com reconciliação triangular das janelas (`stride = 64`) e **programação dinâmica Viterbi Monotônica ($0 \to 1 \to 2$)** em tempo $O(T)$, proibindo saltos (`0→2`) e regressões (`1→0`, `2→1`, `2→0`).
@@ -28,15 +28,15 @@ Fontes primárias: [`05_treinar_avaliar_segmentacao.py`](../../../novos_experime
 | **Violações `argmax` cru → pós-Viterbi** | **`287 → 0`** | `327 → 0` | `308 → 0` | Menor ruído estrutural cru no `stjiris` |
 | **Tempo Total L40 / Vazão Inferência** | **`339,94 min`** / **`39,24 docs/s`** | `351,57 min` / `38,55 docs/s` | `372,61 min` / `35,81 docs/s` | **`-8,77%` tempo (`-32,7m`) e `+9,58% docs/s`** |
 
-- **Anatomia residual e seleção (`seg_stjiris`):** `0` erros em `2.125.664` tokens de `ASSINATURA`; dos `78–98` erros `> 80 chars` em `CORPO`, **`56` falham simultaneamente nos três backbones** (teto de ambiguidade em `_termodeaudiencia` e `_certidao`), dispensando a ablação `SEG-08` (*Label Shift*). O modelo selecionado para M6 é **[`seg_stjiris`](../../../resumo_experimentos/segmentacao/finetune/modelos_treinados/seg_stjiris/)**.
+- **Anatomia residual e seleção (`seg_stjiris`):** `0` erros em `2.125.664` tokens de `ASSINATURA`; dos `78–98` erros `> 80 chars` em `CORPO`, **`56` falham simultaneamente nos três backbones** (teto de ambiguidade em `_termodeaudiencia` e `_certidao`), dispensando a ablação `SEG-08` (*Label Shift*). O modelo selecionado para M6 é **[`seg_stjiris`](../../../estatisticas/m5_segmentacao/finetune/modelos_treinados/seg_stjiris/)**.
 
-> **Aprofundamento e Notebook Colab Segmentação:** Para detalhamento do formato binário `np.memmap`, correção do truncamento nos *buckets* (`v1 old/ → v2`), recorrência do **Viterbi Monotônico ($0 \to 1 \to 2$)**, box plots e figuras 300 DPI em `figuras_seg/`, consulte **[04_analise_profunda_segmentacao_viterbi_buckets_e_ablacoes.md](04_analise_profunda_segmentacao_viterbi_buckets_e_ablacoes.md)** e execute **[analise_segmentacao_finetune_colab.ipynb](analise_segmentacao_finetune_colab.ipynb)**.
+> **Aprofundamento e Notebook Colab Segmentação:** Para detalhamento do formato binário `np.memmap`, correção do truncamento nos *buckets* (`v1 old/ → v2`), recorrência do **Viterbi Monotônico ($0 \to 1 \to 2$)**, box plots e figuras 300 DPI em `figuras_seg/`, consulte **[04_analise_profunda_segmentacao_viterbi_buckets_e_ablacoes.md](04_analise_profunda_segmentacao_viterbi_buckets_e_ablacoes.md)** e execute **[analise_segmentacao_finetune_colab.ipynb](../notebooks/analise_segmentacao_finetune_colab.ipynb)**.
 
 ---
 
 ## 2. NER Jurídico (`BIOES`, `11` Classes, `40` Tags + `ViterbiBIOES`)
 
-Fontes primárias: [`06_treinar_avaliar_ner_bioes.py`](../../../novos_experimentos/ner/finetune/06_treinar_avaliar_ner_bioes.py), [`telemetria_ner.py`](../../../novos_experimentos/ner/finetune/telemetria_ner.py) e `relatorio_final_ner_finetune.md` (a fonte ficou no repositório de laboratório).
+Fontes primárias: [`06_treinar_avaliar_ner_bioes.py`](../../../experimentos/m5_ner/finetune/workspace/novos_experimentos/ner/finetune/06_treinar_avaliar_ner_bioes.py), [`telemetria_ner.py`](../../../experimentos/m5_ner/finetune/workspace/novos_experimentos/ner/finetune/telemetria_ner.py) e `relatorio_final_ner_finetune.md` (a fonte ficou no repositório de laboratório).
 
 ### 2.1 Superação do Zero-Shot (`0,0000` → `~0,95`), Diagnóstico `fp32+bf16` e Extrapolação (`22,2×`)
 - **Zero de papel superado:** contra o **`F1-pje = 0,0000`** das cabeças públicas (`LeNER-large` `recall menção = 0,8398`), o ajuste fino em `BIOES` + matriz de transição **`40 × 40` (`ViterbiBIOES`)** eliminou `100%` das transições inválidas (`5.099–5.895` nos fulls → `0`).
@@ -75,6 +75,6 @@ Fontes primárias: [`06_treinar_avaliar_ner_bioes.py`](../../../novos_experiment
 | `OAB` | `29.619` | `0,9240` | `0,9798` | `0,00%` |
 | `POLO_ATIVO` ★ *(cauda primária)* | `28.755` | `0,9189` | `0,9791` | `0,04%` |
 
-Assim como na Segmentação, o *sliding window* `stride = 64` anulou qualquer penalidade em peças longas (`> 512` tokens: `0,9556`), levando à seleção inequívoca de **[`ner_stjiris`](../../../resumo_experimentos/ner/finetune/modelos_treinados/ner_stjiris/)** pela liderança em eficiência (`-9,63%` tempo L40, `+7,51% docs/s`), menor ruído sintático (`-13,5%`) e melhor generalização em peças deduplicadas (`0,9788`).
+Assim como na Segmentação, o *sliding window* `stride = 64` anulou qualquer penalidade em peças longas (`> 512` tokens: `0,9556`), levando à seleção inequívoca de **[`ner_stjiris`](../../../estatisticas/m5_ner/finetune/modelos_treinados/ner_stjiris/)** pela liderança em eficiência (`-9,63%` tempo L40, `+7,51% docs/s`), menor ruído sintático (`-13,5%`) e melhor generalização em peças deduplicadas (`0,9788`).
 
-> **Aprofundamento e Notebook Colab NER:** Para análise granular completa incluindo os baselines zero-shot (`NER-10` `legal-BERT-NER`, `NER-11` `LeNER-base`, `NER-01` `LeNER-large`), pares `Smoke ↔ Full`, box plots em `11` entidades / `8` fatias / vazão e figuras 300 DPI em `figuras_ner/`, consulte **[03_analise_profunda_ner_finetune_ablacoes_e_smokes.md](03_analise_profunda_ner_finetune_ablacoes_e_smokes.md)** e execute **[analise_ner_finetune_colab.ipynb](analise_ner_finetune_colab.ipynb)**.
+> **Aprofundamento e Notebook Colab NER:** Para análise granular completa incluindo os baselines zero-shot (`NER-10` `legal-BERT-NER`, `NER-11` `LeNER-base`, `NER-01` `LeNER-large`), pares `Smoke ↔ Full`, box plots em `11` entidades / `8` fatias / vazão e figuras 300 DPI em `figuras_ner/`, consulte **[03_analise_profunda_ner_finetune_ablacoes_e_smokes.md](03_analise_profunda_ner_finetune_ablacoes_e_smokes.md)** e execute **[analise_ner_finetune_colab.ipynb](../notebooks/analise_ner_finetune_colab.ipynb)**.

@@ -117,20 +117,20 @@ def _construir_parser() -> argparse.ArgumentParser:
     p.add_argument(
         "--entrada",
         type=Path,
-        default=_deposito("m3_dapt", "adaptacao", "corpus_dapt", "profiling_corpus.jsonl"),
+        default=None,
         help="Caminho do profiling_corpus.jsonl de origem. Padrão: $TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt/profiling_corpus.jsonl",
     )
     p.add_argument(
         "--lista-unicos",
         type=Path,
-        default=_deposito("m2_dataset", "dataset_creator", "arquivos_unicos_permutados.txt"),
-        help="Arquivo texto (.txt) com nomes de arquivos únicos (1 por linha).",
+        default=None,
+        help="Arquivo texto (.txt) com nomes de arquivos únicos (1 por linha). Padrão: $TCC_DEPOSITO/m2_dataset/dataset_creator/arquivos_unicos_permutados.txt",
     )
     p.add_argument(
         "--saida",
         type=Path,
-        default=_deposito("m2_dataset", "dataset_creator", "profiling_corpus_deduplicado.jsonl"),
-        help="Arquivo JSONL de saída filtrado.",
+        default=None,
+        help="Arquivo JSONL de saída filtrado. Padrão: $TCC_DEPOSITO/m2_dataset/dataset_creator/profiling_corpus_deduplicado.jsonl",
     )
     return p
 
@@ -138,7 +138,7 @@ def _construir_parser() -> argparse.ArgumentParser:
 if __name__ == "__main__":
     args = _construir_parser().parse_args()
     filtrar_profiling_por_unicos(
-        caminho_profiling_entrada=args.entrada,
-        caminho_lista_unicos=args.lista_unicos,
-        caminho_profiling_saida=args.saida,
+        caminho_profiling_entrada=args.entrada or _deposito("m3_dapt", "adaptacao", "corpus_dapt", "profiling_corpus.jsonl"),
+        caminho_lista_unicos=args.lista_unicos or _deposito("m2_dataset", "dataset_creator", "arquivos_unicos_permutados.txt"),
+        caminho_profiling_saida=args.saida or _deposito("m2_dataset", "dataset_creator", "profiling_corpus_deduplicado.jsonl"),
     )

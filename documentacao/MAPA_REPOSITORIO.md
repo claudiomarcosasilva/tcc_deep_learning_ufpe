@@ -6,11 +6,11 @@ Uma linha por pasta da raiz.
 
 | Pasta | Frente |
 |---|---|
-| `README.md` | porta de entrada; reescrever |
-| `documentacao/` | protocolo dos experimentos e, depois da cópia, o relatório da entrega |
-| `estatisticas/` | números congelados, até 12 MB, árvore m2_… a m6_ |
-| `experimentos/` | 24 workspaces da entrega reproduzível, M2 a M6 |
-| `experimentos_previos/` | trilha inicial 01_coleta, 02_ner_pseudo_label, 03_segmentacao_estrutura, 04_extracao_texto_limpo, 05_treino_micromodelos |
+| `README.md` | porta de entrada da entrega |
+| `documentacao/` | protocolo dos experimentos, cadernos e relatório final da entrega |
+| `estatisticas/` | números congelados, até 12 MB, árvore `m2_…` a `m6_` |
+| `experimentos/` | 24 workspaces autônomos da entrega reproduzível, M2 a M6 |
+| `experimentos_previos/` | trilha inicial `01_coleta`, `02_ner_pseudo_label`, `03_segmentacao_estrutura`, `04_extracao_texto_limpo`, `05_treino_micromodelos` |
 | `experimentos_base/` | dois notebooks antigos de Pegasus; fora da entrega |
 | `cargas/` | código do snapshot inicial; manter; não é a porta de entrada |
 | `configurador/` | código do snapshot inicial; manter; não é a porta de entrada |
@@ -22,10 +22,11 @@ Uma linha por pasta da raiz.
 | `profiling_estrutura/` | código do snapshot inicial; manter; não é a porta de entrada |
 | `dataset/` | código do snapshot inicial; manter; não é a porta de entrada |
 | `dicionario_insumo/` | código do snapshot inicial; manter; não é a porta de entrada |
-| `corpus_processado/` | código do snapshot inicial; manter; não é a porta de entrada |
 | `trata_amostra_documento/` | código do snapshot inicial; manter; não é a porta de entrada |
 | `relatorios_documentos_judiciais/` | código do snapshot inicial; manter; não é a porta de entrada |
-| `prepara_projeto/` | código do snapshot inicial; manter; não é a porta de entrada |
+| `prepara_projeto/` | código auxiliar do snapshot inicial (`codebase.xml` legado removido) |
+
+Foram removidos da árvore de trabalho pastas/artefatos legados volumosos ou sensíveis do snapshot inicial: `batimento_label_revalidado_ataque_list/` (8.389 JSONs), `corpus_processado/` (amostras de peças processuais), `prepara_projeto/codebase.xml` (21,15 MB), `experimento_segmentacao/` e `experimentos_label/`.
 
 `documentacao/cadernos/` já tinha os notebooks de análise e permanece. A cópia trouxe `documentacao/relatorios_entrega/notebooks/` porque [00_indice.md](relatorios_entrega/00_indice.md) aponta para `notebooks/telemetria_geral.ipynb` e `notebooks/indice_materiais_colab.ipynb`. `documentacao/cadernos/completo.jsonl` não foi copiado.
 
@@ -76,10 +77,10 @@ Em `00_indice.md`, a seção Fontes também diz que os incrementais IEEE e o di�
 
 `transf_experimentos`, `transf_doc` e `transf_estatisticas` não aparecem em `README.md`, `experimentos/README.md`, `documentacao/LEIA.md`, `documentacao/CONSOLIDADO.md` nem nos README de fase. O título de `experimentos/README.md` é «Experimentos da entrega» e a frase de resultados aponta para `../estatisticas/`. `hosts.py`, `protocolo.py` e argparse não foram abertos nem alterados.
 
-## Pendência de caminhos
+## Contrato de caminhos (aplicado)
 
-Os 24 `hosts.py` ainda escolhem disco por hostname; vários scripts usam o default `/datasets/dados_experimentos` ou `$TCC_REPO/resumo_experimentos/<categoria antiga>/`; o depósito do código não é a árvore `m2_…`/`m5_…` de `estatisticas/`. O contrato previsto, ainda não aplicado, é `TCC_REPO`, `TCC_ACERVO` e `TCC_DEPOSITO`.
+Os 24 `scripts_experimentos/_comum/hosts.py` implementam o contrato `TCC_REPO`, `TCC_ACERVO` e `TCC_DEPOSITO` sem seleção de disco por hostname, gravando na árvore `<fase>/<experimento>/` alinhada a `estatisticas/`. Os scripts CLI aceitam `--help` mesmo sem `TCC_DEPOSITO` definido e exigem as variáveis apenas ao resolver os caminhos de execução.
 
-## O que este checkout ainda não é
+## O que este checkout não inclui
 
-Os pesos e os buckets não vieram. Os scripts ainda têm default em `/datasets` e em `resumo_experimentos/<categoria antiga>/`. O README antigo descrevia um repositório que este checkout não é mais.
+Acervo bruto de peças processuais, *buckets* `np.memmap`, *checkpoints*/pesos de modelos e predições por documento não fazem parte deste checkout; os resultados consolidados (`<= 12 MB`) ficam em `estatisticas/` e o guia de insumos de cada módulo está em `experimentos/<fase>/<experimento>/workspace/INSUMOS.md`.

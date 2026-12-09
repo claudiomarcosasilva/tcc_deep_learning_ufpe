@@ -1,6 +1,6 @@
 # Fluxo de Treino TAPT BERT (`secoes.corpo`)
 
-Treino Task-Adaptive Pretraining (MLM dinâmico + Whole Word Masking, sem NSP) partindo do checkpoint pós-DAPT [modelo_stj](../../../resumo_experimentos/base_comum/dapt_bert/modelo_stj/) (`BertForMaskedLM`, `vocab=67.212`) sobre os buckets `doc_sentences` gerados em [tapt_stj_mlm](../../../resumo_experimentos/classificacao/tapt_stj_mlm/).
+Treino Task-Adaptive Pretraining (MLM dinâmico + Whole Word Masking, sem NSP) partindo do checkpoint pós-DAPT [modelo_stj](../../../../../../../estatisticas/m3_dapt/dapt_bert/modelo_stj/) (`BertForMaskedLM`, `vocab=67.212`) sobre os buckets `doc_sentences` gerados em [tapt_stj_mlm](../../../../../../../estatisticas/m4_tapt/tapt_classificacao/).
 
 ## 1. Contrato do dataset e hiperparâmetros
 
@@ -25,7 +25,7 @@ Referência medida no DAPT do mesmo `STJ IRIS` (`bert-large`, `vocab=67.212`, lo
 Monte o workspace autônomo (usa hardlinks para não gastar disco extra):
 
 ```bash
-python3 /srv/refator/tcc_deep_learning_ufpe/novos_experimentos/classificacao/tapt/montar_workspace_tapt.py
+python3 $TCC_REPO/novos_experimentos/classificacao/tapt/montar_workspace_tapt.py
 ```
 
 Depois, na máquina com a **RTX 5060**:

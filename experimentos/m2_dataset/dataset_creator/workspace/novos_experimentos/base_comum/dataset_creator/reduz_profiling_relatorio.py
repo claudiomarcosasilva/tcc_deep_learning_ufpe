@@ -1,4 +1,4 @@
-
+#!/usr/bin/env python3
 def _ligar_tcc():
     import sys
     from pathlib import Path as _Path

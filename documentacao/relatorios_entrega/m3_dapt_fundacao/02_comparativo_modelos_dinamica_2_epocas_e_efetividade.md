@@ -1,6 +1,6 @@
 # M3 — Desdobramento 2: Comparativo dos Modelos DAPT, Dinâmica das 2 Épocas e Análise de Efetividade
 
-Este documento consolida a telemetria comparativa dos três checkpoints gravados em [`resumo_experimentos/base_comum/dapt_bert/`](../../../resumo_experimentos/base_comum/dapt_bert/modelo_stj/relatorio_treino.md) (`modelo_stj`, `modelo_bert` e o controle `modelo_stj_desotimizado` / `BC-05`), analisando a aceleração de tempo de treino por época (`40,7 h` → `~10,1–10,5 h`), a compatibilização de escalas entre `train_loss` e `eval_loss`, a dinâmica quartil a quartil da 1ª para a 2ª época e a efetividade matemática do pré-treino antes dos estágios M4 e M5.
+Este documento consolida a telemetria comparativa dos três checkpoints gravados em [`resumo_experimentos/base_comum/dapt_bert/`](../../../estatisticas/m3_dapt/dapt_bert/modelo_stj/relatorio_treino.md) (`modelo_stj`, `modelo_bert` e o controle `modelo_stj_desotimizado` / `BC-05`), analisando a aceleração de tempo de treino por época (`40,7 h` → `~10,1–10,5 h`), a compatibilização de escalas entre `train_loss` e `eval_loss`, a dinâmica quartil a quartil da 1ª para a 2ª época e a efetividade matemática do pré-treino antes dos estágios M4 e M5.
 
 ---
 
@@ -91,7 +91,7 @@ Os dados confirmam **efetividade completa e ponto ótimo de parada em `2` época
 
 ## 5. Registro do DAPT Causal (`S5-nano` / `dapt_s5_clm/`)
 
-O plano de pré-treino causal para o modelo de estado seletivo `maritaca-ai/S5-nano` está implementado em [`novos_experimentos/base_comum/dapt_s5_clm/treinar_dapt_s5_clm.py`](../../../novos_experimentos/base_comum/dapt_s5_clm/treinar_dapt_s5_clm.py) e [`nucleo.py`](../../../novos_experimentos/base_comum/dapt_s5_clm/nucleo.py) (`LoRA bf16` com merges periódicos de ReLoRA e `qlora_4bit: false`, exigindo `doc_sentences` porque o módulo DeltaNet não reseta estado oculto com máscara de atenção). Contudo, os ensaios registraram que:
+O plano de pré-treino causal para o modelo de estado seletivo `maritaca-ai/S5-nano` está implementado em [`novos_experimentos/base_comum/dapt_s5_clm/treinar_dapt_s5_clm.py`](../../../experimentos/m3_dapt/dapt_s5_clm/workspace/novos_experimentos/base_comum/dapt_s5_clm/treinar_dapt_s5_clm.py) e [`nucleo.py`](../../../experimentos/m3_dapt/dapt_s5_clm/workspace/novos_experimentos/base_comum/dapt_s5_clm/nucleo.py) (`LoRA bf16` com merges periódicos de ReLoRA e `qlora_4bit: false`, exigindo `doc_sentences` porque o módulo DeltaNet não reseta estado oculto com máscara de atenção). Contudo, os ensaios registraram que:
 - ReLoRA (mesmo consumindo `~40 GB` de VRAM) não convergiu para perda útil e degradou o modelo base;
 - QLoRA mostrou igual ineficiência para pré-treino contínuo; e
 - Alterar a distribuição de pré-treino por subamostragem desalinhava a curadoria prévia da Maritaca AI no `S5-nano`.

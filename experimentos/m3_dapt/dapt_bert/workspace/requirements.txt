@@ -6,3 +6,4 @@ tokenizers>=0.15.0
 peft>=0.14.0
 accelerate>=1.0.0
 matplotlib>=3.8.0
+joblib

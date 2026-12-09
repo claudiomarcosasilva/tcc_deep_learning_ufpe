@@ -1,10 +1,10 @@
 # 02. Comparativo Integral dos Modelos, Curvas de Convergência e Veredito Ablativo
 
-Este relatório apresenta o confronto completo entre os três backbones treinados integralmente na `NVIDIA L40` ([`seg_stjiris`](../../../../resumo_experimentos/segmentacao/finetune/modelos_treinados/seg_stjiris/), [`seg_bert`](../../../../resumo_experimentos/segmentacao/finetune/modelos_treinados/seg_bert/) e [`seg_stjiris_desotimizado`](../../../../resumo_experimentos/segmentacao/finetune/modelos_treinados/seg_stjiris_desotimizado/)) sobre os `199.996` documentos de treino (`3` épocas) e avaliados no teste cego integral de **`25.002` documentos (`9.041` processos `CNJ-20` inéditos)**.
+Este relatório apresenta o confronto completo entre os três backbones treinados integralmente na `NVIDIA L40` ([`seg_stjiris`](../../../../estatisticas/m5_segmentacao/finetune/modelos_treinados/seg_stjiris/), [`seg_bert`](../../../../estatisticas/m5_segmentacao/finetune/modelos_treinados/seg_bert/) e [`seg_stjiris_desotimizado`](../../../../estatisticas/m5_segmentacao/finetune/modelos_treinados/seg_stjiris_desotimizado/)) sobre os `199.996` documentos de treino (`3` épocas) e avaliados no teste cego integral de **`25.002` documentos (`9.041` processos `CNJ-20` inéditos)**.
 
 ![Comparativo de curvas de treinamento, validação e eficiência na NVIDIA L40](figuras/comparativo_curvas_seg_full.png)
 
-*(Cópia espelhada em [`resumo_experimentos/segmentacao/finetune/modelos_treinados/comparativo_curvas_seg_full.png`](../../../../resumo_experimentos/segmentacao/finetune/modelos_treinados/comparativo_curvas_seg_full.png).)*
+*(Cópia espelhada em [`resumo_experimentos/segmentacao/finetune/modelos_treinados/comparativo_curvas_seg_full.png`](../../../../estatisticas/m5_segmentacao/finetune/modelos_treinados/comparativo_curvas_seg_full.png).)*
 
 ---
 
@@ -78,7 +78,7 @@ Comparando os três modelos completos com suas versões *smoke* equivalentes (me
 
 ## 4. Veredito Estatístico (McNemar Pareado) e Decisão Ablativa
 
-Como as diferenças entre os três modelos completos no teste cego estão na casa de centésimos de ponto percentual (`0,99608` a `0,99688`), aplicou-se o **teste exato pareado de McNemar** documento a documento sobre todos os **`25.002` casos de teste** ([`predicoes_test.jsonl`](../../../../resumo_experimentos/segmentacao/finetune/modelos_treinados/seg_stjiris/predicoes_test.jsonl)):
+Como as diferenças entre os três modelos completos no teste cego estão na casa de centésimos de ponto percentual (`0,99608` a `0,99688`), aplicou-se o **teste exato pareado de McNemar** documento a documento sobre todos os **`25.002` casos de teste** (`predicoes_test.jsonl`):
 
 | Comparação Pareada (`A` vs. `B`) | Critério de Fronteira `CORPO` | Ambos Acertam | Só `A` Acerta | Só `B` Acerta | Ambos Erram | `p-valor` (McNemar Exato) | Veredito Estatístico |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
