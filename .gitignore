@@ -1,1 +1,17 @@
+# Dados pesados locais fora do versionamento
 documentacao/cadernos/completo.jsonl
+
+# Python caches e ambientes virtuais
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Jupyter e sistema operacional
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

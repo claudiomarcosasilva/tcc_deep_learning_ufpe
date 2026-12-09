@@ -75,7 +75,7 @@ Em `00_indice.md`, a seção Fontes também diz que os incrementais IEEE e o di�
 
 ## Nomes visíveis
 
-`transf_experimentos`, `transf_doc` e `transf_estatisticas` não aparecem em `README.md`, `experimentos/README.md`, `documentacao/LEIA.md`, `documentacao/CONSOLIDADO.md` nem nos README de fase. O título de `experimentos/README.md` é «Experimentos da entrega» e a frase de resultados aponta para `../estatisticas/`. `hosts.py`, `protocolo.py` e argparse não foram abertos nem alterados.
+`transf_experimentos`, `transf_doc` e `transf_estatisticas` não aparecem em `README.md`, `experimentos/README.md`, `documentacao/LEIA.md`, `documentacao/CONSOLIDADO.md` nem nos README de fase. O título de `experimentos/README.md` é «Experimentos da entrega» e a frase de resultados aponta para `../estatisticas/`. O contrato aplicado em `hosts.py` está na seção seguinte.
 
 ## Contrato de caminhos (aplicado)
 
@@ -84,3 +84,5 @@ Os 24 `scripts_experimentos/_comum/hosts.py` implementam o contrato `TCC_REPO`, 
 ## O que este checkout não inclui
 
 Acervo bruto de peças processuais, *buckets* `np.memmap`, *checkpoints*/pesos de modelos e predições por documento não fazem parte deste checkout; os resultados consolidados (`<= 12 MB`) ficam em `estatisticas/` e o guia de insumos de cada módulo está em `experimentos/<fase>/<experimento>/workspace/INSUMOS.md`.
+
+O protocolo curado fica em `documentacao/<fase>/<experimento>/`. As cópias em `experimentos/<fase>/<experimento>/workspace/docs/experimentos/` saíram da ponta. Os arquivos próprios de cada workspace em `workspace/docs/` (`README.md` e `FLUXO_TAPT.md`) permanecem.

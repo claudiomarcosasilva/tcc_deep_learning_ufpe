@@ -10,4 +10,4 @@ O experimento não é a categoria. A categoria guarda o índice e a visão geral
 | classificacao | [indice.md](m5_classificacao/docs_categoria/indice.md) |
 | resumo | [indice.md](m5_resumo/docs_categoria/indice.md) |
 
-A crítica do tokenizer está em [base_comum/tokenizer/objetivo.md](m2_vocabulario/tokenizer/workspace/docs/experimentos/base_comum/tokenizer/objetivo.md). A tabela que será confrontada está em [expectativas.md](m2_vocabulario/tokenizer/workspace/docs/experimentos/base_comum/tokenizer/expectativas.md).
+A crítica do tokenizer está em [base_comum/tokenizer/objetivo.md](../documentacao/m2_vocabulario/tokenizer/objetivo.md). A tabela que será confrontada está em [expectativas.md](../documentacao/m2_vocabulario/tokenizer/expectativas.md).
