@@ -25,13 +25,13 @@ Referência medida no DAPT do mesmo `STJ IRIS` (`bert-large`, `vocab=67.212`, lo
 Monte o workspace autônomo (usa hardlinks para não gastar disco extra):
 
 ```bash
-python3 /srv/refator/trabalho_tcc_deep/novos_experimentos/classificacao/tapt/montar_workspace_tapt.py
+python3 /srv/refator/tcc_deep_learning_ufpe/novos_experimentos/classificacao/tapt/montar_workspace_tapt.py
 ```
 
 Depois, na máquina com a **RTX 5060**:
 
 ```bash
-cd /srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/workspace_tapt_l40
+cd $TCC_DEPOSITO/m4_tapt/tapt_classificacao
 bash scripts/conferir.sh
 bash scripts/rodar_smoke_5060.sh
 ```
@@ -44,7 +44,7 @@ Se o smoke indicar `USAR_L40` (ou se quiser velocidade máxima):
 
 ```bash
 # Copie apenas o workspace enxuto (~1,62 GiB)
-scp -r /srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/workspace_tapt_l40 \
+scp -r $TCC_DEPOSITO/m4_tapt/tapt_classificacao \
   usuario@IP_L40:/workspace/tapt
 
 # Na L40:

@@ -8,7 +8,7 @@
   "min_contagem": 20,
   "exige_confirmar": true,
   "hipotese": "Termos repetidos no PJe, ainda partidos por este BPE, entram como token único com vetor inicial na média dos ids antigos.",
-  "candidatos": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/candidatos_vocabulario.json",
-  "saida": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/bpe_qwen",
+  "candidatos": "$TCC_DEPOSITO/m2_vocabulario/tokenizer/candidatos_vocabulario.json",
+  "saida": "$TCC_DEPOSITO/m2_vocabulario/tokenizer/bpe_qwen",
   "marcas_secao": false
 }

@@ -8,8 +8,8 @@ Execução concluída no Neuron (`192.168.15.15`) em **2026-11-30T12:22:42Z** (`
 |---|---|
 | ID de retorno | `NER-13` (`resumo_experimentos/ner/dataset_bioes_cnj20/experimento_02.jsonl`) |
 | Script | `novos_experimentos/base_comum/dataset_creator/dataset_creator_bert_ner.py` |
-| Entrada | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/ner/bioes_cnj20/` (`train_sha256: e727560a56cdf3b1...`, `val_sha256: 4fa2f361997fc6ac...`) |
-| Saída | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/ner/bioes_buckets/<modelo>/` (`7,7 GB` totais) |
+| Entrada | `$TCC_DEPOSITO/m5_ner/bioes_cnj20/` (`train_sha256: e727560a56cdf3b1...`, `val_sha256: 4fa2f361997fc6ac...`) |
+| Saída | `$TCC_DEPOSITO/m5_ner/bioes_buckets/<modelo>/` (`7,7 GB` totais) |
 | Packing / Spillover | `doc_sentences_stride` (`max_length = 512`, `stride = 64`), sem packing entre documentos e sem descarte de cauda |
 | Agrupamento | `por_comprimento` (8 buckets no treino, 4 em validação e 4 em teste), compatível com Dynamic Padding múltiplo de 8 |
 | Alinhamento / Rótulos | `40` tags BIOES (`"O" = 0`); 1º subtoken da palavra rotulado, continuações em `-100` |

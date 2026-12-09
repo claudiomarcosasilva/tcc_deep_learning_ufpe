@@ -1,10 +1,10 @@
 # Comparação de Modelos em Sondagem (*Smoke*), Prova de Extrapolação e Dispersão — NER Jurídico (`BIOES` / `CNJ-20`)
 
-Análise técnica dedicada à bateria de **testes de viabilidade (*smoke*)** do fine-tuning de NER em `NVIDIA L40 (48 GB)` ([`smoke_stjiris`](../../../transf_estatisticas/m5_ner/finetune/modelos_treinados/smoke_stjiris), [`smoke_bertimbau`](../../../transf_estatisticas/m5_ner/finetune/modelos_treinados/smoke_bertimbau) e [`smoke_stjiris_desotimizado`](../../../transf_estatisticas/m5_ner/finetune/modelos_treinados/smoke_stjiris_desotimizado)), contrastando o regime reduzido (`15.000` documentos de treino × `1` época) contra o **treino completo (`109.007` documentos × `3` épocas)** sobre exatamente os mesmos **`28.012` documentos do teste cego (`7.531` processos `CNJ-20` inéditos)**.
+Análise técnica dedicada à bateria de **testes de viabilidade (*smoke*)** do fine-tuning de NER em `NVIDIA L40 (48 GB)` ([`smoke_stjiris`](../../../estatisticas/m5_ner/finetune/modelos_treinados/smoke_stjiris), [`smoke_bertimbau`](../../../estatisticas/m5_ner/finetune/modelos_treinados/smoke_bertimbau) e [`smoke_stjiris_desotimizado`](../../../estatisticas/m5_ner/finetune/modelos_treinados/smoke_stjiris_desotimizado)), contrastando o regime reduzido (`15.000` documentos de treino × `1` época) contra o **treino completo (`109.007` documentos × `3` épocas)** sobre exatamente os mesmos **`28.012` documentos do teste cego (`7.531` processos `CNJ-20` inéditos)**.
 
-![Prova de extrapolação linear Smoke para Full e colapso da dispersão no NER](../../../transf_estatisticas/m5_ner/finetune/modelos_treinados/extrapolacao_smoke_vs_full_ner.png)
+![Prova de extrapolação linear Smoke para Full e colapso da dispersão no NER](../../../estatisticas/m5_ner/finetune/modelos_treinados/extrapolacao_smoke_vs_full_ner.png)
 
-*(Cópia espelhada em [`resumo_experimentos/ner/finetune/modelos_treinados/extrapolacao_smoke_vs_full_ner.png`](../../../transf_estatisticas/m5_ner/finetune/modelos_treinados/extrapolacao_smoke_vs_full_ner.png).)*
+*(Cópia espelhada em [`resumo_experimentos/ner/finetune/modelos_treinados/extrapolacao_smoke_vs_full_ner.png`](../../../estatisticas/m5_ner/finetune/modelos_treinados/extrapolacao_smoke_vs_full_ner.png).)*
 
 ---
 

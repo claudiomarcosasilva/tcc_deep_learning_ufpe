@@ -1,0 +1,883 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage{amsmath,amssymb}
+\usepackage[a4paper,left=13.5mm,right=13.5mm,top=19mm,bottom=17mm,headheight=14pt]{geometry}
+\usepackage{xcolor}
+\definecolor{Navy}{HTML}{1B365D}
+\definecolor{Blue}{HTML}{2B6CB0}
+\definecolor{Teal}{HTML}{0F766E}
+\definecolor{LightBg}{HTML}{F1F5F9}
+\definecolor{BorderGray}{HTML}{CBD5E1}
+\definecolor{Muted}{HTML}{475569}
+
+\usepackage{graphicx}
+\graphicspath{{figuras/}}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{colortbl}
+\usepackage{enumitem}
+\usepackage{needspace}
+\usepackage{tcolorbox}
+\usepackage{fancyhdr}
+\usepackage{caption}
+\usepackage{float}
+\usepackage[section]{placeins}
+\usepackage{microtype}
+\usepackage{hyperref}
+\renewcommand{\figurename}{Figura}
+\renewcommand{\tablename}{Tabela}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=Blue,
+  urlcolor=Blue,
+  citecolor=Blue,
+  pdftitle={Adaptação Hierárquica de Modelos de Linguagem e Federação de Micro-Modelos — Nota Técnica Expandida PJe-TRF3},
+  pdfauthor={CIn-UFPE | Especialização em Deep Learning}
+}
+
+\captionsetup{
+  font={footnotesize,color=Muted},
+  labelfont=bf,
+  justification=centering,
+  skip=4pt
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\scriptsize\bfseries\color{Navy} NOTA TÉCNICA EXPANDIDA --- PJe-TRF3}
+\fancyhead[R]{\scriptsize\bfseries\color{Blue} CPT HIERÁRQUICO \& FEDERAÇÃO DE MICRO-MODELOS}
+\fancyfoot[L]{\scriptsize\color{Muted} Centro de Informática (CIn) --- UFPE | Engenharia de Deep Learning}
+\fancyfoot[R]{\scriptsize\color{Muted} Página \thepage}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+\fancypagestyle{plain}{
+  \fancyhf{}
+  \fancyfoot[L]{\scriptsize\color{Muted} Centro de Informática (CIn) --- UFPE | Engenharia de Deep Learning}
+  \fancyfoot[R]{\scriptsize\color{Muted} Página \thepage}
+  \renewcommand{\headrulewidth}{0pt}
+  \renewcommand{\footrulewidth}{0.4pt}
+}
+
+\newcommand{\secbar}[2]{%
+  \needspace{10\baselineskip}%
+  \vspace{8pt}%
+  {\noindent\Large\bfseries\color{Navy}#1\par\vspace{2pt}%
+  \noindent{\color{Blue}\rule{\linewidth}{1.2pt}}\par\vspace{5pt}}%
+  \addcontentsline{toc}{section}{#2}%
+}
+
+\newcommand{\subsec}[1]{%
+  \needspace{6\baselineskip}%
+  \vspace{6pt}%
+  {\noindent\normalsize\bfseries\color{Blue}#1\par\vspace{3pt}}%
+}
+
+\newtcolorbox{calloutbox}[1][]{%
+  colback=LightBg,
+  colframe=Blue,
+  boxrule=0pt,
+  leftrule=3pt,
+  arc=1pt,
+  left=7pt,
+  right=7pt,
+  top=5pt,
+  bottom=5pt,
+  fontupper=\small,
+  #1
+}
+
+\newtcolorbox{motorcard}[1]{%
+  colback=LightBg,
+  colframe=Blue,
+  coltitle=Navy,
+  colbacktitle=LightBg,
+  fonttitle=\bfseries\small,
+  title=#1,
+  boxrule=0.45pt,
+  leftrule=2.5pt,
+  arc=2pt,
+  left=6pt,
+  right=6pt,
+  top=4pt,
+  bottom=5pt,
+  height=28mm,
+  fontupper=\footnotesize
+}
+
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{3em}
+\sloppy
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash\hspace{0pt}}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash\hspace{0pt}}X}
+\newcolumntype{R}[1]{>{\raggedleft\arraybackslash\hspace{0pt}}p{#1}}
+
+\begin{document}
+\thispagestyle{plain}
+
+% Banner de Capa
+\noindent\begin{tcolorbox}[colback=Navy,colframe=Navy,arc=2pt,left=12pt,right=12pt,top=10pt,bottom=10pt,width=\linewidth]
+{\scriptsize\bfseries\color{BorderGray} NOTA DE REFERÊNCIA TÉCNICA EXPANDIDA \quad$\bullet$\quad CIn / UFPE \quad$\bullet$\quad ENGENHARIA DE DEEP LEARNING}\\[4pt]
+{\LARGE\bfseries\color{white} Adaptação Hierárquica de Modelos de Linguagem e\\ Federação de Micro-Modelos para Acervos Judiciais em Larga Escala}\\[5pt]
+{\small\color{BorderGray} Curadoria por Invariância Distribucional, Shards Binários \texttt{np.memmap}, Pré-Treino Contínuo (DAPT/TAPT), Ablações Experimentais, Leitura de Erros e Orquestração em Produção no PJe-TRF3}
+\end{tcolorbox}
+
+\vspace{4pt}
+
+% 4 KPIs
+\noindent\begin{tabularx}{\linewidth}{@{}XXXX@{}}
+\begin{tcolorbox}[colback=LightBg,colframe=Blue,boxrule=0.4pt,toprule=2pt,arc=1pt,left=5pt,right=5pt,top=4pt,bottom=4pt,height=21mm,valign=center]
+{\scriptsize\bfseries\color{Blue} ACERVO BRUTO PJe-TRF3}\\[2pt]
+{\large\bfseries\color{Navy} 1.045.341}\\[1pt]
+{\scriptsize\color{Muted} 114.175 CNJ-20; 99,87\% segm.}
+\end{tcolorbox}
+&
+\begin{tcolorbox}[colback=LightBg,colframe=Blue,boxrule=0.4pt,toprule=2pt,arc=1pt,left=5pt,right=5pt,top=4pt,bottom=4pt,height=21mm,valign=center]
+{\scriptsize\bfseries\color{Blue} MASSA DEDUPLICADA}\\[2pt]
+{\large\bfseries\color{Navy} 455.953}\\[1pt]
+{\scriptsize\color{Muted} Drain+TF-IDF ($2{,}28\times$); TVD $\le 0{,}00093$}
+\end{tcolorbox}
+&
+\begin{tcolorbox}[colback=LightBg,colframe=Teal,boxrule=0.4pt,toprule=2pt,arc=1pt,left=5pt,right=5pt,top=4pt,bottom=4pt,height=21mm,valign=center]
+{\scriptsize\bfseries\color{Teal} COMPUTE AUDITADO}\\[2pt]
+{\large\bfseries\color{Navy} 147,97 h}\\[1pt]
+{\scriptsize\color{Muted} 31 corridas (L40/L40S/5060 Ti)}
+\end{tcolorbox}
+&
+\begin{tcolorbox}[colback=LightBg,colframe=Teal,boxrule=0.4pt,toprule=2pt,arc=1pt,left=5pt,right=5pt,top=4pt,bottom=4pt,height=21mm,valign=center]
+{\scriptsize\bfseries\color{Teal} PRODUÇÃO M6 (CNJ-20)}\\[2pt]
+{\large\bfseries\color{Navy} 44.298}\\[1pt]
+{\scriptsize\color{Muted} 6,72 GiB disco; 2,35 d/s; 0 falhas}
+\end{tcolorbox}
+\end{tabularx}
+
+\vspace{3pt}
+\begin{calloutbox}
+\textbf{Propósito e Tese Central desta Nota Técnica:} Este documento expandido consolida a fundamentação científica, os protocolos completos de engenharia de dados e todas as matrizes numéricas experimentais (Marcos M1 a M6) sobre o acervo do PJe-TRF3, em alinhamento integral à versão corrigida (\texttt{nota\_tecnica\_sintetica\_tcc\_imp.pdf}). Demonstra-se que a decomposição em uma \textbf{federação de quatro micro-modelos especializados} sob pré-treino contínuo hierárquico (\textit{Fundação} $\rightarrow$ \texttt{STJ-IRIS} $\rightarrow$ \texttt{DAPT} $\rightarrow$ \texttt{TAPT} $\rightarrow$ \textit{Fine-Tuning}), sustentada por deduplicação estrutural, expansão vocabular \textit{cased}, \textit{shards} binários \texttt{np.memmap} e máscara 4D, viabiliza alta acurácia, eficiência computacional e contrato JSON canônico invariante (somando \textbf{6,72 GiB em disco}). No M6, o JSON entregue sustenta diretamente a \textbf{triagem e distribuição de tarefas} ($1{,}02\%$ de abstenção sobre $1$ peça/processo); já \textbf{redes de grafos processuais, micro-RAG diferencial, gêmeo digital ($t$ vs.\ $t-1$)} e roteamento multi-tribunal ficam reservados ao ciclo seguinte sobre sequências cronológicas completas por CNJ-20.
+\end{calloutbox}
+
+\subsec{Mapa Analítico da Nota de Referência Técnica}
+\footnotesize
+\noindent\begin{tabularx}{\linewidth}{@{}L{34mm} Y L{16mm}@{}}
+\toprule
+\rowcolor{Navy}
+{\color{white}\bfseries Seção} & {\color{white}\bfseries Escopo Técnico, Experimentos e Evidências Auditadas} & {\color{white}\bfseries Marco} \\
+\midrule
+1. Arquitetura e Tese & Limitações monolíticas, \textit{Bounded Contexts}, cascata em 4 níveis, escopo PJe-TRF3 e isolamento de checkpoints. & M0--M3 \\
+\rowcolor{LightBg}
+2. Ingestão e Rótulos & Captação ($1{,}045\text{M}$ HTMLs), Segmentação V1$\rightarrow$V2 ($99{,}87\%$), censo tri-modal, proêmio 4 trilhas e \textit{mismatch zero-shot}. & M1 / M5 \\
+3. Massa e Retokenização & \texttt{Drain+TF-IDF} vs.\ \textit{MinHash LSH}, expansão \textit{cased} ($67{,}2\text{k}$), fertilidade ($-10{,}99\%$), IEOT $512$/$8\text{k}$/$16\text{k}$ e TVD (11 dims). & M2 \\
+\rowcolor{LightBg}
+4. Shards e Currículo & \texttt{np.memmap} (MDS / Megatron-LM), Guiraud-Heaps ($\beta_H=0{,}52$), alocação zigue-zague (8 buckets) e máscara 4D. & M2--M3 \\
+5. DAPT e Critério TAPT & Full DAPT ($20{,}22\text{ h}$ vs.\ $40{,}70\text{ h}$ outro regime), proveniência \texttt{trainer\_state}/\texttt{relatorio\_treino} e matriz TAPT. & M3--M4 \\
+\rowcolor{LightBg}
+6. Micro-Modelos e Ablações & Bateria \textit{Smoke} vs.\ \textit{Full}, McNemar e Bootstrap ($N=1.000$): Segmentação, NER BIOES, Classif. 60 cl., Resumo e ROI GPU. & M5 \\
+7. Orquestração, Erros e Futuro & Pipeline M6 ($44.298$ CNJ-20, $6{,}8\times$ vs.\ mediana seq.), exemplo linha $619$, leitura qualitativa de falhas e ciclo seguinte. & M6+ \\
+\rowcolor{LightBg}
+8. Limitações e Referências & Trade-offs \texttt{GGUF Q4\_K\_M} vs.\ BF16, auditoria humana pendente, reconciliação e 49 referências bibliográficas 1:1. & Geral \\
+\bottomrule
+\end{tabularx}
+\small
+
+\subsec{Infraestrutura Computacional e Governança Experimental}
+A campanha experimental integral somou \textbf{31 execuções concluídas} (além de 1 incidente de memória OOM documentado durante a calibração de \textit{batch} no resumo) ao longo de 10 dias contínuos, totalizando \textbf{147,97 horas líquidas de GPU em treinamento} (ultrapassando $152\text{ horas}$ com inferências de teste e pontuação de pseudo-perplexidade). Os experimentos foram executados em quatro perfis de hardware: GPUs dedicadas de 40--48 GB para DAPT, \textbf{NVIDIA L40 (44,39 GiB)} para NER e Segmentação, \textbf{NVIDIA L40S (44,39 GiB)} para destilação do \texttt{S5-nano} e estação local com \textbf{RTX 5060 Ti (15,48 GiB)} para TAPT, Classificação em 60 classes e validação em produção M6.
+
+% =========================================================================
+% SEÇÃO 1
+% =========================================================================
+\secbar{1. Tese Central, Cascata de Herança e Arquitetura em Camadas Isoladas}{1. Tese Central e Arquitetura}
+
+O processamento automatizado de peças processuais eletrônicas --- incluindo sentenças, acórdãos, decisões interlocutórias, certidões e atos ordinatórios --- impõe desafios que transcendem a capacidade de modelos de linguagem genéricos. Modelos generativos monolíticos de grande porte exibem latência e custo proibitivos para acervos na casa do milhão de documentos, sofrem degradação de atenção em contextos extensos (\textit{Lost in the Middle}; Liu et al., 2023) e falham sistematicamente na distinção de papéis processuais em regime \textit{zero-shot}. Esta nota técnica estabelece que a decomposição do problema em uma \textbf{federação de quatro micro-modelos especializados}, sustentada por pré-treino contínuo hierárquico (CPT), resolve simultaneamente acurácia, calibração probabilística e viabilidade operacional.
+
+\subsec{1.1 Limitações do Paradigma Monolítico e Contextos Delimitados}
+A arquitetura adota os princípios de \textbf{Contextos Delimitados (\textit{Bounded Contexts})} de Evans (2003) e o padrão de \textbf{Portas e Adaptadores} de Cockburn (2005). Tentar otimizar uma única rede para segmentar seções, extrair entidades nominais, classificar atos processuais e redigir resumos abstrativos induz interferência destrutiva entre gradientes de tarefas densas por token e tarefas globais de documento. Ao isolar cada competência cognitiva em um micro-modelo próprio com contratos explícitos de entrada e saída, cada motor atinge seu ponto ótimo sem acoplamento estrutural:
+
+\noindent\begin{tabularx}{\linewidth}{@{}XX@{}}
+\begin{motorcard}{1. Motor de Segmentação Estrutural}
+Opera sobre texto plano contínuo (zero tags sintéticas), delimitando fronteiras de \textit{Cabeçalho}, \textit{Corpo} e \textit{Assinatura/Rodapé} via 3 estados densos e decodificação Viterbi monotônica.
+\end{motorcard}
+&
+\begin{motorcard}{2. Motor de NER Jurídico (BIOES)}
+Extrai 11 classes jurídicas canônicas em 40 tags BIOES, distinguindo papéis processuais (\textit{Polo Ativo}, \textit{Polo Passivo}, \textit{Advogado}, \textit{Magistrado}) com restrição estrutural ViterbiBIOES.
+\end{motorcard}
+\\[2pt]
+\begin{motorcard}{3. Motor de Classificação Funcional}
+Consome exclusivamente o recorte limpo de \texttt{secoes.corpo} (\textit{Head+Tail} 512 tokens) para atribuir uma de 60 classes funcionais finas (\texttt{taxonomia\_v1}) com controle de abstenção calibrado.
+\end{motorcard}
+&
+\begin{motorcard}{4. Motor de Resumo Abstrativo}
+Recebe o \textit{Corpo} segmentado e o tipo funcional previsto, gerando sínteses de 1 a 3 frases ancoradas no dispositivo decisório e nos marcos temporais (DIB/DER/NB).
+\end{motorcard}
+\end{tabularx}
+
+\subsec{1.2 A Cascata de Herança em Quatro Níveis e Delimitação Canônica}
+Conforme fundamentado por Chronopoulou et al. (2022) e Gururangan et al. (2020), o pré-treino do zero em domínios especializados é computacionalmente ineficiente frente à adaptação hierárquica incremental. A arquitetura estrutura quatro camadas cumulativas de especialização, onde cada nível preserva a capacidade sintática anterior e estreita a distribuição semântica em direção ao rito eletrônico previdenciário e cível do PJe-TRF3:
+
+\footnotesize
+\noindent\begin{tabularx}{\linewidth}{@{}L{12mm} L{41mm} Y L{37mm}@{}}
+\toprule
+\rowcolor{Navy}
+{\color{white}\bfseries Nível} & {\color{white}\bfseries Estágio / Backbone} & {\color{white}\bfseries Conhecimento Linguístico e Estrutural Absorvido} & {\color{white}\bfseries Fundamentação} \\
+\midrule
+1 & \texttt{BERT} (Encoder Bidirecional) & Sintaxe geral, atenção bidirecional profunda e objetivo MLM. & Devlin et al. (2019) \\
+\rowcolor{LightBg}
+2 & \texttt{BERTimbau-Large} (334M) & Morfologia, léxico e semântica do português brasileiro (\textit{brWaC}). & Souza, Nogueira \& Lotufo (2020) \\
+3 & \texttt{STJ-IRIS Legal-BERT} & Jargão jurídico superior, fórmulas forenses e argumentação de tribunal. & Chalkidis et al. (2020); STJ (2024) \\
+\rowcolor{LightBg}
+4 & \texttt{DAPT PJe-TRF3} (372,8M) & Rito eletrônico de 1\textsuperscript{o} grau, laudos periciais, PPP, CNIS, RMI/DIB/DER. & Gururangan et al. (2020) \\
+\bottomrule
+\end{tabularx}
+\small
+
+\textbf{Delimitação de Escopo, Contrato Canônico e Full CPT BF16:} Todos os treinos e testes empíricos deste TCC validaram exclusivamente o \textbf{subdomínio PJe-TRF3}. Contudo, ao adaptar as camadas internas via CPT mantendo fixas as cabeças canônicas de saída (\textbf{60 classes \texttt{taxonomia\_v1}} e \textbf{11 papéis BIOES}), futuras esteiras multi-tribunal (\texttt{EPROC/TJSP}) podem empregar um \textit{Semantic Router / LLM Routing} preservando o mesmo consumidor JSON. Nos encoders BERT-Large ($\sim 372\text{M}$ params), optou-se por descongelamento integral (\textit{Full CPT}) em \texttt{bf16} em vez de \textit{LoRA/QLoRA} (Hu et al., 2022; Dettmers et al., 2023), pois consomem $<20\text{ GiB}$ de VRAM com lote $64$, atualizam diretamente a matriz de \textit{embeddings} expandida ($67{,}2\text{k}\times 1024$) alinhada a \texttt{tie\_weights} e evitam desquantização \texttt{NF4}.
+
+\subsec{1.3 Isolamento de Checkpoints, Controle Anti-Esquecimento e Model Soup}
+O aprofundamento da especialização em camadas eleva o risco de \textbf{esquecimento catastrófico} (McCloskey \& Cohen, 1989; Kirkpatrick et al., 2017). Em vez de computar matrizes de informação de Fisher por passo (EWC explícito), o controle foi garantido por três travas operacionais: (i) aquecimento linear seguido de decaimento cosseno suave com taxas conservadoras; (ii) congelamento do modelo pós-DAPT (\texttt{modelo\_stj}) como artefato fundacional único e imutável --- decisão também informada pela literatura de \textit{Model Soup} em bacia única (Wortsman et al., 2022; Souza, Monteiro \& Zanchettin, 2026); e (iii) derivação de ramos de TAPT e \textit{fine-tuning} em diretórios isolados, impedindo sobrescrita de pesos. A etapa \texttt{07\_soup\_tres\_sementes.py} foi \textbf{formalmente dispensada} neste ciclo após os modelos com \texttt{seed=42} de M5 atingirem todas as metas. Registra-se que a \texttt{receita\_treino.json} de M3 não grava semente nem SHA-256 do corpus (o campo \texttt{random\_seed} em \texttt{experiment\_report.json} é metadado posterior e a \texttt{seed=42} de M6 apenas sorteia 1 peça por processo).
+
+% =========================================================================
+% SEÇÃO 2
+% =========================================================================
+\secbar{2. Captação, Saneamento e Obtenção Automatizada de Rótulos em Escala}{2. Captação, Saneamento e Rótulos}
+
+A construção de modelos robustos em escala superior a um milhão de documentos exigiu uma etapa prévia de engenharia de ingestão e auditoria (Marco M1) capaz de transformar páginas HTML heterogêneas em corpora planos verificados e conjuntos rotulados sem intervenção humana massiva. A coleta distribuída na consulta pública do PJe-TRF3 reuniu \textbf{1.045.341 documentos HTML} distribuídos em \textbf{114.175 processos únicos} (CNJ-20). Após higienização de invólucros \textit{Ajax4jsf/JSF} e remoção de imagens Base64 embutidas ($-78\%$ em volume de disco), consolidou-se um censo de \textbf{1.042.907 textos limpos}, somando \textbf{541.301.369 palavras} ($\sim 717{,}1\text{ milhões de tokens}$).
+
+\subsec{2.1 Censo Tri-Modal, Desperdício de \texttt{[PAD]} e Correção Taxonômica}
+A inspeção estatística dos $1.042.907$ textos limpos revelou separação em três regimes amplos de comprimento (censo tri-modal): \textbf{Grupo A ($67{,}1\%$)} formado por peças curtas burocráticas; \textbf{Grupo B ($17{,}8\%$)} por peças intermediárias (com destaque para \texttt{\_intimacaodepauta}, que salta de $33{,}57\%$ para $98{,}01\%$ de cobertura entre $512$ e $1.024$ tokens); e \textbf{Grupo C ($13{,}8\%$)} por peças densas longas, nas quais \texttt{\_sentenca} apresenta mediana de $1.480$ tokens e \texttt{\_acordao} atinge mediana de $2.281$ tokens (concentrando com sentenças $41{,}27\%$ das janelas apesar de $12{,}96\%$ dos arquivos).
+
+Separando rigorosamente as três grandezas de preenchimento auditadas no BERT-512 sobre os $1.041.566$ arquivos segmentados (\texttt{corpus\_total}): (1) \textbf{\texttt{\_atoordinatorio} ($26{,}37\%$), \texttt{\_despacho} ($16{,}85\%$) e \texttt{\_certidao} ($14{,}06\%$) somam $57{,}3\%$ dos arquivos de origem} ($67{,}7\%$ ao incluir subclasses derivadas); (2) \textbf{o desperdício médio global de \texttt{[PAD]} nessa massa é $33{,}8\%$ ($\text{IEOT}=0{,}6619$)}, e não $66\%$; e (3) \textbf{$66{,}2\%$ de janela vazia em \texttt{[PAD]} restringe-se à certidão}, cuja ocupação cai a $0{,}3379$. Adicionalmente, o censo auditou defeito de extração no nome de $279$ arquivos contendo parênteses internos, explicando os \textbf{147 rótulos brutos} no acervo total (\textbf{139 classes} após deduplicação, com exclusão de 8 classes residuais) frente às 44 classes canônicas de base do PJe.
+
+\subsec{2.2 Auditoria Forense da Segmentação Heurística: V1 (DOM) \texorpdfstring{$\rightarrow$}{->} V2 (99,87\%)}
+O \textit{parser} inicial (V1), ancorado em seletores HTML e marcadores rígidos de assinatura, alcançava $\sim 95\%$ de acerto, mas falhou em \textbf{55.410 documentos} ($5{,}31\%$ de $1.042.904$ elegíveis) com cabeçalhos extensos ($>15$ linhas). Uma auditoria forense catalogou 10 submotivos específicos de falha, permitindo que o motor heurístico \textbf{V2} recuperasse $98{,}13\%$ dos casos tratáveis ($49.886$ de $50.837$, mais $4.186$ cabeçalhos extensos legítimos), elevando a retenção válida para \textbf{1.041.566 documentos ($99{,}87\%$)} e isolando apenas $1.338$ registros ($0{,}13\%$):
+
+\footnotesize
+\noindent\begin{tabularx}{\linewidth}{@{}L{34mm} L{20mm} Y L{38mm}@{}}
+\toprule
+\rowcolor{Navy}
+{\color{white}\bfseries Categoria Forense V1} & {\color{white}\bfseries Volume Auditado} & {\color{white}\bfseries Diagnóstico de Causa Raiz} & {\color{white}\bfseries Resolução no Motor V2} \\
+\midrule
+1A / 1B (Legítimos) & $4.186$ docs & Cabeçalhos extensos reais ($>15$ linhas, múltiplos litisconsortes). & Preservados integralmente \\
+\rowcolor{LightBg}
+2C (Acórdãos) & $30.382$ docs & Cabeçalhos repetidos inseridos no meio de acórdãos e votos. & Corte na 1\textsuperscript{a} ocorrência canônica \\
+2A / 2B (Polos/Síntese) & $8.845$ docs & Bug \texttt{last\_polo\_idx} e vazamento de Tópico Síntese no corpo. & Âncora restrita à janela inicial \\
+\rowcolor{LightBg}
+2D / 2E (Títulos) & $10.050$ docs & Títulos espaçados e formatações atípicas não reconhecidas. & Normalização regex tolerante \\
+3A / Residuais & $1.338$ docs & Páginas de login expiradas e HTMLs corrompidos na origem. & Isolados em quarentena ($0{,}13\%$) \\
+\bottomrule
+\end{tabularx}
+\small
+
+\subsec{2.3 Proêmio de Obtenção e Saneamento de Rótulos nas Quatro Trilhas}
+Antes do ajuste fino supervisionado, cada uma das quatro frentes de M5 executou um pipeline próprio de extração e saneamento de rótulos, todos submetidos a particionamento disjunto estrito por \texttt{CNJ-20} (zero colisão de processos entre treino, validação e teste):
+
+\footnotesize
+\noindent\begin{tabularx}{\linewidth}{@{}L{24mm} L{32mm} Y L{42mm}@{}}
+\toprule
+\rowcolor{Navy}
+{\color{white}\bfseries Trilha} & {\color{white}\bfseries Origem do Sinal de Rótulo} & {\color{white}\bfseries Problemas Críticos Resolvidos em Engenharia} & {\color{white}\bfseries Massa Canônica Entregue} \\
+\midrule
+1. Segmentação & Fronteiras em caracteres do motor V2 & Eliminação de tags artificiais \texttt{[CABECALHO]/[CORPO]} (texto plano puro) e correção de truncamento de assinatura ($57\% \rightarrow 100\%$). & $250.000$ docs ($90.401$ CNJ-20; $199.996$ tr / $25.002$ val / $25.002$ test) \\
+\rowcolor{LightBg}
+2. NER Jurídico & Metadados Base64 ocultos ($279.326$ HTMLs = $26{,}72\%$) + Regex & Decodificação URL-safe, polimorfismo \texttt{dict/list}, promoção de $21.150$ de $26.510$ parciais, $81.278$ sem \texttt{data-polo} e expurgo de boilerplate. & $279.323$ docs BIOES ($40$ tags; $109.007$ tr balanceado / $27.824$ val / $28.012$ test) \\
+3. Classificação & Templates Agressivos MD5 (\texttt{secoes.corpo}) + API \texttt{prospecta\_api/} & Compressão $250\text{k} \rightarrow 122.087$ moldes ($-51{,}17\%$ chamadas, US\$ $7{,}83$) + ofuscação LGPD prévia; reconvergência em 60 classes (\texttt{taxonomia\_v1}). & $248.641$ consolidados $\rightarrow 248.451$ nos splits ($90.338$ CNJ-20; $198.755$ tr / $24.845$ val / $24.851$ test) \\
+\rowcolor{LightBg}
+4. Resumo & Destilação \textit{Teacher} (\texttt{DeepSeek-V4-Flash-0731}, \texttt{reasoning=none}) & Preferência pelo dispositivo sobre ementa, filtro SHA-1 de duplicatas, remoção $<200$ chars e bloqueio de meta-recusas. & $107.183$ brutos $\rightarrow 93.120$ pares limpos ($61.605$ CNJ-20; $74.438$ tr / $9.359$ val / $9.323$ test; $N=2.500$ eval) \\
+\bottomrule
+\end{tabularx}
+\small
+
+\subsec{2.4 Evidência Empírica de Mismatch Ontológico no NER Zero-Shot}
+Para verificar se modelos públicos de NER jurídico dispensariam a extração nativa via Base64+Regex (incluindo \texttt{LeNER-Br}; Luz de Araujo et al., 2018), conduziu-se sondagem \textit{zero-shot} em escala total ($198.048$ documentos, $1{,}725.971$ entidades \textit{silver}) e em amostra controlada ($27.932$ documentos, $211.141$ \textit{spans}). Os resultados comprovaram um descompasso ontológico absoluto:
+
+\footnotesize
+\noindent\begin{tabularx}{\linewidth}{@{}L{34mm} L{21mm} R{18mm} R{18mm} R{21mm} R{21mm} Y@{}}
+\toprule
+\rowcolor{Navy}
+{\color{white}\bfseries Modelo Zero-Shot} & {\color{white}\bfseries Universo} & {\color{white}\bfseries Recall Menção} & {\color{white}\bfseries Precisão Menção} & {\color{white}\bfseries F1 Menção (Overlap)} & {\color{white}\bfseries F1 Papel PJe (Exact)} & {\color{white}\bfseries Predições Emitidas} \\
+\midrule
+\texttt{LeNER-base} (12 cam.) & $198.048$ docs & $0{,}8487$ & $0{,}2765$ & $0{,}4171$ & $\mathbf{0{,}0000}$ & $5.297.230$ preds \\
+\rowcolor{LightBg}
+\texttt{LeNER-large} (24 cam.) & $198.048$ docs & $0{,}8398$ & $0{,}2959$ & $0{,}4376$ & $\mathbf{0{,}0000}$ & $4.898.740$ preds \\
+\texttt{legal-BERT-NER} (12 cam.) & $198.048$ docs & $0{,}7786$ & $0{,}3162$ & $0{,}4498$ & $\mathbf{0{,}0000}$ & $4.249.505$ preds \\
+\rowcolor{LightBg}
+\texttt{legal-bert-ner-base} (NER-10) & $27.932$ docs & $0{,}6663$ & $0{,}2933$ & $0{,}4073$ & $\mathbf{0{,}0000}$ & $2.230.000$ preds \\
+\texttt{ner-bert-base-lener} (NER-11) & $27.932$ docs & $0{,}7997$ & $0{,}3661$ & $0{,}5023$ & $\mathbf{0{,}0000}$ & $2.710.000$ preds \\
+\bottomrule
+\end{tabularx}
+\small
+
+Embora o \texttt{LeNER-large} detecte $83{,}98\%$ das menções nominais genéricas, sua taxa de falsos positivos fora do esquema PJe é massiva ($4{,}90\text{ milhões}$ de predições) e sua capacidade de atribuir o papel processual exato (\textit{Polo Ativo} vs.\ \textit{Polo Passivo} ou \textit{Magistrado} vs.\ \textit{Advogado}) é exatamente zero. Esse achado justificou a preservação exclusiva dos rótulos Base64+Regex no conjunto BIOES final ($279.323$ docs), complementando também a constatação de M1 nos testes \textit{zero-shot} da trilha de segmentação via SBERT.
+
+% =========================================================================
+% SEÇÃO 3
+% =========================================================================
+\secbar{3. Engenharia de Massa, Retokenização Cased e Invariância Distribucional}{3. Massa, Retokenização e TVD}
+
+Em acervos judiciais eletrônicos, a redundância estrutural é severa: certidões automáticas, intimações de pauta e atos ordinatórios replicam moldes idênticos variando apenas em nomes, datas e números de benefício. Treinar transformadores sobre o milhão de peças brutas desperdiça ciclos de GPU em templates de baixa entropia informacional e induz memorização prejudicial (Lee et al., 2022; Hernandez et al., 2022).
+
+\subsec{3.1 Deduplicação Estrutural: Drain + TF-IDF vs.\ MinHash LSH}
+Embora o desenho inicial previsse \textit{MinHash LSH} (Broder, 1997), peças do PJe comportam-se como \textit{logs} estruturados emitidos por moldes rígidos. Adotou-se mascaramento em árvore de profundidade fixa estilo \textbf{Drain} (He et al., 2017) acoplado à poda intra-classe por similaridade de cosseno \textbf{TF-IDF}. A massa foi reduzida de \textbf{1.041.566 para 455.953 documentos únicos} (\textbf{2,28$\times$}, abaixo do teto de $500\text{ mil}$ peças), \textbf{restando 139 classes ativas} (8 classes residuais de \texttt{corpus\_total} são descartadas). O desvio de distribuição entre origem e deduplicada ($TV_{\text{tipo}} = 0{,}2324$) reflete a eliminação seletiva de $>53\text{ mil}$ atos ordinatórios frente à projeção proporcional, elevando a Riqueza lexical média de Guiraud (Guiraud, 1954) em \textbf{+12,5\%} ($8{,}6573 \rightarrow 9{,}7388$).
+
+\subsec{3.2 Expansão Vocabular Cased e Inicialização Informada de Embeddings}
+Os tokenizadores originais de \texttt{BERTimbau-Large} e \texttt{STJ-IRIS} ($29.794$ subpalavras) fragmentavam siglas previdenciárias (\texttt{INSS}, \texttt{CNIS}, \texttt{RMI}, \texttt{DIB}, \texttt{DER}, \textit{litisconsórcio}), impondo fertilidade de $2{,}0566$ tokens/palavra ($249$ palavras por janela de 512 tokens). Aplicando diagnóstico de tokenização e métodos de extensão vocabular informada (Rust et al., 2021; Tai et al., 2020; Hewitt, 2021; Minixhofer et al., 2022), expandiu-se o vocabulário em modo \textit{cased} preservando os 29.794 IDs iniciais intactos e descartando um WordPiece \textit{lower-case} ($35.768$ tokens) para preservar caixa alta em entidades nominais:
+
+\footnotesize
+\noindent\begin{tabularx}{\linewidth}{@{}Y L{26mm} R{20mm} R{28mm} L{30mm}@{}}
+\toprule
+\rowcolor{Navy}
+{\color{white}\bfseries Tokenizador Avaliado} & {\color{white}\bfseries Tamanho Vocab.} & {\color{white}\bfseries Fertilidade (t/p)} & {\color{white}\bfseries Variação} & {\color{white}\bfseries Palavras em 512 tok} \\
+\midrule
+STJ-IRIS / BERTimbau Original (Cased) & $29.794$ & $2{,}0566$ & $0{,}00\%$ (base) & $249{,}0$ palavras \\
+\rowcolor{LightBg}
+STJ-IRIS Estendido Cased (\texttt{vocab\_stjiris}) & $67.212$ ($+37.418$) & $\mathbf{1{,}8305}$ & $\mathbf{-10{,}99\%}$ ($-122{,}3\text{M}$ tok) & $\mathbf{280{,}0}$ palavras ($+31{,}0$) \\
+BERTimbau-L Estendido (\texttt{vocab\_bertimbau}) & $67.030$ ($+37.236$) & $1{,}9008$ & $-7{,}58\%$ ($-84{,}3\text{M}$ tok) & $269{,}0$ palavras ($+20{,}0$) \\
+\rowcolor{LightBg}
+WordPiece PJe Lower-Case (diagnóstico) & $35.768$ & $1{,}3971$ & $-31{,}68\%$ & $366{,}5$ palavras (desc.) \\
+\bottomrule
+\end{tabularx}
+\small
+
+Os novos vetores não foram sorteados do zero: \textbf{37.402 novos tokens} no \texttt{STJ-IRIS} e \textbf{37.220} no \texttt{BERTimbau-Large} nasceram da média dos subtokens originais, enquanto os $16$ termos atômicos sem subpalavras de apoio receberam a média global da matriz com ruído gaussiano ($\sigma = 0{,}01$) e pesos de saída amarrados (\texttt{tie\_weights}).
+
+\subsec{3.3 Profiling Multi-Arquitetura (512 / 8k / 16k) e o Argumento \texorpdfstring{$O(L^2)$}{O(L2)}}
+Como o custo de autoatenção cresce quadraticamente com o comprimento, o preenchimento com \texttt{[PAD]} desperdiça FLOPs e memória. Definiu-se o \textbf{Índice de Eficiência de Ocupação Tensorial (IEOT)} (tokens úteis / capacidade da janela). Comparando o par \texttt{corpus\_total} $\rightarrow$ \texttt{corpus\_deduplicado} em janelas \textit{encoder} ($512$) e causais ($8\text{k}/16\text{k}$):
+
+\footnotesize
+\noindent\begin{tabularx}{\linewidth}{@{}L{28mm} L{34mm} L{24mm} L{22mm} L{25mm} Y@{}}
+\toprule
+\rowcolor{Navy}
+{\color{white}\bfseries Arquitetura / Janela} & {\color{white}\bfseries Massa Avaliada} & {\color{white}\bfseries IEOT s/ Packing} & {\color{white}\bfseries Desperdício \texttt{[PAD]}} & {\color{white}\bfseries Tokens Úteis / Jan.} & {\color{white}\bfseries Economia c/ Packing} \\
+\midrule
+BERT 512 tokens & \texttt{corpus\_total} ($1{,}04\text{M}$) & $0{,}6619$ & $33{,}81\%$ & $338{,}87$ & --- \\
+\rowcolor{LightBg}
+BERT 512 tokens & \texttt{corpus\_dedup} ($456\text{k}$) & $\mathbf{0{,}7242}$ ($+9{,}4\%$) & $27{,}58\%$ & $370{,}78$ ($+31{,}91$) & $27{,}51\%$ ($1{,}27\text{M} \rightarrow 917\text{k}$) \\
+BERT 512 tokens & subamostra \texttt{150k} & $0{,}7231$ & $27{,}69\%$ & $370{,}25$ & Preservado ($\Delta < 0{,}002$) \\
+\rowcolor{LightBg}
+Qwen 8.192 tokens & \texttt{corpus\_total} $\rightarrow$ \texttt{dedup} & $0{,}1457 \rightarrow 0{,}2079$ & $85{,}43\% \rightarrow 79{,}21\%$ & $1.193 \rightarrow 1.703$ & $79{,}20\%$ ($488{,}6\text{k} \rightarrow 101{,}6\text{k}$) \\
+Qwen 16.384 tokens & \texttt{corpus\_total} $\rightarrow$ \texttt{dedup} & $0{,}0751 \rightarrow 0{,}1099$ & $92{,}49\% \rightarrow 89{,}01\%$ & $1.230 \rightarrow 1.801$ & $89{,}01\%$ ($462{,}3\text{k} \rightarrow 50{,}8\text{k}$) \\
+\bottomrule
+\end{tabularx}
+\small
+
+\subsec{3.4 Subamostragem Fiel (\texttt{dataset\_creator/dapt\_mlm\_*}) e Invariância em 11 Dimensões (TVD)}
+Para ablações em escalas reduzidas ($250\text{k}$ até $25\text{k}$) sem \textit{covariate shift}, empregou-se alocação proporcional por \textit{water-filling} com piso unitário e \textit{Largest Remainder} de Hamilton em \texttt{dataset\_creator/dapt\_mlm\_*}. A fidelidade foi medida pela Distância de Variação Total $\mathrm{TV}(P, Q) = \frac{1}{2}\sum_k |P(k)-Q(k)|$. Ressalva-se explicitamente que essas cinco subamostras fiéis ($139$ tipos preservados, $\mathrm{TVD} \le 0{,}00385$) \textbf{não se confundem} com as pastas homônimas anteriores \texttt{adaptacao/corpus\_dapt/corpus\_\{150000,50000,25000\}}, que representam outro sorteio com $80$, $55$ e $50$ tipos e TVDs de $0{,}0729$, $0{,}1568$ e $0{,}1716$:
+
+{\scriptsize\setlength{\tabcolsep}{2.8pt}
+\noindent\begin{tabularx}{\linewidth}{@{}Y R{12mm} R{11mm} R{11mm} R{11mm} R{13mm} R{12mm} R{12mm} R{12mm} R{10mm} R{11mm}@{}}
+\toprule
+\rowcolor{Navy}
+{\color{white}\bfseries Massa Auditada} & {\color{white}\bfseries Docs} & {\color{white}\bfseries Red. Tot.} & {\color{white}\bfseries Red. Ded.} & {\color{white}\bfseries Tipos} & {\color{white}\bfseries Processos} & {\color{white}\bfseries TV\textsubscript{tipo}} & {\color{white}\bfseries TV\textsubscript{tok}} & {\color{white}\bfseries TV\textsubscript{curr}} & {\color{white}\bfseries IEOT} & {\color{white}\bfseries Guiraud} \\
+\midrule
+\texttt{corpus\_total} & $1.041.566$ & $1{,}00\times$ & --- & $147$ & $114.168$ & $0{,}23243$ & --- & --- & $0{,}6619$ & $8{,}6573$ \\
+\rowcolor{LightBg}
+\texttt{corpus\_dedup} & $455.953$ & $2{,}28\times$ & $1{,}00\times$ & $139$ & $104.254$ & $0{,}00000$ & $0{,}00000$ & $0{,}00000$ & $0{,}7242$ & $9{,}7388$ \\
+\texttt{dapt\_mlm\_250000} & $250.000$ & $4{,}17\times$ & $1{,}82\times$ & $139/139$ & $90.401$ & $0{,}00017$ & $0{,}00009$ & $0{,}00002$ & $0{,}7244$ & $9{,}7381$ \\
+\rowcolor{LightBg}
+\texttt{dapt\_mlm\_200000} & $200.000$ & $5{,}21\times$ & $2{,}28\times$ & $139/139$ & $83.760$ & $0{,}00025$ & $0{,}00023$ & $0{,}00011$ & $0{,}7235$ & $9{,}7362$ \\
+\texttt{dapt\_mlm\_150000} & $150.000$ & $6{,}94\times$ & $3{,}04\times$ & $139/139$ & $74.234$ & $0{,}00040$ & $0{,}00048$ & $0{,}00025$ & $0{,}7231$ & $9{,}7356$ \\
+\rowcolor{LightBg}
+\texttt{dapt\_mlm\_50000} & $50.000$ & $20{,}83\times$ & $9{,}12\times$ & $139/139$ & $37.812$ & $0{,}00171$ & $0{,}00142$ & $0{,}00089$ & $0{,}7215$ & $9{,}7260$ \\
+\texttt{dapt\_mlm\_25000} & $25.000$ & $41{,}66\times$ & $18{,}24\times$ & $139/139$ & $21.636$ & $0{,}00385$ & $0{,}00308$ & $0{,}00203$ & $0{,}7189$ & $9{,}7104$ \\
+\bottomrule
+\end{tabularx}}
+\small
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.96\linewidth]{fig01_escala_ieot_tvd.png}
+  \caption{Redução \texttt{Drain+TF-IDF} ($2{,}28\times$; $147 \rightarrow 139$ tipos ativos), salto de IEOT ($+9{,}4\%$) e invariância distribucional $\mathrm{TVD} \le 0{,}00385$ nas subamostras \texttt{dataset\_creator/dapt\_mlm\_*} e nos 8 buckets curriculares.}
+\end{figure}
+
+\subsec{3.5 Consistência Par-a-Par Entre Escalas de Subamostragem}
+Além da aderência à matriz deduplicada de $455.953$ documentos, auditou-se a distância entre pares consecutivos de subamostras (\texttt{dapt\_mlm\_250000} $\rightarrow$ \texttt{25000}), comprovando consistência entre escalas de ablação:
+
+\footnotesize
+\noindent\begin{tabularx}{\linewidth}{@{}L{34mm} R{18mm} R{18mm} R{22mm} R{22mm} Y@{}}
+\toprule
+\rowcolor{Navy}
+{\color{white}\bfseries Transição Entre Subamostras} & {\color{white}\bfseries Fator Relativo} & {\color{white}\bfseries Retenção} & {\color{white}\bfseries TV\textsubscript{tipo} Entre Si} & {\color{white}\bfseries TV\textsubscript{tokens}} & {\color{white}\bfseries Resíduo Máx.\ (Docs / pp)} \\
+\midrule
+$250\text{k} \rightarrow 200\text{k}$ & $1{,}25\times$ & $80{,}00\%$ & $0{,}000125$ & $0{,}000241$ & $4{,}00$ docs ($0{,}0020\text{ pp}$) \\
+\rowcolor{LightBg}
+$250\text{k} \rightarrow 150\text{k}$ & $1{,}67\times$ & $60{,}00\%$ & $0{,}000264$ & $0{,}000517$ & $8{,}00$ docs ($0{,}0053\text{ pp}$) \\
+$200\text{k} \rightarrow 150\text{k}$ & $1{,}33\times$ & $75{,}00\%$ & $0{,}000190$ & $0{,}000343$ & $5{,}00$ docs ($0{,}0033\text{ pp}$) \\
+\rowcolor{LightBg}
+$150\text{k} \rightarrow 50\text{k}$ & $3{,}00\times$ & $33{,}33\%$ & $0{,}001333$ & $0{,}001073$ & $15{,}33$ docs ($0{,}0307\text{ pp}$) \\
+$50\text{k} \rightarrow 25\text{k}$ & $2{,}00\times$ & $50{,}00\%$ & $0{,}002200$ & $0{,}001900$ & $12{,}50$ docs ($0{,}0500\text{ pp}$) \\
+\rowcolor{LightBg}
+$250\text{k} \rightarrow 50\text{k}$ & $5{,}00\times$ & $20{,}00\%$ & $0{,}001560$ & $0{,}001444$ & $18{,}00$ docs ($0{,}0360\text{ pp}$) \\
+\bottomrule
+\end{tabularx}
+\small
+
+% =========================================================================
+% SEÇÃO 4
+% =========================================================================
+\secbar{4. Shards Binários np.memmap, Currículo Misto e Empacotamento 4D}{4. Shards, Currículo e Máscara 4D}
+
+Treinar transformadores sobre arquivos \texttt{JSONL} ou tabelas \texttt{PyArrow} em tempo de execução impõe gargalos de deserialização, I/O aleatório e tokenização repetitiva em CPU. Para eliminar esse custo e viabilizar leituras contínuas em alta vazão na GPU, adotou-se pré-tokenização \textit{offline} em \textit{shards} binários contíguos mapeados em memória via \texttt{np.memmap}.
+
+\subsec{4.1 Genealogia Técnica: MosaicML Streaming (MDS) e Megatron-LM vs.\ JSONL/PyArrow}
+A arquitetura física dos \textit{shards} combina o formato \textbf{MDS (Mosaic Data Shard)} do \textit{MosaicML StreamingDataset} (MosaicML, 2022--2024) --- desacoplamento \textit{offline}, manifestos de índice e retomada determinística --- ao armazenamento em vetores contíguos (\texttt{uint16} ou \texttt{int32}) do \textbf{Megatron-LM IndexedDataset} (Shoeybi et al., 2019), lidos em \textit{zero-copy}. Sobre essa base, agregaram-se quatro extensões: (i) invariância TVD embarcada em cada \textit{shard}; (ii) selagem física contra vazamento por \texttt{processo\_id}; (iii) auditoria SHA-256 com teste \textit{round-trip}; e (iv) \textit{Virtual Epoch Schedules} (\texttt{.npy}) na classificação, permitindo quatro ordens curriculares sobre uma única cópia em disco:
+
+\footnotesize
+\noindent\begin{tabularx}{\linewidth}{@{}L{30mm} L{48mm} Y@{}}
+\toprule
+\rowcolor{Navy}
+{\color{white}\bfseries Tarefa / Gerador} & {\color{white}\bfseries Arquivos por Shard (\texttt{bucket\_NNN})} & {\color{white}\bfseries Tipos e Contratos Físicos Embarcados} \\
+\midrule
+DAPT / TAPT (MLM) & \texttt{.bin}, \texttt{.len}, \texttt{.spans}, \texttt{.meta.json} + manifesto & \texttt{.bin} \texttt{uint16/int32}; \texttt{.spans} \texttt{int32[n, 24, 2]} para máscara 4D sem atenção cruzada. \\
+\rowcolor{LightBg}
+NER BIOES & \texttt{.bin}, \texttt{.len}, \texttt{.labels}, \texttt{.word\_ids}, \texttt{.doc\_idx}, \texttt{.win\_idx} & \textit{Sliding window} \texttt{stride=64} sem \textit{packing inter-docs} e sem descarte de \textit{spillover} (preserva rodapé). \\
+Classificação (60 cl.) & \texttt{.bin}, \texttt{.len}, \texttt{.labels}, \texttt{.ppl}, \texttt{.rank\_ppl}, \texttt{.flags} + \texttt{.npy} & Corpo limpo (\textit{Head+Tail}); 4 \textit{schedules} virtuais (\texttt{.npy}) por época via pseudo-perplexidade. \\
+\rowcolor{LightBg}
+Segmentação & \texttt{np.memmap} + \texttt{char\_starts}, \texttt{char\_ends}, \texttt{doc\_idx}, \texttt{win\_idx} & Texto plano $512/64$; estados $0$ (CAB), $1$ (CORPO), $2$ (ASS), $-100$; \textit{offsets} exatos para Viterbi. \\
+\bottomrule
+\end{tabularx}
+\small
+
+\subsec{4.2 Riqueza Lexical (Guiraud-Heaps) e Resolução do Paradoxo Curricular}
+Para evitar que a Razão Tipo-Token bruta privilegiasse classes minúsculas em detrimento de peças densas, aplicou-se a Riqueza de Guiraud (Guiraud, 1954) sobre palavras alfabéticas ($>3$ letras, peso $1{,}0$ no corpo e $0{,}5$ nas bordas) corrigida pela Lei de Heaps (Heaps, 1978) com expoente empírico $\beta_H = 0{,}52$ calibrado neste projeto. A temperatura inter-classe utilizou amostragem multinomial amortecida (Conneau et al., 2020) acoplada a uma penalidade anti-template própria ($0{,}05\times$ a partir da 16\textsuperscript{a} repetição estrutural) com $\alpha=0{,}6$, $\beta=0{,}8$ e $\gamma=0{,}4$:
+\[
+R_i = \frac{|V_i(>3)|}{\sqrt{N_i(>3)}}, \qquad L_i = \ln(1 + M_i), \qquad S_i = n_i^{\alpha}\cdot R_i^{\beta}\cdot L_i^{\gamma}.
+\]
+O índice de dificuldade curricular combinou densidade lexical, comprimento e raridade ($0{,}45 / 0{,}40 / 0{,}15$). Para resolver o paradoxo do \textit{Curriculum Learning} clássico (Bengio et al., 2009; Platanios et al., 2019; Soviany et al., 2022) --- no qual ordenar estritamente do fácil ao difícil concentra certidões no início e acórdãos no fim, violando I.I.D. --- os documentos dentro de cada classe foram distribuídos em zigue-zague (\textit{Boustrophedon}) por \textbf{8 buckets de treino ($433.242$ instâncias com isolamento por \texttt{processo\_id})}:
+
+\footnotesize
+\noindent\begin{tabularx}{\linewidth}{@{}L{26mm} R{22mm} L{26mm} R{14mm} R{19mm} R{14mm} Y@{}}
+\toprule
+\rowcolor{Navy}
+{\color{white}\bfseries Bucket de Treino} & {\color{white}\bfseries Instâncias} & {\color{white}\bfseries TV\textsubscript{tipo} vs.\ Dedup} & {\color{white}\bfseries Fácil (\%)} & {\color{white}\bfseries Interm.\ (\%)} & {\color{white}\bfseries Difícil (\%)} & {\color{white}\bfseries Papel Curricular} \\
+\midrule
+\texttt{bucket\_000} & $78.512$ & $0{,}00075$ ($0{,}000746$) & $44{,}3\%$ & $30{,}4\%$ & $25{,}3\%$ & Aquecimento curricular I.I.D. \\
+\rowcolor{LightBg}
+\texttt{bucket\_001} & $78.494$ & $0{,}00076$ & $44{,}3\%$ & $30{,}4\%$ & $25{,}3\%$ & Aquecimento curricular I.I.D. \\
+\texttt{bucket\_002} & $46.039$ & $0{,}00085$ & $27{,}1\%$ & $35{,}0\%$ & $37{,}9\%$ & Consolidação progressiva \\
+\rowcolor{LightBg}
+\texttt{bucket\_003} & $46.038$ & $0{,}00089$ & $27{,}1\%$ & $35{,}0\%$ & $37{,}9\%$ & Consolidação progressiva \\
+\texttt{bucket\_004} & $46.037$ & $0{,}00088$ & $27{,}1\%$ & $35{,}0\%$ & $37{,}9\%$ & Consolidação progressiva \\
+\rowcolor{LightBg}
+\texttt{bucket\_005} & $46.039$ & $0{,}00087$ & $27{,}1\%$ & $35{,}0\%$ & $37{,}9\%$ & Consolidação progressiva \\
+\texttt{bucket\_006} & $46.043$ & $0{,}00091$ & $27{,}1\%$ & $35{,}0\%$ & $37{,}9\%$ & Consolidação progressiva \\
+\rowcolor{LightBg}
+\texttt{bucket\_007} & $46.040$ & $0{,}00093$ & $27{,}1\%$ & $35{,}0\%$ & $37{,}9\%$ & Consolidação progressiva \\
+\midrule
+\textbf{TOTAL (8 Buckets)} & $\mathbf{433.242}$ & $\mathbf{0{,}00075\text{--}0{,}00093}$ & --- & --- & --- & Mistura constante; progressão interna \\
+\bottomrule
+\end{tabularx}
+\small
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.95\linewidth]{fig02_buckets_curriculares.png}
+  \caption{Composição curricular dos 8 buckets de treino: elevação da faixa difícil ($+12{,}6\text{ pp}$) preservando $TV_{\text{tipo}} \le 0{,}00093$.}
+\end{figure}
+
+\subsec{4.3 Empacotamento Híbrido Equilibrado e Máscara de Atenção 4D}
+Enquanto pipelines ingênuos concatenam documentos com separadores (vazando atenção cruzada) ou alocam um documento por janela (desperdiçando $33{,}81\%$ de \texttt{[PAD]} na média global de \texttt{corpus\_total} e $66{,}2\%$ nas certidões isoladas), o modo \texttt{hibrido\_equilibrado} empacota peças curtas inteiras em ordem FIFO (tolerância de sobra $0{,}15$, permanecendo apenas o \textit{padding} residual da última peça da janela) e fatia apenas textos $>512$ tokens ($\text{stride}=64$). No colador, cada segmento $(a,b)$ de \texttt{.spans} recebe \textbf{máscara booleana em bloco diagonal 4D} (\texttt{[B, 1, L, L]}) e \texttt{position\_ids} reiniciados em $0\ldots b-a-1$ (Krell et al., 2021; Portes et al., 2023 --- \textit{MosaicBERT}). Enquanto o \textit{profiling} teórico prévio projetava $917.458$ janelas sobre o corpus consolidado ($-27{,}51\%$ frente a $1.265.666$ sem empacotamento), o empacotamento efetivo isolado sobre os 8 buckets de treino em M3 produziu \textbf{1.407.677 janelas de 512 posições por época} para \texttt{modelo\_stj} ($0{,}721\text{B}$ posições máximas/época; $1{,}441\text{B}$ nas duas épocas, com \textbf{1,365B tokens úteis} processados no total de 2 épocas: $18.747{,}5\text{ tok/s} \times 72.804\text{ s}$) e $1.454.774$ para \texttt{modelo\_bert}.
+
+% =========================================================================
+% SEÇÃO 5
+% =========================================================================
+\secbar{5. Adaptação Hierárquica: DAPT (M3) e Critério Seletivo de TAPT (M4)}{5. DAPT (M3) e TAPT (M4)}
+
+O Marco M3 materializou o pré-treino adaptativo de domínio (DAPT) integral sobre os 8 buckets deduplicados, gerando dois \textit{encoders} fundação de 24 camadas em \texttt{bfloat16} ($100\%$ descongelados): \texttt{modelo\_stj} ($67.212$ tokens, $372{,}78\text{M}$ parâmetros) e \texttt{modelo\_bert} ($67.030$ tokens, $372{,}60\text{M}$ parâmetros), ambos treinados sob \textit{Masked Language Modeling} dinâmico de $15\%$ (Liu et al., 2019 --- RoBERTa) com \textit{Whole-Word Masking} (WWM).
+
+\subsec{5.1 Execução do DAPT, Dinâmica das 2 Épocas e Tempo de Parede entre Regimes}
+Na Época 1, o amostrador percorreu sequencialmente \texttt{bucket\_000} $\rightarrow$ \texttt{bucket\_007} (\texttt{AmostradorEpocas}); na Época 2, habilitou-se embaralhamento global ($\text{batch }32\times 2=64$, $lr=2{,}5\times 10^{-5}$ com decaimento cosseno, \textit{warmup} $1.000$ passos, AdamW; Loshchilov \& Hutter, 2019). Como \texttt{receita\_treino.json} não grava semente nem \textit{hash} do corpus, esse embaralhamento não é reprodutível bit a bit pelo manifesto. Em comparação ao controle histórico \texttt{BC-05} (\texttt{modelo\_stj\_desotimizado}) executado em \textbf{regime distinto} ($888.301$ textos pré-deduplicação, vocabulário $29.794$, lote efetivo $16$, outra cabeça, $40{,}70\text{ h}$ em 1 época), \texttt{modelo\_stj} e \texttt{modelo\_bert} concluíram \textbf{2 épocas inteiras em $20{,}22\text{ h}$ ($10{,}11\text{ h/ép.}$) e $20{,}95\text{ h}$ ($10{,}48\text{ h/ép.}$)}. Essa razão de $\sim 4\times$ por época no \textbf{tempo de parede} resulta do conjunto de variáveis (deduplicação, lote $64$ vs.\ $16$, vocabulário $67\text{k}$ vs.\ $29{,}8\text{k}$, \textit{shards} \texttt{np.memmap} e máscara 4D), não constituindo ablação isolada nem equivalência de perda (a \texttt{eval\_loss} $0{,}2531$ de \texttt{BC-05} está em outra escala).
+
+Quanto à proveniência das avaliações em validação, o \texttt{trainer\_state.json} (salvo antes da avaliação final) registra apenas a avaliação da \textbf{Época 1,0}: \texttt{eval\_loss} $0{,}5579$ ($\text{PPL}=1{,}7470$, $472{,}6\text{ s}$) no \texttt{modelo\_stj} e $0{,}5361$ ($\text{PPL}=1{,}7093$, $490{,}7\text{ s}$) no \texttt{modelo\_bert}. A \textbf{segunda avaliação em validação, ao fim da Época 2,0, foi efetivamente executada e registrada pelo callback em \texttt{relatorio\_treino.json}} (e espelhada em \texttt{receita\_treino.json}): \texttt{eval\_loss} $0{,}5133$ ($\text{PPL}=1{,}6708$, passo $43.990$, $472{,}2\text{ s}$) no \texttt{modelo\_stj} e $0{,}4940$ ($\text{PPL}=1{,}6389$, passo $45.462$, $487{,}2\text{ s}$) no \texttt{modelo\_bert}:
+
+\footnotesize
+\noindent\begin{tabularx}{\linewidth}{@{}L{34mm} Y Y Y@{}}
+\toprule
+\rowcolor{Navy}
+{\color{white}\bfseries Métrica de Execução DAPT} & {\color{white}\bfseries \texttt{modelo\_stj} (Dedup + 4D)} & {\color{white}\bfseries \texttt{modelo\_bert} (Dedup + 4D)} & {\color{white}\bfseries \texttt{modelo\_stj\_desotimizado} (BC-05)} \\
+\midrule
+Vocabulário / Parâmetros & $67.212$ / $372.781.708$ & $67.030$ / $372.595.158$ & $29.794$ / $334.428.258$ \\
+\rowcolor{LightBg}
+Disco (\texttt{model.safetensors}) & $1.422{,}09\text{ MB}$ & $1.421{,}38\text{ MB}$ & $1.275{,}79\text{ MB}$ \\
+Janelas (Treino / Validação) & $1.407.677$ ($-47.097$) / $75.184$ & $1.454.774$ / $77.999$ & $1.938.635$ ($888.301$ txt) / $102.033$ \\
+\rowcolor{LightBg}
+Épocas / Passos / Batch & $2{,}0$ / $43.990$ ($32\times 2 = 64$) & $2{,}0$ / $45.462$ ($32\times 2 = 64$) & $1{,}0$ / $121.165$ ($1\times 16 = 16$) \\
+Tempo Total / Por Época & $20{,}22\text{ h}$ / $\mathbf{10{,}11\text{ h/ép.}}$ & $20{,}95\text{ h}$ / $10{,}48\text{ h/ép.}$ & $40{,}70\text{ h}$ / $40{,}70\text{ h/ép.}$ \\
+\rowcolor{LightBg}
+Vazão / Pico VRAM / FLOPs & $18.747{,}5\text{ tok/s}$ / $19{,}77\text{ GiB}$ / $2{,}62\times 10^{18}$ & $18.702{,}5\text{ tok/s}$ / $19{,}73\text{ GiB}$ / $2{,}71\times 10^{18}$ & $13{,}23\text{ samp/s}$ / n/d / $1{,}81\times 10^{18}$ \\
+Eval Ép.\ 1 (\texttt{trainer\_state.json}) & $0{,}5579$ ($\text{PPL}=1{,}7470$, $472{,}6\text{ s}$) & $0{,}5361$ ($\text{PPL}=1{,}7093$, $490{,}7\text{ s}$) & $0{,}2531^*$ (escala/vocab distintos) \\
+\rowcolor{LightBg}
+Eval Ép.\ 2 (\texttt{relatorio\_treino.json}) & $0{,}5133$ ($\text{PPL}=1{,}6708$, $472{,}2\text{ s}$) & $0{,}4940$ ($\text{PPL}=1{,}6389$, $487{,}2\text{ s}$) & n/d (1 época) \\
+\bottomrule
+\end{tabularx}
+\small
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.96\linewidth]{fig03_vocab_dapt_rel.png}
+  \caption{Capacidade vocabular \textit{cased} ($280{,}0$ palavras/janela) e comparação de tempo de parede por época entre regimes distintos ($10{,}11\text{--}10{,}48\text{ h}$ vs.\ $40{,}70\text{ h}$ do \texttt{BC-05}, sem equivalência de perda).}
+\end{figure}
+
+\subsec{5.2 Dinâmica de Convergência por Quartis e Abandono Causal no DAPT}
+A inspeção quartil a quartil da \textbf{perda média de treino} registrada em \texttt{relatorio\_treino.json} após o \textit{warmup} (não há avaliação em validação por quartil) confirmou convergência estável sem \textit{overfitting}: no \texttt{modelo\_stj}, a perda caiu de $22{,}02$ (passo $1$) para $3{,}46$ (passo $1.000$), evoluindo na Época 1 de $\text{Q1}=2{,}1216$ para $\text{Q4}=1{,}2568$ e recuando na Época 2 embaralhada de $\text{Q1}=1{,}1804 \rightarrow \text{Q2}=1{,}1437 \rightarrow \text{Q3}=1{,}1200 \rightarrow \text{Q4}=1{,}1128$ (mínimo $1{,}0775$, perda de treino final $1{,}139$, \texttt{grad\_norm} entre $2{,}61$ e $2{,}65$). Em paralelo, \texttt{modelo\_bert} evoluiu de $\text{Q1}=1{,}1418$ para $\text{Q4}=1{,}0741$ na Época 2 (perda final $1{,}110$). Com variação marginal de apenas $-0{,}64\%$ no STJ ($-0{,}49\%$ no BERTimbau) entre Q3 e Q4 sobre $440$ registros de treino, encerrar em 2 épocas seguiu o regime ótimo em dados finitos (Muennighoff et al., 2023). O DAPT causal sobre \texttt{S5-nano} via ReLoRA/QLoRA foi formalmente abandonado em M3 após degradação inicial, redirecionando o \textit{decoder} para destilação supervisionada em M5.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.96\linewidth]{fig04_convergencia_dapt_tapt.png}
+  \caption{À esquerda, perda média de treino pós-warmup por quartis (\texttt{relatorio\_treino.json}); à direita, perplexidade de validação MLM com marcador cheio na Ép.\ 1 (\texttt{trainer\_state.json}), marcador aberto na Ép.\ 2 (\texttt{relatorio\_treino.json}, $472{,}2\text{ s}$/$487{,}2\text{ s}$) e série medida do TAPT em \texttt{secoes.corpo}.}
+\end{figure}
+
+\subsec{5.3 Curadoria e Matriz de Decisão Seletiva do TAPT (Marco M4)}
+Partindo do \texttt{modelo\_stj} congelado, o Marco M4 aplicou TAPT exclusivamente quando havia mudança geométrica severa de entrada (\textit{format shift}) combinada a sinal supervisionado esparso. Na Classificação (60 classes), suprimem-se cabeçalho e assinatura, lendo apenas \texttt{secoes.corpo} sob truncamento cabeça-cauda ($255+255$ tokens). Os templates MD5 ($122.087$ moldes) governaram apenas a seleção balanceada de $50.000$ documentos ($\text{max\_docs\_por\_md5}=10$, $\alpha=0{,}50$, podando $33.798$ clones e isolando $49.983$ peças dos $17.963$ processos de val/teste = zero \textit{leakage}, $48.154$ MD5s únicos $=96{,}31\%$), treinando o MLM sobre texto real (\texttt{doc\_sentences}) na RTX 5060 Ti ($83{,}4\text{ min}$):
+
+\footnotesize
+\noindent\begin{tabularx}{\linewidth}{@{}L{32mm} L{48mm} L{26mm} Y@{}}
+\toprule
+\rowcolor{Navy}
+{\color{white}\bfseries Ramo M4} & {\color{white}\bfseries Estratégia / Massa} & {\color{white}\bfseries Estado em M4} & {\color{white}\bfseries Justificativa Técnica} \\
+\midrule
+Classificação (\texttt{secoes.corpo}) & $50.000$ docs ($47.538$ tr / $2.327$ val); \texttt{doc\_sentences} + cabeça-cauda; $83{,}4\text{ min}$ & Concluído ($\text{PPL }2{,}1831 \rightarrow 1{,}8857 \rightarrow 1{,}9735$) & \textit{Format shift} severo (só corpo, $512$ tok) + $1$ rótulo escalar global. \\
+\rowcolor{LightBg}
+NER Jurídico (BIOES) & Texto completo $512/64$; $109.007$ docs; \texttt{ids\_cnj20\_livres} ($128\text{k}$) preservados & \textbf{Dispensado Formalmente} & Zero \textit{format shift} + supervisão densa ($>200\text{M}$ tok) + empate no teto. \\
+Segmentação (3-Estados) & Texto completo $512/64$; $199.996$ docs; Span F1 $=0{,}99363$ direto do DAPT & \textbf{Dispensado Formalmente} & Zero \textit{format shift} + supervisão densa ($>200\text{M}$ tok) + teto estrutural. \\
+\rowcolor{LightBg}
+Resumo Abstrativo & \textit{Decoder} causal híbrido (\texttt{S5-nano} / \texttt{Qwen3.5-4B}) & Não aplicável em BERT & Trilha generativa dedicada por destilação LoRA BF16 em M5. \\
+Sequencial / Contrastivo & Cadeias temporais CNJ ($10\text{--}15\%$) / pares contrastivos & Escopo Futuro & Contrastivo absorvido por curadoria agressiva + currículo PPL + LA. \\
+\bottomrule
+\end{tabularx}
+\small
+
+% =========================================================================
+% SEÇÃO 6
+% =========================================================================
+\secbar{6. Micro-Modelos Especializados, Ablações e Resultados Experimentais (M5)}{6. Micro-Modelos e Ablações (M5)}
+
+Todas as quatro trilhas supervisionadas foram avaliadas em conjuntos de teste cego disjuntos por \texttt{CNJ-20}. Em cada \textit{encoder}, executaram-se baterias rápidas (\textit{Smoke} $15\text{k}$) antes dos treinos completos (\textit{Full}), confrontando \texttt{STJ-IRIS} ($67{,}2\text{k}$), \texttt{BERTimbau-Large} ($67{,}0\text{k}$) e o controle $29{,}8\text{k}$ sem deduplicação, sob testes pareados exatos de McNemar (1947) e \textit{Bootstrap} pareado ($N=1.000$ reamostragens; Efron, 1979).
+
+\subsec{6.1 Segmentação Estrutural (3 Estados + Viterbi Monotônico \texorpdfstring{$O(T)$}{O(T)})}
+O \textit{smoke test v1} ($5{,}5\text{ min}$) revelou que o truncamento implícito cortava o rodapé de peças longas, limitando a detecção de assinatura a $57{,}2\%\text{--}61{,}0\%$. A correção nos \textit{buckets v2} ($512/64$ com trava \texttt{--min-cobertura-assinatura 0,98}) elevou a assinatura para $100{,}000\%$. Na NVIDIA L40 ($199.996$ docs, $3$ épocas, \texttt{bf16}), acoplou-se reconciliação triangular de janelas e programação dinâmica \textbf{Viterbi Monotônica} ($0 \rightarrow 1 \rightarrow 2$; Forney, 1973), zerando todas as violações do \textit{argmax} bruto:
+
+\footnotesize
+\noindent\begin{tabularx}{\linewidth}{@{}Y L{23mm} R{13mm} R{14mm} R{14mm} R{12mm} R{14mm} L{17mm}@{}}
+\toprule
+\rowcolor{Navy}
+{\color{white}\bfseries Experimento Segmentação ($n = 25.002$)} & {\color{white}\bfseries Tempo / Vazão} & {\color{white}\bfseries CORPO $\pm 80$} & {\color{white}\bfseries CORPO $0\text{ ch}$} & {\color{white}\bfseries Span F1} & {\color{white}\bfseries ASSIN} & {\color{white}\bfseries ECE} & {\color{white}\bfseries Viol.\ $\rightarrow$ Vit.} \\
+\midrule
+Baseline \texttt{SEG-01} (Âncoras; $64{,}7\%$ \textit{fallback}) & Determinístico & $0{,}3220$ & --- & $0{,}1490$ & --- & --- & --- \\
+\rowcolor{LightBg}
+\texttt{seg\_smoke\_stjiris} ($15\text{k}\times 1\text{ ép.}$) & $11{,}00\text{ m}$ / $39{,}24\text{ d/s}$ & $0{,}99076$ & --- & $0{,}97600$ & --- & --- & $1.350 \rightarrow 0$ \\
+\texttt{seg\_stjiris} (Full $67{,}2\text{k}$) & $5{,}67\text{ h}$ / $39{,}24\text{ d/s}$ & $0{,}99656$ & $\mathbf{99{,}0441\%}$ & $\mathbf{0{,}99363}$ & $1{,}0000$ & $0{,}000435$ & $287 \rightarrow 0$ \\
+\rowcolor{LightBg}
+\texttt{seg\_bert} (Full $67{,}0\text{k}$) & $5{,}86\text{ h}$ / $38{,}55\text{ d/s}$ & $0{,}99608$ & $98{,}9441\%$ & $0{,}99296$ & $1{,}0000$ & --- & $327 \rightarrow 0$ \\
+\texttt{seg\_stjiris\_desot.} (Full $29{,}8\text{k}$) & $6{,}21\text{ h}$ / $35{,}81\text{ d/s}$ & $0{,}99688$ & $99{,}0081\%$ & $0{,}99339$ & $1{,}0000$ & --- & $308 \rightarrow 0$ \\
+\bottomrule
+\end{tabularx}
+\small
+
+Embora o controle $29{,}8\text{k}$ empate estatisticamente em $\pm 80\text{ chars}$ (McNemar $p=0{,}2912$), \texttt{seg\_stjiris} lidera numericamente em borda exata $0\text{ chars}$ ($99{,}0441\%$, McNemar $p=0{,}0314$ vs.\ \texttt{seg\_bert}), Span Exato F1 ($0{,}99363$), ECE ($0{,}000435$; Guo et al., 2017) e ROC-AUC ($0{,}99995$), com \textbf{-8,77\% de tempo de treino} e \textbf{+9,58\% de vazão}. Na escala $35\times$ (\textit{Smoke} $\rightarrow$ \textit{Full}), o tempo líquido de gradiente foi previsto com erro de $-1{,}20\%$ ($21.764{,}66\text{ MB}$ VRAM).
+
+\subsec{6.2 NER Jurídico (40 Tags BIOES + ViterbiBIOES) e Estabilidade por Fatias}
+Treinado na L40 sobre $109.007$ documentos balanceados ($332.550$ janelas, $3$ épocas, melhor \textit{checkpoint} na época $2{,}5$) com restrições estruturais BIOES (Monteiro \& Zanchettin, 2025), \texttt{ner\_stjiris} superou o zero-shot ($0{,}0000 \rightarrow 0{,}9486$ em \texttt{f1\_cauda} e \textbf{0,9526} em \texttt{strict\_macro\_f1} no teste cego $n=28.012$):
+
+\footnotesize
+\noindent\begin{tabularx}{\linewidth}{@{}Y L{26mm} R{12mm} R{12mm} R{12mm} R{12mm} L{18mm} L{15mm} L{13mm}@{}}
+\toprule
+\rowcolor{Navy}
+{\color{white}\bfseries Experimento NER ($n=28.012$)} & {\color{white}\bfseries Janelas / Tempo} & {\color{white}\bfseries \texttt{f1\_cauda}} & {\color{white}\bfseries Strict Micro} & {\color{white}\bfseries Strict Macro} & {\color{white}\bfseries F1 Raros} & {\color{white}\bfseries ECE / Brier} & {\color{white}\bfseries Viol.\ $\rightarrow$ Vit.} & {\color{white}\bfseries Vazão} \\
+\midrule
+\texttt{smoke\_stjiris} ($15\text{k}\times 1$) & $44{,}9\text{k}$ / $24{,}3\text{ m}$ & $0{,}8951$ & $0{,}8908$ & $0{,}8763$ & $0{,}8326$ & $0{,}0065$ / --- & $20.649\rightarrow 0$ & $53{,}36\text{ d/s}$ \\
+\rowcolor{LightBg}
+\texttt{ner\_stjiris} (Full $67{,}2\text{k}$) & $332{,}5\text{k}$ / $312{,}3\text{ m}$ & $0{,}9486$ & $0{,}9499$ & $0{,}9526$ & $0{,}9575$ & $0{,}0028$ / $0{,}0075$ & $5.099\rightarrow 0$ & $\mathbf{52{,}13\text{ d/s}}$ \\
+\texttt{ner\_bert} (Full $67{,}0\text{k}$) & $341{,}6\text{k}$ / $321{,}6\text{ m}$ & $0{,}9480$ & $0{,}9497$ & $0{,}9531$ & $0{,}9587$ & $0{,}0027$ / $0{,}0077$ & $5.517\rightarrow 0$ & $51{,}76\text{ d/s}$ \\
+\rowcolor{LightBg}
+\texttt{ner\_stjiris\_desot.} ($29{,}8\text{k}$) & $365{,}7\text{k}$ / $345{,}6\text{ m}$ & $0{,}9506$ & $0{,}9514$ & $0{,}9528$ & $0{,}9549$ & $0{,}0020$ / $0{,}0071$ & $5.895\rightarrow 0$ & $48{,}49\text{ d/s}$ \\
+\bottomrule
+\end{tabularx}
+\small
+
+A auditoria estratificada do \texttt{ner\_stjiris} confirmou ausência de \textit{overfitting} entre validação ($27.824$ docs: \texttt{f1\_cauda} $0{,}9486$) e teste ($28.012$ docs: $0{,}9486$; \texttt{token\_accuracy} $0{,}9953$), reduzindo o consumo de tokens em \textbf{-10,54\%} ($446{,}31\text{M}$ vs.\ $498{,}89\text{M}$) e o tempo em \textbf{-9,63\%} frente ao controle $29{,}8\text{k}$ (empate estatístico no topo):
+
+\footnotesize
+\noindent\begin{tabularx}{\linewidth}{@{}L{46mm} L{26mm} L{28mm} L{26mm} Y@{}}
+\toprule
+\rowcolor{Navy}
+{\color{white}\bfseries Fatia de Avaliação (\texttt{ner\_stjiris}, Teste)} & {\color{white}\bfseries Volume (Docs)} & {\color{white}\bfseries \texttt{f1\_cauda}} & {\color{white}\bfseries Strict Micro-F1} & {\color{white}\bfseries Observação Técnica} \\
+\midrule
+Faixa $0\text{--}128$ tokens & --- & $0{,}9512$ & --- & Peças curtas e certidões \\
+\rowcolor{LightBg}
+Faixa $129\text{--}256$ tokens & --- & $0{,}9469$ & --- & Despachos e decisões simples \\
+Faixa $257\text{--}512$ tokens & --- & $0{,}9486$ & --- & Limite da janela única BERT \\
+\rowcolor{LightBg}
+Faixa $>512$ tokens & --- & $0{,}9556$ & --- & \textit{Sliding window} $512/64$ preserva contexto \\
+Deduplicado vs.\ Não-Deduplicado & $13.752$ / $14.260$ & $\mathbf{0{,}9788}$ / $0{,}8941$ & $0{,}9719$ / $0{,}9198$ & Alta precisão em peças únicas \\
+\rowcolor{LightBg}
+Longos ($>510$) vs.\ Curtos ($\le 510$) & $6.652$ / $21.360$ & $\mathbf{0{,}9701}$ / $0{,}9396$ & $0{,}9557$ / $0{,}9476$ & Estabilidade em múltiplos \textit{chunks} \\
+Currículo: Fácil / Interm.\ / Difícil & $9{,}1\text{k}$ / $10{,}9\text{k}$ / $8{,}0\text{k}$ & $0{,}9536$ / $0{,}9327$ / $\mathbf{0{,}9666}$ & --- & Máximo ganho na faixa difícil \\
+\bottomrule
+\end{tabularx}
+\small
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.96\linewidth]{fig05_ner_segmentacao.png}
+  \caption{Salto de desempenho em NER ($0{,}00\%$ zero-shot $\rightarrow 94{,}86\%$ / $97{,}88\%$ dedup) e Segmentação (Span F1 $=0{,}99363$ com 0 violações Viterbi), com economia de $8{,}8\%$ a $9{,}6\%$ de tempo de GPU.}
+\end{figure}
+
+\subsec{6.3 Classificação Funcional em 60 Classes (TAPT + Currículo PPL + LLRD)}
+Sob orçamento estrito de $512$ tokens em \texttt{secoes.corpo}, o pipeline combinou o TAPT de M4 (\texttt{modelo\_tapt\_stj}), pontuação de Pseudo-Perplexidade determinística ($K=4$ sobre $121.735$ MD5s; Salazar et al., 2020), currículo suave (\texttt{curriculo\_ppl\_suave}), \textit{Mega-Batch Length Bucketing} ($97{,}59\%$ de economia de \textit{padding}), \texttt{LLRD=0,95} e pós-calibração via \textit{Logit Adjustment} ($\tau^* = 0{,}25$; Menon et al., 2021 --- reduzindo ECE pré-calibração de $0{,}0327$ para $0{,}0283$). Na escada experimental da RTX 5060 Ti (\textit{smoke} $15\text{k}$ $\rightarrow$ \textit{smoke XL} $40\text{k}$ $\rightarrow$ \textit{full} $198.755$ docs), \texttt{stjiris\_tapt} venceu o controle $29{,}8\text{k}$ em \textbf{45 contra 14 classes} ($+5{,}15\text{ pp}$ em $>512$ tokens):
+
+\footnotesize
+\noindent\begin{tabularx}{\linewidth}{@{}Y L{25mm} R{14mm} R{12mm} R{15mm} R{12mm} R{14mm} R{11mm} L{14mm}@{}}
+\toprule
+\rowcolor{Navy}
+{\color{white}\bfseries Corrida / Modelo ($n = 24.851$)} & {\color{white}\bfseries Regime / Tempo} & {\color{white}\bfseries F1-Macro} & {\color{white}\bfseries Acc.} & {\color{white}\bfseries F1 MD5 Inéd.} & {\color{white}\bfseries Cauda} & {\color{white}\bfseries $>512$ tok} & {\color{white}\bfseries ECE} & {\color{white}\bfseries Vazão} \\
+\midrule
+\texttt{smoke\_5060}: \texttt{stjiris\_tapt} & $15\text{k}\times 1$ / $6{,}9\text{ m}$ & $0{,}3983$ & $0{,}6023$ & $0{,}3453$ & --- & $0{,}4102$ & --- & $37{,}69\text{ d/s}$ \\
+\rowcolor{LightBg}
+\texttt{smoke\_5060}: \texttt{stjiris\_dapt} & $15\text{k}\times 1$ / $6{,}9\text{ m}$ & $0{,}3920$ & $0{,}5943$ & $0{,}3427$ & --- & $0{,}3788$ & --- & $37{,}66\text{ d/s}$ \\
+\texttt{smoke\_5060}: \texttt{bertimbau\_dapt} & $15\text{k}\times 1$ / $7{,}4\text{ m}$ & $0{,}3778$ & $0{,}5863$ & $0{,}3224$ & --- & $0{,}3651$ & --- & $36{,}74\text{ d/s}$ \\
+\rowcolor{LightBg}
+\texttt{smoke\_5060}: \texttt{stjiris\_desot.} & $15\text{k}\times 1$ / $7{,}4\text{ m}$ & $0{,}3479$ & $0{,}5783$ & $0{,}2912$ & --- & $0{,}3310$ & --- & $36{,}92\text{ d/s}$ \\
+\texttt{smoke\_5060\_turbo}: \texttt{stjiris\_tapt} & $15\text{k}\times 1$ / $8{,}6\text{ m}$ & $0{,}3711$ & $0{,}5913$ & $0{,}3298$ & --- & $0{,}3689$ & --- & $32{,}25\text{ d/s}$ \\
+\rowcolor{LightBg}
+\texttt{smoke\_xl}: \texttt{stjiris\_tapt} & $40\text{k}\times 2$ / $26{,}2\text{ m}$ & $0{,}7137$ & $0{,}7628$ & $0{,}6547$ & --- & $0{,}5725$ & --- & $52{,}40\text{ d/s}$ \\
+\texttt{smoke\_xl}: \texttt{stjiris\_dapt} & $40\text{k}\times 2$ / $26{,}1\text{ m}$ & $0{,}7163$ & $0{,}7663$ & $0{,}6599$ & --- & $0{,}5743$ & --- & $52{,}41\text{ d/s}$ \\
+\rowcolor{LightBg}
+\texttt{smoke\_xl}: \texttt{bertimbau\_dapt} & $40\text{k}\times 2$ / $26{,}5\text{ m}$ & $0{,}7114$ & $0{,}7632$ & $0{,}6679$ & --- & $0{,}5772$ & --- & $51{,}76\text{ d/s}$ \\
+\texttt{smoke\_xl}: \texttt{stjiris\_desot.} & $40\text{k}\times 2$ / $27{,}0\text{ m}$ & $0{,}7206$ & $0{,}7705$ & $0{,}6744$ & --- & $0{,}5522$ & --- & $50{,}79\text{ d/s}$ \\
+\rowcolor{LightBg}
+Full: \texttt{stjiris\_tapt} ($67{,}2\text{k}$+TAPT) & $198{,}8\text{k}\times 4$ / $4{,}19\text{ h}$ & $\mathbf{0{,}8115}$ & $\mathbf{0{,}8409}$ & $\mathbf{0{,}7213}$ & $\mathbf{0{,}6905}$ & $\mathbf{0{,}7004}$ & $0{,}0327$* & $196{,}50\text{ d/s}$ \\
+Full: \texttt{stjiris\_desot.} ($29{,}8\text{k}$) & $198{,}8\text{k}\times 3$ / $3{,}25\text{ h}$ & $0{,}8051$ & $0{,}8350$ & $0{,}7171$ & $0{,}6753$ & $0{,}6489$ & $0{,}0294$ & $188{,}52\text{ d/s}$ \\
+\bottomrule
+\end{tabularx}
+\small
+{\scriptsize *Pós-\textit{Logit Adjustment} ($\tau^*=0{,}25$), o ECE de \texttt{stjiris\_tapt} reduz para $0{,}0283$; vazão \texttt{bs=1 p50} de $13{,}08\text{ ms/doc}$ ($196{,}50\text{ d/s}$ em lote).}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.95\linewidth]{fig06_classificacao_60cl.png}
+  \caption{Comparativo em 60 classes ($n=24.851$): \texttt{stjiris\_tapt} vence em $45$ contra $14$ classes e abre $+5{,}15\text{ pp}$ em textos truncados ($>512$ tokens).}
+\end{figure}
+
+\subsec{6.4 Resumo Abstrativo por Destilação Black-Box (\texttt{S5-nano} / \texttt{Qwen3.5-4B})}
+A sumarização empregou o \textit{decoder} híbrido \texttt{maritaca-ai/S5-nano} ($4{,}21\text{B}$ params: $24$ camadas \textit{Gated DeltaNet} + $8$ \textit{Full Attention}, vocabulário $248.320$; Yang et al., 2025). Aplicou-se destilação \textit{sequence-level} (Kim \& Rush, 2016) via \textbf{LoRA nativo em BF16} ($r=32$, $\alpha=64$, \textit{dropout} $0{,}05$) em $248$ projeções ($1{,}54\%$ treinável $=64{,}93\text{M}$ params), com recorte estrutural \textit{Head+Tail} ($35\%$ início / $65\%$ fim até $4.096$ tokens). Na calibração em NVIDIA L40S ($b=2 \rightarrow b=4\text{ OOM} \rightarrow b=4+\text{GC}$), o \textit{throughput} subiu $2{,}98\times$ economizando $\sim 43{,}7\text{ h}$ de GPU no treino de $30.000$ pares ($16{,}29\text{ h}$). Na avaliação cega pareada ($N=2.500$; Lin, 2004), o \textit{Bootstrap} ($1.000$ reamostragens) confirmou \textbf{$p = 0{,}0000$} ($p < 0{,}001$, $99{,}08\%$ de vitórias pareadas sobre o piso extrativo):
+
+\footnotesize
+\noindent\begin{tabularx}{\linewidth}{@{}Y R{16mm} R{16mm} R{25mm} R{19mm} R{25mm} L{29mm}@{}}
+\toprule
+\rowcolor{Navy}
+{\color{white}\bfseries Modelo / Regime Avaliado ($N=2.500$)} & {\color{white}\bfseries ROUGE-1} & {\color{white}\bfseries ROUGE-2} & {\color{white}\bfseries ROUGE-L} & {\color{white}\bfseries Ancor.\ Num.} & {\color{white}\bfseries Acurácia Disp.} & {\color{white}\bfseries Tamanho / Formato} \\
+\midrule
+Piso Extrativo (\textit{Head+Tail}) & --- & --- & $0{,}2674$ & --- & $23{,}00\%$ & Heurístico \\
+\rowcolor{LightBg}
+\texttt{S5-nano Zero-Shot} (BF16) & $0{,}5880$ & $0{,}3763$ & $0{,}4410$ & $97{,}43\%$ & $42{,}31\%$ & $7{,}83\text{ GiB}$ (BF16) \\
+\texttt{S5-nano LoRA 30k} (BF16 Fundido) & $\mathbf{0{,}7607}$ & $\mathbf{0{,}6127}$ & $\mathbf{0{,}6866}$ ($+0{,}4192$) & $\mathbf{98{,}41\%}$ & $\mathbf{89{,}54\%}$ ($+66{,}54\text{ pp}$) & $7{,}83\text{ GiB} \rightarrow 2{,}55\text{ GiB}$ (\texttt{Q4\_K\_M}) \\
+\bottomrule
+\end{tabularx}
+\small
+
+\vspace{4pt}
+{\footnotesize\setlength{\tabcolsep}{4pt}
+\noindent\begin{tabularx}{\linewidth}{@{}L{38mm} L{26mm} L{23mm} L{27mm} L{25mm} Y@{}}
+\toprule
+\rowcolor{Navy}
+{\color{white}\bfseries Corrida / Artefato (\texttt{S5-nano})} & {\color{white}\bfseries Regime / Batch} & {\color{white}\bfseries Duração} & {\color{white}\bfseries VRAM Aloc.\ / Res.} & {\color{white}\bfseries Tamanho / Compr.} & {\color{white}\bfseries ROUGE-L / Disp.\ Acc} \\
+\midrule
+\texttt{res\_03\_smoke\_s5\_lora} & $1\text{k}/200$ | $b=2\times 16$ & $120{,}01\text{ min}$ & $23{,}71 / 36{,}39\text{ GiB}$ & --- & $0{,}6495$ / $89{,}47\%$ \\
+\rowcolor{LightBg}
+\texttt{res\_03\_smoke\_fast\_b4} & $1\text{k}/200$ | $b=4\times 8$ (s/ GC) & OOM pré-step 1 & $>44{,}39\text{ GiB}$ & --- & Abortado (OOM) \\
+\texttt{res\_03\_smoke\_fast\_b4\_gc} & $1\text{k}/200$ | $b=4\times 8+\text{GC}$ & $40{,}27\text{ min}$ ($2{,}98\times$) & $38{,}22 / 42{,}32\text{ GiB}$ & --- & $0{,}6633$ / $89{,}47\%$ \\
+\rowcolor{LightBg}
+\texttt{res\_03\_s5\_lora\_bf16\_30k} & $30\text{k}/1\text{k}$ | $b=4\times 8+\text{GC}$ & $16{,}29\text{ h}$ ($938$ st.) & $38{,}32 / 43{,}85\text{ GiB}$ & Adapt.\ $0{,}242\text{ GiB}$ & $0{,}6818$ / $90{,}07\%$ \\
+\texttt{res\_03\_s5\_fundido\_bf16} & Fusão \texttt{tie\_emb=true} & --- & --- & $7{,}834\text{ GiB}$ (BF16) & Idêntico ao adaptador \\
+\rowcolor{LightBg}
+\texttt{s5-nano-pje-resumo-Q4\_K\_M} & Quantização \texttt{llama.cpp} & --- & --- & $2{,}553\text{ GiB}$ ($3{,}073\times$) & \textit{Serving} em produção M6 \\
+\bottomrule
+\end{tabularx}
+\small
+
+\subsec{6.5 Orçamento Consolidado de GPU (31 Corridas) e Enquadramento do ROI}
+\footnotesize
+\noindent\begin{tabularx}{\linewidth}{@{}Y L{24mm} L{34mm} R{14mm} R{22mm} R{16mm}@{}}
+\toprule
+\rowcolor{Navy}
+{\color{white}\bfseries Fase / Trilha Experimental} & {\color{white}\bfseries Regime} & {\color{white}\bfseries Hardware} & {\color{white}\bfseries Corridas} & {\color{white}\bfseries Tempo Total (h)} & {\color{white}\bfseries Fração} \\
+\midrule
+1. DAPT Otimizado (STJ + BERT) & Full (2 ép.) & GPU 40--48 GB & $2$ & $41{,}17\text{ h}$ & $27{,}82\%$ \\
+\rowcolor{LightBg}
+1b. DAPT Controle (\texttt{BC-05}) & Full (1 ép.) & Host Remoto & $1$ & $40{,}70\text{ h}$ & $27{,}50\%$ \\
+2. TAPT Classificação ($50\text{k}$) & Full + Smoke & RTX 5060 Ti & $2$ & $1{,}40\text{ h}$ & $0{,}95\%$ \\
+\rowcolor{LightBg}
+3. NER BIOES (40 Tags) & $3$ Full + $3$ Smokes & NVIDIA L40 & $6$ & $17{,}58\text{ h}$ & $11{,}88\%$ \\
+4. Segmentação (3-Estados) & $3$ Full + $3$ Smokes & NVIDIA L40 & $6$ & $18{,}34\text{ h}$ & $12{,}40\%$ \\
+\rowcolor{LightBg}
+5. Classificação (60 Classes) & $2$ Full + $9$ Smokes & RTX 5060 Ti & $11$ & $9{,}81\text{ h}$ & $6{,}63\%$ \\
+6. Resumo \texttt{S5-nano} (\texttt{Qwen3.5-4B}) & $1$ Full + $2$ Smokes & NVIDIA L40S & $3$ & $18{,}96\text{ h}$ & $12{,}82\%$ \\
+\midrule
+\textbf{TOTAL GERAL VERIFICADO} & \textbf{Full + Smoke} & \textbf{4 Ambientes} & \textbf{31} & $\mathbf{147{,}97\text{ h}}$ & $\mathbf{100{,}00\%}$ \\
+\bottomrule
+\end{tabularx}
+\small
+
+\textbf{Enquadramento do ROI Empírico (DAPT + vocabulário vs.\ controle $29{,}8\text{k}$):} Nos testes cegos de M5, o grande salto de qualidade frente às linhas de base veio sobretudo do \textit{fine-tuning} supervisionado com dados saneados. O ganho específico do DAPT + expansão vocabular ($67{,}2\text{k}$) manifesta-se em \textbf{eficiência computacional} ($-8{,}77\%$ a $-9{,}63\%$ de tempo de treino e $-10{,}54\%$ de tokens em janela deslizante) e em \textbf{cobertura sob truncamento rígido} ($+5{,}15\text{ pp}$ em peças $>512$ tokens na Classificação), enquanto Segmentação ($p=0{,}2912$) e NER ($0{,}9526$ vs.\ $0{,}9528$) empatam estatisticamente no topo com o controle $29{,}8\text{k}$. Juntos, os 4 campeões ocupam \textbf{6,72 GiB em disco}.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.96\linewidth]{fig07_resumo_orcamento_gpu.png}
+  \caption{Salto do \texttt{S5-nano} destilado ($\text{ROUGE-L}=0{,}6866$; $89{,}54\%$ no dispositivo decisório em $N=2.500$) e distribuição das $147{,}97\text{ h}$ líquidas de GPU nas $31$ corridas auditadas.}
+\end{figure}
+
+% =========================================================================
+% SEÇÃO 7
+% =========================================================================
+\secbar{7. Orquestração em Produção (M6), Leitura de Erros e Ciclo Seguinte}{7. Orquestração, Erros e Futuro}
+
+Os quatro micro-modelos campeões foram unificados em um orquestrador único operando em GPU local (RTX 5060 Ti 16 GB) acoplada a servidor HTTP local para o \textit{decoder} quantizado \texttt{GGUF Q4\_K\_M}. Os três \textit{encoders} FP16 consomem $<3\text{ GB}$ de VRAM em inferência e executam em \textbf{58,31 ms medianos somados} ($23{,}65 + 22{,}25 + 12{,}41\text{ ms}$, $2{,}0\%$ do tempo sequencial). Despachando a geração abstrativa assincronamente via \texttt{ThreadPoolExecutor} enquanto a GPU processa os \textit{encoders} seguintes, o tempo efetivo de parede caiu para \textbf{$\sim 425\text{ ms/doc}$ ($2{,}35\text{ docs/s}$)} --- aceleração de \textbf{6,8$\times$ frente à mediana da soma sequencial} por documento ($2.902{,}28\text{ ms}$, distinta da soma das medianas isoladas $2.880{,}47\text{ ms}$; frente à média sequencial de $\sim 3{,}26\text{ s}$, equivale a $\sim 7{,}6\times$).
+
+\subsec{7.1 Validação em Escala Real (44.298 Processos CNJ-20) e Linhagem}
+Em campanha contínua de $5{,}23\text{ horas}$ com seleção determinística de \textbf{1 peça por processo único CNJ-20} (\texttt{seed=42}, entre $114.168$ catalogados), o pipeline produziu \textbf{44.298 registros JSON canônicos válidos} ($132{,}44\text{ MB}$ em \texttt{resposta.jsonl}), com \textbf{0 erros}, \textbf{0 fallbacks de segmentação}, \textbf{0 resumos vazios} e \textbf{403.656 entidades extraídas}:
+
+\footnotesize
+\noindent\begin{tabularx}{\linewidth}{@{}L{34mm} L{38mm} Y L{34mm}@{}}
+\toprule
+\rowcolor{Navy}
+{\color{white}\bfseries Estágio em Produção ($N=44.298$)} & {\color{white}\bfseries Volume / Cobertura Medida} & {\color{white}\bfseries Integridade Operacional} & {\color{white}\bfseries Latência (Média / p50 / p90)} \\
+\midrule
+1. NER (\texttt{ner\_stjiris}) & $403.656$ ent.\ ($99{,}90\%$ docs $\ge 1$; méd.\ $9{,}11$/doc) & Top-5: \texttt{ADVOGADO} ($54{,}1\text{k}$), \texttt{OAB} ($53{,}9\text{k}$), \texttt{POLO\_ATIVO} ($53{,}2\text{k}$) & $56{,}49$ / $23{,}65$ / $95{,}97\text{ ms}$ \\
+\rowcolor{LightBg}
+2. Segmentação (\texttt{seg\_stjiris}) & Médias: $401\text{ ch}$ (CAB), $3.321\text{ ch}$ (CORPO), $229\text{ ch}$ (ASS) & $0$ fallbacks ($0{,}000\%$ falha de separação) & $54{,}42$ / $22{,}25$ / $103{,}35\text{ ms}$ \\
+3. Classificação (\texttt{stjiris\_tapt}) & $60$ classes ativas sobre \texttt{secoes.corpo} & $450$ abstenções ($1{,}02\%$); confiança Top-1 média $=0{,}90$ & $17{,}77$ / $12{,}41$ / $24{,}98\text{ ms}$ \\
+\rowcolor{LightBg}
+4. Resumo (\texttt{s5-nano Q4\_K\_M}) & Média $248{,}2\text{ chars}$ / $38{,}6\text{ palavras}$ & $0$ resumos vazios; $0$ erros de resposta & $3.130{,}7$ / $2.822{,}2$ / $5.290{,}4\text{ ms}$ \\
+\bottomrule
+\end{tabularx}
+\small
+
+\vspace{4pt}
+{\scriptsize\setlength{\tabcolsep}{4pt}
+\noindent\begin{tabularx}{\linewidth}{@{}L{22mm} L{50mm} L{24mm} L{23mm} Y R{12mm}@{}}
+\toprule
+\rowcolor{Navy}
+{\color{white}\bfseries Estágio M6} & {\color{white}\bfseries Artefato em Produção} & {\color{white}\bfseries DAPT Pai (M3)} & {\color{white}\bfseries TAPT (M4)} & {\color{white}\bfseries Massa / Semente M5} & {\color{white}\bfseries Disco} \\
+\midrule
+1. Segmentação & \texttt{seg\_stjiris/melhor\_checkpoint} & \texttt{modelo\_stj} ($67{,}2\text{k}$) & Dispensado & $199.996$ docs (\texttt{seed=42}) & $1{,}38\text{ GiB}$ \\
+\rowcolor{LightBg}
+2. NER Jurídico & \texttt{ner\_stjiris/melhor\_checkpoint} & \texttt{modelo\_stj} ($67{,}2\text{k}$) & Dispensado & $109.007$ docs (\texttt{seed=42}) & $1{,}39\text{ GiB}$ \\
+3. Classificação & \texttt{stjiris\_tapt/melhor\_checkpoint} & \texttt{modelo\_stj} ($67{,}2\text{k}$) & \texttt{modelo\_tapt\_stj} ($50\text{k}$) & $198.755$ docs ($4$ ép., \texttt{seed=42}) & $1{,}39\text{ GiB}$ \\
+\rowcolor{LightBg}
+4. Resumo & \texttt{s5-nano-pje-resumo-Q4\_K\_M.gguf} & --- (\texttt{Qwen3.5-4B}) & --- (Destilação) & $30.000$ pares DeepSeek & $2{,}55\text{ GiB}$ \\
+\bottomrule
+\end{tabularx}}
+\small
+{\scriptsize Nota: os quatro artefatos somam $6{,}72\text{ GiB}$ em disco (não em bloco único de VRAM; pico de treino DAPT foi $19{,}77\text{ GiB}$). A semente $42$ de M5/M6 não substitui a ausência de semente em \texttt{receita\_treino.json} de M3.}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.96\linewidth]{fig08_top10_producao_m6.png}
+  \caption{Distribuição das Top-10 classes funcionais previstas em produção ($N=44.298$ processos únicos, $46{,}79\%$ do lote) e ganho de $6{,}8\times$ frente à mediana sequencial pura.}
+\end{figure}
+
+\subsec{7.2 Exemplo Real Auditado (Linha 619) e Leitura Qualitativa dos Erros}
+Na auditoria da linha $619$ (\texttt{CNJ-20 0000067-49.2020.4.03.6335}), um documento rotulado genericamente no PJe como \textit{Sentença} teve seu corpo delimitado ($300/1.195/228$ chars), foi reclassificado como \texttt{decisao\_sobrestamento\_tema} ($94{,}07\%$) e resumido com extração fiel do Tema 1209 do STF:
+
+\begin{calloutbox}
+\footnotesize
+\textbf{ID:} \texttt{00000674920204036335000ID:\_300341955\_-\_2023-09-06\_18:20:10.036\_-\_Sentença}\\
+\textbf{NER (8 ent.):} \texttt{ORGAO\_JULGADOR}: JUIZADO ESPECIAL FEDERAL DA 3a REGIÃO | \texttt{POLO\_ATIVO}: GIOVANI MARCELO | \texttt{POLO\_PASSIVO}: INSS | \texttt{MAGISTRADO}: DAVID GOMES DE BARROS SOUZA | \texttt{OAB}: SP391699\\
+\textbf{Segmentação:} \texttt{fronteiras\_char \{corpo: 300, assinatura: 1495\}} | \texttt{fallback: false}\\
+\textbf{Classificação:} \texttt{decisao\_sobrestamento\_tema} (confiança $0{,}9407$ | margem top1--top2: $0{,}9340$)\\
+\textbf{Resumo (Q4\_K\_M):} \textit{``A decisão converte o julgamento em diligência e determina a suspensão do processo, com base no Tema 1209 do STF (reconhecimento da atividade de vigilante como especial por exposição a perigo), até ulterior determinação do STF. Os períodos em discussão são de 22/07/2002 a 17/11/2017 e de 13/11/2017 a 09/07/2019.''}
+\end{calloutbox}
+
+Complementarmente, a inspeção qualitativa de falhas no teste cego e em \texttt{resposta.jsonl} localiza onde o acordo com os rótulos derivados falha (sem substituir auditoria jurídica de $50\text{--}100$ peças):
+
+\footnotesize
+\noindent\begin{tabularx}{\linewidth}{@{}L{24mm} L{22mm} Y@{}}
+\toprule
+\rowcolor{Navy}
+{\color{white}\bfseries Foco} & {\color{white}\bfseries Fonte Auditada} & {\color{white}\bfseries Diagnóstico Observado} \\
+\midrule
+Segmentação & $33{,}2\text{M}$ tokens & Assinatura fecha em $1{,}0000$ ($2.125.664$ tokens); erro residual restringe-se a $8.892$ / $12.959$ tokens na borda cabeçalho$\leftrightarrow$corpo ($56$ peças $>80$ ch falham nos 3 backbones em atas/acórdãos --- limite do rótulo V2). \\
+\rowcolor{LightBg}
+NER BIOES & linha $1219$ & \texttt{MAGISTRADO} e \texttt{NUMERO\_PROCESSO} fecham em $1{,}0000$; piso nos papéis humanos (\texttt{POLO\_ATIVO} $0{,}9189$, \texttt{OAB} $0{,}9240$, \texttt{ADVOGADO} $0{,}9270$, \texttt{POLO\_PASSIVO} $0{,}9243$), confusão entidade$\rightarrow$\texttt{O}; linha $1219$ traz \texttt{POLO\_ATIVO} a $0{,}174$. \\
+Abstenções & $450$ ($1{,}02\%$) / l.\ $1$ & $362$ por margem $<0{,}05$ e $88$ por confiança $<0{,}25$ (medianas $0{,}345$/$0{,}028$); Decisão ($152$), Despacho ($96$) e Ato ($93$); pares \texttt{sentenca\_aposentadoria}$\leftrightarrow$\texttt{sentenca\_merito\_beneficio}. Linha $1$: \texttt{certidao\_outros} ($0{,}477$, margem $0{,}012$). \\
+\rowcolor{LightBg}
+Resumo Q4 & linha $1899$ & Apesar da classe \texttt{sentenca\_aposentadoria} ($0{,}954$), o \textit{decoder} corta a data final em \texttt{10/10/198}. No M6, $383$ resumos ($0{,}86\%$) não fecham pontuação final (mediana $377$ vs.\ $242$ chars), concentrados em listas longas de períodos. \\
+\bottomrule
+\end{tabularx}
+\small
+
+\subsec{7.3 Entregas Atuais no M6 vs.\ Ciclo Seguinte (Grafos, Gêmeo Digital e Roteamento)}
+O JSON emitido em M6 ($1$ peça por processo) já sustenta \textbf{triagem e distribuição de tarefas} sob política controlada de abstenção ($1{,}02\%$). Por outro lado, como a amostragem entregue em M6 contém apenas uma peça isolada por processo (sem o histórico cronológico completo por CNJ-20), \textbf{não foram produzidos neste ciclo}: (i) a construção de \textbf{redes de grafos processuais} integrais; (ii) o \textbf{Micro-RAG diferencial / Gêmeo Digital de Processo} (van der Aalst, 2016; Park \& van der Aalst, 2020), que compara a peça $t$ contra o estado $t-1$ do mesmo CNJ mitigando \textit{Lost in the Middle}; e (iii) o roteador multi-tribunal (\textit{Semantic / LLM Routing} para \texttt{EPROC/TJSP}). Todos permanecem habilitados pelo contrato canônico para execução no ciclo seguinte.
+
+% =========================================================================
+% SEÇÃO 8
+% =========================================================================
+\secbar{8. Limitações Experimentais, Reconciliação e Referências Bibliográficas}{8. Limitações e Referências}
+
+O fechamento rigoroso desta nota técnica registra explicitamente as limitações aferidas e os ajustes frente ao desenho inicial:
+\begin{itemize}[leftmargin=12pt,itemsep=3pt]
+  \item \textbf{Avaliação pareada pós-quantização no Resumo:} Os placares quantitativos em $N=2.500$ peças ($\text{ROUGE-L}=0{,}6866$; dispositivo $=89{,}54\%$) foram medidos no modelo fundido BF16 ($7{,}83\text{ GiB}$), enquanto M6 opera sobre o artefato \texttt{GGUF Q4\_K\_M} ($2{,}55\text{ GiB}$). A execução da suíte pareada diretamente sobre o servidor Q4\_K\_M permanece recomendada para quantificar eventual degradação residual em datas/números.
+  \item \textbf{Auditoria jurídica humana estratificada em produção:} A leitura automática cobriu os $44.298$ JSONs e a Seção 7.2 inspecionou casos críticos, porém a homologação jurídica estratificada ($50\text{--}100$ peças, incluindo as $450$ abstenções) permanece como próximo passo de validação externa.
+  \item \textbf{Rastreabilidade de M3 e sequências completas para o ciclo seguinte:} Em \texttt{receita\_treino.json} de M3 faltam \texttt{seed} e SHA-256 explícitos (a linhagem é garantida por caminho e contagem exata de janelas). Adicionalmente, os ramos \textbf{TAPT Sequencial} e \textbf{Contrastivo}, bem como as sequências completas por CNJ-20 exigidas por grafos e gêmeo digital, ficam para o ciclo seguinte.
+  \item \textbf{Reconciliação de arquitetura (MCR e DataJud):} A coleta via API DataJud acionou o corte ($<150\text{k}$) e foi substituída por \texttt{prospecta\_api/} ($60$ classes em \texttt{secoes.corpo}); a separação de fronteiras finas prevista para um módulo MCR isolado foi absorvida pela cadeia DAPT + TAPT + currículo PPL + LLRD.
+\end{itemize}
+
+\subsec{Referências Bibliográficas Consolidadas (Paridade 1:1 com o Texto)}
+\footnotesize
+\begin{itemize}[leftmargin=12pt,itemsep=1.1pt,topsep=1pt,parsep=0pt]
+  \item \textbf{Bengio, Y., Louradour, J., Collobert, R., \& Weston, J. (2009).} Curriculum Learning. \textit{Proc.\ of ICML}, pp.\ 41--48.
+  \item \textbf{Broder, A. Z. (1997).} On the Resemblance and Containment of Documents (MinHash / LSH). \textit{Compression and Complexity of Sequences (IEEE)}, pp.\ 21--29.
+  \item \textbf{Chalkidis, I., et al. (2020).} LEGAL-BERT: The Muppets Straight Out of Law School. \textit{Findings of EMNLP}, pp.\ 2898--2904.
+  \item \textbf{Chronopoulou, A., Peters, M. E., \& Dodge, J. (2022).} Efficient Hierarchical Domain Adaptation for Pretrained Language Models. \textit{Proc.\ of NAACL}, pp.\ 1336--1351.
+  \item \textbf{Cockburn, A. (2005).} Hexagonal Architecture (Ports and Adapters). \textit{Alistair Cockburn Technical Notes}.
+  \item \textbf{Conneau, A., et al. (2020).} Unsupervised Cross-lingual Representation Learning at Scale (XLM-R). \textit{Proc.\ of ACL}, pp.\ 8440--8451.
+  \item \textbf{Dettmers, T., et al. (2023).} QLoRA: Efficient Finetuning of Quantized LLMs. \textit{Proc.\ of NeurIPS}.
+  \item \textbf{Devlin, J., et al. (2019).} BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding. \textit{Proc.\ of NAACL-HLT}, pp.\ 4171--4186.
+  \item \textbf{Efron, B. (1979).} Bootstrap Methods: Another Look at the Jackknife. \textit{The Annals of Statistics}, 7(1), pp.\ 1--26.
+  \item \textbf{Evans, E. (2003).} \textit{Domain-Driven Design: Tackling Complexity in the Heart of Software}. Addison-Wesley.
+  \item \textbf{Forney, G. D. (1973).} The Viterbi Algorithm. \textit{Proc.\ of the IEEE}, 61(3), pp.\ 268--278.
+  \item \textbf{Guiraud, P. (1954).} \textit{Les Caractères Statistiques du Vocabulaire}. Paris: PUF.
+  \item \textbf{Guo, C., Pleiss, G., Sun, Y., \& Weinberger, K. Q. (2017).} On Calibration of Modern Neural Networks. \textit{Proc.\ of ICML}, pp.\ 1321--1330.
+  \item \textbf{Gururangan, S., et al. (2020).} Don't Stop Pretraining: Adapt Language Models to Domains and Tasks. \textit{Proc.\ of ACL}, pp.\ 8342--8360.
+  \item \textbf{He, P., Zhu, J., Zheng, Z., \& Lyu, M. R. (2017).} Drain: An Online Log Parsing Approach with Fixed Depth Tree. \textit{Proc.\ of IEEE ICWS}, pp.\ 33--40.
+  \item \textbf{Heaps, H. S. (1978).} \textit{Information Retrieval: Computational and Theoretical Aspects}. Orlando: Academic Press.
+  \item \textbf{Hernandez, D., et al. (2022).} Scaling Laws and Interpretability of Learning from Repeated Data. \textit{arXiv:2205.10487}.
+  \item \textbf{Hewitt, J. (2021).} Initializing New Word Embeddings for Pretrained Language Models. \textit{Stanford NLP Technical Notes}.
+  \item \textbf{Hu, E. J., et al. (2022).} LoRA: Low-Rank Adaptation of Large Language Models. \textit{Proc.\ of ICLR}.
+  \item \textbf{Kim, Y., \& Rush, A. M. (2016).} Sequence-Level Knowledge Distillation. \textit{Proc.\ of EMNLP}, pp.\ 1317--1327.
+  \item \textbf{Kirkpatrick, J., et al. (2017).} Overcoming Catastrophic Forgetting in Neural Networks (EWC). \textit{PNAS}, 114(13), pp.\ 3521--3526.
+  \item \textbf{Krell, M. M., Kosec, M., Perez, S. P., \& Fitzgibbon, A. (2021).} Efficient Sequence Packing without Cross-Contamination. \textit{arXiv:2107.02027}.
+  \item \textbf{Lee, K., et al. (2022).} Deduplicating Training Data Makes Language Models Better. \textit{Proc.\ of ACL}, pp.\ 8424--8445.
+  \item \textbf{Lin, C.-Y. (2004).} ROUGE: A Package for Automatic Evaluation of Summaries. \textit{ACL Workshop}, pp.\ 74--81.
+  \item \textbf{Liu, N. F., et al. (2023).} Lost in the Middle: How Language Models Use Long Contexts. \textit{TACL}, 12, pp.\ 157--173.
+  \item \textbf{Liu, Y., et al. (2019).} RoBERTa: A Robustly Optimized BERT Pretraining Approach. \textit{arXiv:1907.11692}.
+  \item \textbf{Loshchilov, I., \& Hutter, F. (2019).} Decoupled Weight Decay Regularization (AdamW). \textit{Proc.\ of ICLR}.
+  \item \textbf{Luz de Araujo, P. H., et al. (2018).} LeNER-Br: A Dataset for Named Entity Recognition in Brazilian Legal Text. \textit{PROPOR (LNCS)}, pp.\ 313--323.
+  \item \textbf{McCloskey, M., \& Cohen, N. J. (1989).} Catastrophic Interference in Connectionist Networks. \textit{Psychology of Learning and Motivation}, 24, pp.\ 109--165.
+  \item \textbf{McNemar, Q. (1947).} Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages. \textit{Psychometrika}, 12(2), pp.\ 153--157.
+  \item \textbf{Menon, A. K., et al. (2021).} Long-Tail Learning via Logit Adjustment. \textit{Proc.\ of ICLR}.
+  \item \textbf{Minixhofer, B., Paischer, F., \& Rekabsaz, N. (2022).} WECHSEL: Effective initialization of subword embeddings for cross-lingual transfer. \textit{Proc.\ of NAACL}, pp.\ 3992--4006.
+  \item \textbf{Monteiro, M., \& Zanchettin, C. (2025).} Optimization Strategies for BERT-based Named Entity Recognition. \textit{CIn-UFPE}.
+  \item \textbf{MosaicML (2022--2024).} MosaicML StreamingDataset (MDS --- Mosaic Data Shard Format): Deterministic Mid-Epoch Resumability and Zero-Copy Sharded Mixing.
+  \item \textbf{Muennighoff, N., et al. (2023).} Scaling Data-Constrained Language Models. \textit{Proc.\ of NeurIPS}.
+  \item \textbf{Park, G., \& van der Aalst, W. M. P. (2020).} Action-Oriented Process Mining: Bridging the Gap Between Insights and Actions. \textit{ICPM Workshops}.
+  \item \textbf{Platanios, E. A., et al. (2019).} Competence-based Curriculum Learning for Neural Machine Translation. \textit{Proc.\ of NAACL}.
+  \item \textbf{Portes, J., et al. (2023).} MosaicBERT: A Bidirectional Encoder Optimized for Fast Pretraining. \textit{Proc.\ of NeurIPS}, vol.\ 36.
+  \item \textbf{Rust, P., et al. (2021).} How Good is Your Tokenizer? On the Monolingual Performance of Multilingual Language Models. \textit{Proc.\ of ACL}, pp.\ 3118--3135.
+  \item \textbf{Salazar, J., et al. (2020).} Masked Language Model Scoring. \textit{Proc.\ of ACL}, pp.\ 2699--2712.
+  \item \textbf{Shoeybi, M., et al. (2019).} Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism. \textit{arXiv:1909.08053}.
+  \item \textbf{Souza, F., Nogueira, R., \& Lotufo, R. (2020).} BERTimbau: Pretrained BERT Models for Brazilian Portuguese. \textit{BRACIS (LNCS)}, pp.\ 403--417.
+  \item \textbf{Souza, M., Monteiro, M., \& Zanchettin, C. (2026).} Tackling low-resource NER: Exploring model soup, domain adaptation, few-shot and zero-shot strategies. \textit{Applied Soft Computing}, Elsevier.
+  \item \textbf{Soviany, P., Ionescu, R. T., Rota, P., \& Sebe, N. (2022).} Curriculum Learning: A Survey. \textit{IEEE TPAMI}.
+  \item \textbf{Superior Tribunal de Justiça --- STJ (2024).} Projeto IRIS: Modelos de Linguagem Jurídicos (\texttt{stjiris/bert-large-portuguese-cased-legal-mlm}). Brasília: STJ.
+  \item \textbf{Tai, W., et al. (2020).} exBERT: Extending Pre-trained Models with Domain-Specific Vocabulary Under Constrained Training Resources. \textit{Findings of EMNLP}, pp.\ 1433--1439.
+  \item \textbf{van der Aalst, W. M. P. (2016).} \textit{Process Mining: Data Science in Action} (2\textsuperscript{a} ed.). Springer.
+  \item \textbf{Wortsman, M., et al. (2022).} Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time. \textit{Proc.\ of ICML}.
+  \item \textbf{Yang, S., Kautz, J., \& Hatamizadeh, A. (2025).} Gated Delta Networks: Improving Mamba2 with Delta Rule. \textit{Proc.\ of ICLR}.
+\end{itemize}
+\end{document}

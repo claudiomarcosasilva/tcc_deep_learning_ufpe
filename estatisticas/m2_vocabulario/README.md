@@ -2,7 +2,7 @@
 
 | experimento | arquivos | MB | workspace do código |
 |---|---:|---:|---|
-| `tokenizer/` | 44 | 0.43 | `transf_experimentos/m2_vocabulario/tokenizer/workspace` |
+| `tokenizer/` | 44 | 0.43 | `experimentos/m2_vocabulario/tokenizer/workspace` |
 
 ## tokenizer
 

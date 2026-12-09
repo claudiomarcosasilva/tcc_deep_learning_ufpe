@@ -52,7 +52,7 @@ Relatório técnico e acadêmico consolidado do ciclo experimental de **classifi
 | Ordem | Etapa / Experimento (Data UTC / GPU) | Diretório / Artefato | Escopo / Volume | Duração / VRAM | Resultado / Decisão Gerada |
 | :---: | --- | --- | --- | --- | --- |
 | **1** | **TAPT MLM (`modelo_tapt_stj`)** | `workspace_tapt_l40/saida/modelo_tapt_stj/` | `47.538` janelas `secoes.corpo` (`2` ép., `zero leakage`) | `83,3 min` · `9,27 GiB` *(5060 Ti)* | Perplexidade val: `2,1831 → 1,9735` |
-| **2** | **Perfil + Pseudo-Perplexidade (`04/12 00:04Z`)** | `tipo_fino/perfil_etiquetas/` | `198.755` docs · **`121.735` MD5s** (`100%` cob.) | [`perfil_etiquetas_finetuning.py`](../../../transf_experimentos/m5_classificacao/tipo_fino/workspace/novos_experimentos/classificacao/tipo_fino/perfil_etiquetas_finetuning.py) | Escada PPL: `cabeca 2,330 → cauda 2,843 → *_outros 3,318` |
+| **2** | **Perfil + Pseudo-Perplexidade (`04/12 00:04Z`)** | `tipo_fino/perfil_etiquetas/` | `198.755` docs · **`121.735` MD5s** (`100%` cob.) | [`perfil_etiquetas_finetuning.py`](../../../experimentos/m5_classificacao/tipo_fino/workspace/novos_experimentos/classificacao/tipo_fino/perfil_etiquetas_finetuning.py) | Escada PPL: `cabeca 2,330 → cauda 2,843 → *_outros 3,318` |
 | **3** | **Buckets Físicos + *Schedules* (`04/12 08:25–09:04Z`)** | `tipo_fino/cls_buckets/` | `3` vocabs (`67,2k`, `67,0k`, `29,8k`), `8+1+1` buckets, `4` *schedules* | `220,6s` (`stj`) / `101,1s` (`bert`) / `95,4s` (`desot`) | Compressão `65,93M` vs `68,78M` tok + **`97,59%` econ. padding** |
 | **4** | **Sondagem 1 (`smoke_5060`, `04/12 10:12Z`)** | `tipo_fino/smoke_5060/` | `4` modelos · `15k × 1 ép.` (`235` passos, `grad_ckpt=True`) | `~7 min`/mod · `6,66 GiB` · `37,7 docs/s` | **`stjiris_tapt` líder absoluto (`0,3983` / `+5,04 pp` vs `desot`)** |
 | **5** | **Sondagem XL (`smoke_xl_duelo_5060`, `04/12 11:22Z`)** | `tipo_fino/smoke_xl_duelo_5060/` | `4` modelos · `40k × 2 ép.` (`1.250` passos, `grad_ckpt=False`) | `~26 min`/mod · `14,44 GiB` · `52,4 docs/s` | Destravou `+39%` vazão; empate `0,719–0,724`; selecionou duelo final |
@@ -63,7 +63,7 @@ Relatório técnico e acadêmico consolidado do ciclo experimental de **classifi
 
 ### 3.2 Operações Executadas para Calcular a Pseudo-Perplexidade (`perfil_etiquetas_finetuning.py`)
 
-Para viabilizar o currículo por perplexidade sobre quase `200 mil` documentos sem contaminação do modelo TAPT, [`perfil_etiquetas_finetuning.py`](../../../transf_experimentos/m5_classificacao/tipo_fino/workspace/novos_experimentos/classificacao/tipo_fino/perfil_etiquetas_finetuning.py) executou a seguinte sequência de operações determinísticas:
+Para viabilizar o currículo por perplexidade sobre quase `200 mil` documentos sem contaminação do modelo TAPT, [`perfil_etiquetas_finetuning.py`](../../../experimentos/m5_classificacao/tipo_fino/workspace/novos_experimentos/classificacao/tipo_fino/perfil_etiquetas_finetuning.py) executou a seguinte sequência de operações determinísticas:
 1. **Deduplicação por assinatura `md5`:** agrupou os `248.451` registros totais dos `3` splits (`198.755` treino + `24.845` val + `24.851` teste) em **`121.735` templates MD5 únicos** de `secoes.corpo` (sem tags de seção).
 2. **Escolha imparcial do avaliador MLM:** carregou **`modelo_stj` (pós-DAPT, sem TAPT)** em `bfloat16`, evitando que os `47.538` documentos vistos no TAPT tivessem perplexidade artificialmente deflacionada.
 3. **Recorte estrutural cabeça–cauda (`max_length = 512`):** textos acima de `510` tokens úteis tiveram exatamente os `255` primeiros tokens concatenados aos `255` últimos (`[CLS] + cabeça_255 + cauda_255 + [SEP]`), ordenados por comprimento para reduzir padding durante a inferência MLM.
@@ -74,7 +74,7 @@ Para viabilizar o currículo por perplexidade sobre quase `200 mil` documentos s
 
 ### 3.3 Distribuição Física dos *Buckets* (`cls_buckets`) e Rebalanceamento em Dois Níveis
 
-A criação dos *buckets* físicos em [`dataset_creator_bert_cls.py`](../../../transf_experimentos/m2_dataset/dataset_creator/workspace/novos_experimentos/base_comum/dataset_creator/dataset_creator_bert_cls.py) e sua leitura no treino via [`ordenador_buckets_cls.py`](../../../transf_experimentos/m5_classificacao/tipo_fino/workspace/novos_experimentos/classificacao/tipo_fino/ordenador_buckets_cls.py) realizam um **rebalanceamento estruturado em dois níveis** (armazenando cada peça uma única vez em `np.memmap` e permutando índices por época via *schedules* `.npy`):
+A criação dos *buckets* físicos em [`dataset_creator_bert_cls.py`](../../../experimentos/m2_dataset/dataset_creator/workspace/novos_experimentos/base_comum/dataset_creator/dataset_creator_bert_cls.py) e sua leitura no treino via [`ordenador_buckets_cls.py`](../../../experimentos/m5_classificacao/tipo_fino/workspace/novos_experimentos/classificacao/tipo_fino/ordenador_buckets_cls.py) realizam um **rebalanceamento estruturado em dois níveis** (armazenando cada peça uma única vez em `np.memmap` e permutando índices por época via *schedules* `.npy`):
 
 #### Nível A — Distribuição Física dos `8` Shards de Treino + Val/Teste (`particionar_buckets_estratificados`)
 Cada classe $c \in \{0..59\}$ tem seus documentos ordenados por comprimento estimado e distribuídos ciclicamente nos `8` shards com deslocamento `(c * 7 + i) % 8`. Assim, **todos os `8` buckets de treino carregam mistura idêntica das 60 classes e da mediana de PPL (`2,568–2,597`)**:
@@ -85,7 +85,7 @@ Cada classe $c \in \{0..59\}$ tem seus documentos ordenados por comprimento esti
 | `bertimbau_large` (`67.030`) | `24.841–24.849` (`198.755`) | `53.519.391` | `52,59%` | `2,5683 .. 2,5965` | `6,68M` + `6,66M` tok | `66.851.419` tok (`-2,80%` vs `desot`) |
 | `stjiris_desotimizado` (`29.794`) | `24.841–24.849` (`198.755`) | `55.057.268` | `54,11%` | `2,5683 .. 2,5965` | `6,87M` + `6,85M` tok | `68.777.704` tok *(baseline)* |
 
-Detalhamento por shard em [`cls_buckets/stjiris/receita_manifesto.json`](../../../transf_estatisticas/m5_classificacao/tipo_fino/cls_buckets/stjiris/receita_manifesto.json) (comprovando o balanceamento uniforme):
+Detalhamento por shard em [`cls_buckets/stjiris/receita_manifesto.json`](../../../estatisticas/m5_classificacao/tipo_fino/cls_buckets/stjiris/receita_manifesto.json) (comprovando o balanceamento uniforme):
 
 | Shard (`stjiris`) | `n_docs` | `tokens_uteis_totais` | Preenchimento | `ppl_mediana` |
 | --- | ---: | ---: | ---: | ---: |
@@ -160,9 +160,9 @@ Antes do treino integral, uma escada de dois estágios de *smoke* na **RTX 5060 
 
 ## 6. Análise das Curvas, Taxas de Convergência e Tendências
 
-![Comparativo de curvas de treinamento e fatias críticas](../../../transf_estatisticas/m5_classificacao/tipo_fino/treino_completo_5060/comparativo_curvas_treino_completo.png)
+![Comparativo de curvas de treinamento e fatias críticas](../../../estatisticas/m5_classificacao/tipo_fino/treino_completo_5060/comparativo_curvas_treino_completo.png)
 
-*(Artefatos individuais gerados em [`stjiris_tapt/curvas_treino.png`](../../../transf_estatisticas/m5_classificacao/tipo_fino/treino_completo_5060/stjiris_tapt/curvas_treino.png) e [`stjiris_desotimizado/curvas_treino.png`](../../../transf_estatisticas/m5_classificacao/tipo_fino/treino_completo_5060/stjiris_desotimizado/curvas_treino.png).)*
+*(Artefatos individuais gerados em [`stjiris_tapt/curvas_treino.png`](../../../estatisticas/m5_classificacao/tipo_fino/treino_completo_5060/stjiris_tapt/curvas_treino.png) e [`stjiris_desotimizado/curvas_treino.png`](../../../estatisticas/m5_classificacao/tipo_fino/treino_completo_5060/stjiris_desotimizado/curvas_treino.png).)*
 
 ### Progressão época a época na validação integral (`n = 24.845`)
 

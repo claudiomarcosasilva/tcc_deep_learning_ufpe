@@ -1,6 +1,6 @@
-# Consolidado da documentação (`transf_doc`)
+# Consolidado da documentação (`documentacao`)
 
-Compilação de `docs/experimentos` na mesma árvore `<fase>/<experimento>/` de `transf_estatisticas` e `transf_experimentos`. Ficaram só os documentos de experimentos executados. `metricas.md`, `resultados.md` e o bloco de confronto de `resumo.md` foram regenerados cruzando as expectativas com o jsonl e com os JSON de resultado depositados.
+Compilação de `docs/experimentos` na mesma árvore `<fase>/<experimento>/` de `estatisticas` e `experimentos`. Ficaram só os documentos de experimentos executados. `metricas.md`, `resultados.md` e o bloco de confronto de `resumo.md` foram regenerados cruzando as expectativas com o jsonl e com os JSON de resultado depositados.
 
 ## Situação por experimento
 
@@ -17,7 +17,14 @@ Compilação de `docs/experimentos` na mesma árvore `<fase>/<experimento>/` de 
 | m5_segmentacao | [`finetune`](m5_segmentacao/finetune/resultados.md) | `segmentacao/finetune` | 0 | 18 | 0 | 9 | 0 | 0 |
 | m5_classificacao | [`tipo_fino`](m5_classificacao/tipo_fino/resultados.md) | `classificacao/tipo_fino` | 0 | 0 | 0 | 8 | 0 | 0 |
 
-Experimentos executados sem documentação de protocolo (só README de fase com ponteiros): `m4_tapt/tapt_classificacao`, `m5_classificacao/preparacao`, `m5_classificacao/prospecta_api`, `m5_ner/amostra_colab`, `m5_resumo/destilacao`, `m6_orquestracao/pipeline`.
+Experimentos executados sem jsonl de protocolo. Cada um tem uma página curta com o comando e o link para a estatística:
+
+- [`m4_tapt/tapt_classificacao`](m4_tapt/tapt_classificacao/README.md)
+- [`m5_classificacao/preparacao`](m5_classificacao/preparacao/README.md)
+- [`m5_classificacao/prospecta_api`](m5_classificacao/prospecta_api/README.md)
+- [`m5_ner/amostra_colab`](m5_ner/amostra_colab/README.md)
+- [`m5_resumo/destilacao`](m5_resumo/destilacao/README.md)
+- [`m6_orquestracao/pipeline`](m6_orquestracao/pipeline/README.md)
 
 ## Experimentos descartados inteiros
 
@@ -54,7 +61,7 @@ Experimentos executados sem documentação de protocolo (só README de fase com 
 | `base_comum/framework_tokenizer.md` | só ponteiros; incorporado em `m2_vocabulario/README.md` |
 | `base_comum/tokenizer/metricas.md` | substituído pela versão regenerada a partir do jsonl e dos JSON de resultado |
 | `base_comum/tokenizer/resultados.md` | substituído pela versão regenerada a partir do jsonl e dos JSON de resultado |
-| `base_comum/dataset_creator/experimento_08.md` | buckets causais genéricos: sem depósito em `transf_estatisticas` (o S5 usou `buckets_s5_clm_4k`, do experimento 07) |
+| `base_comum/dataset_creator/experimento_08.md` | buckets causais genéricos: sem depósito em `estatisticas` (o S5 usou `buckets_s5_clm_4k`, do experimento 07) |
 | `base_comum/dataset_creator/metricas.md` | substituído pela versão regenerada a partir do jsonl e dos JSON de resultado |
 | `base_comum/dataset_creator/resultados.md` | substituído pela versão regenerada a partir do jsonl e dos JSON de resultado |
 | `base_comum/adaptacao/experimento_03.md` | BC-06 (TAPT MLM no piloto): não executado; o TAPT oficial é `m4_tapt/tapt_classificacao` |
@@ -76,28 +83,28 @@ Experimentos executados sem documentação de protocolo (só README de fase com 
 | `ner/finetune/experimento_02.md` | trilha LoRA inicial (11-06): não executada, substituída pelo Full FT pós-DAPT (experimentos 05–08) |
 | `ner/finetune/experimento_03.md` | trilha LoRA inicial (11-06): não executada, substituída pelo Full FT pós-DAPT (experimentos 05–08) |
 | `ner/finetune/experimento_04.md` | trilha LoRA inicial (11-06): não executada, substituída pelo Full FT pós-DAPT (experimentos 05–08) |
-| `ner/finetune/figuras/comparativo_curvas_ner_full.png` | figura idêntica (md5) à depositada em `transf_estatisticas`; o link aponta para lá |
-| `ner/finetune/figuras/comparativo_entidades_fatias_ner.png` | figura idêntica (md5) à depositada em `transf_estatisticas`; o link aponta para lá |
-| `ner/finetune/figuras/curvas_roc_pr_calibracao_ner.png` | figura idêntica (md5) à depositada em `transf_estatisticas`; o link aponta para lá |
-| `ner/finetune/figuras/extrapolacao_smoke_vs_full_ner.png` | figura idêntica (md5) à depositada em `transf_estatisticas`; o link aponta para lá |
+| `ner/finetune/figuras/comparativo_curvas_ner_full.png` | figura idêntica (md5) à depositada em `estatisticas`; o link aponta para lá |
+| `ner/finetune/figuras/comparativo_entidades_fatias_ner.png` | figura idêntica (md5) à depositada em `estatisticas`; o link aponta para lá |
+| `ner/finetune/figuras/curvas_roc_pr_calibracao_ner.png` | figura idêntica (md5) à depositada em `estatisticas`; o link aponta para lá |
+| `ner/finetune/figuras/extrapolacao_smoke_vs_full_ner.png` | figura idêntica (md5) à depositada em `estatisticas`; o link aponta para lá |
 | `ner/finetune/metricas.md` | substituído pela versão regenerada a partir do jsonl e dos JSON de resultado |
 | `ner/finetune/resultados.md` | substituído pela versão regenerada a partir do jsonl e dos JSON de resultado |
 | `segmentacao/dataset_segmentacao_cnj20/metricas.md` | substituído pela versão regenerada a partir do jsonl e dos JSON de resultado |
 | `segmentacao/dataset_segmentacao_cnj20/resultados.md` | substituído pela versão regenerada a partir do jsonl e dos JSON de resultado |
 | `segmentacao/finetune/experimento_04.md` | SEG-08 (ablação Label Shift): 'não executada neste ciclo'; a justificativa está em `../relatorios/01_fronteira_e_arquitetura_treino.md` §4.4 |
-| `segmentacao/finetune/figuras/comparativo_curvas_seg_full.png` | figura idêntica (md5) à depositada em `transf_estatisticas`; o link aponta para lá |
-| `segmentacao/finetune/figuras/comparativo_fronteiras_tolerancias_seg.png` | figura idêntica (md5) à depositada em `transf_estatisticas`; o link aponta para lá |
-| `segmentacao/finetune/figuras/curvas_roc_pr_calibracao_seg.png` | figura idêntica (md5) à depositada em `transf_estatisticas`; o link aponta para lá |
-| `segmentacao/finetune/figuras/extrapolacao_smoke_vs_full_seg.png` | figura idêntica (md5) à depositada em `transf_estatisticas`; o link aponta para lá |
+| `segmentacao/finetune/figuras/comparativo_curvas_seg_full.png` | figura idêntica (md5) à depositada em `estatisticas`; o link aponta para lá |
+| `segmentacao/finetune/figuras/comparativo_fronteiras_tolerancias_seg.png` | figura idêntica (md5) à depositada em `estatisticas`; o link aponta para lá |
+| `segmentacao/finetune/figuras/curvas_roc_pr_calibracao_seg.png` | figura idêntica (md5) à depositada em `estatisticas`; o link aponta para lá |
+| `segmentacao/finetune/figuras/extrapolacao_smoke_vs_full_seg.png` | figura idêntica (md5) à depositada em `estatisticas`; o link aponta para lá |
 | `segmentacao/finetune/metricas.md` | substituído pela versão regenerada a partir do jsonl e dos JSON de resultado |
 | `segmentacao/finetune/resultados.md` | substituído pela versão regenerada a partir do jsonl e dos JSON de resultado |
-| `classificacao/tipo_fino/figuras/comparativo_curvas_treino_completo.png` | figura idêntica (md5) à depositada em `transf_estatisticas`; o link aponta para lá |
+| `classificacao/tipo_fino/figuras/comparativo_curvas_treino_completo.png` | figura idêntica (md5) à depositada em `estatisticas`; o link aponta para lá |
 | `classificacao/tipo_fino/metricas.md` | substituído pela versão regenerada a partir do jsonl e dos JSON de resultado |
 | `classificacao/tipo_fino/resultados.md` | substituído pela versão regenerada a partir do jsonl e dos JSON de resultado |
-| `ner/relatorios/figuras/comparativo_curvas_ner_full.png` | figura idêntica (md5) à depositada em `transf_estatisticas`; o link aponta para lá |
-| `ner/relatorios/figuras/comparativo_entidades_fatias_ner.png` | figura idêntica (md5) à depositada em `transf_estatisticas`; o link aponta para lá |
-| `segmentacao/relatorios/figuras/comparativo_curvas_seg_full.png` | figura idêntica (md5) à depositada em `transf_estatisticas`; o link aponta para lá |
-| `segmentacao/relatorios/figuras/comparativo_fronteiras_tolerancias_seg.png` | figura idêntica (md5) à depositada em `transf_estatisticas`; o link aponta para lá |
+| `ner/relatorios/figuras/comparativo_curvas_ner_full.png` | figura idêntica (md5) à depositada em `estatisticas`; o link aponta para lá |
+| `ner/relatorios/figuras/comparativo_entidades_fatias_ner.png` | figura idêntica (md5) à depositada em `estatisticas`; o link aponta para lá |
+| `segmentacao/relatorios/figuras/comparativo_curvas_seg_full.png` | figura idêntica (md5) à depositada em `estatisticas`; o link aponta para lá |
+| `segmentacao/relatorios/figuras/comparativo_fronteiras_tolerancias_seg.png` | figura idêntica (md5) à depositada em `estatisticas`; o link aponta para lá |
 
 ## Correspondência de caminhos
 
@@ -105,9 +112,9 @@ Os textos copiados ainda citam caminhos do repositório original em prosa. A cor
 
 | no texto | aqui |
 |---|---|
-| `resumo_experimentos/<categoria>/<exp>/` | `transf_estatisticas/<fase>/<exp>/` |
-| `novos_experimentos/<categoria>/<exp>/` | `transf_experimentos/<fase>/<exp>/workspace/novos_experimentos/` |
-| `docs/experimentos/<categoria>/<exp>/` | `transf_doc/<fase>/<exp>/` |
+| `resumo_experimentos/<categoria>/<exp>/` | `estatisticas/<fase>/<exp>/` |
+| `novos_experimentos/<categoria>/<exp>/` | `experimentos/<fase>/<exp>/workspace/novos_experimentos/` |
+| `docs/experimentos/<categoria>/<exp>/` | `documentacao/<fase>/<exp>/` |
 | `base_comum/tokenizer` | `m2_vocabulario/tokenizer` |
 | `base_comum/dataset_creator` | `m2_dataset/dataset_creator` |
 | `base_comum/adaptacao`, `base_comum/dapt_bert` | `m3_dapt/…` |
@@ -115,7 +122,7 @@ Os textos copiados ainda citam caminhos do repositório original em prosa. A cor
 
 ## Links sem destino depositado
 
-Convertidos em texto. O alvo não existe em `transf_estatisticas` nem em `transf_experimentos` (arquivo acima de 12 MB, insumo de dados ou código legado).
+Convertidos em texto. O alvo não existe em `estatisticas` nem em `experimentos` (arquivo acima de 12 MB, insumo de dados ou código legado).
 
 | documento | alvo original |
 |---|---|

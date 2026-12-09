@@ -37,9 +37,23 @@ if str(_BASE_COMUM) not in sys.path:
 
 from protocolo import REPO, em_demiurgo, gravar  # noqa: E402
 
-MASSA_PADRAO = REPO / "resumo_experimentos" / "base_comum" / "dataset_creator" / "dapt_mlm_200000"
-POSICOES_PADRAO = REPO / "dados_experimentos" / "segmentados" / "posicoes"
-SAIDA_PADRAO = REPO / "resumo_experimentos" / "segmentacao" / "dataset_cnj20"
+
+def _hosts():
+    import sys
+
+    raiz = str(REPO / "scripts_experimentos")
+    if raiz not in sys.path:
+        sys.path.insert(0, raiz)
+    from _comum.hosts import acervo, deposito, deposito_workspace
+
+    return acervo, deposito, deposito_workspace
+
+
+def saida_padrao() -> Path:
+    _, _, deposito_workspace = _hosts()
+    return deposito_workspace(Path(__file__))
+
+
 LIMITE_SONDA_DEMIURGO = 20_000
 RX_DIGITOS = re.compile(r"\d+")
 
@@ -164,9 +178,9 @@ def validar_seguranca(args: argparse.Namespace) -> None:
                 )
         try:
             res_saida = args.saida.resolve()
-            res_padrao = SAIDA_PADRAO.resolve()
+            res_padrao = saida_padrao().resolve()
             em_deposito = res_saida == res_padrao or res_padrao in res_saida.parents
-        except OSError:
+        except (OSError, SystemExit):
             em_deposito = False
         if em_deposito and not args.confirmar:
             raise SystemExit(
@@ -708,9 +722,16 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description="SEG-D01: Prepara dataset de segmentacao CNJ-20 disjunto a partir de dapt_mlm_* e posicoes/."
     )
-    parser.add_argument("--massa-dir", type=Path, default=MASSA_PADRAO, help="Pasta da subamostra fiel (ex.: dapt_mlm_200000 ou dapt_mlm_250000).")
-    parser.add_argument("--posicoes-dir", type=Path, default=POSICOES_PADRAO, help="Pasta de posicoes/{id}.json.")
-    parser.add_argument("--saida", type=Path, default=SAIDA_PADRAO, help="Diretorio de destino dos splits e manifesto.")
+    parser.add_argument("--origem", type=Path, default=None, help="Padrão: $TCC_ACERVO/segmentados/posicoes")
+    parser.add_argument(
+        "--deposito",
+        type=Path,
+        default=None,
+        help="Subamostra de m2_dataset/dataset_creator. Padrão: $TCC_DEPOSITO/m2_dataset/dataset_creator/dapt_mlm_200000.",
+    )
+    parser.add_argument("--massa-dir", type=Path, default=None, help="Sobrepõe --deposito.")
+    parser.add_argument("--posicoes-dir", type=Path, default=None, help="Sobrepõe --origem.")
+    parser.add_argument("--saida", type=Path, default=None, help="Padrão: $TCC_DEPOSITO/<fase>/<experimento>.")
     parser.add_argument("--modo-split", type=int, choices=[2, 3], default=3, help="3 = train/validation/test; 2 = train/test.")
     parser.add_argument("--frac-train", type=float, default=0.80)
     parser.add_argument("--frac-val", type=float, default=0.10)
@@ -741,6 +762,17 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> None:
     args = parse_args()
+    acervo, deposito, _ = _hosts()
+    if args.origem is None:
+        args.origem = acervo("segmentados", "posicoes")
+    if args.posicoes_dir is None:
+        args.posicoes_dir = args.origem
+    if args.deposito is None:
+        args.deposito = deposito("m2_dataset", "dataset_creator", "dapt_mlm_200000")
+    if args.massa_dir is None:
+        args.massa_dir = args.deposito
+    if args.saida is None:
+        args.saida = saida_padrao()
     manifesto = executar_preparacao(args)
     resumo = {
         "saida": manifesto["saida"],

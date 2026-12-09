@@ -13,12 +13,32 @@ média. Número de processo não entra nessa seleção. O passe no acervo
 completo fica no servidor de treino.
 
     python3 novos_experimentos/base_comum/tokenizer/01.5_preparacao_corpus_profiling.py \
-        --origem /datasets/dados_experimentos/segmentados/json \
-        --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/corpus_secoes \
+        --origem $TCC_ACERVO/segmentados/json \
+        --saida $TCC_DEPOSITO/m2_vocabulario/tokenizer/corpus_secoes \
         --limite 20000 --executar
 """
 
 from __future__ import annotations
+
+def _ligar_tcc():
+    import sys
+    from pathlib import Path as _Path
+    for pai in _Path(__file__).resolve().parents:
+        host = pai / "scripts_experimentos" / "_comum" / "hosts.py"
+        if host.is_file():
+            raiz = str(pai / "scripts_experimentos")
+            if raiz not in sys.path:
+                sys.path.insert(0, raiz)
+            from _comum.hosts import adiado as _adiado, deposito as _deposito
+            return _deposito, _adiado
+    raise SystemExit("Defina a variável TCC_DEPOSITO.")
+
+def deposito(*partes):
+    return _ligar_tcc()[0](*partes)
+
+def adiado(fabrica):
+    return _ligar_tcc()[1](fabrica)
+
 import os
 
 import json
@@ -33,9 +53,7 @@ from _comum.tipo_documento import tipo_canonico  # noqa: E402
 from grafia import PESOS, SECOES, parece_numero, superficie, trata_palavra  # noqa: E402
 from protocolo import em_demiurgo  # noqa: E402
 
-CACHE = Path(
-    str(Path(os.environ.get("TCC_REPO") or Path(__file__).resolve().parents[3]) / "resumo_experimentos/base_comum/tokenizer/corpus_secoes")
-)
+CACHE = adiado(lambda: deposito('m2_vocabulario', 'tokenizer', 'corpus_secoes'))
 VAGAS = 6000
 RETIFICACAO = 0.25
 MIN_CONTAGEM = 20

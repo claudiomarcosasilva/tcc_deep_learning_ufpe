@@ -1,6 +1,6 @@
 # Métricas
 
-Retornos jsonl depositados em [`transf_estatisticas/m3_dapt/adaptacao/`](../../../transf_estatisticas/m3_dapt/adaptacao). Linhas repetidas do mesmo ponto com as mesmas métricas foram agrupadas.
+Retornos jsonl depositados em [`estatisticas/m3_dapt/adaptacao/`](../../../estatisticas/m3_dapt/adaptacao). Linhas repetidas do mesmo ponto com as mesmas métricas foram agrupadas.
 1 linhas de jsonl são só marcação de protocolo (início de ponto, sem métrica) e foram omitidas.
 
 

@@ -1,6 +1,6 @@
 # Resumo
 
-Considerações depois da corrida. O bloco entre os marcadores foi regenerado em `transf_doc` cruzando o jsonl com os JSON de resultado (detalhe em `resultados.md`).
+Considerações depois da corrida. O bloco entre os marcadores foi regenerado em `documentacao` cruzando o jsonl com os JSON de resultado (detalhe em `resultados.md`).
 
 ## Confronto com as expectativas
 
@@ -29,6 +29,6 @@ O passe integral no servidor Neuron (`192.168.15.15`) concluiu em **109,74 s** s
 
 O `train_balanceado.jsonl` consolidou **109.007** documentos (**53.078** CNJ-20 únicos), elevando a proporção deduplicada de **49,51% → 66,09%**, a presença de peças longas (`> 400` tokens) de **31,19% → 43,41%** e a entropia normalizada de tipos de **0,5440 → 0,5578**. O `validation.jsonl` (**27.824** docs / **7.531** CNJ-20) e o `test.jsonl` (**28.012** docs / **7.531** CNJ-20) preservam a distribuição natural para avaliação sem vazamento. Além disso, `ids_cnj20_livres.jsonl` registra **128.243** documentos deduplicados em **34.235** CNJ-20 totalmente disjuntos do NER.
 
-Os treinamentos supervisionados de `ner/finetune` passam a consumir os buckets em `/srv/refator/trabalho_tcc_deep/resumo_experimentos/ner/bioes_buckets/`.
+Os treinamentos supervisionados de `ner/finetune` passam a consumir os buckets em `$TCC_DEPOSITO/m5_ner/bioes_buckets/`.
 
 No ponto **NER-13**, o gerador `dataset_creator_bert_ner.py` materializou os 3 conjuntos de shards `np.memmap` com `integridade_bytes_ok = true` em **600,38 s** totais (`7,7 GB`), confirmando diretamente na tarefa de NER o ganho do vocabulário estendido: `stjiris` (`67.212` tokens) caiu de `365.700` para **`332.550`** janelas no treino (**−9,08%**) e reduziu o total de tokens úteis nos três splits em **−10,82%**, enquanto `bertimbau_large` (`67.030` tokens) reduziu em **−6,62%** as janelas e **−7,64%** os tokens.

@@ -1,6 +1,6 @@
 # Resultados
 
-Confronto das expectativas (`expectativas.md`) com os retornos reais: jsonl do protocolo e JSON de resultado de cada variante treinada/avaliada, ambos em `transf_estatisticas`. Onde há várias variantes, cada uma tem a sua linha.
+Confronto das expectativas (`expectativas.md`) com os retornos reais: jsonl do protocolo e JSON de resultado de cada variante treinada/avaliada, ambos em `estatisticas`. Onde há várias variantes, cada uma tem a sua linha.
 
 Contagem: 20 registrada.
 
@@ -31,21 +31,21 @@ Contagem: 20 registrada.
 
 ## Arquivos de resultado
 
-- [`buckets_bert_mlm_adaptativo/receita_manifesto.json`](../../../transf_estatisticas/m2_dataset/dataset_creator/buckets_bert_mlm_adaptativo/receita_manifesto.json)
-- [`buckets_s5_clm_4k/receita_manifesto.json`](../../../transf_estatisticas/m2_dataset/dataset_creator/buckets_s5_clm_4k/receita_manifesto.json)
-- [`buckets_stj_mlm_adaptativo/receita_manifesto.json`](../../../transf_estatisticas/m2_dataset/dataset_creator/buckets_stj_mlm_adaptativo/receita_manifesto.json)
-- [`dapt_mlm_150000/manifesto.json`](../../../transf_estatisticas/m2_dataset/dataset_creator/dapt_mlm_150000/manifesto.json)
-- [`dapt_mlm_200000/manifesto.json`](../../../transf_estatisticas/m2_dataset/dataset_creator/dapt_mlm_200000/manifesto.json)
-- [`dapt_mlm_25000/manifesto.json`](../../../transf_estatisticas/m2_dataset/dataset_creator/dapt_mlm_25000/manifesto.json)
-- [`dapt_mlm_250000/manifesto.json`](../../../transf_estatisticas/m2_dataset/dataset_creator/dapt_mlm_250000/manifesto.json)
-- [`dapt_mlm_455953/manifesto.json`](../../../transf_estatisticas/m2_dataset/dataset_creator/dapt_mlm_455953/manifesto.json)
-- [`dapt_mlm_50000/manifesto.json`](../../../transf_estatisticas/m2_dataset/dataset_creator/dapt_mlm_50000/manifesto.json)
-- [`deduplicacao/auditoria_morfologica/_SUMARIO_GERAL_DUPLICACOES.json`](../../../transf_estatisticas/m2_dataset/dataset_creator/deduplicacao/auditoria_morfologica/_SUMARIO_GERAL_DUPLICACOES.json)
-- [`deduplicacao/manifesto_deduplicacao.json`](../../../transf_estatisticas/m2_dataset/dataset_creator/deduplicacao/manifesto_deduplicacao.json)
-- [`deduplicacao/tfidf_cabecalho/relatorio_global_consolidado.json`](../../../transf_estatisticas/m2_dataset/dataset_creator/deduplicacao/tfidf_cabecalho/relatorio_global_consolidado.json)
-- [`deduplicacao/tfidf_corpo/relatorio_global_consolidado.json`](../../../transf_estatisticas/m2_dataset/dataset_creator/deduplicacao/tfidf_corpo/relatorio_global_consolidado.json)
-- [`protocolo.json`](../../../transf_estatisticas/m2_dataset/dataset_creator/protocolo.json)
+- [`buckets_bert_mlm_adaptativo/receita_manifesto.json`](../../../estatisticas/m2_dataset/dataset_creator/buckets_bert_mlm_adaptativo/receita_manifesto.json)
+- [`buckets_s5_clm_4k/receita_manifesto.json`](../../../estatisticas/m2_dataset/dataset_creator/buckets_s5_clm_4k/receita_manifesto.json)
+- [`buckets_stj_mlm_adaptativo/receita_manifesto.json`](../../../estatisticas/m2_dataset/dataset_creator/buckets_stj_mlm_adaptativo/receita_manifesto.json)
+- [`dapt_mlm_150000/manifesto.json`](../../../estatisticas/m2_dataset/dataset_creator/dapt_mlm_150000/manifesto.json)
+- [`dapt_mlm_200000/manifesto.json`](../../../estatisticas/m2_dataset/dataset_creator/dapt_mlm_200000/manifesto.json)
+- [`dapt_mlm_25000/manifesto.json`](../../../estatisticas/m2_dataset/dataset_creator/dapt_mlm_25000/manifesto.json)
+- [`dapt_mlm_250000/manifesto.json`](../../../estatisticas/m2_dataset/dataset_creator/dapt_mlm_250000/manifesto.json)
+- [`dapt_mlm_455953/manifesto.json`](../../../estatisticas/m2_dataset/dataset_creator/dapt_mlm_455953/manifesto.json)
+- [`dapt_mlm_50000/manifesto.json`](../../../estatisticas/m2_dataset/dataset_creator/dapt_mlm_50000/manifesto.json)
+- [`deduplicacao/auditoria_morfologica/_SUMARIO_GERAL_DUPLICACOES.json`](../../../estatisticas/m2_dataset/dataset_creator/deduplicacao/auditoria_morfologica/_SUMARIO_GERAL_DUPLICACOES.json)
+- [`deduplicacao/manifesto_deduplicacao.json`](../../../estatisticas/m2_dataset/dataset_creator/deduplicacao/manifesto_deduplicacao.json)
+- [`deduplicacao/tfidf_cabecalho/relatorio_global_consolidado.json`](../../../estatisticas/m2_dataset/dataset_creator/deduplicacao/tfidf_cabecalho/relatorio_global_consolidado.json)
+- [`deduplicacao/tfidf_corpo/relatorio_global_consolidado.json`](../../../estatisticas/m2_dataset/dataset_creator/deduplicacao/tfidf_corpo/relatorio_global_consolidado.json)
+- [`protocolo.json`](../../../estatisticas/m2_dataset/dataset_creator/protocolo.json)
 
 ## Reprodução
 
-Código autônomo: [`transf_experimentos/m2_dataset/dataset_creator/workspace/COMO_RODAR.md`](../../../transf_experimentos/m2_dataset/dataset_creator/workspace/COMO_RODAR.md).
+Código autônomo: [`experimentos/m2_dataset/dataset_creator/workspace/COMO_RODAR.md`](../../../experimentos/m2_dataset/dataset_creator/workspace/COMO_RODAR.md).

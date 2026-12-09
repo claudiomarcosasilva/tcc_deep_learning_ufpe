@@ -43,7 +43,7 @@
     "dataset_version_hash": null,
     "tagging_scheme": "COMPLETION_ONLY",
     "tokenizer": {
-      "name_or_path": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dapt_bert/modelo_stj",
+      "name_or_path": "$TCC_DEPOSITO/m3_dapt/dapt_bert/modelo_stj",
       "vocab_size": 67212,
       "max_seq_length": 512,
       "sliding_window_stride": null,

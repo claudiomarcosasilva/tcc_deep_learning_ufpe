@@ -57,67 +57,90 @@ def recusar_acervo_completo(caminho: Path) -> None:
         )
 
 
-# id do ponto → (categoria, experimento, arquivo de retorno)
+# id do ponto → (fase, experimento, arquivo de retorno)
 CADASTRO_RETORNO = {
-    "BC-01": ("base_comum", "tokenizer", "experimento_01"),
-    "BC-02": ("base_comum", "tokenizer", "experimento_02"),
-    "BC-03": ("base_comum", "tokenizer", "experimento_03"),
-    "BC-09": ("base_comum", "tokenizer", "experimento_04"),
-    "BC-10": ("base_comum", "tokenizer", "experimento_05"),
-    "BC-11": ("base_comum", "tokenizer", "experimento_06"),
-    "BC-12": ("base_comum", "tokenizer", "experimento_07"),
-    "BC-13": ("base_comum", "tokenizer", "experimento_08"),
-    "BC-14": ("base_comum", "tokenizer", "experimento_09"),
-    "BC-04": ("base_comum", "adaptacao", "experimento_01"),
-    "BC-05": ("base_comum", "adaptacao", "experimento_02"),
-    "BC-06": ("base_comum", "adaptacao", "experimento_03"),
-    "BC-07": ("base_comum", "adaptacao", "experimento_04"),
-    "BC-15": ("base_comum", "adaptacao", "experimento_06"),
-    "BC-16": ("base_comum", "dataset_creator", "experimento_01"),
-    "BC-17": ("base_comum", "dataset_creator", "experimento_02"),
-    "BC-18": ("base_comum", "dataset_creator", "experimento_04"),
-    "BC-08": ("base_comum", "comutacao", "experimento_01"),
-    "NER-01": ("ner", "zeroshot", "experimento_01"),
-    "NER-10": ("ner", "zeroshot", "experimento_02"),
-    "NER-11": ("ner", "zeroshot", "experimento_03"),
-    "NER-12": ("ner", "dataset_bioes_cnj20", "experimento_01"),
-    "NER-13": ("ner", "dataset_bioes_cnj20", "experimento_02"),
-    "NER-02": ("ner", "finetune", "experimento_01"),
-    "NER-03": ("ner", "finetune", "experimento_02"),
-    "NER-04": ("ner", "finetune", "experimento_03"),
-    "NER-05": ("ner", "finetune", "experimento_04"),
-    "NER-14": ("ner", "finetune", "experimento_05"),
-    "NER-15": ("ner", "finetune", "experimento_06"),
-    "NER-16": ("ner", "finetune", "experimento_07"),
-    "NER-17": ("ner", "finetune", "experimento_08"),
-    "NER-06": ("ner", "avaliacao", "experimento_01"),
-    "NER-07": ("ner", "avaliacao", "experimento_02"),
-    "NER-08": ("ner", "avaliacao", "experimento_03"),
-    "NER-09": ("ner", "residuo", "experimento_01"),
-    "CLS-01": ("classificacao", "familia", "experimento_01"),
-    "CLS-02": ("classificacao", "familia", "experimento_02"),
-    "CLS-03": ("classificacao", "tipo_fino", "experimento_01"),
-    "CLS-04": ("classificacao", "avaliacao", "experimento_01"),
-    "SEG-01": ("segmentacao", "fronteira", "experimento_01"),
-    "SEG-02": ("segmentacao", "fronteira", "experimento_02"),
-    "SEG-03": ("segmentacao", "fronteira", "experimento_03"),
-    "SEG-04": ("segmentacao", "fronteira", "experimento_04"),
-    "RES-01": ("resumo", "prata", "experimento_01"),
-    "RES-02": ("resumo", "prata", "experimento_02"),
-    "RES-03": ("resumo", "prata", "experimento_03"),
-    "RES-04": ("resumo", "prata", "experimento_04"),
+    "BC-01": ("m2_vocabulario", "tokenizer", "experimento_01"),
+    "BC-02": ("m2_vocabulario", "tokenizer", "experimento_02"),
+    "BC-03": ("m2_vocabulario", "tokenizer", "experimento_03"),
+    "BC-09": ("m2_vocabulario", "tokenizer", "experimento_04"),
+    "BC-10": ("m2_vocabulario", "tokenizer", "experimento_05"),
+    "BC-11": ("m2_vocabulario", "tokenizer", "experimento_06"),
+    "BC-12": ("m2_vocabulario", "tokenizer", "experimento_07"),
+    "BC-13": ("m2_vocabulario", "tokenizer", "experimento_08"),
+    "BC-14": ("m2_vocabulario", "tokenizer", "experimento_09"),
+    "BC-04": ("m3_dapt", "adaptacao", "experimento_01"),
+    "BC-05": ("m3_dapt", "adaptacao", "experimento_02"),
+    "BC-06": ("m3_dapt", "adaptacao", "experimento_03"),
+    "BC-07": ("m3_dapt", "adaptacao", "experimento_04"),
+    "BC-15": ("m3_dapt", "adaptacao", "experimento_06"),
+    "BC-16": ("m2_dataset", "dataset_creator", "experimento_01"),
+    "BC-17": ("m2_dataset", "dataset_creator", "experimento_02"),
+    "BC-18": ("m2_dataset", "dataset_creator", "experimento_04"),
+    "BC-08": ("transversal", "comutacao", "experimento_01"),
+    "NER-01": ("m5_ner", "zeroshot", "experimento_01"),
+    "NER-10": ("m5_ner", "zeroshot", "experimento_02"),
+    "NER-11": ("m5_ner", "zeroshot", "experimento_03"),
+    "NER-12": ("m5_ner", "dataset_bioes_cnj20", "experimento_01"),
+    "NER-13": ("m5_ner", "dataset_bioes_cnj20", "experimento_02"),
+    "NER-02": ("m5_ner", "finetune", "experimento_01"),
+    "NER-03": ("m5_ner", "finetune", "experimento_02"),
+    "NER-04": ("m5_ner", "finetune", "experimento_03"),
+    "NER-05": ("m5_ner", "finetune", "experimento_04"),
+    "NER-14": ("m5_ner", "finetune", "experimento_05"),
+    "NER-15": ("m5_ner", "finetune", "experimento_06"),
+    "NER-16": ("m5_ner", "finetune", "experimento_07"),
+    "NER-17": ("m5_ner", "finetune", "experimento_08"),
+    "NER-06": ("m5_ner", "avaliacao", "experimento_01"),
+    "NER-07": ("m5_ner", "avaliacao", "experimento_02"),
+    "NER-08": ("m5_ner", "avaliacao", "experimento_03"),
+    "NER-09": ("m5_ner", "residuo", "experimento_01"),
+    "CLS-01": ("m5_classificacao", "familia", "experimento_01"),
+    "CLS-02": ("m5_classificacao", "familia", "experimento_02"),
+    "CLS-03": ("m5_classificacao", "tipo_fino", "experimento_01"),
+    "CLS-04": ("m5_classificacao", "avaliacao", "experimento_01"),
+    "SEG-01": ("m5_segmentacao", "fronteira", "experimento_01"),
+    "SEG-02": ("m5_segmentacao", "fronteira", "experimento_02"),
+    "SEG-03": ("m5_segmentacao", "fronteira", "experimento_03"),
+    "SEG-04": ("m5_segmentacao", "fronteira", "experimento_04"),
+    "RES-01": ("m5_resumo", "prata", "experimento_01"),
+    "RES-02": ("m5_resumo", "prata", "experimento_02"),
+    "RES-03": ("m5_resumo", "prata", "experimento_03"),
+    "RES-04": ("m5_resumo", "prata", "experimento_04"),
 }
 
 
+def _normalizar_fase(categoria: str, experimento: str) -> tuple[str, str]:
+    tabela = {
+        ("base_comum", "tokenizer"): ("m2_vocabulario", "tokenizer"),
+        ("base_comum", "adaptacao"): ("m3_dapt", "adaptacao"),
+        ("base_comum", "dataset_creator"): ("m2_dataset", "dataset_creator"),
+        ("base_comum", "dapt_bert"): ("m3_dapt", "dapt_bert"),
+        ("base_comum", "dapt_s5_clm"): ("m3_dapt", "dapt_s5_clm"),
+        ("base_comum", "comutacao"): ("transversal", "comutacao"),
+    }
+    if (categoria, experimento) in tabela:
+        return tabela[(categoria, experimento)]
+    prefixos = {
+        "ner": "m5_ner",
+        "classificacao": "m5_classificacao",
+        "segmentacao": "m5_segmentacao",
+        "resumo": "m5_resumo",
+    }
+    if categoria in prefixos:
+        if experimento == "dataset_segmentacao_cnj20":
+            experimento = "dataset_cnj20"
+        return prefixos[categoria], experimento
+    return categoria, experimento
+
+
 def raiz_retornos() -> Path:
-    """Depósito único: `REPO/resumo_experimentos/<categoria>/<experimento>/`.
+    """Raiz dos jsonl: TCC_DEPOSITO/<fase>/<experimento>/."""
+    import os
 
-    No Demiurgo essa pasta é o NFS `192.168.15.15:/resumo_experimentos`.
-    No servidor de execução o mesmo caminho é o link para `/resumo_experimentos`.
-    Os scripts não gravam em `/datasets_experimentos`.
-    """
-
-    return REPO / "resumo_experimentos"
+    valor = os.environ.get("TCC_DEPOSITO", "").strip()
+    if not valor:
+        raise SystemExit("Defina a variável TCC_DEPOSITO.")
+    return Path(valor)
 
 
 def _metricas_de(ponto: dict) -> dict:
@@ -164,6 +187,7 @@ def registrar_retorno(ponto: dict) -> Path | None:
             return None
         tripla = (str(categoria), str(experimento), str(arquivo))
     categoria, experimento, arquivo = tripla
+    categoria, experimento = _normalizar_fase(categoria, experimento)
     destino = raiz_retornos() / categoria / experimento / f"{arquivo}.jsonl"
     destino.parent.mkdir(parents=True, exist_ok=True)
     metricas = _metricas_de(ponto)

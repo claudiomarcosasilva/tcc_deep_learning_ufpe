@@ -1,9 +1,7 @@
 #!/usr/bin/env python3
 """Reescreve metricas.md, resultados.md e o confronto de resumo.md.
 
-Lê `expectativas.md` e os jsonl em `resumo_experimentos/<categoria>/<experimento>/`.
-No Demiurgo a pasta é a do repositório. No servidor de execução, se
-`/resumo_experimentos` existir, a leitura usa esse caminho.
+Lê `expectativas.md` e os jsonl em `TCC_DEPOSITO/<fase>/<experimento>/`.
 """
 
 from __future__ import annotations
@@ -129,9 +127,7 @@ def atualizar(categoria: str, experimento: str) -> None:
     metrica_linhas = [
         "# Métricas",
         "",
-        f"Fonte: `$TCC_REPO/resumo_experimentos/{categoria}/{experimento}/*.jsonl`.",
-        "No servidor de execução esse caminho é o link para `/resumo_experimentos/"
-        f"{categoria}/{experimento}/`.",
+        f"Fonte: `$TCC_DEPOSITO/{categoria}/{experimento}/*.jsonl`.",
         "",
         "| ponto | registrado_em | id_metrica | valor |",
         "|---|---|---|---|",

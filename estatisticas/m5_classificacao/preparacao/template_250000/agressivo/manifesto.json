@@ -3,7 +3,7 @@
   "massa": "template_250000",
   "versao": "agressivo",
   "secao": "secoes.corpo",
-  "profiling_origem": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/dapt_mlm_250000/profiling_corpus.jsonl",
+  "profiling_origem": "$TCC_DEPOSITO/m2_dataset/dataset_creator/dapt_mlm_250000/profiling_corpus.jsonl",
   "docs_massa": 250000,
   "docs_cobertos": 250000,
   "docs_sem_match": 0,
@@ -93,8 +93,8 @@
     ]
   },
   "arquivos_gerados": {
-    "templates_input_json": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/templates_input.json",
-    "catalogo_templates_jsonl": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/catalogo_templates.jsonl",
-    "mapa_documento_para_md5_jsonl": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/mapa_documento_para_md5.jsonl"
+    "templates_input_json": "$TCC_DEPOSITO/m5_classificacao/preparacao/template_250000/agressivo/templates_input.json",
+    "catalogo_templates_jsonl": "$TCC_DEPOSITO/m5_classificacao/preparacao/template_250000/agressivo/catalogo_templates.jsonl",
+    "mapa_documento_para_md5_jsonl": "$TCC_DEPOSITO/m5_classificacao/preparacao/template_250000/agressivo/mapa_documento_para_md5.jsonl"
   }
 }

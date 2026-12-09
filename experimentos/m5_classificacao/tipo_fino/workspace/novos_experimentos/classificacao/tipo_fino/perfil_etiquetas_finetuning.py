@@ -16,6 +16,33 @@ Saídas em `--saida-dir`:
 
 from __future__ import annotations
 
+
+def _ligar_tcc():
+    import sys
+    from pathlib import Path as _Path
+    for pai in _Path(__file__).resolve().parents:
+        host = pai / "scripts_experimentos" / "_comum" / "hosts.py"
+        if host.is_file():
+            raiz = str(pai / "scripts_experimentos")
+            if raiz not in sys.path:
+                sys.path.insert(0, raiz)
+            from _comum.hosts import acervo as _acervo, adiado as _adiado, deposito as _deposito
+            return _acervo, _deposito, _adiado
+    raise SystemExit("Defina a variável TCC_ACERVO.")
+
+
+def acervo(*partes):
+    return _ligar_tcc()[0](*partes)
+
+
+def deposito(*partes):
+    return _ligar_tcc()[1](*partes)
+
+
+def adiado(fabrica):
+    return _ligar_tcc()[2](fabrica)
+
+
 import argparse
 import csv
 import json
@@ -33,36 +60,19 @@ from typing import Any
 REPO = Path(os.environ.get("TCC_REPO") or Path(__file__).resolve().parents[3])
 
 DEFAULT_SPLITS_DIR = (
-    REPO
-    / "resumo_experimentos"
-    / "classificacao"
-    / "template_250000"
-    / "agressivo"
-    / "taxonomia_v1"
-    / "splits"
+    adiado(lambda: deposito('m5_classificacao', 'preparacao', 'template_250000', 'agressivo', 'taxonomia_v1', 'splits'))
 )
 DEFAULT_TAXONOMIA_DIR = DEFAULT_SPLITS_DIR.parent
 DEFAULT_LABELS_ORIGINAIS = (
-    REPO
-    / "resumo_experimentos"
-    / "classificacao"
-    / "template_250000"
-    / "agressivo"
-    / "rotulos"
-    / "templates_labels.json"
+    adiado(lambda: deposito('m5_classificacao', 'preparacao', 'template_250000', 'agressivo', 'rotulos', 'templates_labels.json'))
 )
 DEFAULT_PROFILING = (
-    REPO
-    / "resumo_experimentos"
-    / "base_comum"
-    / "dataset_creator"
-    / "dapt_mlm_250000"
-    / "profiling_corpus.jsonl"
+    adiado(lambda: deposito('m2_dataset', 'dataset_creator', 'dapt_mlm_250000', 'profiling_corpus.jsonl'))
 )
-DEFAULT_ORIGEM_JSONS = Path("/datasets/dados_experimentos/json_deduplicado")
-DEFAULT_MODELO_PPL = REPO / "resumo_experimentos" / "base_comum" / "dapt_bert" / "modelo_stj"
+DEFAULT_ORIGEM_JSONS = adiado(lambda: acervo('json_deduplicado'))
+DEFAULT_MODELO_PPL = adiado(lambda: deposito('m3_dapt', 'dapt_bert', 'modelo_stj'))
 DEFAULT_SAIDA_DIR = (
-    REPO / "resumo_experimentos" / "classificacao" / "tipo_fino" / "perfil_etiquetas"
+    adiado(lambda: deposito('m5_classificacao', 'tipo_fino', 'perfil_etiquetas'))
 )
 
 BUCKETS_RESIDUAIS = ("despacho_outros", "certidao_outros", "decisao_outros")

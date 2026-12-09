@@ -95,28 +95,41 @@ def _raiz_workspace() -> Path:
     return Path(__file__).resolve().parents[3]
 
 
+def _deposito(*partes: str) -> Path:
+    import sys
+
+    for pai in Path(__file__).resolve().parents:
+        host = pai / "scripts_experimentos" / "_comum" / "hosts.py"
+        if host.is_file():
+            raiz = str(pai / "scripts_experimentos")
+            if raiz not in sys.path:
+                sys.path.insert(0, raiz)
+            from _comum.hosts import deposito
+
+            return deposito(*partes)
+    raise SystemExit("Defina a variável TCC_DEPOSITO.")
+
+
 def _construir_parser() -> argparse.ArgumentParser:
-    raiz = _raiz_workspace()
-    base = raiz / "resumo_experimentos" / "base_comum"
     p = argparse.ArgumentParser(
         description="Filtra profiling_corpus.jsonl mantendo apenas documentos presentes em lista de únicos."
     )
     p.add_argument(
         "--entrada",
         type=Path,
-        default=base / "adaptacao" / "corpus_dapt" / "profiling_corpus.jsonl",
-        help="Caminho do profiling_corpus.jsonl de origem.",
+        default=_deposito("m3_dapt", "adaptacao", "corpus_dapt", "profiling_corpus.jsonl"),
+        help="Caminho do profiling_corpus.jsonl de origem. Padrão: $TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt/profiling_corpus.jsonl",
     )
     p.add_argument(
         "--lista-unicos",
         type=Path,
-        default=base / "dataset_creator" / "arquivos_unicos_permutados.txt",
+        default=_deposito("m2_dataset", "dataset_creator", "arquivos_unicos_permutados.txt"),
         help="Arquivo texto (.txt) com nomes de arquivos únicos (1 por linha).",
     )
     p.add_argument(
         "--saida",
         type=Path,
-        default=base / "dataset_creator" / "profiling_corpus_deduplicado.jsonl",
+        default=_deposito("m2_dataset", "dataset_creator", "profiling_corpus_deduplicado.jsonl"),
         help="Arquivo JSONL de saída filtrado.",
     )
     return p

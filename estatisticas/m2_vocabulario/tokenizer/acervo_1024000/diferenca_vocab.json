@@ -1,7 +1,7 @@
 {
   "tratamento": "minuscula_sem_acento",
-  "vocab_novo": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/acervo_1024000/wordpiece_pje/vocab.txt",
-  "vocab_stj": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/acervo_1024000/vocab_stj_iris.txt",
+  "vocab_novo": "$TCC_DEPOSITO/m2_vocabulario/tokenizer/acervo_1024000/wordpiece_pje/vocab.txt",
+  "vocab_stj": "$TCC_DEPOSITO/m2_vocabulario/tokenizer/acervo_1024000/vocab_stj_iris.txt",
   "pecas_vocab_novo": 35768,
   "pecas_stj": 29794,
   "termos_novos": 18853,

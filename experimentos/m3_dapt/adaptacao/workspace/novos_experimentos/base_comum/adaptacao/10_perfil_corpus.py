@@ -12,11 +12,38 @@ No Demiurgo a origem é a mini e --limite fica até 20000. O passe sem
 limite no acervo pede o servidor de treino e --confirmar.
 
     python3 novos_experimentos/base_comum/adaptacao/10_perfil_corpus.py \
-        --origem /srv/refator/trabalho_tcc_deep/dados_experimentos_mini/segmentados/json \
+        --origem $TCC_REPO/dados_experimentos_mini/segmentados/json \
         --limite 20000
 """
 
 from __future__ import annotations
+
+
+def _ligar_tcc():
+    import sys
+    from pathlib import Path as _Path
+    for pai in _Path(__file__).resolve().parents:
+        host = pai / "scripts_experimentos" / "_comum" / "hosts.py"
+        if host.is_file():
+            raiz = str(pai / "scripts_experimentos")
+            if raiz not in sys.path:
+                sys.path.insert(0, raiz)
+            from _comum.hosts import acervo as _acervo, adiado as _adiado, deposito as _deposito
+            return _acervo, _deposito, _adiado
+    raise SystemExit("Defina a variável TCC_ACERVO.")
+
+
+def acervo(*partes):
+    return _ligar_tcc()[0](*partes)
+
+
+def deposito(*partes):
+    return _ligar_tcc()[1](*partes)
+
+
+def adiado(fabrica):
+    return _ligar_tcc()[2](fabrica)
+
 
 import json
 import sys
@@ -29,7 +56,7 @@ sys.path.insert(1, str(Path(__file__).resolve().parents[3] / "scripts_experiment
 from _comum.tipo_documento import tipo_canonico  # noqa: E402
 from protocolo import REPO, em_demiurgo  # noqa: E402
 
-DEPOSITO = REPO / "resumo_experimentos" / "base_comum" / "adaptacao" / "perfil_corpus"
+DEPOSITO = adiado(lambda: deposito('m3_dapt', 'adaptacao', 'perfil_corpus'))
 SONDA = 20_000
 PESO_CORPO = 1.0
 PESO_CABECALHO = 0.5
@@ -59,7 +86,7 @@ def recusar_destino(saida: Path) -> None:
     texto = str(saida)
     if "dados_experimentos" in texto or texto.startswith("/datasets") or "/volume/sdb2" in texto:
         raise SystemExit(
-            "O perfil vai para resumo_experimentos/base_comum/adaptacao/perfil_corpus "
+            "O perfil vai para $TCC_DEPOSITO/m3_dapt/adaptacao/perfil_corpus "
             "ou para a pasta de --saida fora do acervo."
         )
 

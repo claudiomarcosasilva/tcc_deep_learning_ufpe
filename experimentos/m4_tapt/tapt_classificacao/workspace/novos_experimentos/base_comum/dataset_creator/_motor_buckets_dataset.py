@@ -49,16 +49,23 @@ if str(_BASE_COMUM) not in sys.path:
 
 from protocolo import REPO, em_demiurgo  # noqa: E402
 
-DEPOSITO_BASE = REPO / "resumo_experimentos" / "base_comum" / "dataset_creator"
-PROFILING_DEDUP_PADRAO = (
-    REPO
-    / "resumo_experimentos"
-    / "base_comum"
-    / "adaptacao"
-    / "corpus_dapt"
-    / "corpus_deduplicado"
-)
-ORIGEM_JSONS_PADRAO = Path("/datasets/dados_experimentos/json_deduplicado")
+
+def _hosts():
+    import sys
+
+    raiz = str(REPO / "scripts_experimentos")
+    if raiz not in sys.path:
+        sys.path.insert(0, raiz)
+    from _comum.hosts import acervo, deposito, deposito_workspace
+
+    return acervo, deposito, deposito_workspace
+
+
+def profiling_dedup_padrao() -> Path:
+    _, deposito, _ = _hosts()
+    return deposito("m3_dapt", "adaptacao", "corpus_dapt", "corpus_deduplicado")
+
+
 ORIGEM_MINI_PADRAO = REPO / "dados_experimentos_mini" / "segmentados" / "json"
 
 LIMITE_SONDA = 20_000
@@ -150,7 +157,7 @@ def sha256_arquivo(caminho: Path, chunk_bytes: int = 1024 * 1024) -> str:
 
 
 def resolver_origem_jsons(origem: Path) -> Path:
-    """Usa diretamente a pasta de JSONs informada em `--origem-jsons`."""
+    """Usa diretamente a pasta de JSONs informada em `--origem`."""
     if origem.is_dir():
         return origem
     raise FileNotFoundError(f"Diretório de JSONs não encontrado: {origem}")
@@ -189,7 +196,7 @@ def validar_ambiente_e_destino(
     for proibido in ("dados_experimentos", "/datasets", "/volume/sdb2"):
         if proibido in texto_saida:
             raise SystemExit(
-                f"Destino proibido ({saida}). Grave em {DEPOSITO_BASE} ou pasta de cache permitida."
+                f"Destino proibido ({saida}). Grave em $TCC_DEPOSITO/<fase>/<experimento> ou pasta de cache permitida."
             )
 
     eh_mini_origem = "dados_experimentos_mini" in str(origem_jsons) or str(origem_jsons).startswith("/tmp")
@@ -1775,25 +1782,31 @@ def construir_parser_padrao(cfg: ConfigArquitetura) -> argparse.ArgumentParser:
         "--tokenizador",
         type=str,
         required=True,
-        help="Caminho local do tokenizador (ex.: resumo_experimentos/base_comum/tokenizer/vocab_stjiris) ou ID HuggingFace.",
+        help="Caminho local do tokenizador (ex.: $TCC_DEPOSITO/m2_vocabulario/tokenizer/vocab_stjiris) ou ID HuggingFace.",
     )
     parser.add_argument(
         "--pasta-profiling",
         type=Path,
-        default=PROFILING_DEDUP_PADRAO,
-        help="Pasta contendo protocolo.json, profiling_corpus.jsonl, perfil_classes.json e *_profiling.json.",
+        default=None,
+        help="Produto de m3_dapt/adaptacao. Padrão: $TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt/corpus_deduplicado.",
     )
     parser.add_argument(
-        "--origem-jsons",
+        "--deposito",
         type=Path,
-        default=ORIGEM_JSONS_PADRAO,
-        help="Pasta onde residem os JSONs segmentados (ex.: /datasets/dados_experimentos/json_deduplicado).",
+        default=None,
+        help="Pasta do profiling deduplicado. Omissão usa --pasta-profiling ou o depósito de m3_dapt/adaptacao.",
+    )
+    parser.add_argument(
+        "--origem",
+        type=Path,
+        default=None,
+        help="Pasta dos JSONs segmentados. Padrão: $TCC_ACERVO/json_deduplicado.",
     )
     parser.add_argument(
         "--saida",
         type=Path,
-        required=True,
-        help="Pasta de saída do cache de buckets pré-processados para o dataset_loader.",
+        default=None,
+        help="Padrão: $TCC_DEPOSITO/<fase>/<experimento>.",
     )
     parser.add_argument(
         "--num-documentos",
@@ -1962,7 +1975,16 @@ def executar_dataset_creator(
 ) -> dict[str, Any]:
     """Executa todo o pipeline de criação de buckets pré-processados + validação."""
     t0 = time.time()
-    origem_jsons = resolver_origem_jsons(args.origem_jsons)
+    acervo, _, deposito_workspace = _hosts()
+    if args.origem is None:
+        args.origem = acervo("json_deduplicado")
+    if args.pasta_profiling is None:
+        args.pasta_profiling = args.deposito if args.deposito is not None else profiling_dedup_padrao()
+    if args.deposito is None:
+        args.deposito = args.pasta_profiling
+    if args.saida is None:
+        args.saida = deposito_workspace(Path(__file__))
+    origem_jsons = resolver_origem_jsons(args.origem)
     eh_sonda = validar_ambiente_e_destino(
         pasta_profiling=args.pasta_profiling,
         origem_jsons=origem_jsons,

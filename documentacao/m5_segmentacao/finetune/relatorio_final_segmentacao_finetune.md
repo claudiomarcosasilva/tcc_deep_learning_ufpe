@@ -1,12 +1,12 @@
 # Relatório Final Consolidado — Fine-Tuning de Segmentação Estrutural (`3-Estados Denso` / Viterbi Monotônico, `CNJ-20`)
 
-Relatório técnico e acadêmico consolidado de todo o ciclo de **Segmentação Estrutural de Papéis Processuais** sobre o corpus do PJe/TRF3 (`250.000` documentos, `90.401` processos `CNJ-20` disjuntos), formulada metodologicamente como **Rotulagem Densa em 3 Estados Contíguos (`CABECALHO` / `CORPO` / `ASSINATURA`) com Decodificação Viterbi Monotônica ($0 \to 1 \to 2$)** *(em inglês: Dense 3-State Sequence Labeling; forma curta em quadros: **`3-Estados Denso`** / Estados Planos (3 classes))*. Reúne em **ordem cronológica** o proêmio (`SBERT` / `SEG-01`), a fundamentação na literatura, a distribuição dos `buckets_cnj20` (`v1 old/ → v2`), os *smokes* com prova de extrapolação (`35×`), as curvas ROC/PR/calibração, o teste pareado de McNemar e o **duelo completo de 3 épocas em `NVIDIA L40 (48 GB)`** entre [`seg_stjiris`](../../../transf_estatisticas/m5_segmentacao/finetune/modelos_treinados/seg_stjiris), [`seg_bert`](../../../transf_estatisticas/m5_segmentacao/finetune/modelos_treinados/seg_bert) e [`seg_stjiris_desotimizado`](../../../transf_estatisticas/m5_segmentacao/finetune/modelos_treinados/seg_stjiris_desotimizado).
+Relatório técnico e acadêmico consolidado de todo o ciclo de **Segmentação Estrutural de Papéis Processuais** sobre o corpus do PJe/TRF3 (`250.000` documentos, `90.401` processos `CNJ-20` disjuntos), formulada metodologicamente como **Rotulagem Densa em 3 Estados Contíguos (`CABECALHO` / `CORPO` / `ASSINATURA`) com Decodificação Viterbi Monotônica ($0 \to 1 \to 2$)** *(em inglês: Dense 3-State Sequence Labeling; forma curta em quadros: **`3-Estados Denso`** / Estados Planos (3 classes))*. Reúne em **ordem cronológica** o proêmio (`SBERT` / `SEG-01`), a fundamentação na literatura, a distribuição dos `buckets_cnj20` (`v1 old/ → v2`), os *smokes* com prova de extrapolação (`35×`), as curvas ROC/PR/calibração, o teste pareado de McNemar e o **duelo completo de 3 épocas em `NVIDIA L40 (48 GB)`** entre [`seg_stjiris`](../../../estatisticas/m5_segmentacao/finetune/modelos_treinados/seg_stjiris), [`seg_bert`](../../../estatisticas/m5_segmentacao/finetune/modelos_treinados/seg_bert) e [`seg_stjiris_desotimizado`](../../../estatisticas/m5_segmentacao/finetune/modelos_treinados/seg_stjiris_desotimizado).
 
 ---
 
 ## 1. Sumário Executivo, Confronto Oficial e Achados Principais
 
-1. **Superação radical do piso heurístico por âncoras (`SEG-01`):** [`01_baseline_ancoras.py`](../../../transf_experimentos/m5_segmentacao/fronteira/workspace/novos_experimentos/segmentacao/fronteira/01_baseline_ancoras.py) cobre apenas **`35,30%`** do teste cego (`8.825 / 25.002` documentos; `16.177` caem em `fallback`), rendendo **`32,20%`** incondicional em `CORPO ±80` e **`14,90%`** de *match* exato de spans — contra **`99,61%–99,69%`** e **`99,30%–99,36%` (`Span Exato F1`)** nos encoders treinados.
+1. **Superação radical do piso heurístico por âncoras (`SEG-01`):** [`01_baseline_ancoras.py`](../../../experimentos/m5_segmentacao/fronteira/workspace/novos_experimentos/segmentacao/fronteira/01_baseline_ancoras.py) cobre apenas **`35,30%`** do teste cego (`8.825 / 25.002` documentos; `16.177` caem em `fallback`), rendendo **`32,20%`** incondicional em `CORPO ±80` e **`14,90%`** de *match* exato de spans — contra **`99,61%–99,69%`** e **`99,30%–99,36%` (`Span Exato F1`)** nos encoders treinados.
 2. **Valor diagnóstico imediato dos *Smokes* (`old/` → `v2`):** o *smoke v1* (`old/`) denunciou em `5,5 min` um truncamento silencioso de cauda (`ASSINATURA ±80 = 57,2%–61,0%`, `10,45M` tokens), motivando a trava `--min-cobertura-assinatura 0.98` na regeneração dos *buckets* `v2` e elevando `ASSINATURA` para **`100,0000%` (`0` caracteres de erro em `25.002/25.002` docs)** antes das `~18 h` de treino na L40.
 3. **Empate estatístico em qualidade espacial + liderança operacional de `seg_stjiris` (`67,2k + DAPT`):**
    - **`seg_stjiris` (`SEG-05`, `67.212` vocab):** `CORPO ±80 = 0,99656`, `ASSINATURA ±80 = 1,00000`, **líder em borda exata `0 chars` (`99,0441%`, `24.763/25.002`)**, **líder em `Span Exato F1` (`0,993627`)**, **`IoU Macro = 0,998824`**, **`ECE = 0,000435` (líder)**, **`ROC-AUC = 0,999951` (líder)**, **`-8,77%` tempo de treino (`339,94 min`)** e **`+9,58%` vazão (`39,24 docs/s`)**.
@@ -60,7 +60,7 @@ Baseando-se na literatura de segmentação retórica/estrutural jurídica — **
 3. *Regressão de 2 offsets `(b1, b2)`:* não escala acima de `512` tokens (*sliding window*).
 4. *`argmax` cru por token:* gera `287–327` saltos/retrocessos ilegais no full (`1.350–1.846` nos smokes).
 5. *CRF irrestrito no treino:* adiciona custo computacional em `493M–545M` tokens e exige mascaramento equivalente na transição.
-Com `CrossEntropyLoss` no treino + reconciliação triangular (`stride = 64`) + DP monotônica na inferência, garante-se **`0` violações em tempo linear $O(T)$** sem parâmetros extras. Já a ablação **`SEG-08` (*Label Shift*, Malik et al., 2022)** — pronta em [`05_treinar_avaliar_segmentacao.py`](../../../transf_experimentos/m5_segmentacao/finetune/workspace/novos_experimentos/segmentacao/finetune/05_treinar_avaliar_segmentacao.py) — foi dispensada neste ciclo porque `ASSINATURA` já atingiu `100,00%` e `56` dos `78–98` erros de `CORPO` são consensuais entre os 3 backbones.
+Com `CrossEntropyLoss` no treino + reconciliação triangular (`stride = 64`) + DP monotônica na inferência, garante-se **`0` violações em tempo linear $O(T)$** sem parâmetros extras. Já a ablação **`SEG-08` (*Label Shift*, Malik et al., 2022)** — pronta em [`05_treinar_avaliar_segmentacao.py`](../../../experimentos/m5_segmentacao/finetune/workspace/novos_experimentos/segmentacao/finetune/05_treinar_avaliar_segmentacao.py) — foi dispensada neste ciclo porque `ASSINATURA` já atingiu `100,00%` e `56` dos `78–98` erros de `CORPO` são consensuais entre os 3 backbones.
 
 ### 3.3 Distribuição Física dos *Buckets* `v2` (`bucket_000..bucket_007` + Val/Teste)
 
@@ -82,7 +82,7 @@ Com `CrossEntropyLoss` no treino + reconciliação triangular (`stride = 64`) + 
 
 Estudo detalhado em [`comparacao_modelos_sondagem_seg.md`](comparacao_modelos_sondagem_seg.md). Escalar de `15k × 1 ép.` para `200k × 3 ép.` (`34,90×–35,08×` tokens vistos) validou a previsibilidade do pipeline com precisão notável:
 
-![Extrapolação linear, VRAM, dispersão e distribuição dos buckets](../../../transf_estatisticas/m5_segmentacao/finetune/modelos_treinados/extrapolacao_smoke_vs_full_seg.png)
+![Extrapolação linear, VRAM, dispersão e distribuição dos buckets](../../../estatisticas/m5_segmentacao/finetune/modelos_treinados/extrapolacao_smoke_vs_full_seg.png)
 
 - **Tempo líquido de gradiente (`tok / tps_med`):** previsto via Smoke com desvio entre **`-1,21%` e `+2,00%`** (`stjiris`: `282,34m` proj. vs. `285,80m` real; `bert`: `294,77m` vs. `296,30m`; `desot`: `319,53m` vs. `313,26m`).
 - **Invariância de VRAM e inferência:** VRAM alocada variou no máximo **`+2,9 MB`** (`0,0 MB` no `stjiris`!) e a vazão de teste manteve-se exata (**`39,24 → 39,24 docs/s`** no `stjiris`).
@@ -92,7 +92,7 @@ Estudo detalhado em [`comparacao_modelos_sondagem_seg.md`](comparacao_modelos_so
 
 ## 5. Comparativo Integral dos 3 Modelos Completos, Curvas e Teste de McNemar
 
-![Comparativo de curvas de treinamento, validação e eficiência na NVIDIA L40](../../../transf_estatisticas/m5_segmentacao/finetune/modelos_treinados/comparativo_curvas_seg_full.png)
+![Comparativo de curvas de treinamento, validação e eficiência na NVIDIA L40](../../../estatisticas/m5_segmentacao/finetune/modelos_treinados/comparativo_curvas_seg_full.png)
 
 ### 5.1 Placar Completo no Teste Cego Integral (`n = 25.002` documentos)
 
@@ -118,9 +118,9 @@ Estudo detalhado em [`comparacao_modelos_sondagem_seg.md`](comparacao_modelos_so
 
 ## 6. Curvas ROC, *Precision–Recall*, Calibração (15 Bins) e Matriz de Confusão
 
-![Curvas ROC, PR Macro, PR por seção e diagrama de confiabilidade](../../../transf_estatisticas/m5_segmentacao/finetune/modelos_treinados/curvas_roc_pr_calibracao_seg.png)
+![Curvas ROC, PR Macro, PR por seção e diagrama de confiabilidade](../../../estatisticas/m5_segmentacao/finetune/modelos_treinados/curvas_roc_pr_calibracao_seg.png)
 
-*(Cópia espelhada em [`resumo_experimentos/segmentacao/finetune/modelos_treinados/curvas_roc_pr_calibracao_seg.png`](../../../transf_estatisticas/m5_segmentacao/finetune/modelos_treinados/curvas_roc_pr_calibracao_seg.png).)*
+*(Cópia espelhada em [`resumo_experimentos/segmentacao/finetune/modelos_treinados/curvas_roc_pr_calibracao_seg.png`](../../../estatisticas/m5_segmentacao/finetune/modelos_treinados/curvas_roc_pr_calibracao_seg.png).)*
 
 | Estado (`n = 33,2M–37,0M` tokens) | `seg_smoke_stjiris` (`ROC` / `PR` / `F1` / `IoU`) | **`seg_stjiris` Full** (`P / R / F1 / IoU / ROC / PR`) | `seg_bert` (`F1 / IoU`) | `seg_desot.` (`F1 / IoU`) |
 | --- | :---: | :---: | :---: | :---: |
@@ -135,7 +135,7 @@ Estudo detalhado em [`comparacao_modelos_sondagem_seg.md`](comparacao_modelos_so
 
 ## 7. Anatomia das Fronteiras (`0..±160` Chars), Cortes Estruturais e Erros Consensuais
 
-![Evolução, curvas de tolerância 0 a 160 chars, cortes por comprimento e tipos desafiadores](../../../transf_estatisticas/m5_segmentacao/finetune/modelos_treinados/comparativo_fronteiras_tolerancias_seg.png)
+![Evolução, curvas de tolerância 0 a 160 chars, cortes por comprimento e tipos desafiadores](../../../estatisticas/m5_segmentacao/finetune/modelos_treinados/comparativo_fronteiras_tolerancias_seg.png)
 
 - **Tolerâncias estritas de `CORPO` (`seg_stjiris` / `seg_bert` / `seg_desot.`):** `0 chars`: **`99,044%`** / `98,944%` / `99,008%`; `≤5`: **`99,228%`** / `99,136%` / `99,196%`; `≤20`: `99,456%` / `99,388%` / **`99,500%`**; `≤80`: `99,656%` (`86` err) / `99,608%` (`98` err) / **`99,688%`** (`78` err); `p99`: `0 / 1 / 0` chars; `ASSINATURA = 100,00%` com `0` chars de erro nos 3 modelos. Viés direcional simétrico (`seg_stjiris >80 ch`: `42` antecipações vs. `44` atrasos).
 - **Cortes por currículo e comprimento:** `facil (0–900 ch)` `99,97%`, `intermediario (901–2400 ch)` `99,64%`, `2401–6000 ch` `99,29%` (pico de dificuldade por atas e decisões interlocutórias heterogêneas), `>6000 ch` `99,57%–99,65%`.
@@ -145,5 +145,5 @@ Estudo detalhado em [`comparacao_modelos_sondagem_seg.md`](comparacao_modelos_so
 
 ## 8. Decisão Final e Síntese Transversal no TCC
 
-- **Modelo selecionado para a Segmentação no TCC:** **`seg_stjiris` (`STJ-IRIS Large 24 camadas + DAPT + vocabulário 67.212` + `3-Estados Denso` + Viterbi Monotônico $0 \to 1 \to 2$)** em [`resumo_experimentos/segmentacao/finetune/modelos_treinados/seg_stjiris/melhor_checkpoint/`](../../../transf_estatisticas/m5_segmentacao/finetune/modelos_treinados/seg_stjiris).
+- **Modelo selecionado para a Segmentação no TCC:** **`seg_stjiris` (`STJ-IRIS Large 24 camadas + DAPT + vocabulário 67.212` + `3-Estados Denso` + Viterbi Monotônico $0 \to 1 \to 2$)** em [`resumo_experimentos/segmentacao/finetune/modelos_treinados/seg_stjiris/melhor_checkpoint/`](../../../estatisticas/m5_segmentacao/finetune/modelos_treinados/seg_stjiris).
 - **Alinhamento nos `3` pilares do TCC:** somado ao [`ner_stjiris`](../../m5_ner/finetune/relatorio_final_ner_finetune.md) (NER) e ao [`stjiris_tapt`](../../m5_classificacao/tipo_fino/relatorio_final_classificacao_tipo_fino.md) (Classificação), confirma-se a arquitetura unificada **`STJ-IRIS (67,2k)`**: com janela deslizante sem perda de tokens (`Segmentação` e `NER`) preserva-se o teto de qualidade com **`~8,8%–9,6%` menos tempo de GPU e `+7,5%–9,6% docs/s`**, enquanto sob teto rígido de `512` tokens (`Classificação`) a mesma compressão vocabular entrega **`+0,64 pp` no F1-Macro global** e **`+5,15 pp` nos documentos truncados (`>512`)**.

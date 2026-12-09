@@ -7,6 +7,26 @@ no servidor 192.168.15.15.
 """
 
 from __future__ import annotations
+
+def _ligar_tcc():
+    import sys
+    from pathlib import Path as _Path
+    for pai in _Path(__file__).resolve().parents:
+        host = pai / "scripts_experimentos" / "_comum" / "hosts.py"
+        if host.is_file():
+            raiz = str(pai / "scripts_experimentos")
+            if raiz not in sys.path:
+                sys.path.insert(0, raiz)
+            from _comum.hosts import adiado as _adiado, deposito as _deposito
+            return _deposito, _adiado
+    raise SystemExit("Defina a variável TCC_DEPOSITO.")
+
+def deposito(*partes):
+    return _ligar_tcc()[0](*partes)
+
+def adiado(fabrica):
+    return _ligar_tcc()[1](fabrica)
+
 import os
 
 import json
@@ -18,10 +38,8 @@ sys.path.insert(1, str(Path(__file__).resolve().parents[1]))
 
 from protocolo import gravar, recusar_acervo_completo, recusar_treino_no_demiurgo  # noqa: E402
 
-DEPOSITOS = (
-    str(Path(os.environ.get("TCC_REPO") or Path(__file__).resolve().parents[3]) / "resumo_experimentos/base_comum/tokenizer"),
-    "/resumo_experimentos/base_comum/tokenizer",
-)
+def _bases_deposito() -> tuple[str, ...]:
+    return (str(deposito("m2_vocabulario", "tokenizer")),)
 PROTEGIDAS = {"vocab_bertimbau", "wordpiece_pje", "stj_wordpiece_pje"}
 ARQUIVOS_RAIZ = {"fertilidade.json", "fertilidade_pos_retreino.json", "protocolo.json"}
 BLOQUEIOS_SAIDA = (
@@ -65,7 +83,7 @@ def _normalizar(caminho: Path) -> str:
 
 
 def _deposito_de(texto: str) -> str | None:
-    for base in DEPOSITOS:
+    for base in _bases_deposito():
         if texto == base or texto.startswith(base + "/"):
             return base
     return None

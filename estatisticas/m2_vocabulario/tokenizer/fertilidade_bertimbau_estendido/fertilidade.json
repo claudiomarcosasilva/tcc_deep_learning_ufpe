@@ -5,7 +5,7 @@
     "docs": 20000,
     "tokens_por_palavra": 2.2186
   },
-  "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/vocab_bertimbau_large": {
+  "$TCC_DEPOSITO/m2_vocabulario/tokenizer/vocab_bertimbau_large": {
     "palavras": 7526781,
     "tokens": 15315031,
     "docs": 20000,

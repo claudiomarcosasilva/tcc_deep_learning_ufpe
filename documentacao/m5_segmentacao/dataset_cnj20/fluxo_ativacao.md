@@ -1,4 +1,4 @@
-> Registro original da ordem de execução no servidor `192.168.15.15`. Para rodar de forma autônoma, use [`COMO_RODAR.md`](../../../transf_experimentos/m5_segmentacao/dataset_cnj20/workspace/COMO_RODAR.md) do workspace.
+> Registro original da ordem de execução no servidor `192.168.15.15`. Para rodar de forma autônoma, use [`COMO_RODAR.md`](../../../experimentos/m5_segmentacao/dataset_cnj20/workspace/COMO_RODAR.md) do workspace.
 
 # Fluxo de ativação — `dataset_segmentacao_cnj20`
 
@@ -28,7 +28,7 @@ Modo padrão com 3 splits (`train` `80%`, `validation` `10%`, `test` `10%`) sobr
   --posicoes-dir dados_experimentos/segmentados/posicoes \
   --modo-split 3 --frac-train 0.80 --frac-val 0.10 --frac-test 0.10 \
   --ordem-treino intercalada --seed 42 \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/segmentacao/dataset_cnj20 \
+  --saida $TCC_DEPOSITO/m5_segmentacao/dataset_cnj20 \
   --confirmar
 ```
 
@@ -41,7 +41,7 @@ Conferência sem tokenizar:
 ```bash
 /srv/virtual_env/tcc/bin/python3 novos_experimentos/segmentacao/dataset_segmentacao_cnj20/02_gerar_buckets_segmentacao.py \
   --modelo todos \
-  --dados /srv/refator/trabalho_tcc_deep/resumo_experimentos/segmentacao/dataset_cnj20 \
+  --dados $TCC_DEPOSITO/m5_segmentacao/dataset_cnj20 \
   --staging-dir /tmp/seg_staging \
   --conferir
 ```
@@ -55,7 +55,7 @@ tmux new -s buckets_seg
 Dentro da sessão `tmux`:
 
 ```bash
-cd /srv/refator/trabalho_tcc_deep
+cd /srv/refator/tcc_deep_learning_ufpe
 mkdir -p /tmp/seg_staging
 
 export PYTHONUNBUFFERED=1
@@ -71,8 +71,8 @@ for MOD in stjiris bertimbau_large stjiris_desotimizado; do
     /srv/virtual_env/tcc/bin/python3 \
     novos_experimentos/segmentacao/dataset_segmentacao_cnj20/02_gerar_buckets_segmentacao.py \
     --modelo "$MOD" \
-    --dados /srv/refator/trabalho_tcc_deep/resumo_experimentos/segmentacao/dataset_cnj20 \
-    --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/segmentacao/buckets_cnj20 \
+    --dados $TCC_DEPOSITO/m5_segmentacao/dataset_cnj20 \
+    --saida $TCC_DEPOSITO/m5_segmentacao/buckets_cnj20 \
     --staging-dir /tmp/seg_staging \
     --lote-tokenizacao 64 \
     --threads-tokenizer 4 \
@@ -90,7 +90,7 @@ Verificação pós-execução (garantir que não houve truncamento silencioso em
 /srv/virtual_env/tcc/bin/python3 -c '
 import json
 from pathlib import Path
-base = Path("/srv/refator/trabalho_tcc_deep/resumo_experimentos/segmentacao/buckets_cnj20")
+base = Path("$TCC_DEPOSITO/m5_segmentacao/buckets_cnj20")
 for mod in ("stjiris", "bertimbau_large", "stjiris_desotimizado"):
     man = json.loads((base / mod / "receita_manifesto.json").read_text())
     print("=== MODELO:", mod, "===")
@@ -107,7 +107,7 @@ for mod in ("stjiris", "bertimbau_large", "stjiris_desotimizado"):
 
 ```bash
 /srv/virtual_env/tcc/bin/python3 novos_experimentos/segmentacao/fronteira/01_baseline_ancoras.py \
-  --entrada /srv/refator/trabalho_tcc_deep/resumo_experimentos/segmentacao/dataset_cnj20/test.jsonl \
+  --entrada $TCC_DEPOSITO/m5_segmentacao/dataset_cnj20/test.jsonl \
   --saida /volume/sdb1/checkpoints_tcc/seg01_cnj20
 ```
 

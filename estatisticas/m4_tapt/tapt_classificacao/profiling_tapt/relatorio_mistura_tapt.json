@@ -1,8 +1,8 @@
 {
   "criado_em": "2026-12-03T12:19:48Z",
-  "profiling_origem": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/dapt_mlm_250000/profiling_corpus.jsonl",
-  "mapa_md5_origem": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/mapa_documento_para_md5.jsonl",
-  "labels_llm_origem": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/reclassificacao_cauda/templates_labels_final_consolidado.json",
+  "profiling_origem": "$TCC_DEPOSITO/m2_dataset/dataset_creator/dapt_mlm_250000/profiling_corpus.jsonl",
+  "mapa_md5_origem": "$TCC_DEPOSITO/m5_classificacao/preparacao/template_250000/agressivo/mapa_documento_para_md5.jsonl",
+  "labels_llm_origem": "$TCC_DEPOSITO/m5_classificacao/preparacao/template_250000/agressivo/taxonomia_v1/reclassificacao_cauda/templates_labels_final_consolidado.json",
   "parametros": {
     "limit": 50000,
     "estrategia_tapt": "long_tail_equilibrada",

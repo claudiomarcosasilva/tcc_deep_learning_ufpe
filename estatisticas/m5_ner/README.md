@@ -2,10 +2,10 @@
 
 | experimento | arquivos | MB | workspace do código |
 |---|---:|---:|---|
-| `amostra_colab/` | 1 | 0.00 | `transf_experimentos/m5_ner/amostra_colab/workspace` |
-| `dataset_bioes_cnj20/` | 6 | 0.06 | `transf_experimentos/m5_ner/dataset_bioes_cnj20/workspace` |
-| `finetune/` | 65 | 7.99 | `transf_experimentos/m5_ner/finetune/workspace` |
-| `zeroshot/` | 8 | 0.01 | `transf_experimentos/m5_ner/zeroshot/workspace` |
+| `amostra_colab/` | 1 | 0.00 | `experimentos/m5_ner/amostra_colab/workspace` |
+| `dataset_bioes_cnj20/` | 6 | 0.06 | `experimentos/m5_ner/dataset_bioes_cnj20/workspace` |
+| `finetune/` | 65 | 7.99 | `experimentos/m5_ner/finetune/workspace` |
+| `zeroshot/` | 8 | 0.01 | `experimentos/m5_ner/zeroshot/workspace` |
 
 ## amostra_colab
 

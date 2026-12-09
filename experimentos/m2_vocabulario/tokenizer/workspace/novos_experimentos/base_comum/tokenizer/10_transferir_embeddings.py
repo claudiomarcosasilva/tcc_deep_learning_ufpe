@@ -57,7 +57,7 @@ def main() -> None:
         required=True,
         help=(
             "WordPiece do BC-09: "
-            "$TCC_REPO/resumo_experimentos/base_comum/tokenizer/wordpiece_pje"
+            "$TCC_DEPOSITO/m2_vocabulario/tokenizer/wordpiece_pje"
         ),
     )
     parser.add_argument(
@@ -66,7 +66,7 @@ def main() -> None:
         required=True,
         help=(
             "Subpasta do depósito: "
-            "$TCC_REPO/resumo_experimentos/base_comum/tokenizer/stj_wordpiece_pje"
+            "$TCC_DEPOSITO/m2_vocabulario/tokenizer/stj_wordpiece_pje"
         ),
     )
     parser.add_argument("--confirmar", action="store_true")

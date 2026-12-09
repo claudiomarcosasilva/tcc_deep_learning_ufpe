@@ -625,7 +625,7 @@ class TesteRelatorio(unittest.TestCase):
                 "dataset_version_hash": "md5:9f86d081884c7d659a2feaa0c55ad015",
                 "tagging_scheme": "BIOES",
                 "tokenizer": {
-                  "path": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/vocab_stjiris",
+                  "path": "$TCC_DEPOSITO/m2_vocabulario/tokenizer/vocab_stjiris",
                   "vocab_size": 67212,
                   "max_seq_length": 512,
                   "sliding_window_stride": 128,

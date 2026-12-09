@@ -1,7 +1,7 @@
 {
   "id": "BC-12",
   "modelo": "rdenadai/BR_BERTo",
-  "tokenizer": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/bpe_roberta",
+  "tokenizer": "$TCC_DEPOSITO/m2_vocabulario/tokenizer/bpe_roberta",
   "estendido": true,
   "held_out": false,
   "documentos": 1024000,

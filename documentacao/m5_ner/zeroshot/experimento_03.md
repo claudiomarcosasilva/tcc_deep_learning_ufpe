@@ -17,7 +17,7 @@ O NER-01 continua no LeNER-large. O NER-10 continua no legal-BERT-NER. Este pont
 ```bash
 python3 novos_experimentos/ner/zeroshot/02.1_zeroshot_legal_bert.py \
   --servidor neuron \
-  --entrada /srv/refator/trabalho_tcc_deep/dados_experimentos/ner/bioes/test.jsonl \
+  --entrada $TCC_ACERVO/ner/bioes/test.jsonl \
   --saida /volume/sdb1/checkpoints_tcc/ner11_zeroshot_lener_base \
   --limite 0 --executar
 ```

@@ -35,7 +35,7 @@ O decodificador `ViterbiBIOES` zerou todas as transições ilegais (`4.253 → 0
 
 - Em `POLO_ATIVO`, `POLO_PASSIVO`, `ADVOGADO` e `OAB`, o erro de fronteira ficou abaixo de `0,5%` e o *recall* entre `95,9%` e `99,1%`; a perda de F1 concentra-se em *precision* (`70,5%–72,2%`), esperada em 15k docs × 1 época e candidata a melhorar na corrida oficial de `109.007` docs × `3` épocas.
 - `f1_macro_raros = 0,7998`, `partial_match_f1 = 0,8747`, `type_match_ignoring_boundaries_f1 = 0,8756`, `weighted_f1 = 0,8749`.
-- Retorno de protocolo gravado em `/srv/refator/trabalho_tcc_deep/resumo_experimentos/ner/finetune/experimento_05.jsonl` (`NER-14`).
+- Retorno de protocolo gravado em `$TCC_DEPOSITO/m5_ner/finetune/experimento_05.jsonl` (`NER-14`).
 
 ---
 

@@ -1,6 +1,6 @@
 # Resumo
 
-Considerações depois da corrida. O bloco entre os marcadores foi regenerado em `transf_doc` cruzando o jsonl com os JSON de resultado (detalhe em `resultados.md`).
+Considerações depois da corrida. O bloco entre os marcadores foi regenerado em `documentacao` cruzando o jsonl com os JSON de resultado (detalhe em `resultados.md`).
 
 ## Confronto com as expectativas
 

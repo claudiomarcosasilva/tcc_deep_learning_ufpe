@@ -1,5 +1,5 @@
 {
-  "arquivo_analisado": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpus_dapt/corpus_1042000/profiling_corpus.jsonl",
+  "arquivo_analisado": "$TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt/corpus_1042000/profiling_corpus.jsonl",
   "motor": "pyarrow",
   "total_documentos_corpus": 1041566,
   "total_tipos": 147,

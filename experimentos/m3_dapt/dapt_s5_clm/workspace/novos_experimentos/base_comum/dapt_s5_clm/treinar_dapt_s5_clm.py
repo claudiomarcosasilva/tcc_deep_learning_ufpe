@@ -12,11 +12,11 @@ zera o estado com máscara de atenção.
 Exemplo na L40 (48 GB), uma época, lote efetivo 32:
 
     python3 novos_experimentos/base_comum/dapt_s5_clm/treinar_dapt_s5_clm.py \
-      --dataset /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/buckets_s5_clm_4k \
+      --dataset $TCC_DEPOSITO/m2_dataset/dataset_creator/buckets_s5_clm_4k \
       --tokenizador maritaca-ai/S5-nano \
       --modelo maritaca-ai/S5-nano \
-      --cache-checkpoint /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dapt_s5_clm/checkpoints \
-      --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dapt_s5_clm/modelo \
+      --cache-checkpoint $TCC_DEPOSITO/m3_dapt/dapt_s5_clm/checkpoints \
+      --saida $TCC_DEPOSITO/m3_dapt/dapt_s5_clm/modelo \
       --epocas 1 --batch 1 --accum 32 --workers 4 --confirmar --executar
 
 `--conferir` só lê o manifesto e imprime o plano. Não carrega pesos.

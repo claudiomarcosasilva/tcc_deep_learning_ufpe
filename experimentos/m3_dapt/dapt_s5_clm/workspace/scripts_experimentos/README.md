@@ -21,7 +21,7 @@ O plano e a leitura de cada JSONL estão em `docs/relatorios_treino/`.
 ## Mini, neste host
 
 ```bash
-MINI=/srv/refator/trabalho_tcc_deep/dados_experimentos_mini
+MINI=$TCC_ACERVO_MINI
 OUT=/tmp/tcc_datasets_mini
 
 python3 scripts_experimentos/ner/01_montar_dataset_ner.py \

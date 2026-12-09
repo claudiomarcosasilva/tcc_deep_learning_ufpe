@@ -3,10 +3,10 @@
   "modo_sonda": false,
   "seed": 42,
   "limit": 0,
-  "profiling": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpus_dapt/corpus_1042000/profiling_corpus.jsonl",
+  "profiling": "$TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt/corpus_1042000/profiling_corpus.jsonl",
   "profiling_sha256": "2a0e4b056fb8ab57b531e67bb68b7bb4382ca762ceed2657b40e6803c6429412",
   "origem_jsons": "/datasets/dados_experimentos/segmentados/json",
-  "diretorio_trabalho": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/deduplicacao",
+  "diretorio_trabalho": "$TCC_DEPOSITO/m2_dataset/dataset_creator/deduplicacao",
   "parametros": {
     "limiar_similaridade": 0.8,
     "tamanho_bloco": 2000,
@@ -21,7 +21,7 @@
   },
   "etapas": {
     "auditoria_morfologica": {
-      "diretorio": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/deduplicacao/auditoria_morfologica",
+      "diretorio": "$TCC_DEPOSITO/m2_dataset/dataset_creator/deduplicacao/auditoria_morfologica",
       "reaproveitado": false,
       "motor": "pyarrow",
       "total_documentos_corpus": 1041566,
@@ -29,7 +29,7 @@
       "taxa_redundancia_global_morfologica": "75.93%"
     },
     "tfidf_corpo": {
-      "diretorio": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/deduplicacao/tfidf_corpo",
+      "diretorio": "$TCC_DEPOSITO/m2_dataset/dataset_creator/deduplicacao/tfidf_corpo",
       "reaproveitado": false,
       "total_documentos_validos": 1040778,
       "metricas_globais": {
@@ -40,7 +40,7 @@
       }
     },
     "tfidf_cabecalho": {
-      "diretorio": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/deduplicacao/tfidf_cabecalho",
+      "diretorio": "$TCC_DEPOSITO/m2_dataset/dataset_creator/deduplicacao/tfidf_cabecalho",
       "reaproveitado": false,
       "total_documentos_validos": 1028669,
       "metricas_globais": {
@@ -51,9 +51,9 @@
       }
     },
     "interpolacao": {
-      "diretorio": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/deduplicacao/interpolacao",
-      "permuta_json": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/deduplicacao/interpolacao/permuta_corpo_cabecalho.json",
-      "arquivos_unicos_txt": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/deduplicacao/interpolacao/arquivos_unicos_permutados.txt",
+      "diretorio": "$TCC_DEPOSITO/m2_dataset/dataset_creator/deduplicacao/interpolacao",
+      "permuta_json": "$TCC_DEPOSITO/m2_dataset/dataset_creator/deduplicacao/interpolacao/permuta_corpo_cabecalho.json",
+      "arquivos_unicos_txt": "$TCC_DEPOSITO/m2_dataset/dataset_creator/deduplicacao/interpolacao/arquivos_unicos_permutados.txt",
       "total_arquivos_varridos": 1040778,
       "total_permutacoes_unicas_geradas": 455953,
       "taxa_retencao_pos_interpolacao": "43.81%"

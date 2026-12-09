@@ -13,7 +13,7 @@ Ato ordinatório, despacho e certidão são a maioria e são curtos. A cota de c
 ```bash
 python3 novos_experimentos/base_comum/dataset_creator/04_amostra_estratificada.py \
   --origem /datasets/dados_experimentos/textos_limpos_total \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao \
+  --saida $TCC_DEPOSITO/m3_dapt/adaptacao \
   --limite 20000 --temperatura 2 --seed 42
 ```
 

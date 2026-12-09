@@ -1,6 +1,6 @@
 # Métricas
 
-Retornos jsonl depositados em [`transf_estatisticas/m2_vocabulario/tokenizer/`](../../../transf_estatisticas/m2_vocabulario/tokenizer). Linhas repetidas do mesmo ponto com as mesmas métricas foram agrupadas.
+Retornos jsonl depositados em [`estatisticas/m2_vocabulario/tokenizer/`](../../../estatisticas/m2_vocabulario/tokenizer). Linhas repetidas do mesmo ponto com as mesmas métricas foram agrupadas.
 43 linhas de jsonl são só marcação de protocolo (início de ponto, sem métrica) e foram omitidas.
 
 

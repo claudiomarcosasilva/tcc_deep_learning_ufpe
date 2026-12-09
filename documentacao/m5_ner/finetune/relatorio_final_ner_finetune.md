@@ -1,6 +1,6 @@
 # Relatório Final Consolidado — Fine-Tuning NER Jurídico em Papéis Processuais (`BIOES` / `CNJ-20`)
 
-Relatório técnico e acadêmico consolidado de todo o ciclo de **Reconhecimento de Entidades Nomeadas (NER)** sobre o corpus do PJe/TRF3 (`279.323` documentos em `75.310` processos `CNJ-20` disjuntos), cobrindo em **ordem cronológica** do proêmio Zero-Shot (`NER-01`, `NER-10`, `NER-11`) à escolha do formato **`BIOES` + `ViterbiBIOES`**, distribuição física dos *buckets* (`bioes_buckets`), testes de viabilidade em *smoke* com prova de extrapolação (`22,2×`), curvas ROC/PR/calibração e o **duelo completo de 3 épocas em `NVIDIA L40 (48 GB)`** entre [`ner_stjiris`](../../../transf_estatisticas/m5_ner/finetune/modelos_treinados/ner_stjiris), [`ner_bert`](../../../transf_estatisticas/m5_ner/finetune/modelos_treinados/ner_bert) e [`ner_stjiris_desotimizado`](../../../transf_estatisticas/m5_ner/finetune/modelos_treinados/ner_stjiris_desotimizado).
+Relatório técnico e acadêmico consolidado de todo o ciclo de **Reconhecimento de Entidades Nomeadas (NER)** sobre o corpus do PJe/TRF3 (`279.323` documentos em `75.310` processos `CNJ-20` disjuntos), cobrindo em **ordem cronológica** do proêmio Zero-Shot (`NER-01`, `NER-10`, `NER-11`) à escolha do formato **`BIOES` + `ViterbiBIOES`**, distribuição física dos *buckets* (`bioes_buckets`), testes de viabilidade em *smoke* com prova de extrapolação (`22,2×`), curvas ROC/PR/calibração e o **duelo completo de 3 épocas em `NVIDIA L40 (48 GB)`** entre [`ner_stjiris`](../../../estatisticas/m5_ner/finetune/modelos_treinados/ner_stjiris), [`ner_bert`](../../../estatisticas/m5_ner/finetune/modelos_treinados/ner_bert) e [`ner_stjiris_desotimizado`](../../../estatisticas/m5_ner/finetune/modelos_treinados/ner_stjiris_desotimizado).
 
 ---
 
@@ -84,7 +84,7 @@ Cada split foi tokenizado com `max_length = 512`, `stride = 64`, `descarta_spill
 
 A análise detalhada encontra-se em [`comparacao_modelos_sondagem_ner.md`](comparacao_modelos_sondagem_ner.md). Em síntese, escalar `22,2×` em carga (`15k × 1 ép.` → `109k × 3 ép.`) confirmou perfeitamente as projeções dos *smokes*:
 
-![Extrapolação linear de tempo, memória e colapso da dispersão](../../../transf_estatisticas/m5_ner/finetune/modelos_treinados/extrapolacao_smoke_vs_full_ner.png)
+![Extrapolação linear de tempo, memória e colapso da dispersão](../../../estatisticas/m5_ner/finetune/modelos_treinados/extrapolacao_smoke_vs_full_ner.png)
 
 - **Tempo líquido previsto (`t_smoke × r_tokens`) vs. real:** `stjiris` `255,01m → 245,83m` (`+3,73%` erro), `bertimbau` `264,06m → 253,94m` (`+3,99%`), `desot` `286,73m → 274,01m` (`+4,64%`) — leve ganho de vazão (`~29,1k → ~30,3k tok/s`) no regime longo.
 - **Memória VRAM invariante:** diferença inferior a **`1,3 MB`** entre Smoke e Full (`21.766,6 → 21.767,9 MB` no `stjiris`).
@@ -94,7 +94,7 @@ A análise detalhada encontra-se em [`comparacao_modelos_sondagem_ner.md`](compa
 
 ## 5. Comparativo Integral dos 3 Modelos Completos (`109.007 × 3` ép.) e Convergência
 
-![Curvas de treinamento, convergência na validação e custo na L40](../../../transf_estatisticas/m5_ner/finetune/modelos_treinados/comparativo_curvas_ner_full.png)
+![Curvas de treinamento, convergência na validação e custo na L40](../../../estatisticas/m5_ner/finetune/modelos_treinados/comparativo_curvas_ner_full.png)
 
 ### 5.1 Placar Completo no Teste Cego Integral (`n = 28.012` documentos)
 
@@ -120,9 +120,9 @@ A análise detalhada encontra-se em [`comparacao_modelos_sondagem_ner.md`](compa
 
 ## 6. Curvas ROC, *Precision–Recall*, Calibração (15 Bins) e Matriz de Confusão
 
-![Curvas ROC, PR Macro, PR por entidade e diagrama de confiabilidade](../../../transf_estatisticas/m5_ner/finetune/modelos_treinados/curvas_roc_pr_calibracao_ner.png)
+![Curvas ROC, PR Macro, PR por entidade e diagrama de confiabilidade](../../../estatisticas/m5_ner/finetune/modelos_treinados/curvas_roc_pr_calibracao_ner.png)
 
-*(Cópia em [`resumo_experimentos/ner/finetune/modelos_treinados/curvas_roc_pr_calibracao_ner.png`](../../../transf_estatisticas/m5_ner/finetune/modelos_treinados/curvas_roc_pr_calibracao_ner.png).)*
+*(Cópia em [`resumo_experimentos/ner/finetune/modelos_treinados/curvas_roc_pr_calibracao_ner.png`](../../../estatisticas/m5_ner/finetune/modelos_treinados/curvas_roc_pr_calibracao_ner.png).)*
 
 ### 6.1 Ranking Probabilístico e Desempenho por Entidade (`11` Classes no Teste Cego)
 
@@ -141,14 +141,14 @@ A análise detalhada encontra-se em [`comparacao_modelos_sondagem_ner.md`](compa
 | `POLO_ATIVO` ★ | `28.755` | `0,8407` / `0,8747` / `0,27%` | `0,9189` / `0,99988` / `0,9791` / `0,04%` | `0,9185` / `0,9761` | **`0,9239`** / **`0,9807`** |
 
 ### 6.2 Leitura da Matriz de Confusão (`12 × 12`) e Diagrama de Confiabilidade (`ner_stjiris`)
-- **Confusão concentrada na fronteira `O ↔ Entidade`, zero troca entre papéis:** extraindo `confusion_matrix` de [`curvas_roc_pr_test.json`](../../../transf_estatisticas/m5_ner/finetune/modelos_treinados/ner_stjiris/curvas_roc_pr_test.json), os maiores fluxos fora da diagonal são **`O → POLO_PASSIVO` (`23.296` tokens)**, **`O → POLO_ATIVO` (`16.563`)**, **`O → ADVOGADO` (`15.946`)** e `DATA_HORA → O` (`8.130`), enquanto falsos negativos diretos nas partes são `7–9×` menores (`POLO_PASSIVO → O = 2.958`, `POLO_ATIVO → O = 2.189`, `ADVOGADO → O = 1.801`). Isso explica a assinatura **`Recall = 98,25%` vs. `Precision = 91,94%`**: o modelo neural recupera menções válidas no corpo textual que faltavam nos pseudo-labels do XML/Base64.
+- **Confusão concentrada na fronteira `O ↔ Entidade`, zero troca entre papéis:** extraindo `confusion_matrix` de [`curvas_roc_pr_test.json`](../../../estatisticas/m5_ner/finetune/modelos_treinados/ner_stjiris/curvas_roc_pr_test.json), os maiores fluxos fora da diagonal são **`O → POLO_PASSIVO` (`23.296` tokens)**, **`O → POLO_ATIVO` (`16.563`)**, **`O → ADVOGADO` (`15.946`)** e `DATA_HORA → O` (`8.130`), enquanto falsos negativos diretos nas partes são `7–9×` menores (`POLO_PASSIVO → O = 2.958`, `POLO_ATIVO → O = 2.189`, `ADVOGADO → O = 1.801`). Isso explica a assinatura **`Recall = 98,25%` vs. `Precision = 91,94%`**: o modelo neural recupera menções válidas no corpo textual que faltavam nos pseudo-labels do XML/Base64.
 - **Confiabilidade em 15 bins (`reliability_diagram`):** no bin de máxima confiança `[0,93–1,00]`, que concentra **`19.019.408` tokens**, o desvio médio cai de **`0,00483`** no `smoke_stjiris` (`conf 0,99914`, `acc 0,99430`) para apenas **`0,00185`** no **`ner_stjiris`** (`conf 0,99977`, `acc 0,99792`), entregando `ECE global = 0,00279`.
 
 ---
 
 ## 7. Análise por Comprimento e Fatias Estruturais
 
-![Desempenho por entidade e fatias de generalização no NER](../../../transf_estatisticas/m5_ner/finetune/modelos_treinados/comparativo_entidades_fatias_ner.png)
+![Desempenho por entidade e fatias de generalização no NER](../../../estatisticas/m5_ner/finetune/modelos_treinados/comparativo_entidades_fatias_ner.png)
 
 | Fatia Estrutural (`Teste Cego n = 28.012`) | `smoke_stjiris` (`f1_cauda`) | **`ner_stjiris`** (`f1_cauda`) | `ner_bert` (`f1_cauda`) | `ner_desot.` (`f1_cauda`) |
 | --- | ---: | ---: | ---: | ---: |
@@ -166,5 +166,5 @@ A leitura de `errors_by_sequence_length_bucket` (`0–128: 0,9512`, `129–256: 
 
 ## 8. Decisão Final e Posição no Pipeline do TCC
 
-- **Modelo selecionado para o NER no TCC:** **`ner_stjiris` (`STJ-IRIS Large 24 camadas + DAPT + vocabulário 67.212` + `BIOES` + `ViterbiBIOES`)**, disponível em [`resumo_experimentos/ner/finetune/modelos_treinados/ner_stjiris/melhor_checkpoint/`](../../../transf_estatisticas/m5_ner/finetune/modelos_treinados/ner_stjiris).
+- **Modelo selecionado para o NER no TCC:** **`ner_stjiris` (`STJ-IRIS Large 24 camadas + DAPT + vocabulário 67.212` + `BIOES` + `ViterbiBIOES`)**, disponível em [`resumo_experimentos/ner/finetune/modelos_treinados/ner_stjiris/melhor_checkpoint/`](../../../estatisticas/m5_ner/finetune/modelos_treinados/ner_stjiris).
 - **Justificativa sintética nas 3 trilhas do TCC:** integrando com [Segmentação (`seg_stjiris`)](../../m5_segmentacao/relatorios/00_indice_relatorio_segmentacao.md) e [Classificação de Tipo Fino (`stjiris_tapt`)](../../m5_classificacao/tipo_fino/relatorio_final_classificacao_tipo_fino.md), a linhagem unificada **`STJ-IRIS (67,2k)`** oferece empate técnico no topo em tarefas com janela deslizante (`Segmentação` e `NER`) com **`~9%–10%` menos custo computacional e maior vazão**, e converte essa mesma compressão vocabular em **ganho qualitativo real (`+0,64 pp` global e `+5,15 pp` em peças truncadas `>512`)** quando há teto rígido de contexto (`Classificação`).

@@ -23,12 +23,39 @@ Exemplos:
   # Gerar os 3 conjuntos de buckets no Neuron (192.168.15.15)
   python3 novos_experimentos/base_comum/dataset_creator/dataset_creator_bert_ner.py \\
     --modelo todos \\
-    --dados /srv/refator/trabalho_tcc_deep/resumo_experimentos/ner/bioes_cnj20 \\
-    --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/ner/bioes_buckets \\
+    --dados $TCC_DEPOSITO/m5_ner/bioes_cnj20 \\
+    --saida $TCC_DEPOSITO/m5_ner/bioes_buckets \\
     --confirmar
 """
 
 from __future__ import annotations
+
+
+def _ligar_tcc():
+    import sys
+    from pathlib import Path as _Path
+    for pai in _Path(__file__).resolve().parents:
+        host = pai / "scripts_experimentos" / "_comum" / "hosts.py"
+        if host.is_file():
+            raiz = str(pai / "scripts_experimentos")
+            if raiz not in sys.path:
+                sys.path.insert(0, raiz)
+            from _comum.hosts import acervo as _acervo, adiado as _adiado, deposito as _deposito
+            return _acervo, _deposito, _adiado
+    raise SystemExit("Defina a variável TCC_ACERVO.")
+
+
+def acervo(*partes):
+    return _ligar_tcc()[0](*partes)
+
+
+def deposito(*partes):
+    return _ligar_tcc()[1](*partes)
+
+
+def adiado(fabrica):
+    return _ligar_tcc()[2](fabrica)
+
 
 import argparse
 import hashlib
@@ -49,14 +76,14 @@ if str(_BASE_COMUM) not in sys.path:
 
 from protocolo import REPO, em_demiurgo  # noqa: E402
 
-DAPT_DIR = REPO / "resumo_experimentos" / "base_comum" / "dapt_bert"
+DAPT_DIR = adiado(lambda: deposito('m3_dapt', 'dapt_bert'))
 PRESETS_MODELO: dict[str, Path] = {
     "stjiris_desotimizado": DAPT_DIR / "modelo_stj_desotimizado",
     "bertimbau_large": DAPT_DIR / "modelo_bert",
     "stjiris": DAPT_DIR / "modelo_stj",
 }
-DADOS_CNJ20_PADRAO = REPO / "resumo_experimentos" / "ner" / "bioes_cnj20"
-SAIDA_BUCKETS_PADRAO = REPO / "resumo_experimentos" / "ner" / "bioes_buckets"
+DADOS_CNJ20_PADRAO = adiado(lambda: deposito('m5_ner', 'bioes_cnj20'))
+SAIDA_BUCKETS_PADRAO = adiado(lambda: deposito('m5_ner', 'bioes_buckets'))
 LIMITE_SONDA_DEMIURGO = 20_000
 
 

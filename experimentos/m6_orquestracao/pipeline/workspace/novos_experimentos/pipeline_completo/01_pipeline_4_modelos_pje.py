@@ -39,29 +39,17 @@ from typing import Any
 import numpy as np
 
 REPO_PADRAO = Path(os.environ.get("TCC_REPO") or Path(__file__).resolve().parents[2])
-TEXTOS_PADRAO = REPO_PADRAO / "dados_experimentos" / "textos_limpos_total"
-MODELO_NER_PADRAO = (
-    REPO_PADRAO / "resumo_experimentos" / "ner" / "finetune" / "modelos_treinados" / "ner_stjiris" / "melhor_checkpoint"
-)
-MODELO_SEG_PADRAO = (
-    REPO_PADRAO
-    / "resumo_experimentos"
-    / "segmentacao"
-    / "finetune"
-    / "modelos_treinados"
-    / "seg_stjiris"
-    / "melhor_checkpoint"
-)
-MODELO_CLS_PADRAO = (
-    REPO_PADRAO
-    / "resumo_experimentos"
-    / "classificacao"
-    / "tipo_fino"
-    / "treino_completo_5060"
-    / "stjiris_tapt"
-    / "melhor_checkpoint"
-)
-SAIDA_PADRAO = REPO_PADRAO / "resumo_experimentos" / "pipeline_completo" / "run_150k"
+
+
+def _hosts():
+    import sys
+
+    raiz = str(REPO_PADRAO / "scripts_experimentos")
+    if raiz not in sys.path:
+        sys.path.insert(0, raiz)
+    from _comum.hosts import acervo, deposito_workspace, raiz_deposito
+
+    return acervo, deposito_workspace, raiz_deposito
 
 PROIBIDOS = ("dados_experimentos", "/datasets", "/volume/sdb2")
 RX_DIGITOS = re.compile(r"\d+")
@@ -134,7 +122,7 @@ def recusar_destino_proibido(caminho: Path) -> None:
     for proibido in PROIBIDOS:
         if proibido in texto:
             raise SystemExit(
-                f"Destino proibido ({caminho}). Grave em resumo_experimentos/ ou /tmp."
+                f"Destino proibido ({caminho}). Grave em $TCC_DEPOSITO/<fase>/<experimento> ou /tmp."
             )
 
 
@@ -1426,8 +1414,16 @@ def construir_parser() -> argparse.ArgumentParser:
     p.add_argument("--apenas-selecao", action="store_true", help="Executa apenas a selecao dos processos CNJ-20")
     p.add_argument("--permitir-demiurgo", action="store_true", help="Permite executar GPU no Demiurgo-dev")
 
-    p.add_argument("--textos-dir", type=Path, default=TEXTOS_PADRAO)
-    p.add_argument("--saida-dir", type=Path, default=SAIDA_PADRAO)
+    p.add_argument("--origem", type=Path, default=None, help="Padrão: $TCC_ACERVO/textos_limpos_total")
+    p.add_argument("--textos-dir", type=Path, default=None, help="Sobrepõe --origem.")
+    p.add_argument(
+        "--deposito",
+        type=Path,
+        default=None,
+        help="Raiz TCC_DEPOSITO. Os checkpoints padrão ficam em <fase>/<experimento>/.",
+    )
+    p.add_argument("--saida", type=Path, default=None, help="Padrão: $TCC_DEPOSITO/m6_orquestracao/pipeline/run_150k")
+    p.add_argument("--saida-dir", type=Path, default=None, help="Sobrepõe --saida.")
     p.add_argument("--n-processos", type=int, default=150000)
     p.add_argument("--min-bytes", type=int, default=200)
     p.add_argument("--limite-varredura", type=int, default=0, help="0 = varre toda a pasta")
@@ -1435,9 +1431,9 @@ def construir_parser() -> argparse.ArgumentParser:
     p.add_argument("--refazer-selecao", action="store_true")
     p.add_argument("--seed", type=int, default=42)
 
-    p.add_argument("--modelo-ner", type=Path, default=MODELO_NER_PADRAO)
-    p.add_argument("--modelo-seg", type=Path, default=MODELO_SEG_PADRAO)
-    p.add_argument("--modelo-cls", type=Path, default=MODELO_CLS_PADRAO)
+    p.add_argument("--modelo-ner", type=Path, default=None)
+    p.add_argument("--modelo-seg", type=Path, default=None)
+    p.add_argument("--modelo-cls", type=Path, default=None)
     p.add_argument("--batch-janelas", type=int, default=32)
 
     p.add_argument("--conf-min-ner", type=float, default=0.0)
@@ -1465,6 +1461,41 @@ def construir_parser() -> argparse.ArgumentParser:
 
 def main() -> None:
     args = construir_parser().parse_args()
+    acervo, deposito_workspace, raiz_deposito = _hosts()
+    if args.origem is None:
+        args.origem = acervo("textos_limpos_total")
+    if args.textos_dir is None:
+        args.textos_dir = args.origem
+    if args.deposito is None:
+        args.deposito = raiz_deposito()
+    if args.modelo_ner is None:
+        args.modelo_ner = (
+            args.deposito / "m5_ner" / "finetune" / "modelos_treinados" / "ner_stjiris" / "melhor_checkpoint"
+        )
+    if args.modelo_seg is None:
+        args.modelo_seg = (
+            args.deposito
+            / "m5_segmentacao"
+            / "finetune"
+            / "modelos_treinados"
+            / "seg_stjiris"
+            / "melhor_checkpoint"
+        )
+    if args.modelo_cls is None:
+        args.modelo_cls = (
+            args.deposito
+            / "m5_classificacao"
+            / "tipo_fino"
+            / "treino_completo_5060"
+            / "stjiris_tapt"
+            / "melhor_checkpoint"
+        )
+    if args.saida is None and args.saida_dir is None:
+        args.saida = deposito_workspace(Path(__file__), "run_150k")
+    if args.saida_dir is None:
+        args.saida_dir = args.saida
+    if args.saida is None:
+        args.saida = args.saida_dir
     if args.conferir:
         conferir_ambiente(args)
         return

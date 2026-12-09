@@ -14,8 +14,8 @@ A origem é a pasta `segmentados/json/`, um JSON por documento, com
 `textos.corpo`. Não lê o ChatML, que pede para reescrever a peça com marcas.
 
     python3 novos_experimentos/base_comum/adaptacao/08_amostra_corpos.py \
-        --origem /srv/refator/trabalho_tcc_deep/dados_experimentos/segmentados/json \
-        --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpos_125000 \
+        --origem $TCC_ACERVO/segmentados/json \
+        --saida $TCC_DEPOSITO/m3_dapt/adaptacao/corpos_125000 \
         --limite 125000 --minimo 20 --min-chars 200
 """
 

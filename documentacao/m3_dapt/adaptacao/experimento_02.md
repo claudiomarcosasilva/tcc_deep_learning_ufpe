@@ -15,7 +15,7 @@ Uma época de modelo de linguagem mascarado no domínio, com a amostra do BC-04.
 
 ```bash
 python3 novos_experimentos/base_comum/adaptacao/05_dapt_mlm.py \
-  --entrada /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/amostra_estratificada.jsonl \
+  --entrada $TCC_DEPOSITO/m3_dapt/adaptacao/amostra_estratificada.jsonl \
   --saida /volume/sdb1/checkpoints_tcc/dapt_stj_iris \
   --executar
 ```

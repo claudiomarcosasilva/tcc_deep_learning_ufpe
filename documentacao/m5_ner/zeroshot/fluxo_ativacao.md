@@ -1,4 +1,4 @@
-> Registro original da ordem de execução no servidor `192.168.15.15`. Para rodar de forma autônoma, use [`COMO_RODAR.md`](../../../transf_experimentos/m5_ner/zeroshot/workspace/COMO_RODAR.md) do workspace.
+> Registro original da ordem de execução no servidor `192.168.15.15`. Para rodar de forma autônoma, use [`COMO_RODAR.md`](../../../experimentos/m5_ner/zeroshot/workspace/COMO_RODAR.md) do workspace.
 
 # Fluxo de ativação — zeroshot
 
@@ -13,10 +13,10 @@ hostname -s
 ip -4 -br addr show scope global
 nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
 python3 -c "import torch; print(torch.__version__, torch.cuda.get_device_name(0), torch.cuda.is_bf16_supported())"
-findmnt -T /srv/refator/trabalho_tcc_deep/resumo_experimentos -o TARGET,SOURCE,OPTIONS
+findmnt -T $TCC_DEPOSITO -o TARGET,SOURCE,OPTIONS
 findmnt -T /datasets -o TARGET,SOURCE,OPTIONS
 findmnt -T /volume/sdb1 -o TARGET,SOURCE,OPTIONS
-df -hT / /datasets /volume/sdb1 /srv/refator/trabalho_tcc_deep/resumo_experimentos
+df -hT / /datasets /volume/sdb1 $TCC_DEPOSITO
 ```
 
 O que precisa estar de pé:
@@ -25,13 +25,13 @@ O que precisa estar de pé:
 |---|---|
 | GPU | RTX 5060 Ti, cerca de 15,5 GB, bf16 |
 | Python | 3.14.4, PyTorch 2.13.0+cu130 |
-| checkout | `/srv/refator/trabalho_tcc_deep` (`protocolo.REPO`; os treinadores saem de `scripts_experimentos/`) |
+| checkout | `/srv/refator/tcc_deep_learning_ufpe` (`protocolo.REPO`; os treinadores saem de `scripts_experimentos/`) |
 | leitura | `/datasets/dados_experimentos/` |
 | checkpoint | `/volume/sdb1/checkpoints_tcc/` |
-| depósito | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/<categoria>/<experimento>/` |
+| depósito | `$TCC_DEPOSITO/<categoria>/<experimento>/` |
 
 ```bash
-cd /srv/refator/trabalho_tcc_deep
+cd /srv/refator/tcc_deep_learning_ufpe
 python3 -c "import transformers, tokenizers, peft; print('ok')"
 ```
 
@@ -45,7 +45,7 @@ No fim:
 python3 novos_experimentos/base_comum/atualizar_acompanhamento.py
 ```
 
-Esse comando lê `/srv/refator/trabalho_tcc_deep/resumo_experimentos/` e reescreve `metricas.md`, `resultados.md` e o confronto de `resumo.md` no checkout em que rodou.
+Esse comando lê `$TCC_DEPOSITO/` e reescreve `metricas.md`, `resultados.md` e o confronto de `resumo.md` no checkout em que rodou.
 
 ## Ordem
 
@@ -63,7 +63,7 @@ python3 novos_experimentos/ner/zeroshot/01_zeroshot_lener.py \
 | spans | `/volume/sdb1/checkpoints_tcc/ner01_zeroshot/predicoes.jsonl` |
 | recall de menção e F1 de papel | `.../ner01_zeroshot/metricas.json` |
 | protocolo | `.../ner01_zeroshot/protocolo.json` |
-| retorno | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/ner/zeroshot/experimento_01.jsonl` |
+| retorno | `$TCC_DEPOSITO/m5_ner/zeroshot/experimento_01.jsonl` |
 
 O jsonl de retorno leva `recall_mencao` e `f1_papel`. `f1_papel` acima de 0,05 muda a hipótese de que a cabeça antiga não separa papel. `predicoes.jsonl` é a entrada de `ner/avaliacao`.
 
@@ -74,7 +74,7 @@ O arquivo lido na compatibilidade é o recorte menor. No Neuron esse acervo est�
 ```bash
 python3 novos_experimentos/ner/zeroshot/02_zeroshot_legal_bert.py \
   --servidor neuron \
-  --entrada /srv/refator/trabalho_tcc_deep/dados_experimentos/ner/bioes_menor/base_test.jsonl \
+  --entrada $TCC_ACERVO/ner/bioes_menor/base_test.jsonl \
   --saida /volume/sdb1/checkpoints_tcc/ner10_zeroshot_legal \
   --limite 0 --executar
 ```
@@ -84,7 +84,7 @@ python3 novos_experimentos/ner/zeroshot/02_zeroshot_legal_bert.py \
 | spans | `/volume/sdb1/checkpoints_tcc/ner10_zeroshot_legal/predicoes.jsonl` |
 | três camadas | `.../ner10_zeroshot_legal/metricas.json` |
 | protocolo | `.../ner10_zeroshot_legal/protocolo.json` |
-| retorno | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/ner/zeroshot/experimento_02.jsonl` |
+| retorno | `$TCC_DEPOSITO/m5_ner/zeroshot/experimento_02.jsonl` |
 
 O batch gravado no protocolo é 8, janelas do encoder base, bf16 quando a GPU aceita. A cabeça é `dominguesm/legal-bert-ner-base-cased-ptbr`. O retorno leva `recall_mencao_overlap`, `f1_mencao_exact`, `f1_lener`, `f1_pje`, `f1_polo_ativo`, `f1_advogado` e `f1_magistrado`. Essas métricas são informativas. A comparação com o fine-tuning depois do DAPT espera uma linha desse ponto no mesmo JSONL.
 
@@ -92,7 +92,7 @@ O realinhamento lê o `predicoes.jsonl` já gravado. Uma entidade do BIOES de te
 
 ```bash
 python3 novos_experimentos/ner/zeroshot/03_realinhar_mencao.py \
-  --entrada /srv/refator/trabalho_tcc_deep/dados_experimentos/ner/bioes_menor/base_test.jsonl \
+  --entrada $TCC_ACERVO/ner/bioes_menor/base_test.jsonl \
   --predicoes /volume/sdb1/checkpoints_tcc/ner10_zeroshot_legal/predicoes.jsonl \
   --saida /volume/sdb1/checkpoints_tcc/ner10_zeroshot_legal
 ```
@@ -109,7 +109,7 @@ O mesmo comando do experimento 02, com `pierreguillou/ner-bert-base-cased-pt-len
 ```bash
 python3 novos_experimentos/ner/zeroshot/02.1_zeroshot_legal_bert.py \
   --servidor neuron \
-  --entrada /srv/refator/trabalho_tcc_deep/dados_experimentos/ner/bioes/test.jsonl \
+  --entrada $TCC_ACERVO/ner/bioes/test.jsonl \
   --saida /volume/sdb1/checkpoints_tcc/ner11_zeroshot_lener_base \
   --limite 0 --executar
 ```
@@ -117,4 +117,4 @@ python3 novos_experimentos/ner/zeroshot/02.1_zeroshot_legal_bert.py \
 | saída | caminho |
 |---|---|
 | spans | `/volume/sdb1/checkpoints_tcc/ner11_zeroshot_lener_base/predicoes.jsonl` |
-| retorno | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/ner/zeroshot/experimento_03.jsonl` |
+| retorno | `$TCC_DEPOSITO/m5_ner/zeroshot/experimento_03.jsonl` |

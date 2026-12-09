@@ -10,10 +10,10 @@ compatíveis com WWM e Dynamic Masking (RoBERTa) no `dataset_loader` posterior.
 
 Exemplo (passe integral no Neuron — DAPT mista adaptativa em 8 buckets):
     python3 novos_experimentos/base_comum/dataset_creator/dataset_creator_bert_mlm.py \
-      --tokenizador /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/vocab_stjiris \
-      --pasta-profiling /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpus_dapt/corpus_deduplicado \
-      --origem-jsons /datasets/dados_experimentos/json_deduplicado \
-      --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/cache_bert_mlm_dapt_adaptativa \
+      --tokenizador $TCC_DEPOSITO/m2_vocabulario/tokenizer/vocab_stjiris \
+      --pasta-profiling $TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt/corpus_deduplicado \
+      --origem-jsons $TCC_ACERVO/json_deduplicado \
+      --saida $TCC_DEPOSITO/m2_dataset/dataset_creator/cache_bert_mlm_dapt_adaptativa \
       --num-documentos 0 --fase dapt --organizacao mista_adaptativa \
       --num-buckets 8 --max-length 512 --tolerancia-sobra 0.15 --confirmar
 """

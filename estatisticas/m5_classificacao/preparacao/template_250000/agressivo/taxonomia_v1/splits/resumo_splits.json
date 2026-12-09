@@ -6,8 +6,8 @@
     "val": 0.1,
     "teste": 0.1
   },
-  "docs_rotulados_origem": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/reclassificacao_cauda/documentos_rotulados.jsonl",
-  "classes_57_origem": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/classes_canonicas_57.json",
+  "docs_rotulados_origem": "$TCC_DEPOSITO/m5_classificacao/preparacao/template_250000/agressivo/taxonomia_v1/reclassificacao_cauda/documentos_rotulados.jsonl",
+  "classes_57_origem": "$TCC_DEPOSITO/m5_classificacao/preparacao/template_250000/agressivo/taxonomia_v1/classes_canonicas_57.json",
   "docs_lidos": 248641,
   "docs_ignorados_invalidos": 0,
   "docs_validos_totais": 248641,

@@ -1,7 +1,7 @@
 {
   "criado_em_utc": "2026-12-06T08:21:31.148693+00:00",
-  "textos_dir": "/srv/refator/trabalho_tcc_deep/dados_experimentos/textos_limpos_total",
-  "saida_jsonl": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/ner/amostra_demo_ner_colab_750.jsonl",
+  "textos_dir": "$TCC_ACERVO/textos_limpos_total",
+  "saida_jsonl": "$TCC_DEPOSITO/m5_ner/amostra_demo_ner_colab_750.jsonl",
   "arquivos_varridos": 1042907,
   "tipos_brutos_encontrados_varredura": 44,
   "total_exportado": 750,

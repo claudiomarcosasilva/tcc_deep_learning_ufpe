@@ -1,6 +1,6 @@
 # Métricas
 
-Retornos jsonl depositados em [`transf_estatisticas/m2_dataset/dataset_creator/`](../../../transf_estatisticas/m2_dataset/dataset_creator). Linhas repetidas do mesmo ponto com as mesmas métricas foram agrupadas.
+Retornos jsonl depositados em [`estatisticas/m2_dataset/dataset_creator/`](../../../estatisticas/m2_dataset/dataset_creator). Linhas repetidas do mesmo ponto com as mesmas métricas foram agrupadas.
 
 | ponto | id | variante | registrado_em | id_metrica | valor |
 |---|---|---|---|---|---|

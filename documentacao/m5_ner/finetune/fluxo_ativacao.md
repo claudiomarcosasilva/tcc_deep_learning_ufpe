@@ -1,4 +1,4 @@
-> Registro original da ordem de execução no servidor `192.168.15.15`. Para rodar de forma autônoma, use [`COMO_RODAR.md`](../../../transf_experimentos/m5_ner/finetune/workspace/COMO_RODAR.md) do workspace.
+> Registro original da ordem de execução no servidor `192.168.15.15`. Para rodar de forma autônoma, use [`COMO_RODAR.md`](../../../experimentos/m5_ner/finetune/workspace/COMO_RODAR.md) do workspace.
 
 # Fluxo de ativação — finetune
 
@@ -13,10 +13,10 @@ hostname -s
 ip -4 -br addr show scope global
 nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
 python3 -c "import torch; print(torch.__version__, torch.cuda.get_device_name(0), torch.cuda.is_bf16_supported())"
-findmnt -T /srv/refator/trabalho_tcc_deep/resumo_experimentos -o TARGET,SOURCE,OPTIONS
+findmnt -T $TCC_DEPOSITO -o TARGET,SOURCE,OPTIONS
 findmnt -T /datasets -o TARGET,SOURCE,OPTIONS
 findmnt -T /volume/sdb1 -o TARGET,SOURCE,OPTIONS
-df -hT / /datasets /volume/sdb1 /srv/refator/trabalho_tcc_deep/resumo_experimentos
+df -hT / /datasets /volume/sdb1 $TCC_DEPOSITO
 ```
 
 O que precisa estar de pé:
@@ -25,13 +25,13 @@ O que precisa estar de pé:
 |---|---|
 | GPU | RTX 5060 Ti, cerca de 15,5 GB, bf16 |
 | Python | 3.14.4, PyTorch 2.13.0+cu130 |
-| checkout | `/srv/refator/trabalho_tcc_deep` (`protocolo.REPO`; os treinadores saem de `scripts_experimentos/`) |
+| checkout | `/srv/refator/tcc_deep_learning_ufpe` (`protocolo.REPO`; os treinadores saem de `scripts_experimentos/`) |
 | leitura | `/datasets/dados_experimentos/` |
 | checkpoint | `/volume/sdb1/checkpoints_tcc/` |
-| depósito | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/<categoria>/<experimento>/` |
+| depósito | `$TCC_DEPOSITO/<categoria>/<experimento>/` |
 
 ```bash
-cd /srv/refator/trabalho_tcc_deep
+cd /srv/refator/tcc_deep_learning_ufpe
 python3 -c "import transformers, tokenizers, peft; print('ok')"
 ```
 
@@ -45,7 +45,7 @@ No fim:
 python3 novos_experimentos/base_comum/atualizar_acompanhamento.py
 ```
 
-Esse comando lê `/srv/refator/trabalho_tcc_deep/resumo_experimentos/` e reescreve `metricas.md`, `resultados.md` e o confronto de `resumo.md` no checkout em que rodou.
+Esse comando lê `$TCC_DEPOSITO/` e reescreve `metricas.md`, `resultados.md` e o confronto de `resumo.md` no checkout em que rodou.
 
 ## Ordem
 
@@ -68,7 +68,7 @@ python3 novos_experimentos/ner/finetune/02_finetune_bertimbau.py \
   --executar
 ```
 
-Retorno: `/srv/refator/trabalho_tcc_deep/resumo_experimentos/ner/finetune/experimento_01.jsonl`.
+Retorno: `$TCC_DEPOSITO/m5_ner/finetune/experimento_01.jsonl`.
 
 ### 2. STJ IRIS — experimento 02
 
@@ -80,7 +80,7 @@ python3 novos_experimentos/ner/finetune/03_finetune_stj_iris.py \
   --seed 42 --executar
 ```
 
-Retorno: `/srv/refator/trabalho_tcc_deep/resumo_experimentos/ner/finetune/experimento_02.jsonl`.
+Retorno: `$TCC_DEPOSITO/m5_ner/finetune/experimento_02.jsonl`.
 
 ### 3. Continuação do MLM — experimento 03
 
@@ -95,7 +95,7 @@ python3 novos_experimentos/ner/finetune/04_finetune_pos_dapt.py \
   --confirmar --executar
 ```
 
-Retorno: `/srv/refator/trabalho_tcc_deep/resumo_experimentos/ner/finetune/experimento_03.jsonl`.
+Retorno: `$TCC_DEPOSITO/m5_ner/finetune/experimento_03.jsonl`.
 
 ### 4. Ablação RoBERTa — experimento 04
 
@@ -110,38 +110,38 @@ python3 novos_experimentos/ner/finetune/05_ablacao_roberta.py \
   --confirmar --executar
 ```
 
-Retorno: `/srv/refator/trabalho_tcc_deep/resumo_experimentos/ner/finetune/experimento_04.jsonl`.
+Retorno: `$TCC_DEPOSITO/m5_ner/finetune/experimento_04.jsonl`.
 
 ---
 
 ## Trilha oficial pós-DAPT (`06_treinar_avaliar_ner_bioes.py` + `bioes_buckets`)
 
-Entrada pré-tokenizada gerada por `dataset_creator_bert_ner.py` em `/srv/refator/trabalho_tcc_deep/resumo_experimentos/ner/bioes_buckets/` (`max_length=512`, `stride=64`, 40 tags BIOES, Dynamic Padding múltiplo de 8, `SDPA` e decodificador `ViterbiBIOES`).
+Entrada pré-tokenizada gerada por `dataset_creator_bert_ner.py` em `$TCC_DEPOSITO/m5_ner/bioes_buckets/` (`max_length=512`, `stride=64`, 40 tags BIOES, Dynamic Padding múltiplo de 8, `SDPA` e decodificador `ViterbiBIOES`).
 
 ### 5. Smoke `bertimbau_large` — experimento 05 (NER-14 — concluído)
 
 ```bash
 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True \
-/srv/virtual_env/tcc/bin/python3 /srv/refator/trabalho_tcc_deep/novos_experimentos/ner/finetune/06_treinar_avaliar_ner_bioes.py \
+/srv/virtual_env/tcc/bin/python3 /srv/refator/tcc_deep_learning_ufpe/novos_experimentos/ner/finetune/06_treinar_avaliar_ner_bioes.py \
   --smoke \
   --avaliar-teste --limite-test 3000 \
-  --modelo /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dapt_bert/modelo_bert \
-  --dados /srv/refator/trabalho_tcc_deep/resumo_experimentos/ner/bioes_cnj20 \
+  --modelo $TCC_DEPOSITO/m3_dapt/dapt_bert/modelo_bert \
+  --dados $TCC_DEPOSITO/m5_ner/bioes_cnj20 \
   --saida /volume/sdb1/checkpoints_tcc/ner_smoke_modelo_bert_fp32 \
   --batch 16 --accum 2 --batch-eval 64 --workers 6 \
   --sem-gradient-checkpointing
 ```
 
-Retorno: `/srv/refator/trabalho_tcc_deep/resumo_experimentos/ner/finetune/experimento_05.jsonl` (`f1_cauda=0,8804` no teste cego de 3.000 docs).
+Retorno: `$TCC_DEPOSITO/m5_ner/finetune/experimento_05.jsonl` (`f1_cauda=0,8804` no teste cego de 3.000 docs).
 
 ### 6. Oficial `bertimbau_large` — experimento 06 (NER-15)
 
 ```bash
 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True \
-/srv/virtual_env/tcc/bin/python3 /srv/refator/trabalho_tcc_deep/novos_experimentos/ner/finetune/06_treinar_avaliar_ner_bioes.py \
+/srv/virtual_env/tcc/bin/python3 /srv/refator/tcc_deep_learning_ufpe/novos_experimentos/ner/finetune/06_treinar_avaliar_ner_bioes.py \
   --treinar --confirmar --avaliar-teste \
   --modelo bertimbau_large \
-  --buckets /srv/refator/trabalho_tcc_deep/resumo_experimentos/ner/bioes_buckets/bertimbau_large \
+  --buckets $TCC_DEPOSITO/m5_ner/bioes_buckets/bertimbau_large \
   --saida /volume/sdb1/checkpoints_tcc/ner_full_bertimbau_large_s42 \
   --epocas 3 --batch 16 --accum 2 --batch-eval 64 --workers 6 \
   --sem-gradient-checkpointing --registrar-ponto NER-15
@@ -151,10 +151,10 @@ PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True \
 
 ```bash
 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True \
-/srv/virtual_env/tcc/bin/python3 /srv/refator/trabalho_tcc_deep/novos_experimentos/ner/finetune/06_treinar_avaliar_ner_bioes.py \
+/srv/virtual_env/tcc/bin/python3 /srv/refator/tcc_deep_learning_ufpe/novos_experimentos/ner/finetune/06_treinar_avaliar_ner_bioes.py \
   --treinar --confirmar --avaliar-teste \
   --modelo stjiris \
-  --buckets /srv/refator/trabalho_tcc_deep/resumo_experimentos/ner/bioes_buckets/stjiris \
+  --buckets $TCC_DEPOSITO/m5_ner/bioes_buckets/stjiris \
   --saida /volume/sdb1/checkpoints_tcc/ner_full_stjiris_s42 \
   --epocas 3 --batch 16 --accum 2 --batch-eval 64 --workers 6 \
   --sem-gradient-checkpointing --registrar-ponto NER-16
@@ -164,10 +164,10 @@ PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True \
 
 ```bash
 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True \
-/srv/virtual_env/tcc/bin/python3 /srv/refator/trabalho_tcc_deep/novos_experimentos/ner/finetune/06_treinar_avaliar_ner_bioes.py \
+/srv/virtual_env/tcc/bin/python3 /srv/refator/tcc_deep_learning_ufpe/novos_experimentos/ner/finetune/06_treinar_avaliar_ner_bioes.py \
   --treinar --confirmar --avaliar-teste \
   --modelo stjiris_desotimizado \
-  --buckets /srv/refator/trabalho_tcc_deep/resumo_experimentos/ner/bioes_buckets/stjiris_desotimizado \
+  --buckets $TCC_DEPOSITO/m5_ner/bioes_buckets/stjiris_desotimizado \
   --saida /volume/sdb1/checkpoints_tcc/ner_full_stjiris_desotimizado_s42 \
   --epocas 3 --batch 16 --accum 2 --batch-eval 64 --workers 6 \
   --sem-gradient-checkpointing --registrar-ponto NER-17

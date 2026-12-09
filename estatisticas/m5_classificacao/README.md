@@ -2,9 +2,9 @@
 
 | experimento | arquivos | MB | workspace do código |
 |---|---:|---:|---|
-| `preparacao/` | 5 | 0.03 | `transf_experimentos/m5_classificacao/preparacao/workspace` |
-| `prospecta_api/` | 5 | 0.04 | `transf_experimentos/m5_classificacao/prospecta_api/workspace` |
-| `tipo_fino/` | 77 | 2.31 | `transf_experimentos/m5_classificacao/tipo_fino/workspace` |
+| `preparacao/` | 5 | 0.03 | `experimentos/m5_classificacao/preparacao/workspace` |
+| `prospecta_api/` | 5 | 0.04 | `experimentos/m5_classificacao/prospecta_api/workspace` |
+| `tipo_fino/` | 77 | 2.31 | `experimentos/m5_classificacao/tipo_fino/workspace` |
 
 ## preparacao
 

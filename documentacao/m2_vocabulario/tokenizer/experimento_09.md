@@ -13,8 +13,8 @@ O teto padrão é 4.000 termos, com máximo de 5.000. O limiar é 20 ocorrência
 
 ```bash
 python3 novos_experimentos/base_comum/tokenizer/14_acrescentar_bpe_roberta.py \
-  --candidatos /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/candidatos_vocabulario.json \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/bpe_roberta \
+  --candidatos $TCC_DEPOSITO/m2_vocabulario/tokenizer/candidatos_vocabulario.json \
+  --saida $TCC_DEPOSITO/m2_vocabulario/tokenizer/bpe_roberta \
   --confirmar --executar
 ```
 

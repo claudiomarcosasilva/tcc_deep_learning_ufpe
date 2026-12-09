@@ -13,15 +13,15 @@ O Demiurgo só confere. `--executar` recusa a GPU de 6 GB.
 O manifesto precisa existir. Se `--conferir` disser que falta `receita_manifesto.json`, o dataset ainda não foi gerado: rode o `dataset_creator_bert_mlm.py` no Neuron e volte a este fluxo. Não gere o corpus aqui.
 
 ```bash
-cd /srv/refator/trabalho_tcc_deep
+cd /srv/refator/tcc_deep_learning_ufpe
 
 python3 novos_experimentos/base_comum/dapt_bert/treinar_dapt_bert.py \
-  --tokenizador /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/vocab_stjiris \
-  --tokenizador-base /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/tokenizadores/stj_iris/original \
-  --modelo /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/vocab_stjiris \
-  --dataset /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/cache_bert_mlm_dapt_adaptativa \
-  --cache-checkpoint /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dapt_bert/checkpoints_stj \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dapt_bert/modelo_stj \
+  --tokenizador $TCC_DEPOSITO/m2_vocabulario/tokenizer/vocab_stjiris \
+  --tokenizador-base $TCC_DEPOSITO/m2_vocabulario/tokenizer/tokenizadores/stj_iris/original \
+  --modelo $TCC_DEPOSITO/m2_vocabulario/tokenizer/vocab_stjiris \
+  --dataset $TCC_DEPOSITO/m2_dataset/dataset_creator/cache_bert_mlm_dapt_adaptativa \
+  --cache-checkpoint $TCC_DEPOSITO/m3_dapt/dapt_bert/checkpoints_stj \
+  --saida $TCC_DEPOSITO/m3_dapt/dapt_bert/modelo_stj \
   --vocab-estendido --epocas 1 --batch 8 --accum 8 --workers 4 --conferir
 ```
 
@@ -64,7 +64,7 @@ Na máquina alugada, deixe assim:
 /workspace/dapt/saida/
 ```
 
-No Neuron o repositório já está em `/srv/refator/trabalho_tcc_deep`. Use os caminhos do passo 1 e pule a cópia.
+No Neuron o repositório já está em `/srv/refator/tcc_deep_learning_ufpe`. Use os caminhos do passo 1 e pule a cópia.
 
 ## 3. Pacotes na GPU
 
@@ -206,7 +206,7 @@ Não rode em mais de uma GPU. O script não reparte o lote.
 
 ```bash
 ssh 192.168.15.15
-cd /srv/refator/trabalho_tcc_deep
+cd /srv/refator/tcc_deep_learning_ufpe
 export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 export TOKENIZERS_PARALLELISM=false
 tmux new -s dapt

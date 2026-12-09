@@ -1,4 +1,4 @@
-# Experimentos Transferíveis (`transf_experimentos`)
+# Experimentos da entrega
 
 Repositório independente e autossuficiente com o código-fonte, dependências (`requirements.txt`), bibliotecas comuns e documentação de **todos os 24 módulos experimentais** do TCC, organizados por marco (M2 a M6).
 
@@ -10,15 +10,17 @@ Cada subpasta `<fase>/<experimento>/workspace` é uma unidade autônoma que pode
 cp -r <fase>/<experimento>/workspace /workspace
 cd /workspace
 export TCC_REPO=/workspace
+export TCC_ACERVO=/datasets/dados_experimentos
+export TCC_DEPOSITO=/volume/sdb1/tcc
 git init -q && git add -A && git -c user.name=tcc -c user.email=tcc@local commit -qm "workspace"   # a telemetria grava o hash do commit
 python3 -m pip install -r requirements.txt
 ```
 
 Todos os scripts CLI (`.py` com `#!/usr/bin/env python3` e `.sh`) já possuem permissão de execução (`chmod +x`) e resolvem caminhos a partir de `$TCC_REPO` (com fallback automático para a raiz do próprio `workspace/` quando executado diretamente).
 
-> **Observação:** Pesos de modelos, *buckets* `np.memmap` e *corpora* brutos não são incluídos neste repositório de código; os resultados estatísticos consolidados (`<= 12 MB`) ficam em `../transf_estatisticas/`.
+> **Observação:** Pesos de modelos, *buckets* `np.memmap` e *corpora* brutos não são incluídos neste repositório de código; os resultados estatísticos consolidados (`<= 12 MB`) ficam em `../estatisticas/`.
 >
-> Cada workspace tem um `INSUMOS.md` com o que ele lê de outro experimento ou do acervo, o argumento que aponta para cada insumo e a pasta de `transf_estatisticas/` com o resultado original para conferir.
+> Cada workspace tem um `INSUMOS.md` com o que ele lê de outro experimento ou do acervo, o argumento que aponta para cada insumo e a pasta de `estatisticas/` com o resultado original para conferir.
 
 ## Índice de Fases e Workspaces (24 módulos)
 

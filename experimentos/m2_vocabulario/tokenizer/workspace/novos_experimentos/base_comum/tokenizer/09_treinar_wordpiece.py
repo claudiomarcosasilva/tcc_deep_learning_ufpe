@@ -76,7 +76,7 @@ def main() -> None:
         required=True,
         help=(
             "Subpasta do depósito: "
-            "$TCC_REPO/resumo_experimentos/base_comum/tokenizer/wordpiece_pje"
+            "$TCC_DEPOSITO/m2_vocabulario/tokenizer/wordpiece_pje"
         ),
     )
     parser.add_argument("--limite", type=int, default=20000)

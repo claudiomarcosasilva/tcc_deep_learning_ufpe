@@ -41,7 +41,7 @@ def main() -> None:
         "--saida",
         type=Path,
         required=True,
-        help="Depósito $TCC_REPO/resumo_experimentos/base_comum/tokenizer",
+        help="Depósito $TCC_DEPOSITO/m2_vocabulario/tokenizer",
     )
     parser.add_argument("--limite", type=int, default=48)
     parser.add_argument("--executar", action="store_true")

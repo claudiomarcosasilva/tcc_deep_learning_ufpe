@@ -17,6 +17,33 @@ Fluxo principal:
 
 from __future__ import annotations
 
+
+def _ligar_tcc():
+    import sys
+    from pathlib import Path as _Path
+    for pai in _Path(__file__).resolve().parents:
+        host = pai / "scripts_experimentos" / "_comum" / "hosts.py"
+        if host.is_file():
+            raiz = str(pai / "scripts_experimentos")
+            if raiz not in sys.path:
+                sys.path.insert(0, raiz)
+            from _comum.hosts import acervo as _acervo, adiado as _adiado, deposito as _deposito
+            return _acervo, _deposito, _adiado
+    raise SystemExit("Defina a variável TCC_ACERVO.")
+
+
+def acervo(*partes):
+    return _ligar_tcc()[0](*partes)
+
+
+def deposito(*partes):
+    return _ligar_tcc()[1](*partes)
+
+
+def adiado(fabrica):
+    return _ligar_tcc()[2](fabrica)
+
+
 import argparse
 import gc
 import hashlib
@@ -43,16 +70,10 @@ if str(_BASE_COMUM) not in sys.path:
 from protocolo import REPO  # noqa: E402
 
 MAPA_CORPO_PADRAO = (
-    REPO
-    / "resumo_experimentos"
-    / "base_comum"
-    / "dataset_creator"
-    / "deduplicacao"
-    / "tfidf_corpo"
-    / "mapa_completo_subcategorias.json"
+    adiado(lambda: deposito('m2_dataset', 'dataset_creator', 'deduplicacao', 'tfidf_corpo', 'mapa_completo_subcategorias.json'))
 )
-DIR_DATASET_CREATOR = REPO / "resumo_experimentos" / "base_comum" / "dataset_creator"
-SAIDA_BASE_PADRAO = REPO / "resumo_experimentos" / "classificacao"
+DIR_DATASET_CREATOR = adiado(lambda: deposito('m2_dataset', 'dataset_creator'))
+SAIDA_BASE_PADRAO = adiado(lambda: deposito('m5_classificacao', 'preparacao'))
 
 _CHARS_PARA_REMOVER = str.maketrans("", "", string.punctuation + string.whitespace)
 _RE_ESPACOS_HORIZ = re.compile(r"[ \t]+")

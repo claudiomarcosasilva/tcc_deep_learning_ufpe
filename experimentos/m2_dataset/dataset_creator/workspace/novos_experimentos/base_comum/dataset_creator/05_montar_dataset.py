@@ -22,6 +22,33 @@ profiling_corpus_mini.jsonl.
 
 from __future__ import annotations
 
+
+def _ligar_tcc():
+    import sys
+    from pathlib import Path as _Path
+    for pai in _Path(__file__).resolve().parents:
+        host = pai / "scripts_experimentos" / "_comum" / "hosts.py"
+        if host.is_file():
+            raiz = str(pai / "scripts_experimentos")
+            if raiz not in sys.path:
+                sys.path.insert(0, raiz)
+            from _comum.hosts import acervo as _acervo, adiado as _adiado, deposito as _deposito
+            return _acervo, _deposito, _adiado
+    raise SystemExit("Defina a variável TCC_ACERVO.")
+
+
+def acervo(*partes):
+    return _ligar_tcc()[0](*partes)
+
+
+def deposito(*partes):
+    return _ligar_tcc()[1](*partes)
+
+
+def adiado(fabrica):
+    return _ligar_tcc()[2](fabrica)
+
+
 import importlib.util
 import json
 import random
@@ -35,8 +62,8 @@ sys.path.insert(1, str(_PACOTE.parent))
 
 from protocolo import REPO, em_demiurgo, gravar  # noqa: E402
 
-PERFIL_DIR = REPO / "resumo_experimentos" / "base_comum" / "adaptacao" / "corpus_dapt"
-DEPOSITO = REPO / "resumo_experimentos" / "base_comum" / "dataset_creator"
+PERFIL_DIR = adiado(lambda: deposito('m3_dapt', 'adaptacao', 'corpus_dapt'))
+DEPOSITO = adiado(lambda: deposito('m2_dataset', 'dataset_creator'))
 SONDA = 20_000
 ASSINATURA_CHEIA = 15
 PENALIDADE = 0.05
@@ -210,7 +237,7 @@ def tier_de(documento: dict, proposito: str) -> int:
 def recusar(perfil: Path, origem: Path, tamanho: int, confirmar: bool, saida: Path) -> None:
     texto_saida = str(saida)
     if "dados_experimentos" in texto_saida or texto_saida.startswith("/datasets") or "/volume/sdb2" in texto_saida:
-        raise SystemExit("O dataset fica em resumo_experimentos/base_comum/dataset_creator.")
+        raise SystemExit("O dataset fica em $TCC_DEPOSITO/m2_dataset/dataset_creator.")
     if em_demiurgo() and perfil.name == "profiling_corpus.jsonl":
         raise SystemExit(
             "No Demiurgo use profiling_corpus_mini.jsonl. "

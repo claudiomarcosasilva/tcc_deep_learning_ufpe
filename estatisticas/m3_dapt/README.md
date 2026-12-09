@@ -2,8 +2,8 @@
 
 | experimento | arquivos | MB | workspace do código |
 |---|---:|---:|---|
-| `adaptacao/` | 11 | 0.02 | `transf_experimentos/m3_dapt/adaptacao/workspace` |
-| `dapt_bert/` | 19 | 1.30 | `transf_experimentos/m3_dapt/dapt_bert/workspace` |
+| `adaptacao/` | 11 | 0.02 | `experimentos/m3_dapt/adaptacao/workspace` |
+| `dapt_bert/` | 19 | 1.30 | `experimentos/m3_dapt/dapt_bert/workspace` |
 
 ## adaptacao
 

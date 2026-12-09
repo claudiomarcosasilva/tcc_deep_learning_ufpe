@@ -10,9 +10,9 @@
   "hipotese": "O portão é a queda do BPE estendido contra este BPE, no held-out. A taxa já medida contra o BERTimbau não é essa queda.",
   "textos": "/datasets/dados_experimentos/textos_limpos_total",
   "limite": 1024000,
-  "tokenizer": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/bpe_roberta",
+  "tokenizer": "$TCC_DEPOSITO/m2_vocabulario/tokenizer/bpe_roberta",
   "ids_treino": null,
-  "referencia": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/fertilidade_bpe_roberta/fertilidade.json",
+  "referencia": "$TCC_DEPOSITO/m2_vocabulario/tokenizer/fertilidade_bpe_roberta/fertilidade.json",
   "estendido": true,
   "fase": "resultado",
   "metricas": {

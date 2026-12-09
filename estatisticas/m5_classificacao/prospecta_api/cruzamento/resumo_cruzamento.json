@@ -1,6 +1,6 @@
 {
   "criado_em": "2026-12-02T14:19:17Z",
-  "mapa_corpo_origem": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/deduplicacao/tfidf_corpo/mapa_completo_subcategorias.json",
+  "mapa_corpo_origem": "$TCC_DEPOSITO/m2_dataset/dataset_creator/deduplicacao/tfidf_corpo/mapa_completo_subcategorias.json",
   "total_templates_lidos_mapa_corpo": 348638,
   "limit_por_massa": 0,
   "tempo_total_segundos": 2247.21,

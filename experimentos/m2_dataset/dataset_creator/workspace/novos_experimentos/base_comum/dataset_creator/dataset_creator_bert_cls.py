@@ -40,37 +40,26 @@ if str(_BASE_COMUM) not in sys.path:
 
 from protocolo import REPO, em_demiurgo  # noqa: E402
 
-DAPT_DIR = REPO / "resumo_experimentos" / "base_comum" / "dapt_bert"
-TAPT_MODELO_PADRAO = (
-    REPO
-    / "resumo_experimentos"
-    / "classificacao"
-    / "workspace_tapt_l40"
-    / "saida"
-    / "modelo_tapt_stj"
-)
-PRESETS_MODELO: dict[str, Path] = {
-    "stjiris": TAPT_MODELO_PADRAO,
-    "stjiris_desotimizado": DAPT_DIR / "modelo_stj_desotimizado",
-    "bertimbau_large": DAPT_DIR / "modelo_bert",
-}
 
-SPLITS_DIR_PADRAO = (
-    REPO
-    / "resumo_experimentos"
-    / "classificacao"
-    / "template_250000"
-    / "agressivo"
-    / "taxonomia_v1"
-    / "splits"
-)
-PERFIL_DIR_PADRAO = (
-    REPO / "resumo_experimentos" / "classificacao" / "tipo_fino" / "perfil_etiquetas"
-)
-ORIGEM_JSONS_PADRAO = Path("/datasets/dados_experimentos/json_deduplicado")
-SAIDA_PADRAO = (
-    REPO / "resumo_experimentos" / "classificacao" / "tipo_fino" / "cls_buckets"
-)
+def _hosts():
+    import sys
+
+    raiz = str(REPO / "scripts_experimentos")
+    if raiz not in sys.path:
+        sys.path.insert(0, raiz)
+    from _comum.hosts import acervo, deposito_workspace, raiz_deposito
+
+    return acervo, deposito_workspace, raiz_deposito
+
+
+def presets_modelo(raiz: Path) -> dict[str, Path]:
+    dapt = raiz / "m3_dapt" / "dapt_bert"
+    tapt = raiz / "m4_tapt" / "tapt_classificacao" / "saida" / "modelo_tapt_stj"
+    return {
+        "stjiris": tapt,
+        "stjiris_desotimizado": dapt / "modelo_stj_desotimizado",
+        "bertimbau_large": dapt / "modelo_bert",
+    }
 
 LIMITE_SONDA_DEMIURGO = 20_000
 MARCADORES_SECAO = ("[CABECALHO]", "[CORPO]", "[ASSINATURA_RODAPE]")
@@ -255,11 +244,15 @@ def tamanho_vocab(vocab: dict[str, int]) -> int:
     return max(vocab.values()) + 1 if vocab else 0
 
 
-def resolver_alvos_modelo(modelo_arg: str) -> list[tuple[str, Path]]:
+def resolver_alvos_modelo(modelo_arg: str, raiz: Path | None = None) -> list[tuple[str, Path]]:
+    if raiz is None:
+        _, _, raiz_deposito = _hosts()
+        raiz = raiz_deposito()
+    presets = presets_modelo(raiz)
     if modelo_arg == "todos":
-        return list(PRESETS_MODELO.items())
-    if modelo_arg in PRESETS_MODELO:
-        return [(modelo_arg, PRESETS_MODELO[modelo_arg])]
+        return list(presets.items())
+    if modelo_arg in presets:
+        return [(modelo_arg, presets[modelo_arg])]
     p = Path(modelo_arg).resolve()
     return [(p.name, p)]
 
@@ -1118,7 +1111,7 @@ def gerar_buckets_cls(
 
 
 def executar_conferir(args: argparse.Namespace) -> None:
-    alvos = resolver_alvos_modelo(args.modelo)
+    alvos = resolver_alvos_modelo(args.modelo, args.deposito)
     l2id_60 = json.loads((args.splits_dir / "label2id_60.json").read_text(encoding="utf-8"))
     perfil_meta = json.loads((args.perfil_dir / "perfil_etiquetas_finetuning.json").read_text(encoding="utf-8"))["_metadados"]
 
@@ -1167,10 +1160,16 @@ def construir_parser() -> argparse.ArgumentParser:
         help="stjiris | bertimbau_large | todos | <caminho_modelo>",
     )
     p.add_argument("--tokenizador", type=Path, default=None)
-    p.add_argument("--splits-dir", type=Path, default=SPLITS_DIR_PADRAO)
-    p.add_argument("--perfil-dir", type=Path, default=PERFIL_DIR_PADRAO)
-    p.add_argument("--origem-jsons", type=Path, default=ORIGEM_JSONS_PADRAO)
-    p.add_argument("--saida", type=Path, default=SAIDA_PADRAO)
+    p.add_argument("--origem", type=Path, default=None, help="Padrão: $TCC_ACERVO/json_deduplicado")
+    p.add_argument(
+        "--deposito",
+        type=Path,
+        default=None,
+        help="Raiz TCC_DEPOSITO. Splits, perfil e checkpoints ficam em <fase>/<experimento>/.",
+    )
+    p.add_argument("--splits-dir", type=Path, default=None)
+    p.add_argument("--perfil-dir", type=Path, default=None)
+    p.add_argument("--saida", type=Path, default=None, help="Padrão: $TCC_DEPOSITO/<fase>/<experimento>/cls_buckets")
     p.add_argument("--sem-subpasta-modelo", action="store_true")
     p.add_argument("--max-length", type=int, default=512)
     p.add_argument("--proporcao-cabeca", type=float, default=0.50)
@@ -1187,8 +1186,31 @@ def construir_parser() -> argparse.ArgumentParser:
     return p
 
 
+def _preencher_caminhos(args: argparse.Namespace) -> None:
+    acervo, deposito_workspace, raiz_deposito = _hosts()
+    if args.origem is None:
+        args.origem = acervo("json_deduplicado")
+    if args.deposito is None:
+        args.deposito = raiz_deposito()
+    if args.splits_dir is None:
+        args.splits_dir = (
+            args.deposito
+            / "m5_classificacao"
+            / "preparacao"
+            / "template_250000"
+            / "agressivo"
+            / "taxonomia_v1"
+            / "splits"
+        )
+    if args.perfil_dir is None:
+        args.perfil_dir = args.deposito / "m5_classificacao" / "tipo_fino" / "perfil_etiquetas"
+    if args.saida is None:
+        args.saida = deposito_workspace(Path(__file__), "cls_buckets")
+
+
 def main() -> int:
     args = construir_parser().parse_args()
+    _preencher_caminhos(args)
     saida_base = args.saida.resolve()
     validar_seguranca(
         saida=saida_base,
@@ -1203,7 +1225,7 @@ def main() -> int:
         executar_conferir(args)
         return 0
 
-    alvos = resolver_alvos_modelo(args.modelo)
+    alvos = resolver_alvos_modelo(args.modelo, args.deposito)
     corridas = []
     for nome, mod_dir in alvos:
         tok_dir = args.tokenizador.resolve() if args.tokenizador is not None else mod_dir.resolve()
@@ -1214,7 +1236,7 @@ def main() -> int:
             tokenizador_dir=tok_dir,
             splits_dir=args.splits_dir.resolve(),
             perfil_dir=args.perfil_dir.resolve(),
-            origem_jsons=args.origem_jsons.resolve(),
+            origem_jsons=args.origem.resolve(),
             saida_dir=destino,
             max_length=args.max_length,
             proporcao_cabeca=args.proporcao_cabeca,

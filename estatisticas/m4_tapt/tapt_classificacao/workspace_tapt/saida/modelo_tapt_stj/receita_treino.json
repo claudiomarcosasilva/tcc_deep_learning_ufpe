@@ -6,8 +6,8 @@
   },
   "conferencia": {
     "fase": "tapt_classificacao_corpo",
-    "dataset": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/workspace_tapt_l40/dataset",
-    "modelo": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/workspace_tapt_l40/modelo_base",
+    "dataset": "$TCC_DEPOSITO/m4_tapt/tapt_classificacao/dataset",
+    "modelo": "$TCC_DEPOSITO/m4_tapt/tapt_classificacao/modelo_base",
     "janelas_treino": 47538,
     "janelas_validacao": 2327,
     "tokens_uteis_treino_epoca": 13958001,

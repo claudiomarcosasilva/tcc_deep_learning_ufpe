@@ -24,18 +24,45 @@ Referências teóricas:
 Exemplos:
   # Sonda rápida no Demiurgo-dev (<= 20.000 arquivos)
   python3 novos_experimentos/base_comum/dataset_creator/03_profiling_corpus.py \
-      --origem /srv/refator/trabalho_tcc_deep/dados_experimentos_mini/segmentados/json \
+      --origem $TCC_REPO/dados_experimentos_mini/segmentados/json \
       --limite 20000
 
   # Passe integral pós-deduplicação no Neuron (192.168.15.15)
   python3 novos_experimentos/base_comum/dataset_creator/03_profiling_corpus.py \
-      --origem /datasets/dados_experimentos/segmentados/json \
-      --lista-unicos /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/deduplicacao/interpolacao/arquivos_unicos_permutados.txt \
-      --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/corpus_dapt \
+      --origem $TCC_ACERVO/segmentados/json \
+      --lista-unicos $TCC_DEPOSITO/m2_dataset/dataset_creator/deduplicacao/interpolacao/arquivos_unicos_permutados.txt \
+      --saida $TCC_DEPOSITO/m2_dataset/dataset_creator/corpus_dapt \
       --confirmar
 """
 
 from __future__ import annotations
+
+
+def _ligar_tcc():
+    import sys
+    from pathlib import Path as _Path
+    for pai in _Path(__file__).resolve().parents:
+        host = pai / "scripts_experimentos" / "_comum" / "hosts.py"
+        if host.is_file():
+            raiz = str(pai / "scripts_experimentos")
+            if raiz not in sys.path:
+                sys.path.insert(0, raiz)
+            from _comum.hosts import acervo as _acervo, adiado as _adiado, deposito as _deposito
+            return _acervo, _deposito, _adiado
+    raise SystemExit("Defina a variável TCC_ACERVO.")
+
+
+def acervo(*partes):
+    return _ligar_tcc()[0](*partes)
+
+
+def deposito(*partes):
+    return _ligar_tcc()[1](*partes)
+
+
+def adiado(fabrica):
+    return _ligar_tcc()[2](fabrica)
+
 
 import hashlib
 import json
@@ -55,11 +82,11 @@ sys.path.insert(1, str(Path(__file__).resolve().parents[3] / "scripts_experiment
 from _comum.tipo_documento import tipo_canonico  # noqa: E402
 from protocolo import REPO, em_demiurgo, gravar  # noqa: E402
 
-DEPOSITO = REPO / "resumo_experimentos" / "base_comum" / "adaptacao" / "corpus_dapt"
+DEPOSITO = adiado(lambda: deposito('m3_dapt', 'adaptacao', 'corpus_dapt'))
 DEPOSITO_DATASET_CREATOR = (
-    REPO / "resumo_experimentos" / "base_comum" / "dataset_creator" / "corpus_dapt"
+    adiado(lambda: deposito('m2_dataset', 'dataset_creator', 'corpus_dapt'))
 )
-ORIGEM_ACERVO = Path("/datasets/dados_experimentos/segmentados/json")
+ORIGEM_ACERVO = adiado(lambda: acervo('segmentados', 'json'))
 FREQUENCIA = DEPOSITO / "resumo_distribuicao.json"
 SONDA = 20_000
 

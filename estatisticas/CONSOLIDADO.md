@@ -1,8 +1,8 @@
-# Consolidado das Estatísticas e Resultados (`transf_estatisticas`)
+# Consolidado das Estatísticas e Resultados (`estatisticas`)
 
 - **Arquivos estatísticos:** `369` (além de `CONSOLIDADO.md`, `LEIA.md` e 9 `README.md` de fase)
 - **Volume total:** `16.32 MB`
-- **Organização:** `<fase>/<experimento>/`, com o mesmo nome de pasta usado em `transf_experimentos/<fase>/<experimento>/workspace`.
+- **Organização:** `<fase>/<experimento>/`, com o mesmo nome de pasta usado em `experimentos/<fase>/<experimento>/workspace`.
 - **Fica:** telemetria, relatórios de avaliação, curvas, comparativos, `trainer_state.json`, protocolos (`protocolo.json`, `experimento_NN.jsonl`) e manifestos de execução (parâmetros, contagens, tempo, portões de vazamento). Máximo `12 MB` por arquivo.
 - **Sai:** perfil descritivo do corpus e insumos de dados — `bert_profiling`, `qwen_causal*_profiling`, `perfil_classes`, `comparacao_agregados*`, `sumario_jsonl`, distribuição de tipos, `perfil_etiquetas_finetuning`, `label_map`/`label2id`, listas da taxonomia e listas de tokens adicionados. Também saem *corpora*, predições por documento, pesos e *buckets*.
 
@@ -97,9 +97,9 @@
 
 ---
 
-## Experimentos de `transf_experimentos` sem estatística depositada
+## Experimentos de `experimentos` sem estatística depositada
 
-Estes workspaces existem em `transf_experimentos`, mas `resumo_experimentos/` não tem corrida própria deles. Não há o que copiar.
+Estes workspaces existem em `experimentos`, mas `resumo_experimentos/` não tem corrida própria deles. Não há o que copiar.
 
 | Workspace | Situação |
 |---|---|

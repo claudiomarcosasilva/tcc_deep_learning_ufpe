@@ -2,7 +2,7 @@
 
 | experimento | arquivos | MB | workspace do código |
 |---|---:|---:|---|
-| `tapt_classificacao/` | 12 | 0.13 | `transf_experimentos/m4_tapt/tapt_classificacao/workspace` |
+| `tapt_classificacao/` | 12 | 0.13 | `experimentos/m4_tapt/tapt_classificacao/workspace` |
 
 ## tapt_classificacao
 

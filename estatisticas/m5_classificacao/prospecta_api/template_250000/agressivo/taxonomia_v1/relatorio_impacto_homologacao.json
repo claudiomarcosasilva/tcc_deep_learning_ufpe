@@ -27,11 +27,11 @@
     "soma_templates_conservada": true
   },
   "arquivos": {
-    "aliases_cabeca_homologados": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/aliases_cabeca_homologados.json",
-    "classes_canonicas_57": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/classes_canonicas_57.json",
-    "lista_126_homologada_limpa": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/lista_126_homologada_limpa.csv",
-    "templates_labels_cabeca_aplicada": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/templates_labels_cabeca_aplicada.json",
-    "cauda_longa_pendente": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/cauda_longa_pendente.json",
-    "cauda_longa_rotulos_atuais": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/cauda_longa_rotulos_atuais.json"
+    "aliases_cabeca_homologados": "$TCC_DEPOSITO/m5_classificacao/preparacao/template_250000/agressivo/taxonomia_v1/aliases_cabeca_homologados.json",
+    "classes_canonicas_57": "$TCC_DEPOSITO/m5_classificacao/preparacao/template_250000/agressivo/taxonomia_v1/classes_canonicas_57.json",
+    "lista_126_homologada_limpa": "$TCC_DEPOSITO/m5_classificacao/preparacao/template_250000/agressivo/taxonomia_v1/lista_126_homologada_limpa.csv",
+    "templates_labels_cabeca_aplicada": "$TCC_DEPOSITO/m5_classificacao/preparacao/template_250000/agressivo/taxonomia_v1/templates_labels_cabeca_aplicada.json",
+    "cauda_longa_pendente": "$TCC_DEPOSITO/m5_classificacao/preparacao/template_250000/agressivo/taxonomia_v1/cauda_longa_pendente.json",
+    "cauda_longa_rotulos_atuais": "$TCC_DEPOSITO/m5_classificacao/preparacao/template_250000/agressivo/taxonomia_v1/cauda_longa_rotulos_atuais.json"
   }
 }

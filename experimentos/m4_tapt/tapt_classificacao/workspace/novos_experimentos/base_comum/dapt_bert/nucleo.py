@@ -56,7 +56,7 @@ def validar_pasta_dataset(pasta: Path) -> dict[str, Any]:
             "python3 novos_experimentos/base_comum/dataset_creator/dataset_creator_bert_mlm.py \\\n"
             "  --tokenizador <PASTA_DO_TOKENIZADOR> \\\n"
             "  --pasta-profiling <PASTA_DO_PROFILING> \\\n"
-            "  --origem-jsons /datasets/dados_experimentos/json_deduplicado \\\n"
+            "  --origem-jsons $TCC_ACERVO/json_deduplicado \\\n"
             f"  --saida {pasta} \\\n"
             "  --num-documentos 0 --fase dapt --organizacao mista_adaptativa \\\n"
             "  --num-buckets 8 --max-length 512 --tolerancia-sobra 0.15 --confirmar"

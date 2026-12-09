@@ -2,9 +2,9 @@
 
 | experimento | situação | documentação | estatísticas | código |
 |---|---|---|---|---|
-| `dataset_cnj20` | executado; 5 alcançada, 1 frustrada, 8 registrada | [dataset_cnj20/](dataset_cnj20/resultados.md) | [stats](../../transf_estatisticas/m5_segmentacao/dataset_cnj20) | [workspace](../../transf_experimentos/m5_segmentacao/dataset_cnj20/workspace) |
-| `finetune` | executado; 18 alcançada, 9 registrada | [finetune/](finetune/resultados.md) | [stats](../../transf_estatisticas/m5_segmentacao/finetune) | [workspace](../../transf_experimentos/m5_segmentacao/finetune/workspace) |
-| `fronteira` | **descartado**: baseline de âncoras: sem depósito; superado por `segmentacao/finetune` | — | — | [workspace](../../transf_experimentos/m5_segmentacao/fronteira/workspace) |
+| `dataset_cnj20` | executado; 5 alcançada, 1 frustrada, 8 registrada | [dataset_cnj20/](dataset_cnj20/resultados.md) | [stats](../../estatisticas/m5_segmentacao/dataset_cnj20) | [workspace](../../experimentos/m5_segmentacao/dataset_cnj20/workspace) |
+| `finetune` | executado; 18 alcançada, 9 registrada | [finetune/](finetune/resultados.md) | [stats](../../estatisticas/m5_segmentacao/finetune) | [workspace](../../experimentos/m5_segmentacao/finetune/workspace) |
+| `fronteira` | **descartado**: baseline de âncoras: sem depósito; superado por `segmentacao/finetune` | — | — | [workspace](../../experimentos/m5_segmentacao/fronteira/workspace) |
 
 - **`dataset_cnj20`**: Split disjunto por CNJ-20 (250.000 docs) e buckets de segmentação.
 - **`finetune`**: Segmentação 3 estados + Viterbi monotônico, 3 encoders, teste 25.002 docs.

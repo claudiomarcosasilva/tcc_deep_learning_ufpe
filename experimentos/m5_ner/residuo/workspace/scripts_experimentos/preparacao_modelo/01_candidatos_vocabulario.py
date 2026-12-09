@@ -9,7 +9,7 @@ BERTimbau carregado.
 
     python scripts_experimentos/preparacao_modelo/01_candidatos_vocabulario.py \\
         --origem dados_experimentos_mini/textos_limpos_total \\
-        --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer
+        --saida $TCC_DEPOSITO/m2_vocabulario/tokenizer
 """
 
 from __future__ import annotations

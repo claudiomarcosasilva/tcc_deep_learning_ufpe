@@ -2,7 +2,7 @@
 
 | experimento | arquivos | MB | workspace do código |
 |---|---:|---:|---|
-| `pipeline/` | 3 | 0.00 | `transf_experimentos/m6_orquestracao/pipeline/workspace` |
+| `pipeline/` | 3 | 0.00 | `experimentos/m6_orquestracao/pipeline/workspace` |
 
 ## pipeline
 

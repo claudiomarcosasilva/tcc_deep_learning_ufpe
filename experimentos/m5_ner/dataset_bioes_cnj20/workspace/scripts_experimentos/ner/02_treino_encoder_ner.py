@@ -6,7 +6,7 @@ O padrão é BERTimbau-base com LoRA, bf16, sequência 512 e acúmulo de gradien
 BERT-large entra com `--modelo stjiris/bert-large-portuguese-cased-legal-mlm`
 e batch 1. O script recusa fp16.
 
-Roda somente no servidor de treino. Checkpoints em `/volume/sdb1/checkpoints_tcc`.
+Roda somente no servidor de treino. A saída padrão é `$TCC_DEPOSITO/<fase>/<experimento>/ner_encoder`.
 """
 
 from __future__ import annotations
@@ -19,7 +19,7 @@ RAIZ = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RAIZ))
 
 from _comum.alinhamento import rotulos_bio, vocabulario_de_spans  # noqa: E402
-from _comum.hosts import caminhos  # noqa: E402
+from _comum.hosts import deposito_workspace  # noqa: E402
 from _comum.jsonl_io import ler_jsonl  # noqa: E402
 
 
@@ -41,12 +41,11 @@ def _exigir_stack():
 
 
 def main() -> None:
-    padrao = caminhos()
     parser = argparse.ArgumentParser(description="Treina encoder NER em bf16")
     parser.add_argument("--modelo", default="neuralmind/bert-base-portuguese-cased")
     parser.add_argument("--train", type=Path, required=True)
     parser.add_argument("--validation", type=Path, required=True)
-    parser.add_argument("--saida", type=Path, default=padrao["checkpoints"] / "ner_encoder")
+    parser.add_argument("--saida", type=Path, default=None, help="Padrão: $TCC_DEPOSITO/<fase>/<experimento>/ner_encoder")
     parser.add_argument("--max-length", type=int, default=512)
     parser.add_argument("--epochs", type=float, default=3)
     parser.add_argument("--batch", type=int, default=4)
@@ -56,6 +55,8 @@ def main() -> None:
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--limite", type=int, default=0)
     args = parser.parse_args()
+    if args.saida is None:
+        args.saida = deposito_workspace(Path(__file__), "ner_encoder")
 
     (
         torch,

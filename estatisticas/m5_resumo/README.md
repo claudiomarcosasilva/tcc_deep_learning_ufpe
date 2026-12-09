@@ -2,7 +2,7 @@
 
 | experimento | arquivos | MB | workspace do código |
 |---|---:|---:|---|
-| `destilacao/` | 22 | 0.05 | `transf_experimentos/m5_resumo/destilacao/workspace` |
+| `destilacao/` | 22 | 0.05 | `experimentos/m5_resumo/destilacao/workspace` |
 
 ## destilacao
 

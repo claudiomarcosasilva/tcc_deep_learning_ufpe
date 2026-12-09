@@ -7,8 +7,8 @@ Este passo troca o vocabulário inteiro pelo WordPiece em minúsculas. O experim
 ```bash
 python3 novos_experimentos/base_comum/tokenizer/10_transferir_embeddings.py \
   --modelo stjiris/bert-large-portuguese-cased-legal-mlm \
-  --tokenizer-novo /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/wordpiece_pje \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/stj_wordpiece_pje \
+  --tokenizer-novo $TCC_DEPOSITO/m2_vocabulario/tokenizer/wordpiece_pje \
+  --saida $TCC_DEPOSITO/m2_vocabulario/tokenizer/stj_wordpiece_pje \
   --confirmar --executar
 ```
 

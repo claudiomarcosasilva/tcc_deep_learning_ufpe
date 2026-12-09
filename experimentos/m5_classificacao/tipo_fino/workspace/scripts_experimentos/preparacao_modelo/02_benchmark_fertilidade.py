@@ -9,7 +9,7 @@ modelo novo se `--local` apontar para um diretório com `tokenizer.json` ou
         --textos /datasets/dados_experimentos_mini/textos_limpos_total \\
         --tokenizer neuralmind/bert-base-portuguese-cased \\
         --tokenizer stjiris/bert-large-portuguese-cased-legal-mlm \\
-        --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer
+        --saida $TCC_DEPOSITO/m2_vocabulario/tokenizer
 """
 
 from __future__ import annotations

@@ -1,6 +1,6 @@
 # Métricas
 
-Retornos jsonl depositados em [`transf_estatisticas/m3_dapt/dapt_bert/`](../../../transf_estatisticas/m3_dapt/dapt_bert). Linhas repetidas do mesmo ponto com as mesmas métricas foram agrupadas.
+Retornos jsonl depositados em [`estatisticas/m3_dapt/dapt_bert/`](../../../estatisticas/m3_dapt/dapt_bert). Linhas repetidas do mesmo ponto com as mesmas métricas foram agrupadas.
 
 | ponto | id | variante | registrado_em | id_metrica | valor |
 |---|---|---|---|---|---|

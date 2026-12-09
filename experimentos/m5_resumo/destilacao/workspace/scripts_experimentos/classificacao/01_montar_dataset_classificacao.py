@@ -7,7 +7,7 @@ caracteres do texto limpo. A métrica de treino deve ser o F1 macro: ato
 ordinatório sozinho é cerca de 26% do acervo.
 
     python scripts_experimentos/classificacao/01_montar_dataset_classificacao.py \\
-        --json-segmentado /datasets/dados_experimentos/segmentados/json \\
+        --json-segmentado $TCC_ACERVO/segmentados/json \\
         --saida /datasets_experimentos/entrada_ner/datasets_modelos/classificacao
 """
 

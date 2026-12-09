@@ -2,7 +2,7 @@
 
 Dissecação detalhada do desempenho dos 3 modelos completos (`ner_stjiris`, `ner_bert`, `ner_stjiris_desotimizado`) sobre os **`28.012` documentos do teste cego** por **entidade (11 classes)**, **erros de fronteira (*boundary error*)**, **duplicação**, **comprimento de sequência** e **dificuldade curricular**, encerrando com a **síntese transversal das 3 tarefas do TCC**.
 
-![Comparativo por entidade e fatias críticas do teste cego NER](../../../transf_estatisticas/m5_ner/finetune/modelos_treinados/comparativo_entidades_fatias_ner.png)
+![Comparativo por entidade e fatias críticas do teste cego NER](../../../estatisticas/m5_ner/finetune/modelos_treinados/comparativo_entidades_fatias_ner.png)
 
 ---
 

@@ -22,10 +22,37 @@ Nota terminológica:
   com Dynamic Masking (mascaramento estocástico [MASK] por época no treino MLM — RoBERTa).
 
 Diretório base padrão de saída (depósito NFS do experimento):
-  /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/deduplicacao/
+  $TCC_DEPOSITO/m2_dataset/dataset_creator/deduplicacao
 """
 
 from __future__ import annotations
+
+
+def _ligar_tcc():
+    import sys
+    from pathlib import Path as _Path
+    for pai in _Path(__file__).resolve().parents:
+        host = pai / "scripts_experimentos" / "_comum" / "hosts.py"
+        if host.is_file():
+            raiz = str(pai / "scripts_experimentos")
+            if raiz not in sys.path:
+                sys.path.insert(0, raiz)
+            from _comum.hosts import acervo as _acervo, adiado as _adiado, deposito as _deposito
+            return _acervo, _deposito, _adiado
+    raise SystemExit("Defina a variável TCC_ACERVO.")
+
+
+def acervo(*partes):
+    return _ligar_tcc()[0](*partes)
+
+
+def deposito(*partes):
+    return _ligar_tcc()[1](*partes)
+
+
+def adiado(fabrica):
+    return _ligar_tcc()[2](fabrica)
+
 
 import argparse
 import gc
@@ -55,16 +82,19 @@ if str(_BASE_COMUM) not in sys.path:
 
 from protocolo import REPO, em_demiurgo  # noqa: E402
 
-DEPOSITO_EXPERIMENTO = REPO / "resumo_experimentos" / "base_comum" / "dataset_creator"
-_CORPUS_DAPT_RAIZ = REPO / "resumo_experimentos" / "base_comum" / "adaptacao" / "corpus_dapt"
-PERFIL_DIR_PADRAO = (
-    _CORPUS_DAPT_RAIZ / "corpus_1042000"
-    if (_CORPUS_DAPT_RAIZ / "corpus_1042000" / "profiling_corpus.jsonl").is_file()
-    else _CORPUS_DAPT_RAIZ
-)
-PROFILING_PADRAO = PERFIL_DIR_PADRAO / "profiling_corpus.jsonl"
-PROFILING_MINI_PADRAO = PERFIL_DIR_PADRAO / "profiling_corpus_mini.jsonl"
-ORIGEM_ACERVO_PADRAO = Path("/datasets/dados_experimentos/segmentados/json")
+DEPOSITO_EXPERIMENTO = adiado(lambda: deposito('m2_dataset', 'dataset_creator'))
+_CORPUS_DAPT_RAIZ = adiado(lambda: deposito('m3_dapt', 'adaptacao', 'corpus_dapt'))
+def perfil_dir_padrao() -> Path:
+    cheio = _CORPUS_DAPT_RAIZ / "corpus_1042000"
+    if (cheio / "profiling_corpus.jsonl").is_file():
+        return cheio
+    return _CORPUS_DAPT_RAIZ
+
+
+PERFIL_DIR_PADRAO = adiado(perfil_dir_padrao)
+PROFILING_PADRAO = adiado(lambda: perfil_dir_padrao() / "profiling_corpus.jsonl")
+PROFILING_MINI_PADRAO = adiado(lambda: perfil_dir_padrao() / "profiling_corpus_mini.jsonl")
+ORIGEM_ACERVO_PADRAO = adiado(lambda: acervo('segmentados', 'json'))
 ORIGEM_MINI_PADRAO = REPO / "dados_experimentos_mini" / "segmentados" / "json"
 
 LIMITE_SONDA = 20_000

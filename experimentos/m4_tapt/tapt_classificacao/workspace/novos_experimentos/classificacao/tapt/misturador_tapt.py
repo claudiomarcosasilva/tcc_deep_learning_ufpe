@@ -37,8 +37,23 @@ try:
 except Exception:
     REPO = Path(os.environ.get("TCC_REPO") or Path(__file__).resolve().parents[3])
 
-DIR_DATASET_CREATOR = REPO / "resumo_experimentos" / "base_comum" / "dataset_creator"
-DIR_CLASSIFICACAO = REPO / "resumo_experimentos" / "classificacao"
+def _hosts():
+    import sys
+
+    raiz = str(REPO / "scripts_experimentos")
+    if raiz not in sys.path:
+        sys.path.insert(0, raiz)
+    from _comum.hosts import deposito
+
+    return deposito
+
+
+def pasta_dataset_creator() -> Path:
+    return _hosts()("m2_dataset", "dataset_creator")
+
+
+def pasta_classificacao() -> Path:
+    return _hosts()("m5_classificacao", "preparacao")
 
 ESTRATEGIAS_TAPT: tuple[str, ...] = (
     "long_tail_equilibrada",
@@ -89,7 +104,7 @@ def validar_destino_seguro(caminho: Path) -> None:
     for proibido in ("dados_experimentos", "/datasets", "/volume/sdb2"):
         if proibido in resolvido:
             raise SystemExit(
-                f"Destino proibido ({caminho}). Grave em {DIR_CLASSIFICACAO} ou em /tmp."
+                "Destino proibido ({caminho}). Grave em $TCC_DEPOSITO/<fase>/<experimento> ou em /tmp.".format(caminho=caminho)
             )
 
 
@@ -107,8 +122,10 @@ def extrair_processo_id(reg: dict[str, Any]) -> str:
 def resolver_profiling_e_massa(
     massa: str | None,
     profiling: Path | None,
-    dir_dataset_creator: Path = DIR_DATASET_CREATOR,
+    dir_dataset_creator: Path | None = None,
 ) -> tuple[Path, str | None]:
+    if dir_dataset_creator is None:
+        dir_dataset_creator = pasta_dataset_creator()
     if profiling is not None:
         if not profiling.is_file():
             raise FileNotFoundError(f"Profiling não encontrado: {profiling}")
@@ -133,8 +150,10 @@ def resolver_profiling_e_massa(
 
 def localizar_mapa_md5_auto(
     sufixo_massa: str | None,
-    dir_classificacao: Path = DIR_CLASSIFICACAO,
+    dir_classificacao: Path | None = None,
 ) -> Path | None:
+    if dir_classificacao is None:
+        dir_classificacao = pasta_classificacao()
     if not sufixo_massa:
         return None
     for versao in ("agressivo", "base"):

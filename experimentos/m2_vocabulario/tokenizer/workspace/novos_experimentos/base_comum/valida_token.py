@@ -1,3 +1,23 @@
+
+def _ligar_tcc():
+    import sys
+    from pathlib import Path as _Path
+    for pai in _Path(__file__).resolve().parents:
+        host = pai / "scripts_experimentos" / "_comum" / "hosts.py"
+        if host.is_file():
+            raiz = str(pai / "scripts_experimentos")
+            if raiz not in sys.path:
+                sys.path.insert(0, raiz)
+            from _comum.hosts import adiado as _adiado, deposito as _deposito
+            return _deposito, _adiado
+    raise SystemExit("Defina a variável TCC_DEPOSITO.")
+
+def deposito(*partes):
+    return _ligar_tcc()[0](*partes)
+
+def adiado(fabrica):
+    return _ligar_tcc()[1](fabrica)
+
 from transformers import BertTokenizerFast
 from transformers import AutoTokenizer, AutoModelForMaskedLM, BertModel,  BertConfig, AutoModel, AutoModelForSequenceClassification
 from pathlib import Path 
@@ -96,19 +116,17 @@ def compara_familias(formas: dict) -> dict:
 
 
 def grava_relatorio(familias: dict) -> None:
-    destino = Path(
-        str(Path(os.environ.get("TCC_REPO") or Path(__file__).resolve().parents[2]) / "resumo_experimentos/base_comum/tokenizer/valida_token_familias.json")
-    )
+    destino = adiado(lambda: deposito('m2_vocabulario', 'tokenizer', 'valida_token_familias.json'))
     destino.write_text(json.dumps(familias, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("Relatório:", destino)
 tipos = ['original','expandido']
 classe_modelos = [ 'stj_iris', 'bertimbau_large', 'bertimbau']
-cache_path = str(Path(os.environ.get("TCC_REPO") or Path(__file__).resolve().parents[2]) / "resumo_experimentos/base_comum/tokenizer/tokenizadores/")
+cache_path = str(adiado(lambda: deposito('m2_vocabulario', 'tokenizer', 'tokenizadores')))
 
 
-vocabs = {    'stj_iris': ((Path(os.environ.get("TCC_REPO") or Path(__file__).resolve().parents[2]) / "resumo_experimentos/base_comum/tokenizer/vocab_stjiris/"), "stjiris/bert-large-portuguese-cased-legal-mlm"),
-            'bertimbau_large': ((Path(os.environ.get("TCC_REPO") or Path(__file__).resolve().parents[2]) / "resumo_experimentos/base_comum/tokenizer/vocab_bertimbau_large/"),'neuralmind/bert-large-portuguese-cased'), 
-            'bertimbau': ((Path(os.environ.get("TCC_REPO") or Path(__file__).resolve().parents[2]) / "resumo_experimentos/base_comum/tokenizer/vocab_bertimbau/"), 'neuralmind/bert-base-portuguese-cased')
+vocabs = {    'stj_iris': ((adiado(lambda: deposito('m2_vocabulario', 'tokenizer', 'vocab_stjiris'))), "stjiris/bert-large-portuguese-cased-legal-mlm"),
+            'bertimbau_large': ((adiado(lambda: deposito('m2_vocabulario', 'tokenizer', 'vocab_bertimbau_large'))),'neuralmind/bert-large-portuguese-cased'), 
+            'bertimbau': ((adiado(lambda: deposito('m2_vocabulario', 'tokenizer', 'vocab_bertimbau'))), 'neuralmind/bert-base-portuguese-cased')
             }
 pasta_otimizada = Path(cache_path)
 

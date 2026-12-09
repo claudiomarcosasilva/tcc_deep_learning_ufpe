@@ -37,14 +37,32 @@ if str(_BASE_COMUM) not in sys.path:
 
 from protocolo import REPO, em_demiurgo, gravar  # noqa: E402
 
-DAPT_DIR = REPO / "resumo_experimentos" / "base_comum" / "dapt_bert"
-PRESETS_MODELO: dict[str, Path] = {
-    "stjiris_desotimizado": DAPT_DIR / "modelo_stj_desotimizado",
-    "bertimbau_large": DAPT_DIR / "modelo_bert",
-    "stjiris": DAPT_DIR / "modelo_stj",
-}
-DADOS_PADRAO = REPO / "resumo_experimentos" / "segmentacao" / "dataset_cnj20"
-SAIDA_PADRAO = REPO / "resumo_experimentos" / "segmentacao" / "buckets_cnj20"
+
+def _hosts():
+    import sys
+
+    raiz = str(REPO / "scripts_experimentos")
+    if raiz not in sys.path:
+        sys.path.insert(0, raiz)
+    from _comum.hosts import deposito, deposito_workspace
+
+    return deposito, deposito_workspace
+
+
+def presets_modelo(raiz: Path) -> dict[str, Path]:
+    dapt = raiz / "m3_dapt" / "dapt_bert"
+    return {
+        "stjiris_desotimizado": dapt / "modelo_stj_desotimizado",
+        "bertimbau_large": dapt / "modelo_bert",
+        "stjiris": dapt / "modelo_stj",
+    }
+
+
+def saida_padrao() -> Path:
+    _, deposito_workspace = _hosts()
+    return deposito_workspace(Path(__file__), "buckets_cnj20")
+
+
 LIMITE_SONDA_DEMIURGO = 20_000
 
 LABELS_SEGMENTACAO = ["CABECALHO", "CORPO", "ASSINATURA"]
@@ -123,11 +141,15 @@ def tamanho_vocab(vocab: dict[str, int]) -> int:
     return max(vocab.values()) + 1 if vocab else 0
 
 
-def resolver_alvos_modelo(modelo_arg: str) -> list[tuple[str, Path]]:
+def resolver_alvos_modelo(modelo_arg: str, raiz: Path | None = None) -> list[tuple[str, Path]]:
+    if raiz is None:
+        deposito, _ = _hosts()
+        raiz = deposito("m3_dapt", "dapt_bert").parents[1]
+    presets = presets_modelo(raiz)
     if modelo_arg == "todos":
-        return [(nome, caminho) for nome, caminho in PRESETS_MODELO.items()]
-    if modelo_arg in PRESETS_MODELO:
-        return [(modelo_arg, PRESETS_MODELO[modelo_arg])]
+        return [(nome, caminho) for nome, caminho in presets.items()]
+    if modelo_arg in presets:
+        return [(modelo_arg, presets[modelo_arg])]
     p = Path(modelo_arg).resolve()
     return [(p.name, p)]
 
@@ -144,9 +166,9 @@ def validar_seguranca(
         return
     try:
         res_saida = saida.resolve()
-        res_padrao = SAIDA_PADRAO.resolve()
+        res_padrao = saida_padrao().resolve()
         em_deposito = res_saida == res_padrao or res_padrao in res_saida.parents
-    except OSError:
+    except (OSError, SystemExit):
         em_deposito = False
     if em_demiurgo() and not permitir_demiurgo:
         if limite_train <= 0 or limite_train > LIMITE_SONDA_DEMIURGO:
@@ -156,7 +178,7 @@ def validar_seguranca(
             )
     if em_deposito and not confirmar:
         raise SystemExit(
-            f"Destino no deposito oficial ({SAIDA_PADRAO}) exige --confirmar explicito."
+            "Destino no deposito oficial exige --confirmar explicito."
         )
 
 
@@ -1007,7 +1029,7 @@ def executar_conferir(args: argparse.Namespace) -> None:
     n_test = sum(1 for _ in test_path.open("rb"))
 
     planos: list[dict[str, Any]] = []
-    for nome, mod_dir in resolver_alvos_modelo(args.modelo):
+    for nome, mod_dir in resolver_alvos_modelo(args.modelo, args.deposito):
         tok_dir = args.tokenizador.resolve() if args.tokenizador is not None else mod_dir.resolve()
         cfg = json.loads((mod_dir / "config.json").read_text(encoding="utf-8"))
         vocab_tok = tamanho_vocab(ler_vocab_tokenizer_json(tok_dir))
@@ -1048,8 +1070,14 @@ def construir_parser() -> argparse.ArgumentParser:
         help="stjiris | bertimbau_large | stjiris_desotimizado | todos | <caminho_modelo>",
     )
     p.add_argument("--tokenizador", type=Path, default=None)
-    p.add_argument("--dados", type=Path, default=DADOS_PADRAO)
-    p.add_argument("--saida", type=Path, default=SAIDA_PADRAO)
+    p.add_argument(
+        "--deposito",
+        type=Path,
+        default=None,
+        help="Raiz TCC_DEPOSITO. O encoder padrão fica em m3_dapt/dapt_bert.",
+    )
+    p.add_argument("--dados", type=Path, default=None, help="Padrão: $TCC_DEPOSITO/m5_segmentacao/dataset_cnj20")
+    p.add_argument("--saida", type=Path, default=None, help="Padrão: $TCC_DEPOSITO/<fase>/<experimento>/buckets_cnj20")
     p.add_argument("--sem-subpasta-modelo", action="store_true")
     p.add_argument("--max-length", type=int, default=512)
     p.add_argument("--stride", type=int, default=64)
@@ -1109,6 +1137,13 @@ def construir_parser() -> argparse.ArgumentParser:
 
 def main() -> None:
     args = construir_parser().parse_args()
+    deposito, deposito_workspace = _hosts()
+    if args.deposito is None:
+        args.deposito = deposito("m3_dapt", "dapt_bert").parents[1]
+    if args.dados is None:
+        args.dados = deposito("m5_segmentacao", "dataset_cnj20")
+    if args.saida is None:
+        args.saida = deposito_workspace(Path(__file__), "buckets_cnj20")
     saida_base = args.saida.resolve()
     validar_seguranca(
         saida=saida_base,
@@ -1126,7 +1161,7 @@ def main() -> None:
 
     _configurar_threads_ambiente(args.threads_tokenizer)
 
-    alvos = resolver_alvos_modelo(args.modelo)
+    alvos = resolver_alvos_modelo(args.modelo, args.deposito)
     corridas: list[dict[str, Any]] = []
     por_modelo_tokens: dict[str, int] = {}
     por_modelo_janelas_treino: dict[str, int] = {}

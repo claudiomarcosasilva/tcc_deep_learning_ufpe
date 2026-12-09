@@ -23,9 +23,9 @@ O profiling citado no manifesto é `adaptacao/corpus_dapt/corpus_1042000/profili
 
 ```bash
 python3 novos_experimentos/base_comum/dataset_creator/06_deduplicacao_tfidf_template.py pipeline \
-  --profiling /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpus_dapt/corpus_1042000/profiling_corpus.jsonl \
+  --profiling $TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt/corpus_1042000/profiling_corpus.jsonl \
   --origem /datasets/dados_experimentos/segmentados/json \
-  --saida-base /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator \
+  --saida-base $TCC_DEPOSITO/m2_dataset/dataset_creator \
   --limiar 0.8 --tamanho-bloco 2000 --seed 42 --confirmar
 ```
 

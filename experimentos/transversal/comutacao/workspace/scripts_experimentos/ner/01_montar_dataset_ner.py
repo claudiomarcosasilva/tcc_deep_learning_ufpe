@@ -11,10 +11,10 @@ em mais de um split são listados em `vazamentos_processo.json`.
 
 No servidor de treino:
     python scripts_experimentos/ner/01_montar_dataset_ner.py \\
-        --train /datasets/dados_experimentos/ner/span/base_train.jsonl \\
-        --validation /datasets/dados_experimentos/ner/span/base_validation.jsonl \\
-        --test /datasets/dados_experimentos/ner/span/base_test.jsonl \\
-        --saida /datasets_experimentos/entrada_ner/datasets_modelos/ner
+        --train "$TCC_ACERVO/ner/span/base_train.jsonl" \\
+        --validation "$TCC_ACERVO/ner/span/base_validation.jsonl" \\
+        --test "$TCC_ACERVO/ner/span/base_test.jsonl" \\
+        --saida "$TCC_DEPOSITO/<fase>/<experimento>/ner"
 """
 
 from __future__ import annotations
@@ -28,7 +28,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RAIZ))
 
-from _comum.hosts import caminhos  # noqa: E402
+from _comum.hosts import deposito_workspace  # noqa: E402
 from _comum.janelas import spans_integros, vistas_separadas  # noqa: E402
 from _comum.jsonl_io import ler_jsonl  # noqa: E402
 from _comum.tipo_documento import familia, tipo_canonico  # noqa: E402
@@ -94,16 +94,17 @@ def gravar_split(origem: Path, split: str, destino: Path, head: int, tail: int, 
 
 
 def main() -> None:
-    padrao = caminhos()
     parser = argparse.ArgumentParser(description="Monta dataset NER em janela cabeça+cauda")
     parser.add_argument("--train", type=Path, required=True)
     parser.add_argument("--validation", type=Path, required=True)
     parser.add_argument("--test", type=Path, required=True)
-    parser.add_argument("--saida", type=Path, default=padrao["datasets"] / "ner")
+    parser.add_argument("--saida", type=Path, default=None, help="Padrão: $TCC_DEPOSITO/<fase>/<experimento>/ner")
     parser.add_argument("--head-chars", type=int, default=1800)
     parser.add_argument("--tail-chars", type=int, default=1600)
     parser.add_argument("--limite", type=int, default=0, help="Máximo de documentos por split. 0 lê o arquivo todo.")
     args = parser.parse_args()
+    if args.saida is None:
+        args.saida = deposito_workspace(Path(__file__), "ner")
 
     stats: Counter = Counter()
     processos: dict[str, set[str]] = {}

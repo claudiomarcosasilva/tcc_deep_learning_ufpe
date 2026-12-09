@@ -9,7 +9,7 @@ O 1,3971 continua a taxa desse `vocab.txt` medida com minúsculas, no held-out d
 ```bash
 python3 novos_experimentos/base_comum/tokenizer/09_treinar_wordpiece.py \
   --origem /datasets/dados_experimentos/textos_limpos_total \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/wordpiece_pje \
+  --saida $TCC_DEPOSITO/m2_vocabulario/tokenizer/wordpiece_pje \
   --limite 20000 --vocab-size 32768 --min-frequency 2 \
   --executar
 ```

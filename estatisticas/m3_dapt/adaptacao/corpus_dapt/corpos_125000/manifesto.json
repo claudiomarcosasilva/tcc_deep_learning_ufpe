@@ -1,6 +1,6 @@
 {
-  "origem": "/srv/refator/trabalho_tcc_deep/dados_experimentos/segmentados/json",
-  "arquivo": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpos_125000/corpos.jsonl",
+  "origem": "$TCC_ACERVO/segmentados/json",
+  "arquivo": "$TCC_DEPOSITO/m3_dapt/adaptacao/corpos_125000/corpos.jsonl",
   "criterio": "proporcional_com_piso",
   "limite": 125000,
   "minimo": 20,

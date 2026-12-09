@@ -47,7 +47,7 @@ Classificação supervisionada do ato processual sobre `secoes.corpo` usando a *
 
 Execução integral no Neuron (`RTX 5060 Ti`, `batch=16 × accum=4 = 64`, `grad_ckpt=False`, `schedule=curriculo_ppl_suave`, `vram_folga=1.25 GiB`) concluída para **`stjiris_tapt`** (`67,2k`, `4` épocas, `251,19 min`) e **`stjiris_desotimizado`** (`29,8k`, `3` épocas, `194,81 min`) em `resumo_experimentos/classificacao/tipo_fino/treino_completo_5060/`.
 
-> **Relatório final completo** (glossário acadêmico, curvas passo a passo, análise de fronteiras e confusões): [`relatorio_final_classificacao_tipo_fino.md`](relatorio_final_classificacao_tipo_fino.md) e gráfico [`comparativo_curvas_treino_completo.png`](../../../transf_estatisticas/m5_classificacao/tipo_fino/treino_completo_5060/comparativo_curvas_treino_completo.png).
+> **Relatório final completo** (glossário acadêmico, curvas passo a passo, análise de fronteiras e confusões): [`relatorio_final_classificacao_tipo_fino.md`](relatorio_final_classificacao_tipo_fino.md) e gráfico [`comparativo_curvas_treino_completo.png`](../../../estatisticas/m5_classificacao/tipo_fino/treino_completo_5060/comparativo_curvas_treino_completo.png).
 
 ### 4.1 Duelo completo no conjunto de teste (`n = 24.851`)
 
@@ -89,7 +89,7 @@ Execução integral no Neuron (`RTX 5060 Ti`, `batch=16 × accum=4 = 64`, `grad_
 Os resultados consolidados de avaliação no `teste_60.jsonl` devem ser gravados como JSONL em:
 
 ```text
-/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/tipo_fino/*.jsonl
+$TCC_DEPOSITO/m5_classificacao/tipo_fino/*.jsonl
 ```
 
 Com as chaves esperadas por `expectativas.md`: `f1_macro`, `f1_macro_md5_inedito`, `f1_weighted`, `accuracy` (e execução posterior de `python3 novos_experimentos/base_comum/atualizar_acompanhamento.py`).

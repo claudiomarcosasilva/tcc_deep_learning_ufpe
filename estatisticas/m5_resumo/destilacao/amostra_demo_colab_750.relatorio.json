@@ -1,7 +1,7 @@
 {
   "criado_em_utc": "2026-12-06T05:40:59.197485+00:00",
-  "segmentados": "/srv/refator/trabalho_tcc_deep/dados_experimentos/segmentados/json",
-  "saida_jsonl": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/resumo/amostra_demo_colab_750.jsonl",
+  "segmentados": "$TCC_ACERVO/segmentados/json",
+  "saida_jsonl": "$TCC_DEPOSITO/m5_resumo/destilacao/amostra_demo_colab_750.jsonl",
   "arquivos_varridos": 1041566,
   "tipos_brutos_encontrados_varredura": 44,
   "total_exportado": 750,

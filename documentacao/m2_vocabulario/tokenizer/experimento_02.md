@@ -7,7 +7,7 @@ Não alimenta a extensão com uma segunda contagem. A lista que entra no tokeniz
 | Campo | Valor |
 |---|---|
 | Script | `novos_experimentos/base_comum/tokenizer/02_candidatos_vocabulario.py` |
-| Cache | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/corpus_secoes/` |
+| Cache | `$TCC_DEPOSITO/m2_vocabulario/tokenizer/corpus_secoes/` |
 | Diff do base | `bert-base-portuguese-cased_diff.json`: 15.000 tratadas, 37.236 grafias, filtrado contra `vocab_bertimbau/tokenizer.json` (29.794 mais 206 peças maiúsculas) |
 | Diff do STJ | `bert-large-portuguese-cased-legal-mlm_diff.json`: 15.000 tratadas, 37.418 grafias, filtrado contra `acervo_1024000/vocab_stj_iris.txt` (29.794) |
 

@@ -13,7 +13,7 @@ Mede tokens por palavra no texto plano, com `add_special_tokens=False`. O cálcu
 ```bash
 python3 novos_experimentos/base_comum/tokenizer/01_fertilidade_tokenizers.py \
   --textos /datasets/dados_experimentos/textos_limpos_total \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer \
+  --saida $TCC_DEPOSITO/m2_vocabulario/tokenizer \
   --limite 20000 --executar
 ```
 

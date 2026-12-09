@@ -22,6 +22,33 @@ arquivo nem métrica no jsonl de retorno.
 
 from __future__ import annotations
 
+
+def _ligar_tcc():
+    import sys
+    from pathlib import Path as _Path
+    for pai in _Path(__file__).resolve().parents:
+        host = pai / "scripts_experimentos" / "_comum" / "hosts.py"
+        if host.is_file():
+            raiz = str(pai / "scripts_experimentos")
+            if raiz not in sys.path:
+                sys.path.insert(0, raiz)
+            from _comum.hosts import acervo as _acervo, adiado as _adiado, deposito as _deposito
+            return _acervo, _deposito, _adiado
+    raise SystemExit("Defina a variável TCC_ACERVO.")
+
+
+def acervo(*partes):
+    return _ligar_tcc()[0](*partes)
+
+
+def deposito(*partes):
+    return _ligar_tcc()[1](*partes)
+
+
+def adiado(fabrica):
+    return _ligar_tcc()[2](fabrica)
+
+
 import json
 import socket
 import subprocess
@@ -68,8 +95,8 @@ SERVIDORES = {
     "demiurgo": {"prefixo": "demiurgo", "ips": frozenset({"192.168.15.27"})},
 }
 RAIZES_DADOS = (
-    Path("/datasets/dados_experimentos"),
-    RAIZ / "dados_experimentos",
+    adiado(lambda: acervo()),
+    adiado(lambda: acervo()),
 )
 MARCA_DADOS = "dados_experimentos/"
 
@@ -127,7 +154,7 @@ def _candidato_teste(caminho: Path) -> Path | None:
 def resolver_entrada(caminho: Path) -> Path:
     """Acha o JSONL no disco local do Neuron e no NFS do Demiurgo.
 
-    No Neuron o acervo é `/datasets/dados_experimentos`. No Demiurgo o mesmo
+    No Neuron o acervo é `$TCC_ACERVO`. No Demiurgo o mesmo
     acervo aparece dentro do repositório. A pasta cheia `bioes/` guarda
     `test.jsonl`, não `base_test.jsonl`.
     """
@@ -157,7 +184,7 @@ def resolver_entrada(caminho: Path) -> Path:
                 return candidato
     raise SystemExit(
         f"Não encontrei {caminho}. "
-        "No Neuron use /datasets/dados_experimentos/ner/bioes_menor/base_test.jsonl. "
+        "No Neuron use $TCC_ACERVO/ner/bioes_menor/base_test.jsonl. "
         "No Demiurgo o mesmo arquivo é "
         f"{RAIZ / 'dados_experimentos/ner/bioes_menor/base_test.jsonl'}."
     )

@@ -11,7 +11,7 @@ sem um desses blocos ficam de fora. A avaliação contra esse alvo é prata:
 mede se o modelo recupera a ementa ou a síntese já redigida no processo.
 
     python scripts_experimentos/resumo/01_montar_dataset_resumo.py \\
-        --origem /datasets/dados_experimentos/segmentados/delimitado \\
+        --origem $TCC_ACERVO/segmentados/delimitado \\
         --saida /datasets_experimentos/entrada_ner/datasets_modelos/resumo
 """
 

@@ -14,6 +14,28 @@ mais de um split, e grava:
 
 from __future__ import annotations
 
+def _ligar_tcc():
+    import sys
+    from pathlib import Path as _Path
+    for pai in _Path(__file__).resolve().parents:
+        host = pai / "scripts_experimentos" / "_comum" / "hosts.py"
+        if host.is_file():
+            raiz = str(pai / "scripts_experimentos")
+            if raiz not in sys.path:
+                sys.path.insert(0, raiz)
+            from _comum.hosts import adiado as _adiado, deposito as _deposito
+            return _deposito, _adiado
+    raise SystemExit("Defina a variável TCC_DEPOSITO.")
+
+
+def deposito(*partes):
+    return _ligar_tcc()[0](*partes)
+
+
+def adiado(fabrica):
+    return _ligar_tcc()[1](fabrica)
+
+
 import argparse
 import json
 import math
@@ -27,8 +49,7 @@ from typing import Any
 
 _WS_ROOT = Path(os.environ.get("TCC_REPO") or Path(__file__).resolve().parents[2])
 DEFAULT_BASE_TAXONOMIA = (
-    _WS_ROOT
-    / "resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1"
+    adiado(lambda: deposito('m5_classificacao', 'preparacao', 'template_250000', 'agressivo', 'taxonomia_v1'))
 )
 DEFAULT_DOCS_ROTULADOS = (
     DEFAULT_BASE_TAXONOMIA / "reclassificacao_cauda" / "documentos_rotulados.jsonl"

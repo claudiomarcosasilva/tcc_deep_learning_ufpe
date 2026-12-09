@@ -58,10 +58,19 @@ from misturador_tapt import (  # noqa: E402
 )
 from protocolo import REPO, em_demiurgo  # noqa: E402
 
-ORIGEM_JSONS_PADRAO = Path("/datasets/dados_experimentos/json_deduplicado")
+
+def _hosts():
+    import sys
+
+    raiz = str(REPO / "scripts_experimentos")
+    if raiz not in sys.path:
+        sys.path.insert(0, raiz)
+    from _comum.hosts import acervo, deposito, deposito_workspace
+
+    return acervo, deposito, deposito_workspace
+
+
 ORIGEM_MINI_PADRAO = REPO / "dados_experimentos_mini" / "segmentados" / "json"
-TOKENIZADOR_STJ_PADRAO = REPO / "resumo_experimentos" / "base_comum" / "tokenizer" / "vocab_stjiris"
-SAIDA_TAPT_PADRAO = REPO / "resumo_experimentos" / "classificacao" / "tapt_stj_mlm"
 
 ESTRATEGIAS_DOC_LONGO: tuple[str, ...] = (
     "cabeca_cauda",
@@ -108,7 +117,7 @@ def validar_ambiente_tapt(
         if not eh_mini_origem and (limit == 0 or limit > LIMITE_SONDA):
             if "dados_experimentos" in str(origem_jsons) or str(origem_jsons).startswith("/datasets"):
                 raise SystemExit(
-                    "No Demiurgo-dev use --apenas-misturar, --origem-jsons dados_experimentos_mini "
+                    "No Demiurgo-dev use --apenas-misturar, --origem dados_experimentos_mini "
                     "ou --limit <= 20000. A tokenização integral fica no Neuron (192.168.15.15)."
                 )
 
@@ -336,7 +345,16 @@ def executar_dataset_creator_tapt(
     tokenizer_injetado: Any = None,
 ) -> dict[str, Any]:
     t0 = time.time()
-    origem_jsons = Path(args.origem_jsons)
+    acervo, deposito, deposito_workspace = _hosts()
+    if args.origem is None:
+        args.origem = acervo("json_deduplicado")
+    if args.deposito is None:
+        args.deposito = deposito("m2_dataset", "dataset_creator")
+    if args.tokenizador is None:
+        args.tokenizador = str(deposito("m2_vocabulario", "tokenizer", "vocab_stjiris"))
+    if args.saida is None:
+        args.saida = deposito_workspace(Path(__file__))
+    origem_jsons = Path(args.origem)
     if not args.apenas_misturar:
         origem_jsons = resolver_origem_jsons(origem_jsons)
 
@@ -349,7 +367,9 @@ def executar_dataset_creator_tapt(
         ignorar_trava_demiurgo=(tokenizer_injetado is not None),
     )
 
-    profiling_path, sufixo = resolver_profiling_e_massa(args.massa, args.profiling)
+    profiling_path, sufixo = resolver_profiling_e_massa(
+        args.massa, args.profiling, dir_dataset_creator=args.deposito
+    )
     mapa_md5 = args.mapa_md5
     if mapa_md5 is None and not args.sem_auto_mapa_md5:
         mapa_md5 = localizar_mapa_md5_auto(sufixo)
@@ -622,10 +642,16 @@ def construir_parser() -> argparse.ArgumentParser:
     )
     parser.add_argument("--massa", default="250000", help="Ex: 250000, 200000 ou dapt_mlm_250000.")
     parser.add_argument("--profiling", type=Path, default=None, help="Sobrepõe --massa com caminho direto.")
-    parser.add_argument("--origem-jsons", type=Path, default=ORIGEM_JSONS_PADRAO)
-    parser.add_argument("--tokenizador", default=str(TOKENIZADOR_STJ_PADRAO))
+    parser.add_argument("--origem", type=Path, default=None, help="Padrão: $TCC_ACERVO/json_deduplicado")
+    parser.add_argument(
+        "--deposito",
+        type=Path,
+        default=None,
+        help="Massa de m2_dataset/dataset_creator. Padrão: $TCC_DEPOSITO/m2_dataset/dataset_creator.",
+    )
+    parser.add_argument("--tokenizador", default=None, help="Padrão: $TCC_DEPOSITO/m2_vocabulario/tokenizer/vocab_stjiris")
     parser.add_argument("--trust-remote-code", action="store_true")
-    parser.add_argument("--saida", type=Path, default=SAIDA_TAPT_PADRAO)
+    parser.add_argument("--saida", type=Path, default=None, help="Padrão: $TCC_DEPOSITO/m4_tapt/tapt_classificacao")
     parser.add_argument("--limit", type=int, default=50_000, help="Orçamento TAPT (0 = todos).")
 
     # Parâmetros do misturador TAPT

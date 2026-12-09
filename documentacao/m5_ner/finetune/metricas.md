@@ -1,6 +1,6 @@
 # Métricas
 
-Retornos jsonl depositados em [`transf_estatisticas/m5_ner/finetune/`](../../../transf_estatisticas/m5_ner/finetune). Linhas repetidas do mesmo ponto com as mesmas métricas foram agrupadas.
+Retornos jsonl depositados em [`estatisticas/m5_ner/finetune/`](../../../estatisticas/m5_ner/finetune). Linhas repetidas do mesmo ponto com as mesmas métricas foram agrupadas.
 
 | ponto | id | variante | registrado_em | id_metrica | valor |
 |---|---|---|---|---|---|

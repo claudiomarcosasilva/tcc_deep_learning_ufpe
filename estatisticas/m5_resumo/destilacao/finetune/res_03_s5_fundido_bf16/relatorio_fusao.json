@@ -1,5 +1,5 @@
 {
   "modelo_base": "maritaca-ai/S5-nano",
-  "adaptador": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/resumo/finetune/res_03_s5_lora_bf16_30k/melhor_adaptador",
+  "adaptador": "$TCC_DEPOSITO/m5_resumo/destilacao/finetune/res_03_s5_lora_bf16_30k/melhor_adaptador",
   "tie_word_embeddings_pos_fusao": true
 }

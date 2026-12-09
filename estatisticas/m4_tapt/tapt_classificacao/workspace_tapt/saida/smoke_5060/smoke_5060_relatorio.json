@@ -1,7 +1,7 @@
 {
   "gerado_em": "2026-12-03T13:14:13Z",
-  "modelo": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/workspace_tapt_l40/modelo_base",
-  "dataset": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/workspace_tapt_l40/dataset",
+  "modelo": "$TCC_DEPOSITO/m4_tapt/tapt_classificacao/modelo_base",
+  "dataset": "$TCC_DEPOSITO/m4_tapt/tapt_classificacao/dataset",
   "limite_janelas": 128,
   "janelas_treino_totais": 47538,
   "tokens_uteis_treino_epoca": 13958001,

@@ -10,9 +10,9 @@ e persiste em formato binário `np.memmap` (`.bin` + `.len` + `.meta.json`) ou `
 Exemplo (passe integral no Neuron — SLM causal 2048 tokens):
     python3 novos_experimentos/base_comum/dataset_creator/dataset_creator_causal.py \
       --tokenizador <CAMINHO_OU_ID_TOKENIZADOR_SLM> \
-      --pasta-profiling /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpus_dapt/corpus_deduplicado \
-      --origem-jsons /datasets/dados_experimentos/json_deduplicado \
-      --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/buckets_causal_2k \
+      --pasta-profiling $TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt/corpus_deduplicado \
+      --origem-jsons $TCC_ACERVO/json_deduplicado \
+      --saida $TCC_DEPOSITO/m2_dataset/dataset_creator/buckets_causal_2k \
       --num-documentos 0 --fase dapt --organizacao mista_adaptativa \
       --num-buckets 8 --max-length 2048 --tolerancia-sobra 0.12 --confirmar
 """

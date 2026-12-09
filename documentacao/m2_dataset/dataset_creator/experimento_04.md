@@ -29,10 +29,10 @@ FT e RL continuam parados. O segmentado não traz rótulo nem par de preferênci
 
 ```bash
 python3 novos_experimentos/base_comum/dataset_creator/05_montar_dataset.py \
-  --perfil /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpus_dapt/corpus_deduplicado/profiling_corpus.jsonl \
-  --classes /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpus_dapt/corpus_deduplicado/perfil_classes.json \
+  --perfil $TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt/corpus_deduplicado/profiling_corpus.jsonl \
+  --classes $TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt/corpus_deduplicado/perfil_classes.json \
   --origem /datasets/dados_experimentos/segmentados/json \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator \
+  --saida $TCC_DEPOSITO/m2_dataset/dataset_creator \
   --fase dapt --proposito mlm --tamanho 150000 --seed 42 --confirmar
 ```
 

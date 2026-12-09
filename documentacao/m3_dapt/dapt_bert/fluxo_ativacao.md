@@ -1,4 +1,4 @@
-> Registro original da ordem de execução no servidor `192.168.15.15`. Para rodar de forma autônoma, use [`COMO_RODAR.md`](../../../transf_experimentos/m3_dapt/dapt_bert/workspace/COMO_RODAR.md) do workspace.
+> Registro original da ordem de execução no servidor `192.168.15.15`. Para rodar de forma autônoma, use [`COMO_RODAR.md`](../../../experimentos/m3_dapt/dapt_bert/workspace/COMO_RODAR.md) do workspace.
 
 # Fluxo de ativação — dapt_bert
 
@@ -12,7 +12,7 @@ Confira o host antes de gravar peso:
 hostname -s
 nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
 python3 -c "import torch; print(torch.__version__, torch.cuda.is_available(), torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'sem cuda')"
-df -hT /volume/sdb1 /srv/refator/trabalho_tcc_deep/resumo_experimentos
+df -hT /volume/sdb1 $TCC_DEPOSITO
 ```
 
 O dataset precisa existir antes deste fluxo. Se `--conferir` disser que falta `receita_manifesto.json`, rode o passo 6 de `docs/experimentos/base_comum/dataset_creator/fluxo_ativacao.md` e volte aqui.
@@ -47,12 +47,12 @@ Um fator por passo. Este fluxo não gera o corpus.
 
 ```bash
 python3 novos_experimentos/base_comum/dapt_bert/treinar_dapt_bert.py \
-  --tokenizador /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/vocab_stjiris \
-  --tokenizador-base /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/tokenizadores/stj_iris/original \
-  --modelo /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/vocab_stjiris \
-  --dataset /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/cache_bert_mlm_dapt_adaptativa \
+  --tokenizador $TCC_DEPOSITO/m2_vocabulario/tokenizer/vocab_stjiris \
+  --tokenizador-base $TCC_DEPOSITO/m2_vocabulario/tokenizer/tokenizadores/stj_iris/original \
+  --modelo $TCC_DEPOSITO/m2_vocabulario/tokenizer/vocab_stjiris \
+  --dataset $TCC_DEPOSITO/m2_dataset/dataset_creator/cache_bert_mlm_dapt_adaptativa \
   --cache-checkpoint /volume/sdb1/checkpoints_tcc/dapt_bert \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dapt_bert/modelo_stj \
+  --saida $TCC_DEPOSITO/m3_dapt/dapt_bert/modelo_stj \
   --vocab-estendido --epocas 1 --batch 8 --accum 8 --workers 4 --conferir
 ```
 

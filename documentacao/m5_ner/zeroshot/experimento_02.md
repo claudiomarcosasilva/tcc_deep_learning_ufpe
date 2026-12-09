@@ -18,7 +18,7 @@ O teste menor tem `tokens` e `ner_tags`. O texto da inferência é a junção do
 ```bash
 python3 novos_experimentos/ner/zeroshot/02_zeroshot_legal_bert.py \
   --servidor neuron \
-  --entrada /srv/refator/trabalho_tcc_deep/dados_experimentos/ner/bioes_menor/base_test.jsonl \
+  --entrada $TCC_ACERVO/ner/bioes_menor/base_test.jsonl \
   --saida /volume/sdb1/checkpoints_tcc/ner10_zeroshot_legal \
   --limite 0 --executar
 ```

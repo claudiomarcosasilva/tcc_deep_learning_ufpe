@@ -1,20 +1,20 @@
-> Registro original da ordem de execução no servidor `192.168.15.15`. Para rodar de forma autônoma, use [`COMO_RODAR.md`](../../../transf_experimentos/m2_dataset/dataset_creator/workspace/COMO_RODAR.md) do workspace.
+> Registro original da ordem de execução no servidor `192.168.15.15`. Para rodar de forma autônoma, use [`COMO_RODAR.md`](../../../experimentos/m2_dataset/dataset_creator/workspace/COMO_RODAR.md) do workspace.
 
 # Fluxo de ativação — dataset_creator
 
 ## Ambiente
 
-Este fluxo não treina e não pede GPU. Antes de gravar, confira o checkout em `/srv/refator/trabalho_tcc_deep`, o espaço livre no depósito e a existência do perfil que o passo vai ler. Não liste `segmentados/json`. Não grave em `dados_experimentos/`, `/datasets` nem `/volume/sdb2`.
+Este fluxo não treina e não pede GPU. Antes de gravar, confira o checkout em `/srv/refator/tcc_deep_learning_ufpe`, o espaço livre no depósito e a existência do perfil que o passo vai ler. Não liste `segmentados/json`. Não grave em `dados_experimentos/`, `/datasets` nem `/volume/sdb2`.
 
 A varredura do acervo e a montagem acima de 20.000 documentos ficam no `192.168.15.15`. No Demiurgo cabe a sonda, com `--limite` até 20.000 ou com `profiling_corpus_mini.jsonl`.
 
 O perfil que os quatro corpora leram é:
 
-`/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpus_dapt/corpus_deduplicado/profiling_corpus.jsonl`
+`$TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt/corpus_deduplicado/profiling_corpus.jsonl`
 
 O depósito escrito pelo montador é:
 
-`/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/`
+`$TCC_DEPOSITO/m2_dataset/dataset_creator/`
 
 No fim de uma corrida que chame `gravar()`:
 
@@ -60,7 +60,7 @@ BC-17. Lê o jsonl do passo 1 em streaming. Não reabre `segmentados/json`. Não
 
 ```bash
 python3 novos_experimentos/base_comum/dataset_creator/03.1_profiling_corpus.py \
-  --entrada /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpus_dapt/profiling_corpus.jsonl
+  --entrada $TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt/profiling_corpus.jsonl
 ```
 
 | saída | janela |
@@ -78,7 +78,7 @@ O script `04_amostra_estratificada.py` mora neste experimento. O piloto é BC-04
 ```bash
 python3 novos_experimentos/base_comum/dataset_creator/04_amostra_estratificada.py \
   --origem /datasets/dados_experimentos/textos_limpos_total \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao \
+  --saida $TCC_DEPOSITO/m3_dapt/adaptacao \
   --limite 20000 --temperatura 2 --seed 42
 ```
 
@@ -90,10 +90,10 @@ BC-18. Não treina. Lê o profiling de `corpus_deduplicado` e abre cada JSON pel
 
 ```bash
 python3 novos_experimentos/base_comum/dataset_creator/05_montar_dataset.py \
-  --perfil /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpus_dapt/corpus_deduplicado/profiling_corpus.jsonl \
-  --classes /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpus_dapt/corpus_deduplicado/perfil_classes.json \
+  --perfil $TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt/corpus_deduplicado/profiling_corpus.jsonl \
+  --classes $TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt/corpus_deduplicado/perfil_classes.json \
   --origem /datasets/dados_experimentos/segmentados/json \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator \
+  --saida $TCC_DEPOSITO/m2_dataset/dataset_creator \
   --fase dapt --proposito mlm --tamanho 150000 --seed 42 --confirmar
 ```
 
@@ -115,9 +115,9 @@ O script `06_deduplicacao_tfidf_template.py` não chama `gravar()`. O retorno fo
 
 ```bash
 python3 novos_experimentos/base_comum/dataset_creator/06_deduplicacao_tfidf_template.py pipeline \
-  --profiling /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpus_dapt/corpus_1042000/profiling_corpus.jsonl \
+  --profiling $TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt/corpus_1042000/profiling_corpus.jsonl \
   --origem /datasets/dados_experimentos/segmentados/json \
-  --saida-base /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator \
+  --saida-base $TCC_DEPOSITO/m2_dataset/dataset_creator \
   --limiar 0.8 --tamanho-bloco 2000 --seed 42 --confirmar
 ```
 
@@ -141,10 +141,10 @@ Três scripts só escolhem a arquitetura e chamam o motor. Nenhum deles treina.
 
 ```bash
 python3 novos_experimentos/base_comum/dataset_creator/dataset_creator_bert_mlm.py \
-  --tokenizador /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/vocab_stjiris \
-  --pasta-profiling /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpus_dapt/corpus_deduplicado \
+  --tokenizador $TCC_DEPOSITO/m2_vocabulario/tokenizer/vocab_stjiris \
+  --pasta-profiling $TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt/corpus_deduplicado \
   --origem-jsons /datasets/dados_experimentos/json_deduplicado \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/cache_bert_mlm_dapt_adaptativa \
+  --saida $TCC_DEPOSITO/m2_dataset/dataset_creator/cache_bert_mlm_dapt_adaptativa \
   --num-documentos 0 --fase dapt --organizacao mista_adaptativa \
   --num-buckets 8 --max-length 512 --tolerancia-sobra 0.15 --confirmar
 ```
@@ -163,9 +163,9 @@ No Demiurgo o passe integral com origem em `/datasets` é recusado. A sonda usa 
 ```bash
 python3 novos_experimentos/base_comum/dataset_creator/dataset_creator_qwen_clm.py \
   --tokenizador maritaca-ai/S5-nano \
-  --pasta-profiling /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpus_dapt/corpus_deduplicado \
+  --pasta-profiling $TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt/corpus_deduplicado \
   --origem-jsons /datasets/dados_experimentos/json_deduplicado \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/buckets_s5_clm_4k \
+  --saida $TCC_DEPOSITO/m2_dataset/dataset_creator/buckets_s5_clm_4k \
   --num-documentos 0 --fase dapt --organizacao mista_adaptativa \
   --num-buckets 8 --max-length 4096 --packing doc_sentences --confirmar
 ```
@@ -183,9 +183,9 @@ python3 novos_experimentos/base_comum/dataset_creator/dataset_creator_qwen_clm.p
 ```bash
 python3 novos_experimentos/base_comum/dataset_creator/dataset_creator_causal.py \
   --tokenizador maritaca-ai/S5-nano \
-  --pasta-profiling /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpus_dapt/corpus_deduplicado \
+  --pasta-profiling $TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt/corpus_deduplicado \
   --origem-jsons /datasets/dados_experimentos/json_deduplicado \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/buckets_causal_2k \
+  --saida $TCC_DEPOSITO/m2_dataset/dataset_creator/buckets_causal_2k \
   --num-documentos 0 --fase dapt --organizacao mista_adaptativa \
   --num-buckets 8 --max-length 2048 --tolerancia-sobra 0.12 --confirmar
 ```

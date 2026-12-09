@@ -18,5 +18,5 @@ A estimativa de tokens do jsonl de profiling usa 1,35 por palavra de `split()`. 
 
 ```bash
 python3 novos_experimentos/base_comum/dataset_creator/03.1_profiling_corpus.py \
-  --entrada /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpus_dapt/profiling_corpus.jsonl
+  --entrada $TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt/profiling_corpus.jsonl
 ```

@@ -1,6 +1,6 @@
 # Resultados
 
-Confronto das expectativas (`expectativas.md`) com os retornos reais: jsonl do protocolo e JSON de resultado de cada variante treinada/avaliada, ambos em `transf_estatisticas`. Onde há várias variantes, cada uma tem a sua linha.
+Confronto das expectativas (`expectativas.md`) com os retornos reais: jsonl do protocolo e JSON de resultado de cada variante treinada/avaliada, ambos em `estatisticas`. Onde há várias variantes, cada uma tem a sua linha.
 
 Contagem: 7 alcançada, 7 registrada.
 
@@ -25,11 +25,11 @@ Contagem: 7 alcançada, 7 registrada.
 
 ## Arquivos de resultado
 
-- [`bioes_buckets/bertimbau_large/receita_manifesto.json`](../../../transf_estatisticas/m5_ner/dataset_bioes_cnj20/bioes_buckets/bertimbau_large/receita_manifesto.json)
-- [`bioes_buckets/stjiris/receita_manifesto.json`](../../../transf_estatisticas/m5_ner/dataset_bioes_cnj20/bioes_buckets/stjiris/receita_manifesto.json)
-- [`bioes_buckets/stjiris_desotimizado/receita_manifesto.json`](../../../transf_estatisticas/m5_ner/dataset_bioes_cnj20/bioes_buckets/stjiris_desotimizado/receita_manifesto.json)
-- [`bioes_cnj20/manifesto_bioes_cnj20.json`](../../../transf_estatisticas/m5_ner/dataset_bioes_cnj20/bioes_cnj20/manifesto_bioes_cnj20.json)
+- [`bioes_buckets/bertimbau_large/receita_manifesto.json`](../../../estatisticas/m5_ner/dataset_bioes_cnj20/bioes_buckets/bertimbau_large/receita_manifesto.json)
+- [`bioes_buckets/stjiris/receita_manifesto.json`](../../../estatisticas/m5_ner/dataset_bioes_cnj20/bioes_buckets/stjiris/receita_manifesto.json)
+- [`bioes_buckets/stjiris_desotimizado/receita_manifesto.json`](../../../estatisticas/m5_ner/dataset_bioes_cnj20/bioes_buckets/stjiris_desotimizado/receita_manifesto.json)
+- [`bioes_cnj20/manifesto_bioes_cnj20.json`](../../../estatisticas/m5_ner/dataset_bioes_cnj20/bioes_cnj20/manifesto_bioes_cnj20.json)
 
 ## Reprodução
 
-Código autônomo: [`transf_experimentos/m5_ner/dataset_bioes_cnj20/workspace/COMO_RODAR.md`](../../../transf_experimentos/m5_ner/dataset_bioes_cnj20/workspace/COMO_RODAR.md).
+Código autônomo: [`experimentos/m5_ner/dataset_bioes_cnj20/workspace/COMO_RODAR.md`](../../../experimentos/m5_ner/dataset_bioes_cnj20/workspace/COMO_RODAR.md).

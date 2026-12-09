@@ -7,6 +7,6 @@
   "min_contagem": 20,
   "exige_confirmar": true,
   "modelo": "stjiris/bert-large-portuguese-cased-legal-mlm",
-  "candidatos": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/corpus_secoes/bert-large-portuguese-cased-legal-mlm_diff.json",
-  "saida": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/vocab_stjiris"
+  "candidatos": "$TCC_DEPOSITO/m2_vocabulario/tokenizer/corpus_secoes/bert-large-portuguese-cased-legal-mlm_diff.json",
+  "saida": "$TCC_DEPOSITO/m2_vocabulario/tokenizer/vocab_stjiris"
 }

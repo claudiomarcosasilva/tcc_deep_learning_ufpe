@@ -8,6 +8,33 @@ para `scp`, `rsync`, `tar` e `runcrate cp`.
 
 from __future__ import annotations
 
+
+def _ligar_tcc():
+    import sys
+    from pathlib import Path as _Path
+    for pai in _Path(__file__).resolve().parents:
+        host = pai / "scripts_experimentos" / "_comum" / "hosts.py"
+        if host.is_file():
+            raiz = str(pai / "scripts_experimentos")
+            if raiz not in sys.path:
+                sys.path.insert(0, raiz)
+            from _comum.hosts import acervo as _acervo, adiado as _adiado, deposito as _deposito
+            return _acervo, _deposito, _adiado
+    raise SystemExit("Defina a variável TCC_ACERVO.")
+
+
+def acervo(*partes):
+    return _ligar_tcc()[0](*partes)
+
+
+def deposito(*partes):
+    return _ligar_tcc()[1](*partes)
+
+
+def adiado(fabrica):
+    return _ligar_tcc()[2](fabrica)
+
+
 import argparse
 import os
 import shutil
@@ -17,9 +44,9 @@ from pathlib import Path
 _AQUI = Path(__file__).resolve().parent
 REPO = _AQUI.parent.parent.parent
 
-ORIGEM_MODELO_PADRAO = REPO / "resumo_experimentos" / "base_comum" / "dapt_bert" / "modelo_stj"
-ORIGEM_DATASET_PADRAO = REPO / "resumo_experimentos" / "classificacao" / "tapt_stj_mlm"
-DESTINO_PADRAO = REPO / "resumo_experimentos" / "classificacao" / "workspace_tapt_l40"
+ORIGEM_MODELO_PADRAO = adiado(lambda: deposito('m3_dapt', 'dapt_bert', 'modelo_stj'))
+ORIGEM_DATASET_PADRAO = adiado(lambda: deposito('m4_tapt', 'tapt_classificacao'))
+DESTINO_PADRAO = adiado(lambda: deposito('m4_tapt', 'tapt_classificacao'))
 NUCLEO_ORIGEM = REPO / "novos_experimentos" / "base_comum" / "dapt_bert" / "nucleo.py"
 
 ARQUIVOS_MODELO = (

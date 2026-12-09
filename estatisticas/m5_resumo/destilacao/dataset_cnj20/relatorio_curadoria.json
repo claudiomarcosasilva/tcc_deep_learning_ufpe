@@ -2,8 +2,8 @@
   "criado_em_utc": "2026-12-04T18:21:20.062989+00:00",
   "modo": "confirmar",
   "entradas": {
-    "resumos": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/resumo/resumo_maior",
-    "segmentados": "/srv/refator/trabalho_tcc_deep/dados_experimentos/segmentados/json",
+    "resumos": "$TCC_DEPOSITO/m5_resumo/destilacao/resumo_maior",
+    "segmentados": "$TCC_ACERVO/segmentados/json",
     "total_arquivos_resumos": 107183,
     "arquivos_processados": 107183,
     "limite_sonda": 0

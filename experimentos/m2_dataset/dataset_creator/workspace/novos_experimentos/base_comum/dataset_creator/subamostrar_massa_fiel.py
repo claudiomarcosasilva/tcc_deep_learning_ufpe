@@ -59,15 +59,38 @@ except ImportError:
             fh.write(json.dumps(registro, ensure_ascii=False) + "\n")
 
 
-PERFIL_DIR_PADRAO = REPO / "resumo_experimentos" / "base_comum" / "adaptacao" / "corpus_dapt"
-CORPUS_DEDUP_PADRAO = PERFIL_DIR_PADRAO / "corpus_deduplicado"
-CORPUS_FONTE_DEDUP_PADRAO = (
-    REPO / "resumo_experimentos" / "base_comum" / "dataset_creator" / "dapt_mlm_455953" / "corpus.jsonl"
-)
-TEXTOS_LIMPOS_PADRAO = REPO / "dados_experimentos" / "textos_limpos_total"
-POSICOES_PADRAO = REPO / "dados_experimentos" / "segmentados" / "posicoes"
-DEPOSITO_PADRAO = REPO / "resumo_experimentos" / "base_comum" / "dataset_creator"
 SUMARIOS_PADRAO = REPO / "docs" / "relatorio_entrega_final" / "tratamento_dados" / "sumarios"
+
+
+def _hosts():
+    import sys
+
+    raiz = str(REPO / "scripts_experimentos")
+    if raiz not in sys.path:
+        sys.path.insert(0, raiz)
+    from _comum.hosts import acervo, deposito, deposito_workspace
+
+    return acervo, deposito, deposito_workspace
+
+
+def corpus_dedup_padrao() -> Path:
+    _, deposito, _ = _hosts()
+    return deposito("m3_dapt", "adaptacao", "corpus_dapt", "corpus_deduplicado")
+
+
+def corpus_fonte_padrao() -> Path:
+    _, deposito, _ = _hosts()
+    return deposito("m2_dataset", "dataset_creator", "dapt_mlm_455953", "corpus.jsonl")
+
+
+def perfil_dir_padrao() -> Path:
+    _, deposito, _ = _hosts()
+    return deposito("m3_dapt", "adaptacao", "corpus_dapt")
+
+
+def deposito_dataset() -> Path:
+    _, deposito, _ = _hosts()
+    return deposito("m2_dataset", "dataset_creator")
 
 PESO_COMPRIMENTO = 0.45
 PESO_GUIRAUD = 0.40
@@ -1743,9 +1766,31 @@ def _resumir_improved_de_dicts(nome: str, perfil: dict[str, Any], bert: dict[str
 # CLI
 # ---------------------------------------------------------------------------
 
+def _preencher_subamostra(args: argparse.Namespace) -> None:
+    acervo, _, deposito_workspace = _hosts()
+    origem_explicita = args.origem is not None
+    if args.deposito is None:
+        args.deposito = corpus_dedup_padrao()
+    if args.perfil is None:
+        args.perfil = args.deposito / "profiling_corpus.jsonl"
+    if args.classes is None:
+        args.classes = args.deposito / "perfil_classes.json"
+    if args.bert_profiling is None:
+        args.bert_profiling = args.deposito / "bert_profiling.json"
+    if args.saida is None:
+        args.saida = deposito_workspace(Path(__file__))
+    if args.textos_limpos is None and not args.sem_corpus_fonte_padrao and args.corpus_fonte is None and not origem_explicita:
+        candidato = corpus_fonte_padrao()
+        if candidato.is_file():
+            args.corpus_fonte = candidato
+    if args.origem is None:
+        args.origem = acervo("segmentados", "json")
+
+
 def _cmd_subamostrar(args: argparse.Namespace) -> None:
     if args.tamanho <= 0:
         raise SystemExit("--tamanho deve ser positivo.")
+    _preencher_subamostra(args)
     validar_seguranca(
         perfil_path=args.perfil,
         saida_path=args.saida,
@@ -1758,8 +1803,8 @@ def _cmd_subamostrar(args: argparse.Namespace) -> None:
     corpus_fonte = None
     if args.textos_limpos is None and not args.sem_corpus_fonte_padrao:
         corpus_fonte = args.corpus_fonte
-        if corpus_fonte is None and args.origem is None and CORPUS_FONTE_DEDUP_PADRAO.is_file():
-            corpus_fonte = CORPUS_FONTE_DEDUP_PADRAO
+        if corpus_fonte is None and args.corpus_fonte is not None:
+            corpus_fonte = args.corpus_fonte
 
     pasta_ref = args.pasta_origem_referencia
     if pasta_ref is None and args.perfil.parent.is_dir():
@@ -1792,6 +1837,8 @@ def _cmd_subamostrar(args: argparse.Namespace) -> None:
 
 
 def _cmd_comparar(args: argparse.Namespace) -> None:
+    if args.raiz is None:
+        args.raiz = perfil_dir_padrao()
     raiz = args.raiz.resolve()
     mapa_massas: dict[str, Path] = {nome: raiz / nome for nome in MASSAS_PADRAO}
     for espec in args.massa or []:
@@ -1839,6 +1886,10 @@ def _cmd_sumarizar_jsonl(args: argparse.Namespace) -> None:
 
 
 def _cmd_auditar_buckets(args: argparse.Namespace) -> None:
+    if args.buckets is None:
+        args.buckets = deposito_dataset() / "buckets_stj_mlm_adaptativo" / "indices" / "buckets_treino"
+    if args.referencia_perfil is None:
+        args.referencia_perfil = corpus_dedup_padrao() / "perfil_classes.json"
     if em_demiurgo() and not args.limite and not args.confirmar and not str(args.buckets).startswith("/tmp"):
         raise SystemExit("No Demiurgo use --limite 5000 ou --confirmar (ou rode no Neuron).")
     ref_fatias = None
@@ -1858,23 +1909,29 @@ def construir_parser() -> argparse.ArgumentParser:
     # 1. subamostrar
     s = sub.add_parser("subamostrar", help="Cria subamostra fiel + perfis + comparação de agregados")
     s.add_argument("--tamanho", type=int, required=True, help="Tamanho alvo da subamostra (ex.: 250000)")
-    s.add_argument("--saida", type=Path, required=True, help="Pasta destino (ex.: .../dapt_mlm_250000)")
+    s.add_argument("--saida", type=Path, default=None, help="Padrão: $TCC_DEPOSITO/m2_dataset/dataset_creator")
+    s.add_argument(
+        "--deposito",
+        type=Path,
+        default=None,
+        help="Profiling de m3_dapt/adaptacao. Padrão: $TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt/corpus_deduplicado.",
+    )
     s.add_argument(
         "--perfil",
         type=Path,
-        default=CORPUS_DEDUP_PADRAO / "profiling_corpus.jsonl",
+        default=None,
         help="profiling_corpus.jsonl de origem",
     )
     s.add_argument(
         "--classes",
         type=Path,
-        default=CORPUS_DEDUP_PADRAO / "perfil_classes.json",
+        default=None,
         help="perfil_classes.json da massa de origem",
     )
     s.add_argument(
         "--bert-profiling",
         type=Path,
-        default=CORPUS_DEDUP_PADRAO / "bert_profiling.json",
+        default=None,
         help="bert_profiling.json da massa de origem",
     )
     s.add_argument(
@@ -1899,7 +1956,7 @@ def construir_parser() -> argparse.ArgumentParser:
         "--origem",
         type=Path,
         default=None,
-        help="Pasta de JSONs segmentados (ex.: /datasets/dados_experimentos/segmentados/json)",
+        help="Pasta de JSONs segmentados. Padrão: $TCC_ACERVO/segmentados/json.",
     )
     s.add_argument("--sem-corpus-fonte-padrao", action="store_true")
     s.add_argument("--sem-corpus", action="store_true", help="Não grava corpus.jsonl (grava só perfis e JSONs)")
@@ -1930,7 +1987,7 @@ def construir_parser() -> argparse.ArgumentParser:
 
     # 2. comparar
     c = sub.add_parser("comparar", help="Gera comparacao_agregados.json e comparacao_agregados_improved.json")
-    c.add_argument("--raiz", type=Path, default=PERFIL_DIR_PADRAO)
+    c.add_argument("--raiz", type=Path, default=None, help="Padrão: $TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt")
     c.add_argument("--saida-dir", type=Path, default=SUMARIOS_PADRAO)
     c.add_argument("--massa", action="append", help="Massa extra ou substituta no formato nome=/caminho")
     c.add_argument("--par", action="append", help="Par extra de projeção no formato origem:destino")
@@ -1946,12 +2003,8 @@ def construir_parser() -> argparse.ArgumentParser:
 
     # 4. auditar-buckets
     ab = sub.add_parser("auditar-buckets", help="Audita distribuição dos bucket_*.jsonl")
-    ab.add_argument(
-        "--buckets",
-        type=Path,
-        default=DEPOSITO_PADRAO / "buckets_stj_mlm_adaptativo" / "indices" / "buckets_treino",
-    )
-    ab.add_argument("--referencia-perfil", type=Path, default=CORPUS_DEDUP_PADRAO / "perfil_classes.json")
+    ab.add_argument("--buckets", type=Path, default=None)
+    ab.add_argument("--referencia-perfil", type=Path, default=None)
     ab.add_argument("--saida", type=Path, default=SUMARIOS_PADRAO / "buckets_treino.json")
     ab.add_argument("--limite", type=int, default=0)
     ab.add_argument("--confirmar", action="store_true")

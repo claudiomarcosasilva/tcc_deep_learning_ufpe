@@ -1,6 +1,8 @@
-# transf_doc
+# documentacao
 
-Documentação curada dos experimentos do TCC, organizada como `transf_estatisticas` (`<fase>/<experimento>/`).
+Documentação curada dos experimentos do TCC, na mesma árvore `<fase>/<experimento>/` de `estatisticas/` e `experimentos/`.
+
+A leitura do texto fica em `TCC_ACERVO` (no Neuron, `/datasets/dados_experimentos`). A gravação fica em `TCC_DEPOSITO/<fase>/<experimento>/` (no Neuron, `/volume/sdb1/tcc` ou `/resumo_experimentos`). As figuras não são copiadas: o link aponta para o PNG em `estatisticas/`.
 
 - [`CONSOLIDADO.md`](CONSOLIDADO.md): situação de cada experimento, o que foi descartado e por quê.
 - [`00_framework.md`](00_framework.md): protocolo (objetivo → expectativas → fluxo → pontos → métricas/resultados/resumo).
@@ -18,4 +20,4 @@ Documentação curada dos experimentos do TCC, organizada como `transf_estatisti
 | M6 — Orquestração | [`m6_orquestracao/README.md`](m6_orquestracao/README.md) |
 | Transversal | [`transversal/README.md`](transversal/README.md) |
 
-Cada experimento mantém `objetivo.md`, `expectativas.md`, `fluxo_ativacao.md`, `experimento_NN.md` (só os pontos executados), `resumo.md` e os regenerados `metricas.md` e `resultados.md`. As figuras não são duplicadas: os links apontam para os PNG de `transf_estatisticas`.
+Cada experimento mantém `objetivo.md`, `expectativas.md`, `fluxo_ativacao.md`, `experimento_NN.md` (só os pontos executados), `resumo.md` e os regenerados `metricas.md` e `resultados.md`. As figuras não são duplicadas: os links apontam para os PNG de `estatisticas`.

@@ -85,21 +85,44 @@ except ImportError:
             fh.write(json.dumps(registro, ensure_ascii=False) + "\n")
 
 
-RESUMO_DIR = REPO / "resumo_experimentos"
-BUCKETS_RAIZ = RESUMO_DIR / "classificacao" / "tipo_fino" / "cls_buckets"
-PERFIL_JSON_PADRAO = (
-    RESUMO_DIR
-    / "classificacao"
-    / "tipo_fino"
-    / "perfil_etiquetas"
-    / "perfil_etiquetas_finetuning.json"
+def _ligar_tcc():
+    import sys
+
+    for pai in Path(__file__).resolve().parents:
+        host = pai / "scripts_experimentos" / "_comum" / "hosts.py"
+        if host.is_file():
+            raiz = str(pai / "scripts_experimentos")
+            if raiz not in sys.path:
+                sys.path.insert(0, raiz)
+            from _comum.hosts import adiado as _adiado, deposito as _deposito
+
+            return _deposito, _adiado
+    raise SystemExit("Defina a variável TCC_DEPOSITO.")
+
+
+def deposito(*partes):
+    return _ligar_tcc()[0](*partes)
+
+
+def adiado(fabrica):
+    return _ligar_tcc()[1](fabrica)
+
+
+BUCKETS_RAIZ = adiado(lambda: deposito("m5_classificacao", "tipo_fino", "cls_buckets"))
+PERFIL_JSON_PADRAO = adiado(
+    lambda: deposito(
+        "m5_classificacao",
+        "tipo_fino",
+        "perfil_etiquetas",
+        "perfil_etiquetas_finetuning.json",
+    )
 )
 
 PRESETS_MODELO: dict[str, Path] = {
-    "stjiris_tapt": RESUMO_DIR / "classificacao" / "workspace_tapt_l40" / "saida" / "modelo_tapt_stj",
-    "stjiris_dapt": RESUMO_DIR / "base_comum" / "dapt_bert" / "modelo_stj",
-    "stjiris_desotimizado": RESUMO_DIR / "base_comum" / "dapt_bert" / "modelo_stj_desotimizado",
-    "bertimbau_dapt": RESUMO_DIR / "base_comum" / "dapt_bert" / "modelo_bert",
+    "stjiris_tapt": adiado(lambda: deposito("m4_tapt", "tapt_classificacao", "saida", "modelo_tapt_stj")),
+    "stjiris_dapt": adiado(lambda: deposito("m3_dapt", "dapt_bert", "modelo_stj")),
+    "stjiris_desotimizado": adiado(lambda: deposito("m3_dapt", "dapt_bert", "modelo_stj_desotimizado")),
+    "bertimbau_dapt": adiado(lambda: deposito("m3_dapt", "dapt_bert", "modelo_bert")),
 }
 
 ESTRATEGIAS_SCHEDULE = (
@@ -1302,7 +1325,7 @@ def executar_treino_ou_smoke(args: argparse.Namespace) -> int:
         m_reg = (avaliacao_teste or melhor_metricas_val).get("globais") or {}
         m_ined = ((avaliacao_teste or melhor_metricas_val).get("por_md5") or {}).get("md5_inedito") or {}
         gravar(
-            RESUMO_DIR / "classificacao" / "tipo_fino",
+            deposito("m5_classificacao", "tipo_fino"),
             {
                 "ponto": f"{nome_modelo}_{args.schedule}_{'smoke' if eh_smoke else 'full'}",
                 "registrado_em": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -1507,7 +1530,8 @@ def construir_parser() -> argparse.ArgumentParser:
     p.add_argument(
         "--saida",
         type=Path,
-        default=RESUMO_DIR / "classificacao" / "tipo_fino" / "execucao_padrao",
+        default=None,
+        help="Padrão: $TCC_DEPOSITO/m5_classificacao/tipo_fino/execucao_padrao",
     )
     p.add_argument("--visao", type=int, choices=(60, 57), default=60)
     p.add_argument("--schedule", choices=ESTRATEGIAS_SCHEDULE, default="curriculo_ppl_suave")
@@ -1578,6 +1602,8 @@ def construir_parser() -> argparse.ArgumentParser:
 
 def main() -> int:
     args = construir_parser().parse_args()
+    if args.saida is None:
+        args.saida = deposito("m5_classificacao", "tipo_fino", "execucao_padrao")
     if args.comparar_raiz is not None or args.comparar is not None:
         return executar_comparacao(args)
     if args.conferir:

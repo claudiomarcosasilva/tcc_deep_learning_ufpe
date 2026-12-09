@@ -2,7 +2,7 @@
 
 | experimento | arquivos | MB | workspace do código |
 |---|---:|---:|---|
-| `dataset_creator/` | 19 | 0.25 | `transf_experimentos/m2_dataset/dataset_creator/workspace` |
+| `dataset_creator/` | 19 | 0.25 | `experimentos/m2_dataset/dataset_creator/workspace` |
 
 ## dataset_creator
 

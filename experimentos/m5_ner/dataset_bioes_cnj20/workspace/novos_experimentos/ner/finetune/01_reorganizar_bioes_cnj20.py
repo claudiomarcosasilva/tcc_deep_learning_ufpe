@@ -42,26 +42,16 @@ if str(_BASE_COMUM) not in sys.path:
 
 from protocolo import REPO, em_demiurgo  # noqa: E402
 
-ORIGEM_PADRAO = REPO / "dados_experimentos" / "ner" / "bioes"
-PROFILING_DEDUP_PADRAO = (
-    REPO
-    / "resumo_experimentos"
-    / "base_comum"
-    / "adaptacao"
-    / "corpus_dapt"
-    / "corpus_deduplicado"
-    / "profiling_corpus.jsonl"
-)
-PROFILING_TOTAL_PADRAO = (
-    REPO
-    / "resumo_experimentos"
-    / "base_comum"
-    / "adaptacao"
-    / "corpus_dapt"
-    / "corpus_total"
-    / "profiling_corpus.jsonl"
-)
-SAIDA_PADRAO = REPO / "resumo_experimentos" / "ner" / "bioes_cnj20"
+
+def _hosts():
+    import sys
+
+    raiz = str(REPO / "scripts_experimentos")
+    if raiz not in sys.path:
+        sys.path.insert(0, raiz)
+    from _comum.hosts import acervo, deposito, deposito_workspace
+
+    return acervo, deposito, deposito_workspace
 
 ENTIDADES_RARAS = frozenset({"VALOR_CAUSA", "ORGAO_JULGADOR", "TERCEIRO", "PRAZO"})
 FAIXAS_CURRICULUM = ("facil", "intermediario", "dificil")
@@ -885,17 +875,23 @@ def construir_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(
         description="Reorganiza e balanceia BIOES de NER por CNJ-20 com exportação de IDs livres."
     )
-    p.add_argument("--origem", type=Path, default=ORIGEM_PADRAO, help="Pasta ner/bioes ou ner/bioes_menor")
+    p.add_argument("--origem", type=Path, default=None, help="Padrão: $TCC_ACERVO/ner/bioes")
     p.add_argument(
         "--fonte",
         choices=("auto", "segregados", "raiz"),
         default="auto",
         help="Ler de segregados/*.jsonl ou {train,validation,test}.jsonl",
     )
-    p.add_argument("--profiling-dedup", type=Path, default=PROFILING_DEDUP_PADRAO)
-    p.add_argument("--profiling-total", type=Path, default=PROFILING_TOTAL_PADRAO)
+    p.add_argument(
+        "--deposito",
+        type=Path,
+        default=None,
+        help="Pasta corpus_dapt de m3_dapt/adaptacao. Padrão: $TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt.",
+    )
+    p.add_argument("--profiling-dedup", type=Path, default=None)
+    p.add_argument("--profiling-total", type=Path, default=None)
     p.add_argument("--sem-profiling-total", action="store_true", help="Não ler profiling de corpus_total")
-    p.add_argument("--saida", type=Path, default=SAIDA_PADRAO)
+    p.add_argument("--saida", type=Path, default=None, help="Padrão: $TCC_DEPOSITO/<fase>/<experimento>")
 
     p.add_argument("--frac-train", type=float, default=0.80)
     p.add_argument("--frac-val", type=float, default=0.10)
@@ -934,6 +930,17 @@ def construir_parser() -> argparse.ArgumentParser:
 def main() -> None:
     t0 = time.monotonic()
     args = construir_parser().parse_args()
+    acervo, deposito, deposito_workspace = _hosts()
+    if args.origem is None:
+        args.origem = acervo("ner", "bioes")
+    if args.deposito is None:
+        args.deposito = deposito("m3_dapt", "adaptacao", "corpus_dapt")
+    if args.profiling_dedup is None:
+        args.profiling_dedup = args.deposito / "corpus_deduplicado" / "profiling_corpus.jsonl"
+    if args.profiling_total is None:
+        args.profiling_total = args.deposito / "corpus_total" / "profiling_corpus.jsonl"
+    if args.saida is None:
+        args.saida = deposito_workspace(Path(__file__))
     origem = args.origem.resolve()
     saida = args.saida.resolve()
 

@@ -879,7 +879,7 @@ def construir_parser() -> argparse.ArgumentParser:
     p.add_argument("--fundir-modelo", action="store_true")
 
     p.add_argument("--modelo", default="maritaca-ai/S5-nano")
-    p.add_argument("--dataset", type=Path, default=Path("/workspace/dataset_cnj20"))
+    p.add_argument("--dataset", type=Path, default=None, help="Padrão: $TCC_DEPOSITO/m5_resumo/destilacao/dataset_cnj20")
     p.add_argument("--saida", type=Path, required=True)
     p.add_argument("--adaptador", type=Path, default=None)
 
@@ -931,6 +931,19 @@ def construir_parser() -> argparse.ArgumentParser:
 
 def main() -> None:
     args = construir_parser().parse_args()
+    if args.dataset is None:
+        import sys
+        for pai in Path(__file__).resolve().parents:
+            host = pai / "scripts_experimentos" / "_comum" / "hosts.py"
+            if host.is_file():
+                raiz = str(pai / "scripts_experimentos")
+                if raiz not in sys.path:
+                    sys.path.insert(0, raiz)
+                from _comum.hosts import deposito
+                args.dataset = deposito("m5_resumo", "destilacao", "dataset_cnj20")
+                break
+        else:
+            raise SystemExit("Defina a variável TCC_DEPOSITO.")
     if args.conferir:
         conferir(args)
         return

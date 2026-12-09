@@ -37,6 +37,33 @@ Exemplos (em qualquer servidor):
 
 from __future__ import annotations
 
+
+def _ligar_tcc():
+    import sys
+    from pathlib import Path as _Path
+    for pai in _Path(__file__).resolve().parents:
+        host = pai / "scripts_experimentos" / "_comum" / "hosts.py"
+        if host.is_file():
+            raiz = str(pai / "scripts_experimentos")
+            if raiz not in sys.path:
+                sys.path.insert(0, raiz)
+            from _comum.hosts import acervo as _acervo, adiado as _adiado, deposito as _deposito
+            return _acervo, _deposito, _adiado
+    raise SystemExit("Defina a variável TCC_ACERVO.")
+
+
+def acervo(*partes):
+    return _ligar_tcc()[0](*partes)
+
+
+def deposito(*partes):
+    return _ligar_tcc()[1](*partes)
+
+
+def adiado(fabrica):
+    return _ligar_tcc()[2](fabrica)
+
+
 import argparse
 import bisect
 import gc
@@ -97,20 +124,20 @@ except ImportError:
 
 
 MODELO_BERT_PADRAO = (
-    REPO / "resumo_experimentos" / "base_comum" / "dapt_bert" / "modelo_bert"
+    adiado(lambda: deposito('m3_dapt', 'dapt_bert', 'modelo_bert'))
 )
 MODELO_STJ_PADRAO = (
-    REPO / "resumo_experimentos" / "base_comum" / "dapt_bert" / "modelo_stj"
+    adiado(lambda: deposito('m3_dapt', 'dapt_bert', 'modelo_stj'))
 )
 MODELO_STJ_DESOTIMIZADO_PADRAO = (
-    REPO / "resumo_experimentos" / "base_comum" / "dapt_bert" / "modelo_stj_desotimizado"
+    adiado(lambda: deposito('m3_dapt', 'dapt_bert', 'modelo_stj_desotimizado'))
 )
 PRESETS_MODELO: dict[str, Path] = {
     "bertimbau_large": MODELO_BERT_PADRAO,
     "stjiris": MODELO_STJ_PADRAO,
     "stjiris_desotimizado": MODELO_STJ_DESOTIMIZADO_PADRAO,
 }
-DADOS_CNJ20_PADRAO = REPO / "resumo_experimentos" / "ner" / "bioes_cnj20"
+DADOS_CNJ20_PADRAO = adiado(lambda: deposito('m5_ner', 'bioes_cnj20'))
 FOCO_CAUDA = ("POLO_ATIVO", "ADVOGADO", "MAGISTRADO")
 ROTULOS_RAROS_TCC = ("VALOR_CAUSA", "ORGAO_JULGADOR", "TERCEIRO", "PRAZO")
 
@@ -2284,7 +2311,7 @@ def construir_parser() -> argparse.ArgumentParser:
         default=None,
         help="Split usado com --avaliar --buckets sem precisar informar --arquivo-eval",
     )
-    p.add_argument("--saida", type=Path, default=Path("./saida_ner_bioes"))
+    p.add_argument("--saida", type=Path, default=None, help="Padrão: $TCC_DEPOSITO/m5_ner/finetune")
 
     p.add_argument("--nome-experimento", type=str, default=None, help="Nome descritivo salvo na telemetria JSON")
     p.add_argument("--notas", type=str, default="", help="Notas livres registradas no JSON de telemetria")
@@ -2324,6 +2351,19 @@ def construir_parser() -> argparse.ArgumentParser:
 
 
 def _resolver_defaults(args: argparse.Namespace) -> argparse.Namespace:
+    if args.saida is None:
+        import sys
+        for pai in Path(__file__).resolve().parents:
+            host = pai / "scripts_experimentos" / "_comum" / "hosts.py"
+            if host.is_file():
+                raiz = str(pai / "scripts_experimentos")
+                if raiz not in sys.path:
+                    sys.path.insert(0, raiz)
+                from _comum.hosts import deposito
+                args.saida = deposito("m5_ner", "finetune")
+                break
+        else:
+            raise SystemExit("Defina a variável TCC_DEPOSITO.")
     if args.modelo is None:
         if NO_REPOSITORIO_TCC and MODELO_BERT_PADRAO.is_dir():
             args.modelo = str(MODELO_BERT_PADRAO)

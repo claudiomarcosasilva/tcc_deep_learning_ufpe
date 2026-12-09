@@ -17,8 +17,8 @@ Se `--saida` já tem `tokenizer.json` cobrindo os termos, o script para e não r
 ```bash
 python3 novos_experimentos/base_comum/tokenizer/03_estender_vocabulario.py \
   --modelo neuralmind/bert-base-portuguese-cased \
-  --candidatos /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/corpus_secoes/bert-base-portuguese-cased_diff.json \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/vocab_bertimbau \
+  --candidatos $TCC_DEPOSITO/m2_vocabulario/tokenizer/corpus_secoes/bert-base-portuguese-cased_diff.json \
+  --saida $TCC_DEPOSITO/m2_vocabulario/tokenizer/vocab_bertimbau \
   --confirmar --executar
 ```
 

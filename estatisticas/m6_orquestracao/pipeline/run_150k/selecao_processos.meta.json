@@ -1,6 +1,6 @@
 {
   "criado_em_utc": "2026-12-07T11:46:06.030098+00:00",
-  "textos_dir": "/srv/refator/trabalho_tcc_deep/dados_experimentos/textos_limpos_total",
+  "textos_dir": "$TCC_ACERVO/textos_limpos_total",
   "arquivos_varridos": 1042907,
   "descartados_min_bytes": 3,
   "descartados_sem_cnj20": 0,

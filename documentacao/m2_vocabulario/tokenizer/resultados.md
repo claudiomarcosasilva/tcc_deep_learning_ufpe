@@ -1,6 +1,6 @@
 # Resultados
 
-Confronto das expectativas (`expectativas.md`) com os retornos reais: jsonl do protocolo e JSON de resultado de cada variante treinada/avaliada, ambos em `transf_estatisticas`. Onde há várias variantes, cada uma tem a sua linha.
+Confronto das expectativas (`expectativas.md`) com os retornos reais: jsonl do protocolo e JSON de resultado de cada variante treinada/avaliada, ambos em `estatisticas`. Onde há várias variantes, cada uma tem a sua linha.
 
 Contagem: 1 alcançada, 1 frustrada, 2 não executada, 1 pendente, 4 registrada.
 
@@ -20,42 +20,42 @@ Contagem: 1 alcançada, 1 frustrada, 2 não executada, 1 pendente, 4 registrada.
 
 ## Arquivos de resultado
 
-- [`acervo_1024000/candidatos_vocabulario.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/acervo_1024000/candidatos_vocabulario.json)
-- [`acervo_1024000/diferenca_vocab.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/acervo_1024000/diferenca_vocab.json)
-- [`acervo_1024000/fertilidade.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/acervo_1024000/fertilidade.json)
-- [`acervo_1024000/fertilidade_bertimbau_estendido/fertilidade.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/acervo_1024000/fertilidade_bertimbau_estendido/fertilidade.json)
-- [`acervo_1024000/fertilidade_pos_retreino.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/acervo_1024000/fertilidade_pos_retreino.json)
-- [`acervo_1024000/fertilidade_stj_estendido/fertilidade.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/acervo_1024000/fertilidade_stj_estendido/fertilidade.json)
-- [`acervo_1024000/protocolo.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/acervo_1024000/protocolo.json)
-- [`acervo_1024000/stj_wordpiece_pje/protocolo.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/acervo_1024000/stj_wordpiece_pje/protocolo.json)
-- [`acervo_1024000/stj_wordpiece_pje/transferencia.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/acervo_1024000/stj_wordpiece_pje/transferencia.json)
-- [`acervo_1024000/vocab_bertimbau/protocolo.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/acervo_1024000/vocab_bertimbau/protocolo.json)
-- [`acervo_1024000/wordpiece_pje/protocolo.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/acervo_1024000/wordpiece_pje/protocolo.json)
-- [`bpe_qwen/protocolo.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/bpe_qwen/protocolo.json)
-- [`bpe_qwen3/protocolo.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/bpe_qwen3/protocolo.json)
-- [`bpe_roberta/protocolo.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/bpe_roberta/protocolo.json)
-- [`candidatos_vocabulario.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/candidatos_vocabulario.json)
-- [`fertilidade.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/fertilidade.json)
-- [`fertilidade_bertimbau_estendido/fertilidade.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/fertilidade_bertimbau_estendido/fertilidade.json)
-- [`fertilidade_bpe_qwen/fertilidade.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/fertilidade_bpe_qwen/fertilidade.json)
-- [`fertilidade_bpe_qwen/protocolo.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/fertilidade_bpe_qwen/protocolo.json)
-- [`fertilidade_bpe_qwen3/fertilidade.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/fertilidade_bpe_qwen3/fertilidade.json)
-- [`fertilidade_bpe_qwen3/protocolo.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/fertilidade_bpe_qwen3/protocolo.json)
-- [`fertilidade_bpe_roberta/fertilidade.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/fertilidade_bpe_roberta/fertilidade.json)
-- [`fertilidade_bpe_roberta/protocolo.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/fertilidade_bpe_roberta/protocolo.json)
-- [`fertilidade_bpe_roberta_estendido/fertilidade.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/fertilidade_bpe_roberta_estendido/fertilidade.json)
-- [`fertilidade_bpe_roberta_estendido/protocolo.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/fertilidade_bpe_roberta_estendido/protocolo.json)
-- [`fertilidade_pos_retreino.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/fertilidade_pos_retreino.json)
-- [`fertilidade_stj_estendido/fertilidade.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/fertilidade_stj_estendido/fertilidade.json)
-- [`protocolo.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/protocolo.json)
-- [`stj_wordpiece_pje/protocolo.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/stj_wordpiece_pje/protocolo.json)
-- [`stj_wordpiece_pje/transferencia.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/stj_wordpiece_pje/transferencia.json)
-- [`valida_token_familias.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/valida_token_familias.json)
-- [`vocab_bertimbau/protocolo.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/vocab_bertimbau/protocolo.json)
-- [`vocab_bertimbau_large/protocolo.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/vocab_bertimbau_large/protocolo.json)
-- [`vocab_stjiris/protocolo.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/vocab_stjiris/protocolo.json)
-- [`wordpiece_pje/protocolo.json`](../../../transf_estatisticas/m2_vocabulario/tokenizer/wordpiece_pje/protocolo.json)
+- [`acervo_1024000/candidatos_vocabulario.json`](../../../estatisticas/m2_vocabulario/tokenizer/acervo_1024000/candidatos_vocabulario.json)
+- [`acervo_1024000/diferenca_vocab.json`](../../../estatisticas/m2_vocabulario/tokenizer/acervo_1024000/diferenca_vocab.json)
+- [`acervo_1024000/fertilidade.json`](../../../estatisticas/m2_vocabulario/tokenizer/acervo_1024000/fertilidade.json)
+- [`acervo_1024000/fertilidade_bertimbau_estendido/fertilidade.json`](../../../estatisticas/m2_vocabulario/tokenizer/acervo_1024000/fertilidade_bertimbau_estendido/fertilidade.json)
+- [`acervo_1024000/fertilidade_pos_retreino.json`](../../../estatisticas/m2_vocabulario/tokenizer/acervo_1024000/fertilidade_pos_retreino.json)
+- [`acervo_1024000/fertilidade_stj_estendido/fertilidade.json`](../../../estatisticas/m2_vocabulario/tokenizer/acervo_1024000/fertilidade_stj_estendido/fertilidade.json)
+- [`acervo_1024000/protocolo.json`](../../../estatisticas/m2_vocabulario/tokenizer/acervo_1024000/protocolo.json)
+- [`acervo_1024000/stj_wordpiece_pje/protocolo.json`](../../../estatisticas/m2_vocabulario/tokenizer/acervo_1024000/stj_wordpiece_pje/protocolo.json)
+- [`acervo_1024000/stj_wordpiece_pje/transferencia.json`](../../../estatisticas/m2_vocabulario/tokenizer/acervo_1024000/stj_wordpiece_pje/transferencia.json)
+- [`acervo_1024000/vocab_bertimbau/protocolo.json`](../../../estatisticas/m2_vocabulario/tokenizer/acervo_1024000/vocab_bertimbau/protocolo.json)
+- [`acervo_1024000/wordpiece_pje/protocolo.json`](../../../estatisticas/m2_vocabulario/tokenizer/acervo_1024000/wordpiece_pje/protocolo.json)
+- [`bpe_qwen/protocolo.json`](../../../estatisticas/m2_vocabulario/tokenizer/bpe_qwen/protocolo.json)
+- [`bpe_qwen3/protocolo.json`](../../../estatisticas/m2_vocabulario/tokenizer/bpe_qwen3/protocolo.json)
+- [`bpe_roberta/protocolo.json`](../../../estatisticas/m2_vocabulario/tokenizer/bpe_roberta/protocolo.json)
+- [`candidatos_vocabulario.json`](../../../estatisticas/m2_vocabulario/tokenizer/candidatos_vocabulario.json)
+- [`fertilidade.json`](../../../estatisticas/m2_vocabulario/tokenizer/fertilidade.json)
+- [`fertilidade_bertimbau_estendido/fertilidade.json`](../../../estatisticas/m2_vocabulario/tokenizer/fertilidade_bertimbau_estendido/fertilidade.json)
+- [`fertilidade_bpe_qwen/fertilidade.json`](../../../estatisticas/m2_vocabulario/tokenizer/fertilidade_bpe_qwen/fertilidade.json)
+- [`fertilidade_bpe_qwen/protocolo.json`](../../../estatisticas/m2_vocabulario/tokenizer/fertilidade_bpe_qwen/protocolo.json)
+- [`fertilidade_bpe_qwen3/fertilidade.json`](../../../estatisticas/m2_vocabulario/tokenizer/fertilidade_bpe_qwen3/fertilidade.json)
+- [`fertilidade_bpe_qwen3/protocolo.json`](../../../estatisticas/m2_vocabulario/tokenizer/fertilidade_bpe_qwen3/protocolo.json)
+- [`fertilidade_bpe_roberta/fertilidade.json`](../../../estatisticas/m2_vocabulario/tokenizer/fertilidade_bpe_roberta/fertilidade.json)
+- [`fertilidade_bpe_roberta/protocolo.json`](../../../estatisticas/m2_vocabulario/tokenizer/fertilidade_bpe_roberta/protocolo.json)
+- [`fertilidade_bpe_roberta_estendido/fertilidade.json`](../../../estatisticas/m2_vocabulario/tokenizer/fertilidade_bpe_roberta_estendido/fertilidade.json)
+- [`fertilidade_bpe_roberta_estendido/protocolo.json`](../../../estatisticas/m2_vocabulario/tokenizer/fertilidade_bpe_roberta_estendido/protocolo.json)
+- [`fertilidade_pos_retreino.json`](../../../estatisticas/m2_vocabulario/tokenizer/fertilidade_pos_retreino.json)
+- [`fertilidade_stj_estendido/fertilidade.json`](../../../estatisticas/m2_vocabulario/tokenizer/fertilidade_stj_estendido/fertilidade.json)
+- [`protocolo.json`](../../../estatisticas/m2_vocabulario/tokenizer/protocolo.json)
+- [`stj_wordpiece_pje/protocolo.json`](../../../estatisticas/m2_vocabulario/tokenizer/stj_wordpiece_pje/protocolo.json)
+- [`stj_wordpiece_pje/transferencia.json`](../../../estatisticas/m2_vocabulario/tokenizer/stj_wordpiece_pje/transferencia.json)
+- [`valida_token_familias.json`](../../../estatisticas/m2_vocabulario/tokenizer/valida_token_familias.json)
+- [`vocab_bertimbau/protocolo.json`](../../../estatisticas/m2_vocabulario/tokenizer/vocab_bertimbau/protocolo.json)
+- [`vocab_bertimbau_large/protocolo.json`](../../../estatisticas/m2_vocabulario/tokenizer/vocab_bertimbau_large/protocolo.json)
+- [`vocab_stjiris/protocolo.json`](../../../estatisticas/m2_vocabulario/tokenizer/vocab_stjiris/protocolo.json)
+- [`wordpiece_pje/protocolo.json`](../../../estatisticas/m2_vocabulario/tokenizer/wordpiece_pje/protocolo.json)
 
 ## Reprodução
 
-Código autônomo: [`transf_experimentos/m2_vocabulario/tokenizer/workspace/COMO_RODAR.md`](../../../transf_experimentos/m2_vocabulario/tokenizer/workspace/COMO_RODAR.md).
+Código autônomo: [`experimentos/m2_vocabulario/tokenizer/workspace/COMO_RODAR.md`](../../../experimentos/m2_vocabulario/tokenizer/workspace/COMO_RODAR.md).

@@ -1,6 +1,6 @@
 {
   "secao": "corpo",
-  "corpus_analisado": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpus_dapt/corpus_1042000/profiling_corpus.jsonl",
+  "corpus_analisado": "$TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt/corpus_1042000/profiling_corpus.jsonl",
   "origem_jsons": "/datasets/dados_experimentos/segmentados/json",
   "regras_extras_arquivo": null,
   "total_regras_template_masking": 10,

@@ -7,6 +7,6 @@
   "min_contagem": 20,
   "exige_confirmar": true,
   "modelo": "neuralmind/bert-base-portuguese-cased",
-  "candidatos": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/acervo_1024000/candidatos_vocabulario.json",
-  "saida": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/acervo_1024000/vocab_bertimbau"
+  "candidatos": "$TCC_DEPOSITO/m2_vocabulario/tokenizer/acervo_1024000/candidatos_vocabulario.json",
+  "saida": "$TCC_DEPOSITO/m2_vocabulario/tokenizer/acervo_1024000/vocab_bertimbau"
 }

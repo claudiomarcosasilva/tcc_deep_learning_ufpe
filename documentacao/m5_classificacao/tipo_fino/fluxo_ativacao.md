@@ -1,4 +1,4 @@
-> Registro original da ordem de execução no servidor `192.168.15.15`. Para rodar de forma autônoma, use [`COMO_RODAR.md`](../../../transf_experimentos/m5_classificacao/tipo_fino/workspace/COMO_RODAR.md) do workspace.
+> Registro original da ordem de execução no servidor `192.168.15.15`. Para rodar de forma autônoma, use [`COMO_RODAR.md`](../../../experimentos/m5_classificacao/tipo_fino/workspace/COMO_RODAR.md) do workspace.
 
 # Fluxo de ativação — tipo fino (`taxonomia_v1`)
 
@@ -10,9 +10,9 @@ Os passos pesados em GPU rodam no servidor **Neuron (`192.168.15.15`)** dentro d
 |---|---|
 | Host GPU (`Neuron`) | `192.168.15.15` — **NVIDIA GeForce RTX 5060 Ti** (`15,48 GiB` VRAM, `bf16` suportado) |
 | Python (Neuron) | `/srv/virtual_env/tcc/bin/python3` |
-| Repositório (`REPO`) | `/srv/refator/trabalho_tcc_deep` |
+| Repositório (`REPO`) | `/srv/refator/tcc_deep_learning_ufpe` |
 | Leitura de textos JSON | `/datasets/dados_experimentos/json_deduplicado` *(somente leitura no Neuron)* |
-| Depósito de saídas | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/tipo_fino/` *(34 GB livres)* |
+| Depósito de saídas | `$TCC_DEPOSITO/m5_classificacao/tipo_fino/` *(34 GB livres)* |
 
 Regras de segurança de disco:
 - **Nunca** gravar checkpoints, cache ou saídas em `dados_experimentos`, `/datasets` ou `/volume/sdb2`.
@@ -47,19 +47,19 @@ Conferência rápida no Neuron:
 
 1. **Conferência rápida sem GPU (`CONFERIR=1`, não cria pastas):**
 ```bash
-CONFERIR=1 bash /srv/refator/trabalho_tcc_deep/novos_experimentos/classificacao/tipo_fino/rodar_treino_completo_5060.sh stjiris_dapt
+CONFERIR=1 bash /srv/refator/tcc_deep_learning_ufpe/novos_experimentos/classificacao/tipo_fino/rodar_treino_completo_5060.sh stjiris_dapt
 ```
 
 2. **Disparar treino completo (`EPOCAS=3`, ~`3,3 h` por modelo, 1 modelo por vez):**
 ```bash
-cd /srv/refator/trabalho_tcc_deep
+cd /srv/refator/tcc_deep_learning_ufpe
 nohup env EPOCAS=3 bash novos_experimentos/classificacao/tipo_fino/rodar_treino_completo_5060.sh stjiris_dapt \
   > resumo_experimentos/classificacao/tipo_fino/full_stjiris_dapt.log 2>&1 < /dev/null &
 ```
 
 Acompanhar:
 ```bash
-tail -f /srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/tipo_fino/full_stjiris_dapt.log
+tail -f $TCC_DEPOSITO/m5_classificacao/tipo_fino/full_stjiris_dapt.log
 ```
 
 *(Para `bertimbau_dapt`, substitua `stjiris_dapt` por `bertimbau_dapt`. Para apontar outro volume com folga de disco: `SAIDA_RAIZ=/caminho/com_espaco bash ...`.)*
@@ -68,8 +68,8 @@ tail -f /srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/tipo_fi
 
 ### Passo seguinte — Acompanhamento de métricas (`docs/experimentos/classificacao/tipo_fino/`)
 
-Após os treinos de fine-tuning gravarem seus retornos em `/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/tipo_fino/*.jsonl`, atualize `metricas.md`, `resultados.md` e o bloco de confronto de `resumo.md`:
+Após os treinos de fine-tuning gravarem seus retornos em `$TCC_DEPOSITO/m5_classificacao/tipo_fino/*.jsonl`, atualize `metricas.md`, `resultados.md` e o bloco de confronto de `resumo.md`:
 
 ```bash
-python3 /srv/refator/trabalho_tcc_deep/novos_experimentos/base_comum/atualizar_acompanhamento.py
+python3 /srv/refator/tcc_deep_learning_ufpe/novos_experimentos/base_comum/atualizar_acompanhamento.py
 ```

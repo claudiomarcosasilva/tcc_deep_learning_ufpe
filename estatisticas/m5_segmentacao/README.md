@@ -2,8 +2,8 @@
 
 | experimento | arquivos | MB | workspace do código |
 |---|---:|---:|---|
-| `dataset_cnj20/` | 8 | 0.06 | `transf_experimentos/m5_segmentacao/dataset_cnj20/workspace` |
-| `finetune/` | 64 | 3.64 | `transf_experimentos/m5_segmentacao/finetune/workspace` |
+| `dataset_cnj20/` | 8 | 0.06 | `experimentos/m5_segmentacao/dataset_cnj20/workspace` |
+| `finetune/` | 64 | 3.64 | `experimentos/m5_segmentacao/finetune/workspace` |
 
 ## dataset_cnj20
 

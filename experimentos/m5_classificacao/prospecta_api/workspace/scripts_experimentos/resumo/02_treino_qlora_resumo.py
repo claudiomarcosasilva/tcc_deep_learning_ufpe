@@ -18,7 +18,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RAIZ))
 
-from _comum.hosts import caminhos  # noqa: E402
+from _comum.hosts import deposito_workspace  # noqa: E402
 from _comum.jsonl_io import ler_jsonl  # noqa: E402
 
 
@@ -29,18 +29,19 @@ PROMPT = (
 
 
 def main() -> None:
-    padrao = caminhos()
     parser = argparse.ArgumentParser(description="QLoRA de resumo no Qwen")
     parser.add_argument("--modelo", default="Qwen/Qwen2.5-1.5B-Instruct")
     parser.add_argument("--train", type=Path, required=True)
     parser.add_argument("--validation", type=Path, required=True)
-    parser.add_argument("--saida", type=Path, default=padrao["checkpoints"] / "resumo_qlora")
+    parser.add_argument("--saida", type=Path, default=None, help="Padrão: $TCC_DEPOSITO/<fase>/<experimento>/resumo_qlora")
     parser.add_argument("--max-length", type=int, default=2048)
     parser.add_argument("--epochs", type=float, default=2)
     parser.add_argument("--lr", type=float, default=1e-4)
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--limite", type=int, default=0)
     args = parser.parse_args()
+    if args.saida is None:
+        args.saida = deposito_workspace(Path(__file__), "resumo_qlora")
 
     try:
         import torch

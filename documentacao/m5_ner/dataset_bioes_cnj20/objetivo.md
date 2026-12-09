@@ -7,7 +7,7 @@ Este experimento mede:
 - integridade da máquina de estados BIOES (`0` transições ilegais) e cobertura integral das tags observadas em avaliação (`0` tags OOV no `train_balanceado`);
 - ganho de deduplicação, entropia de tipos documentais e representatividade de peças longas no `train_balanceado` (via teto por CNJ-20, deduplicação assistida por `corpus_deduplicado` e amostragem por temperatura XLM com `alpha = 0,5`).
 
-Os dados gerados ficam em `/srv/refator/trabalho_tcc_deep/resumo_experimentos/ner/bioes_cnj20/` (`4,1 GB`) e os shards binários pré-tokenizados por família em `/srv/refator/trabalho_tcc_deep/resumo_experimentos/ner/bioes_buckets/` (`7,7 GB`). Os retornos leves de acompanhamento ficam em `/srv/refator/trabalho_tcc_deep/resumo_experimentos/ner/dataset_bioes_cnj20/`.
+Os dados gerados ficam em `$TCC_DEPOSITO/m5_ner/bioes_cnj20/` (`4,1 GB`) e os shards binários pré-tokenizados por família em `$TCC_DEPOSITO/m5_ner/bioes_buckets/` (`7,7 GB`). Os retornos leves de acompanhamento ficam em `$TCC_DEPOSITO/m5_ner/dataset_bioes_cnj20/`.
 
 ## Pontos
 

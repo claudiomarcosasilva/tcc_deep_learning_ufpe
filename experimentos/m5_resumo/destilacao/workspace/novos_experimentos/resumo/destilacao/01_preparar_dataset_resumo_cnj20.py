@@ -47,9 +47,17 @@ from telemetria_resumo import (  # noqa: E402
 )
 
 REPO_PADRAO = Path(os.environ.get("TCC_REPO") or Path(__file__).resolve().parents[3])
-RESUMOS_PADRAO = REPO_PADRAO / "resumo_experimentos" / "resumo" / "resumo_maior"
-SEGMENTADOS_PADRAO = REPO_PADRAO / "dados_experimentos" / "segmentados" / "json"
-SAIDA_PADRAO = REPO_PADRAO / "resumo_experimentos" / "resumo" / "dataset_cnj20"
+
+
+def _hosts():
+    import sys
+
+    raiz = str(REPO_PADRAO / "scripts_experimentos")
+    if raiz not in sys.path:
+        sys.path.insert(0, raiz)
+    from _comum.hosts import acervo, deposito_workspace
+
+    return acervo, deposito_workspace
 
 RX_META_RECUSA = re.compile(
     r"(?:nao\s+e\s+possivel\s+resumir|"
@@ -380,9 +388,16 @@ def construir_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(description="RES-D01: Curadoria e split CNJ-20 disjunto para resumo")
     p.add_argument("--conferir", action="store_true", help="Audita e imprime relatorio sem gravar JSONLs.")
     p.add_argument("--confirmar", action="store_true", help="Grava train/validation/test.jsonl e relatorios.")
-    p.add_argument("--resumos", type=Path, default=RESUMOS_PADRAO)
-    p.add_argument("--segmentados", type=Path, default=SEGMENTADOS_PADRAO)
-    p.add_argument("--saida", type=Path, default=SAIDA_PADRAO)
+    p.add_argument("--origem", type=Path, default=None, help="Padrão: $TCC_ACERVO/segmentados/json")
+    p.add_argument(
+        "--deposito",
+        type=Path,
+        default=None,
+        help="Pasta de resumos já extraídos. Padrão: $TCC_DEPOSITO/<fase>/<experimento>/resumo_maior.",
+    )
+    p.add_argument("--resumos", type=Path, default=None, help="Sobrepõe --deposito.")
+    p.add_argument("--segmentados", type=Path, default=None, help="Sobrepõe --origem.")
+    p.add_argument("--saida", type=Path, default=None, help="Padrão: $TCC_DEPOSITO/<fase>/<experimento>/dataset_cnj20")
     p.add_argument("--split", default="80/10/10", help="Proporcao train/validation/test, ex.: 80/10/10")
     p.add_argument("--min-corpo", type=int, default=200)
     p.add_argument("--min-resumo", type=int, default=40)
@@ -404,6 +419,17 @@ def construir_parser() -> argparse.ArgumentParser:
 def main() -> None:
     parser = construir_parser()
     args = parser.parse_args()
+    acervo, deposito_workspace = _hosts()
+    if args.origem is None:
+        args.origem = acervo("segmentados", "json")
+    if args.segmentados is None:
+        args.segmentados = args.origem
+    if args.deposito is None:
+        args.deposito = deposito_workspace(Path(__file__), "resumo_maior")
+    if args.resumos is None:
+        args.resumos = args.deposito
+    if args.saida is None:
+        args.saida = deposito_workspace(Path(__file__), "dataset_cnj20")
     if args.conferir and args.confirmar:
         raise SystemExit("Use --conferir OU --confirmar, nao ambos juntos.")
     executar_curadoria(args)

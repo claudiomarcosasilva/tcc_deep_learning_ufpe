@@ -1,3 +1,25 @@
+
+def _ligar_tcc():
+    import sys
+    from pathlib import Path as _Path
+    for pai in _Path(__file__).resolve().parents:
+        host = pai / "scripts_experimentos" / "_comum" / "hosts.py"
+        if host.is_file():
+            raiz = str(pai / "scripts_experimentos")
+            if raiz not in sys.path:
+                sys.path.insert(0, raiz)
+            from _comum.hosts import adiado as _adiado, deposito as _deposito
+            return _deposito, _adiado
+    raise SystemExit("Defina a variável TCC_DEPOSITO.")
+
+
+def deposito(*partes):
+    return _ligar_tcc()[0](*partes)
+
+
+def adiado(fabrica):
+    return _ligar_tcc()[1](fabrica)
+
 #!/usr/bin/env python3
 import argparse
 import json
@@ -130,7 +152,7 @@ def _raiz_workspace() -> Path:
 
 def _construir_parser() -> argparse.ArgumentParser:
     raiz = _raiz_workspace()
-    base = raiz / "resumo_experimentos" / "base_comum" / "dataset_creator"
+    base = adiado(lambda: deposito('m2_dataset', 'dataset_creator'))
     p = argparse.ArgumentParser(
         description="Agrupa profiling deduplicado por tipo, fator MLM, densidade e faixa de tokens."
     )

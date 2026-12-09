@@ -1,6 +1,6 @@
 # Resultados
 
-Confronto das expectativas (`expectativas.md`) com os retornos reais: jsonl do protocolo e JSON de resultado de cada variante treinada/avaliada, ambos em `transf_estatisticas`. Onde há várias variantes, cada uma tem a sua linha.
+Confronto das expectativas (`expectativas.md`) com os retornos reais: jsonl do protocolo e JSON de resultado de cada variante treinada/avaliada, ambos em `estatisticas`. Onde há várias variantes, cada uma tem a sua linha.
 
 Contagem: 2 alcançada, 1 não executada, 14 registrada.
 
@@ -28,13 +28,13 @@ Contagem: 2 alcançada, 1 não executada, 14 registrada.
 
 ## Arquivos de resultado
 
-- [`ner10_zeroshot_legal_resultado/protocolo.json`](../../../transf_estatisticas/m5_ner/zeroshot/ner10_zeroshot_legal_resultado/protocolo.json)
-- [`ner10_zeroshot_legal_resultado/realinhamento.json`](../../../transf_estatisticas/m5_ner/zeroshot/ner10_zeroshot_legal_resultado/realinhamento.json)
-- [`ner10_zeroshot_legal_resultado/sonda.json`](../../../transf_estatisticas/m5_ner/zeroshot/ner10_zeroshot_legal_resultado/sonda.json)
-- [`ner11_zeroshot_lener_base/protocolo.json`](../../../transf_estatisticas/m5_ner/zeroshot/ner11_zeroshot_lener_base/protocolo.json)
-- [`ner11_zeroshot_lener_base/realinhamento.json`](../../../transf_estatisticas/m5_ner/zeroshot/ner11_zeroshot_lener_base/realinhamento.json)
-- [`ner11_zeroshot_lener_base/sonda.json`](../../../transf_estatisticas/m5_ner/zeroshot/ner11_zeroshot_lener_base/sonda.json)
+- [`ner10_zeroshot_legal_resultado/protocolo.json`](../../../estatisticas/m5_ner/zeroshot/ner10_zeroshot_legal_resultado/protocolo.json)
+- [`ner10_zeroshot_legal_resultado/realinhamento.json`](../../../estatisticas/m5_ner/zeroshot/ner10_zeroshot_legal_resultado/realinhamento.json)
+- [`ner10_zeroshot_legal_resultado/sonda.json`](../../../estatisticas/m5_ner/zeroshot/ner10_zeroshot_legal_resultado/sonda.json)
+- [`ner11_zeroshot_lener_base/protocolo.json`](../../../estatisticas/m5_ner/zeroshot/ner11_zeroshot_lener_base/protocolo.json)
+- [`ner11_zeroshot_lener_base/realinhamento.json`](../../../estatisticas/m5_ner/zeroshot/ner11_zeroshot_lener_base/realinhamento.json)
+- [`ner11_zeroshot_lener_base/sonda.json`](../../../estatisticas/m5_ner/zeroshot/ner11_zeroshot_lener_base/sonda.json)
 
 ## Reprodução
 
-Código autônomo: [`transf_experimentos/m5_ner/zeroshot/workspace/COMO_RODAR.md`](../../../transf_experimentos/m5_ner/zeroshot/workspace/COMO_RODAR.md).
+Código autônomo: [`experimentos/m5_ner/zeroshot/workspace/COMO_RODAR.md`](../../../experimentos/m5_ner/zeroshot/workspace/COMO_RODAR.md).

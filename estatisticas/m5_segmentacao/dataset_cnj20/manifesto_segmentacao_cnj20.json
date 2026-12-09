@@ -3,7 +3,7 @@
   "duracao_segundos": 80.0,
   "massa_dir": "resumo_experimentos/base_comum/dataset_creator/dapt_mlm_250000",
   "posicoes_dir": "dados_experimentos/segmentados/posicoes",
-  "saida": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/segmentacao/dataset_cnj20",
+  "saida": "$TCC_DEPOSITO/m5_segmentacao/dataset_cnj20",
   "parametros": {
     "modo_split": 3,
     "fracoes": {

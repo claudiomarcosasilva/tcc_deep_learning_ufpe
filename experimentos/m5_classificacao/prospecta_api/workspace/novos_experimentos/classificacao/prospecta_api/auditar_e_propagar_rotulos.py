@@ -14,6 +14,28 @@ Emite em `<saida-dir>/`:
 
 from __future__ import annotations
 
+def _ligar_tcc():
+    import sys
+    from pathlib import Path as _Path
+    for pai in _Path(__file__).resolve().parents:
+        host = pai / "scripts_experimentos" / "_comum" / "hosts.py"
+        if host.is_file():
+            raiz = str(pai / "scripts_experimentos")
+            if raiz not in sys.path:
+                sys.path.insert(0, raiz)
+            from _comum.hosts import adiado as _adiado, deposito as _deposito
+            return _deposito, _adiado
+    raise SystemExit("Defina a variável TCC_DEPOSITO.")
+
+
+def deposito(*partes):
+    return _ligar_tcc()[0](*partes)
+
+
+def adiado(fabrica):
+    return _ligar_tcc()[1](fabrica)
+
+
 import argparse
 import json
 import os
@@ -34,7 +56,7 @@ try:
 except Exception:
     REPO = Path(os.environ.get("TCC_REPO") or Path(__file__).resolve().parents[3])
 
-DEFAULT_CLASSIFICACAO_DIR = REPO / "resumo_experimentos" / "classificacao"
+DEFAULT_CLASSIFICACAO_DIR = adiado(lambda: deposito('m5_classificacao', 'preparacao'))
 _RE_PROCESSO_ID = re.compile(r"^(\d{20})")
 
 

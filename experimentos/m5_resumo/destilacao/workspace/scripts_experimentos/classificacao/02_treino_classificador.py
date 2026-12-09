@@ -19,17 +19,16 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RAIZ))
 
-from _comum.hosts import caminhos  # noqa: E402
+from _comum.hosts import deposito_workspace  # noqa: E402
 from _comum.jsonl_io import ler_jsonl  # noqa: E402
 
 
 def main() -> None:
-    padrao = caminhos()
     parser = argparse.ArgumentParser(description="Treina classificador de família documental")
     parser.add_argument("--modelo", default="neuralmind/bert-base-portuguese-cased")
     parser.add_argument("--train", type=Path, required=True)
     parser.add_argument("--validation", type=Path, required=True)
-    parser.add_argument("--saida", type=Path, default=padrao["checkpoints"] / "classificador")
+    parser.add_argument("--saida", type=Path, default=None, help="Padrão: $TCC_DEPOSITO/<fase>/<experimento>/classificador")
     parser.add_argument("--max-length", type=int, default=256)
     parser.add_argument("--epochs", type=float, default=3)
     parser.add_argument("--batch", type=int, default=16)
@@ -38,6 +37,8 @@ def main() -> None:
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--pesos", type=Path, default=None, help="manifesto.json com peso_inverso")
     args = parser.parse_args()
+    if args.saida is None:
+        args.saida = deposito_workspace(Path(__file__), "classificador")
 
     try:
         import torch

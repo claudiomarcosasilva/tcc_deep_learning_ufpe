@@ -12,7 +12,7 @@ Sonda no Demiurgo, na mini:
 
 ```bash
 python3 novos_experimentos/base_comum/adaptacao/09_montar_corpus_tapt.py \
-  --origem /srv/refator/trabalho_tcc_deep/dados_experimentos_mini/segmentados/json \
+  --origem $TCC_ACERVO_MINI/segmentados/json \
   --estrategia 3 --limite 20000
 ```
 

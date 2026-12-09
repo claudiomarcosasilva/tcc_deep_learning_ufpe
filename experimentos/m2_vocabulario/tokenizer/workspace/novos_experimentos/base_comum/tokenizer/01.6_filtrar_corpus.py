@@ -16,11 +16,31 @@ também `candidatos_frequentes` para o passo de extensão. Um arquivo por alvo:
     corpus_secoes/bert-base-portuguese-cased_diff.json
 
     python3 novos_experimentos/base_comum/tokenizer/01.6_filtrar_corpus.py \
-        --cache /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/corpus_secoes \
+        --cache $TCC_DEPOSITO/m2_vocabulario/tokenizer/corpus_secoes \
         --novos 6000 --executar
 """
 
 from __future__ import annotations
+
+def _ligar_tcc():
+    import sys
+    from pathlib import Path as _Path
+    for pai in _Path(__file__).resolve().parents:
+        host = pai / "scripts_experimentos" / "_comum" / "hosts.py"
+        if host.is_file():
+            raiz = str(pai / "scripts_experimentos")
+            if raiz not in sys.path:
+                sys.path.insert(0, raiz)
+            from _comum.hosts import adiado as _adiado, deposito as _deposito
+            return _deposito, _adiado
+    raise SystemExit("Defina a variável TCC_DEPOSITO.")
+
+def deposito(*partes):
+    return _ligar_tcc()[0](*partes)
+
+def adiado(fabrica):
+    return _ligar_tcc()[1](fabrica)
+
 import os
 
 import importlib.util
@@ -33,9 +53,7 @@ sys.path.insert(1, str(Path(__file__).resolve().parents[1]))
 
 from grafia import SECOES, trata_palavra  # noqa: E402
 
-CACHE = Path(
-    str(Path(os.environ.get("TCC_REPO") or Path(__file__).resolve().parents[3]) / "resumo_experimentos/base_comum/tokenizer/corpus_secoes")
-)
+CACHE = adiado(lambda: deposito('m2_vocabulario', 'tokenizer', 'corpus_secoes'))
 RAIZ = CACHE.parent
 ALVOS = (
     "stjiris/bert-large-portuguese-cased-legal-mlm",

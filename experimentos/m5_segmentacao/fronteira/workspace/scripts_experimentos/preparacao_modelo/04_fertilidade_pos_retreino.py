@@ -10,10 +10,10 @@ especiais e a taxa sairia falsa.
 Não regrava fertilidade.json nem tokenizer.json.
 
     /srv/virtual_env/tcc/bin/python3 scripts_experimentos/preparacao_modelo/04_fertilidade_pos_retreino.py \\
-        --textos /datasets/dados_experimentos/textos_limpos_total \\
-        --vocab /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/acervo_1024000/wordpiece_pje/vocab.txt \\
-        --ids-treino /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/acervo_1024000/wordpiece_pje/ids_treino.json \\
-        --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/acervo_1024000/fertilidade_pos_retreino.json
+        --textos $TCC_ACERVO/textos_limpos_total \\
+        --vocab $TCC_DEPOSITO/m2_vocabulario/tokenizer/acervo_1024000/wordpiece_pje/vocab.txt \\
+        --ids-treino $TCC_DEPOSITO/m2_vocabulario/tokenizer/acervo_1024000/wordpiece_pje/ids_treino.json \\
+        --saida $TCC_DEPOSITO/m2_vocabulario/tokenizer/acervo_1024000/fertilidade_pos_retreino.json
 """
 
 from __future__ import annotations

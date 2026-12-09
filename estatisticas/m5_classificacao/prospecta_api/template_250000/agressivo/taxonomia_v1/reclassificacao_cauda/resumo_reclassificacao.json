@@ -1,7 +1,7 @@
 {
   "finalizado_em": "2026-12-03T09:05:54-03:00",
-  "input": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/cauda_longa_pendente.json",
-  "output_json": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/reclassificacao_cauda/cauda_reclassificada.json",
+  "input": "$TCC_DEPOSITO/m5_classificacao/preparacao/template_250000/agressivo/taxonomia_v1/cauda_longa_pendente.json",
+  "output_json": "$TCC_DEPOSITO/m5_classificacao/preparacao/template_250000/agressivo/taxonomia_v1/reclassificacao_cauda/cauda_reclassificada.json",
   "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
   "stopped_reason": null,
   "total_templates_cauda": 53366,
@@ -27,8 +27,8 @@
   "custo_usd": 0.0,
   "duracao_segundos": 0.13,
   "consolidado": {
-    "consolidado_json": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/reclassificacao_cauda/templates_labels_final_consolidado.json",
-    "consolidado_csv": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/reclassificacao_cauda/templates_labels_final_consolidado.csv",
+    "consolidado_json": "$TCC_DEPOSITO/m5_classificacao/preparacao/template_250000/agressivo/taxonomia_v1/reclassificacao_cauda/templates_labels_final_consolidado.json",
+    "consolidado_csv": "$TCC_DEPOSITO/m5_classificacao/preparacao/template_250000/agressivo/taxonomia_v1/reclassificacao_cauda/templates_labels_final_consolidado.csv",
     "total_chaves_base": 122087,
     "total_chaves_consolidado": 122087,
     "md5s_atualizados_da_cauda": 53366

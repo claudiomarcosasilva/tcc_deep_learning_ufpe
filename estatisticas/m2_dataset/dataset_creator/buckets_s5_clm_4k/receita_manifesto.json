@@ -17,10 +17,10 @@
     "dtype_binario": "int32"
   },
   "entradas": {
-    "pasta_profiling": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpus_dapt/corpus_deduplicado",
-    "arquivo_jsonl": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpus_dapt/corpus_deduplicado/profiling_corpus.jsonl",
+    "pasta_profiling": "$TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt/corpus_deduplicado",
+    "arquivo_jsonl": "$TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt/corpus_deduplicado/profiling_corpus.jsonl",
     "arquivo_jsonl_sha256": "845335a7a2846d1b3d5f2fb3c7d5989e0fe3d61d691f158c6d9c011a21a27ab9",
-    "arquivo_perfil_arquitetura": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpus_dapt/corpus_deduplicado/qwen_causal1_profiling.json",
+    "arquivo_perfil_arquitetura": "$TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt/corpus_deduplicado/qwen_causal1_profiling.json",
     "protocolo_origem": {
       "id": "BC-16",
       "nome": "profiling do corpus antes do DAPT",

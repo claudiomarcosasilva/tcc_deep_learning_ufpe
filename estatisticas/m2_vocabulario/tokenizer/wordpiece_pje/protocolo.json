@@ -11,5 +11,5 @@
   "marcas_secao": false,
   "corpus_extra": null,
   "documentos": 1042907,
-  "ids_treino": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/wordpiece_pje/ids_treino.json"
+  "ids_treino": "$TCC_DEPOSITO/m2_vocabulario/tokenizer/wordpiece_pje/ids_treino.json"
 }

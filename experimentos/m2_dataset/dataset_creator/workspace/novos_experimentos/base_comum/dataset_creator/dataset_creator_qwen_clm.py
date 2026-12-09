@@ -11,9 +11,9 @@ e grava os buckets em `np.memmap` (`.bin` + `.len` + `.meta.json`) ou `.arrow`.
 Exemplo (passe integral no Neuron — Qwen 8k em 8 buckets):
     python3 novos_experimentos/base_comum/dataset_creator/dataset_creator_qwen_clm.py \
       --tokenizador Qwen/Qwen2.5-1.5B-Instruct \
-      --pasta-profiling /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpus_dapt/corpus_deduplicado \
-      --origem-jsons /datasets/dados_experimentos/json_deduplicado \
-      --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/buckets_qwen_clm_8k \
+      --pasta-profiling $TCC_DEPOSITO/m3_dapt/adaptacao/corpus_dapt/corpus_deduplicado \
+      --origem-jsons $TCC_ACERVO/json_deduplicado \
+      --saida $TCC_DEPOSITO/m2_dataset/dataset_creator/buckets_qwen_clm_8k \
       --num-documentos 0 --fase dapt --organizacao mista_adaptativa \
       --num-buckets 8 --max-length 8192 --tolerancia-sobra 0.10 --confirmar
 """

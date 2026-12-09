@@ -14,7 +14,7 @@ A amostra de 20.000 documentos em `fertilidade.json` registrou 2,5178 para este 
 ```bash
 python3 novos_experimentos/base_comum/tokenizer/11_fertilidade_bpe_qwen.py \
   --textos /datasets/dados_experimentos/textos_limpos_total \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/fertilidade_bpe_qwen \
+  --saida $TCC_DEPOSITO/m2_vocabulario/tokenizer/fertilidade_bpe_qwen \
   --limite 20000 --executar
 ```
 

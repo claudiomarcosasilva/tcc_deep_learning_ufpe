@@ -13,6 +13,33 @@ Cada linha do JSONL de saida contem exatamente `{"texto": ..., "tipo": ...}`, co
 
 from __future__ import annotations
 
+
+def _ligar_tcc():
+    import sys
+    from pathlib import Path as _Path
+    for pai in _Path(__file__).resolve().parents:
+        host = pai / "scripts_experimentos" / "_comum" / "hosts.py"
+        if host.is_file():
+            raiz = str(pai / "scripts_experimentos")
+            if raiz not in sys.path:
+                sys.path.insert(0, raiz)
+            from _comum.hosts import acervo as _acervo, adiado as _adiado, deposito as _deposito
+            return _acervo, _deposito, _adiado
+    raise SystemExit("Defina a variável TCC_ACERVO.")
+
+
+def acervo(*partes):
+    return _ligar_tcc()[0](*partes)
+
+
+def deposito(*partes):
+    return _ligar_tcc()[1](*partes)
+
+
+def adiado(fabrica):
+    return _ligar_tcc()[2](fabrica)
+
+
 import argparse
 import hashlib
 import heapq
@@ -39,8 +66,8 @@ from telemetria_resumo import (  # noqa: E402
 )
 
 REPO_PADRAO = Path(os.environ.get("TCC_REPO") or Path(__file__).resolve().parents[3])
-SEGMENTADOS_PADRAO = REPO_PADRAO / "dados_experimentos" / "segmentados" / "json"
-SAIDA_PADRAO = REPO_PADRAO / "resumo_experimentos" / "resumo" / "amostra_demo_colab_750.jsonl"
+SEGMENTADOS_PADRAO = adiado(lambda: acervo('segmentados', 'json'))
+SAIDA_PADRAO = adiado(lambda: deposito('m5_resumo', 'destilacao', 'amostra_demo_colab_750.jsonl'))
 
 RX_TIPO_NOME = re.compile(r"_\(([^()]+)\)\.json$")
 

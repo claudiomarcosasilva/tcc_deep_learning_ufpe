@@ -62,7 +62,7 @@ def main() -> None:
         required=True,
         help=(
             "Subpasta do depósito: "
-            "$TCC_REPO/resumo_experimentos/base_comum/tokenizer/vocab_bertimbau"
+            "$TCC_DEPOSITO/m2_vocabulario/tokenizer/vocab_bertimbau"
         ),
     )
     parser.add_argument("--confirmar", action="store_true")

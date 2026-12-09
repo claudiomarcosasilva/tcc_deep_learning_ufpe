@@ -1,6 +1,6 @@
 # Resultados
 
-Confronto das expectativas (`expectativas.md`) com os retornos reais: jsonl do protocolo e JSON de resultado de cada variante treinada/avaliada, ambos em `transf_estatisticas`. Onde há várias variantes, cada uma tem a sua linha.
+Confronto das expectativas (`expectativas.md`) com os retornos reais: jsonl do protocolo e JSON de resultado de cada variante treinada/avaliada, ambos em `estatisticas`. Onde há várias variantes, cada uma tem a sua linha.
 
 Contagem: 5 alcançada, 1 frustrada, 8 registrada.
 
@@ -25,13 +25,13 @@ Contagem: 5 alcançada, 1 frustrada, 8 registrada.
 
 ## Arquivos de resultado
 
-- [`buckets_cnj20/bertimbau_large/receita_manifesto.json`](../../../transf_estatisticas/m5_segmentacao/dataset_cnj20/buckets_cnj20/bertimbau_large/receita_manifesto.json)
-- [`buckets_cnj20/protocolo.json`](../../../transf_estatisticas/m5_segmentacao/dataset_cnj20/buckets_cnj20/protocolo.json)
-- [`buckets_cnj20/stjiris/receita_manifesto.json`](../../../transf_estatisticas/m5_segmentacao/dataset_cnj20/buckets_cnj20/stjiris/receita_manifesto.json)
-- [`buckets_cnj20/stjiris_desotimizado/receita_manifesto.json`](../../../transf_estatisticas/m5_segmentacao/dataset_cnj20/buckets_cnj20/stjiris_desotimizado/receita_manifesto.json)
-- [`manifesto_segmentacao_cnj20.json`](../../../transf_estatisticas/m5_segmentacao/dataset_cnj20/manifesto_segmentacao_cnj20.json)
-- [`protocolo.json`](../../../transf_estatisticas/m5_segmentacao/dataset_cnj20/protocolo.json)
+- [`buckets_cnj20/bertimbau_large/receita_manifesto.json`](../../../estatisticas/m5_segmentacao/dataset_cnj20/buckets_cnj20/bertimbau_large/receita_manifesto.json)
+- [`buckets_cnj20/protocolo.json`](../../../estatisticas/m5_segmentacao/dataset_cnj20/buckets_cnj20/protocolo.json)
+- [`buckets_cnj20/stjiris/receita_manifesto.json`](../../../estatisticas/m5_segmentacao/dataset_cnj20/buckets_cnj20/stjiris/receita_manifesto.json)
+- [`buckets_cnj20/stjiris_desotimizado/receita_manifesto.json`](../../../estatisticas/m5_segmentacao/dataset_cnj20/buckets_cnj20/stjiris_desotimizado/receita_manifesto.json)
+- [`manifesto_segmentacao_cnj20.json`](../../../estatisticas/m5_segmentacao/dataset_cnj20/manifesto_segmentacao_cnj20.json)
+- [`protocolo.json`](../../../estatisticas/m5_segmentacao/dataset_cnj20/protocolo.json)
 
 ## Reprodução
 
-Código autônomo: [`transf_experimentos/m5_segmentacao/dataset_cnj20/workspace/COMO_RODAR.md`](../../../transf_experimentos/m5_segmentacao/dataset_cnj20/workspace/COMO_RODAR.md).
+Código autônomo: [`experimentos/m5_segmentacao/dataset_cnj20/workspace/COMO_RODAR.md`](../../../experimentos/m5_segmentacao/dataset_cnj20/workspace/COMO_RODAR.md).

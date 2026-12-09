@@ -16,15 +16,42 @@ No Demiurgo a sonda fica em 20.000 itens, sobre `dados_experimentos_mini`.
 O jsonl de 1.052.000 nasce no servidor de treino com `--confirmar`.
 
     python3 novos_experimentos/base_comum/adaptacao/09_montar_corpus_tapt.py \
-        --origem /srv/refator/trabalho_tcc_deep/dados_experimentos_mini/segmentados/json \
+        --origem $TCC_REPO/dados_experimentos_mini/segmentados/json \
         --estrategia 3 --limite 20000
 
     python3 novos_experimentos/base_comum/adaptacao/09_montar_corpus_tapt.py \
-        --origem /datasets/dados_experimentos/segmentados/json \
+        --origem $TCC_ACERVO/segmentados/json \
         --estrategia 3 --confirmar
 """
 
 from __future__ import annotations
+
+
+def _ligar_tcc():
+    import sys
+    from pathlib import Path as _Path
+    for pai in _Path(__file__).resolve().parents:
+        host = pai / "scripts_experimentos" / "_comum" / "hosts.py"
+        if host.is_file():
+            raiz = str(pai / "scripts_experimentos")
+            if raiz not in sys.path:
+                sys.path.insert(0, raiz)
+            from _comum.hosts import acervo as _acervo, adiado as _adiado, deposito as _deposito
+            return _acervo, _deposito, _adiado
+    raise SystemExit("Defina a variável TCC_ACERVO.")
+
+
+def acervo(*partes):
+    return _ligar_tcc()[0](*partes)
+
+
+def deposito(*partes):
+    return _ligar_tcc()[1](*partes)
+
+
+def adiado(fabrica):
+    return _ligar_tcc()[2](fabrica)
+
 
 import json
 import math
@@ -39,7 +66,7 @@ sys.path.insert(1, str(Path(__file__).resolve().parents[3] / "scripts_experiment
 from _comum.tipo_documento import familia, tipo_canonico  # noqa: E402
 from protocolo import REPO, em_demiurgo  # noqa: E402
 
-DEPOSITO = REPO / "resumo_experimentos" / "base_comum" / "adaptacao"
+DEPOSITO = adiado(lambda: deposito('m3_dapt', 'adaptacao'))
 SONDA = 20_000
 N_ITENS = 1_052_000
 MIN_CHARS = 40

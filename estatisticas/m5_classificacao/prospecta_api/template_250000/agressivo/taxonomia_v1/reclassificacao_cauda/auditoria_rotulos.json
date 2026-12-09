@@ -1,7 +1,7 @@
 {
   "criado_em": "2026-12-03T12:15:19Z",
-  "labels_origem": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/reclassificacao_cauda/templates_labels_final_consolidado.json",
-  "mapa_docs_origem": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/mapa_documento_para_md5.jsonl",
+  "labels_origem": "$TCC_DEPOSITO/m5_classificacao/preparacao/template_250000/agressivo/taxonomia_v1/reclassificacao_cauda/templates_labels_final_consolidado.json",
+  "mapa_docs_origem": "$TCC_DEPOSITO/m5_classificacao/preparacao/template_250000/agressivo/mapa_documento_para_md5.jsonl",
   "aliases_aplicados": 0,
   "excluir_invalidos": true,
   "min_docs_classe": 20,

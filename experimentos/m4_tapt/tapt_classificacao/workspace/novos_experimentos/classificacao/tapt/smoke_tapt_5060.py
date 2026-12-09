@@ -65,12 +65,20 @@ def _defaults_caminhos() -> tuple[Path, Path, Path]:
             raiz_ws / "dataset",
             raiz_ws / "saida" / "smoke_5060",
         )
-    repo = Path(os.environ.get("TCC_REPO") or Path(__file__).resolve().parents[3])
-    return (
-        repo / "resumo_experimentos" / "base_comum" / "dapt_bert" / "modelo_stj",
-        repo / "resumo_experimentos" / "classificacao" / "tapt_stj_mlm",
-        repo / "resumo_experimentos" / "classificacao" / "workspace_tapt_l40" / "saida" / "smoke_5060",
-    )
+    import sys
+    for pai in Path(__file__).resolve().parents:
+        host = pai / "scripts_experimentos" / "_comum" / "hosts.py"
+        if host.is_file():
+            raiz = str(pai / "scripts_experimentos")
+            if raiz not in sys.path:
+                sys.path.insert(0, raiz)
+            from _comum.hosts import deposito
+            return (
+                deposito("m3_dapt", "dapt_bert", "modelo_stj"),
+                deposito("m4_tapt", "tapt_classificacao"),
+                deposito("m4_tapt", "tapt_classificacao", "saida", "smoke_5060"),
+            )
+    raise SystemExit("Defina a variável TCC_DEPOSITO.")
 
 
 def _gravar_json(caminho: Path, payload: Any) -> None:

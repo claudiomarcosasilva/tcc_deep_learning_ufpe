@@ -1,4 +1,4 @@
-> Registro original da ordem de execução no servidor `192.168.15.15`. Para rodar de forma autônoma, use [`COMO_RODAR.md`](../../../transf_experimentos/m5_segmentacao/finetune/workspace/COMO_RODAR.md) do workspace.
+> Registro original da ordem de execução no servidor `192.168.15.15`. Para rodar de forma autônoma, use [`COMO_RODAR.md`](../../../experimentos/m5_segmentacao/finetune/workspace/COMO_RODAR.md) do workspace.
 
 # Fluxo de ativação — `segmentacao/finetune` (`/workspace`)
 

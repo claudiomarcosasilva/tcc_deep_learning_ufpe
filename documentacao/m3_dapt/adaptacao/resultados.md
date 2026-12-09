@@ -1,6 +1,6 @@
 # Resultados
 
-Confronto das expectativas (`expectativas.md`) com os retornos reais: jsonl do protocolo e JSON de resultado de cada variante treinada/avaliada, ambos em `transf_estatisticas`. Onde há várias variantes, cada uma tem a sua linha.
+Confronto das expectativas (`expectativas.md`) com os retornos reais: jsonl do protocolo e JSON de resultado de cada variante treinada/avaliada, ambos em `estatisticas`. Onde há várias variantes, cada uma tem a sua linha.
 
 Contagem: 1 pendente, 2 registrada.
 
@@ -14,13 +14,13 @@ Contagem: 1 pendente, 2 registrada.
 
 ## Arquivos de resultado
 
-- [`200000/protocolo.json`](../../../transf_estatisticas/m3_dapt/adaptacao/200000/protocolo.json)
-- [`corpus_dapt/corpos_125000/manifesto.json`](../../../transf_estatisticas/m3_dapt/adaptacao/corpus_dapt/corpos_125000/manifesto.json)
-- [`corpus_dapt/corpus_1042000/protocolo.json`](../../../transf_estatisticas/m3_dapt/adaptacao/corpus_dapt/corpus_1042000/protocolo.json)
-- [`corpus_dapt/corpus_deduplicado/protocolo.json`](../../../transf_estatisticas/m3_dapt/adaptacao/corpus_dapt/corpus_deduplicado/protocolo.json)
-- [`corpus_dapt/corpus_total/protocolo.json`](../../../transf_estatisticas/m3_dapt/adaptacao/corpus_dapt/corpus_total/protocolo.json)
-- [`total/protocolo.json`](../../../transf_estatisticas/m3_dapt/adaptacao/total/protocolo.json)
+- [`200000/protocolo.json`](../../../estatisticas/m3_dapt/adaptacao/200000/protocolo.json)
+- [`corpus_dapt/corpos_125000/manifesto.json`](../../../estatisticas/m3_dapt/adaptacao/corpus_dapt/corpos_125000/manifesto.json)
+- [`corpus_dapt/corpus_1042000/protocolo.json`](../../../estatisticas/m3_dapt/adaptacao/corpus_dapt/corpus_1042000/protocolo.json)
+- [`corpus_dapt/corpus_deduplicado/protocolo.json`](../../../estatisticas/m3_dapt/adaptacao/corpus_dapt/corpus_deduplicado/protocolo.json)
+- [`corpus_dapt/corpus_total/protocolo.json`](../../../estatisticas/m3_dapt/adaptacao/corpus_dapt/corpus_total/protocolo.json)
+- [`total/protocolo.json`](../../../estatisticas/m3_dapt/adaptacao/total/protocolo.json)
 
 ## Reprodução
 
-Código autônomo: [`transf_experimentos/m3_dapt/adaptacao/workspace/COMO_RODAR.md`](../../../transf_experimentos/m3_dapt/adaptacao/workspace/COMO_RODAR.md).
+Código autônomo: [`experimentos/m3_dapt/adaptacao/workspace/COMO_RODAR.md`](../../../experimentos/m3_dapt/adaptacao/workspace/COMO_RODAR.md).

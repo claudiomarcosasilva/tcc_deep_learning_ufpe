@@ -12,12 +12,12 @@ No Demiurgo, `--conferir` só lê manifesto, config e vocabulário. `--executar`
 
 ```bash
 python3 novos_experimentos/base_comum/dapt_bert/treinar_dapt_bert.py \
-  --tokenizador /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/vocab_stjiris \
-  --tokenizador-base /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/tokenizadores/stj_iris/original \
-  --modelo /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/vocab_stjiris \
-  --dataset /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/cache_bert_mlm_dapt_adaptativa \
+  --tokenizador $TCC_DEPOSITO/m2_vocabulario/tokenizer/vocab_stjiris \
+  --tokenizador-base $TCC_DEPOSITO/m2_vocabulario/tokenizer/tokenizadores/stj_iris/original \
+  --modelo $TCC_DEPOSITO/m2_vocabulario/tokenizer/vocab_stjiris \
+  --dataset $TCC_DEPOSITO/m2_dataset/dataset_creator/cache_bert_mlm_dapt_adaptativa \
   --cache-checkpoint /volume/sdb1/checkpoints_tcc/dapt_bert \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dapt_bert/modelo_stj \
+  --saida $TCC_DEPOSITO/m3_dapt/dapt_bert/modelo_stj \
   --vocab-estendido --epocas 1 --batch 8 --accum 8 --workers 4 --conferir
 ```
 

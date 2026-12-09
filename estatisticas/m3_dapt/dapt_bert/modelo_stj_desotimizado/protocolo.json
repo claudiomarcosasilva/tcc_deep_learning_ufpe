@@ -11,7 +11,7 @@
   "lr": 5e-05,
   "campo": "texto",
   "host": "192.168.15.15",
-  "entrada": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/amostra_estratificada.jsonl",
+  "entrada": "$TCC_DEPOSITO/m3_dapt/adaptacao/amostra_estratificada.jsonl",
   "saida": "/volume/sdb1/checkpoints_tcc/dapt_stj_iris",
   "usar_lora": false,
   "modo": "mlm_completo",

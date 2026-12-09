@@ -9,6 +9,33 @@ estritamente contra a lista fechada e consolidando o arquivo final sem alterar o
 
 from __future__ import annotations
 
+
+def _ligar_tcc():
+    import sys
+    from pathlib import Path as _Path
+    for pai in _Path(__file__).resolve().parents:
+        host = pai / "scripts_experimentos" / "_comum" / "hosts.py"
+        if host.is_file():
+            raiz = str(pai / "scripts_experimentos")
+            if raiz not in sys.path:
+                sys.path.insert(0, raiz)
+            from _comum.hosts import acervo as _acervo, adiado as _adiado, deposito as _deposito
+            return _acervo, _deposito, _adiado
+    raise SystemExit("Defina a variável TCC_ACERVO.")
+
+
+def acervo(*partes):
+    return _ligar_tcc()[0](*partes)
+
+
+def deposito(*partes):
+    return _ligar_tcc()[1](*partes)
+
+
+def adiado(fabrica):
+    return _ligar_tcc()[2](fabrica)
+
+
 import argparse
 import asyncio
 import json
@@ -60,12 +87,7 @@ from criar_label_corpo import (  # noqa: E402
 )
 
 DEFAULT_TAXONOMIA_DIR = (
-    REPO
-    / "resumo_experimentos"
-    / "classificacao"
-    / "template_250000"
-    / "agressivo"
-    / "taxonomia_v1"
+    adiado(lambda: deposito('m5_classificacao', 'preparacao', 'template_250000', 'agressivo', 'taxonomia_v1'))
 )
 DEFAULT_PROMPT_CAUDA = _AQUI / "PROMPT_CAUDA_LONGA.txt"
 DEFAULT_FALLBACKS = (

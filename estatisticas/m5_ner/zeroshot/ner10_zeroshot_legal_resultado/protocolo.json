@@ -7,7 +7,7 @@
   "max_length": 512,
   "stride": 64,
   "batch": 8,
-  "entrada": "/srv/refator/trabalho_tcc_deep/dados_experimentos/ner/bioes/test.jsonl",
+  "entrada": "$TCC_ACERVO/ner/bioes/test.jsonl",
   "limite": 130000,
   "servidor": "demiurgo"
 }

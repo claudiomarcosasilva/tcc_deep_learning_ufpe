@@ -10,8 +10,8 @@ Listar `segmentados/json` no acervo completo (1.041.566 arquivos) é trabalho
 do servidor de treino. Nesta máquina de preparação, use a mini ou `--limite`.
 
     python scripts_experimentos/segmentacao/01_montar_dataset_segmentacao.py \\
-        --origem /datasets/dados_experimentos/segmentados/json \\
-        --saida /datasets_experimentos/entrada_ner/datasets_modelos/segmentacao
+        --origem "$TCC_ACERVO/segmentados/json" \\
+        --saida "$TCC_DEPOSITO/<fase>/<experimento>"
 """
 
 from __future__ import annotations
@@ -25,7 +25,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RAIZ))
 
-from _comum.hosts import caminhos  # noqa: E402
+from _comum.hosts import acervo, deposito_workspace  # noqa: E402
 from _comum.splits import split_por_processo  # noqa: E402
 from _comum.tipo_documento import familia, tipo_canonico  # noqa: E402
 
@@ -131,12 +131,15 @@ def exemplos_de_json(caminho: Path) -> list[dict]:
 
 
 def main() -> None:
-    padrao = caminhos()
     parser = argparse.ArgumentParser(description="Monta dataset de segmentação por fronteiras")
-    parser.add_argument("--origem", type=Path, default=padrao["mini"] / "segmentados" / "json")
-    parser.add_argument("--saida", type=Path, required=True)
+    parser.add_argument("--origem", type=Path, default=None, help="Padrão: $TCC_ACERVO/segmentados/json")
+    parser.add_argument("--saida", type=Path, default=None, help="Padrão: $TCC_DEPOSITO/<fase>/<experimento>")
     parser.add_argument("--limite", type=int, default=0)
     args = parser.parse_args()
+    if args.origem is None:
+        args.origem = acervo("segmentados", "json")
+    if args.saida is None:
+        args.saida = deposito_workspace(Path(__file__))
 
     arquivos = sorted(args.origem.glob("*.json"))
     if args.limite:

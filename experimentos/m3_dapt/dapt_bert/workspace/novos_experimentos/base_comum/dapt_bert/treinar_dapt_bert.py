@@ -9,12 +9,12 @@ Exemplo numa GPU de até 40 GB (Neuron, RunCrate, RunPod). O learning rate
 sai do compilador. Checkpoint de gradiente ligado. Lote efetivo 64:
 
     python3 novos_experimentos/base_comum/dapt_bert/treinar_dapt_bert.py \
-      --tokenizador /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/vocab_stjiris \
-      --tokenizador-base /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/tokenizadores/stj_iris/original \
-      --modelo /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/vocab_stjiris \
-      --dataset /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/cache_bert_mlm_dapt_adaptativa \
-      --cache-checkpoint /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dapt_bert/checkpoints_stj \
-      --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dapt_bert/modelo_stj \
+      --tokenizador $TCC_DEPOSITO/m2_vocabulario/tokenizer/vocab_stjiris \
+      --tokenizador-base $TCC_DEPOSITO/m2_vocabulario/tokenizer/tokenizadores/stj_iris/original \
+      --modelo $TCC_DEPOSITO/m2_vocabulario/tokenizer/vocab_stjiris \
+      --dataset $TCC_DEPOSITO/m2_dataset/dataset_creator/cache_bert_mlm_dapt_adaptativa \
+      --cache-checkpoint $TCC_DEPOSITO/m3_dapt/dapt_bert/checkpoints_stj \
+      --saida $TCC_DEPOSITO/m3_dapt/dapt_bert/modelo_stj \
       --vocab-estendido --epocas 1 --batch 8 --accum 8 --workers 4 --executar
 
 `--conferir` só lê manifesto, config e vocabulário e imprime o plano. Não carrega pesos nem exige torch.

@@ -9,7 +9,7 @@ Execução concluída no Neuron (`192.168.15.15`) em **2026-11-30T08:29:36Z** (`
 | ID de retorno | `NER-12` (`resumo_experimentos/ner/dataset_bioes_cnj20/experimento_01.jsonl`) |
 | Script | `novos_experimentos/ner/finetune/01_reorganizar_bioes_cnj20.py` |
 | Origem / Fonte | `/datasets/dados_experimentos/ner/bioes` (`segregados`, 216 arquivos) |
-| Saída de dados | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/ner/bioes_cnj20/` (`4,1 GB`) |
+| Saída de dados | `$TCC_DEPOSITO/m5_ner/bioes_cnj20/` (`4,1 GB`) |
 | Seed / Frações | `seed = 42` · `0,80 / 0,10 / 0,10` (Stratified Group Split por `cnj20`) |
 | Balanceamento do treino | `deduplicar_treino = true` · `cap_cnj_treino = 3` · `alpha_tipo = 0,5` · `ordem_treino = intercalada` |
 | SHA-256 `mapa_cnj20_splits.json` | `899ee7ac39f06031e323faea024c5f609ad01de8b5b61f68ecf007b2cfbc8089` |

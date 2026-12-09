@@ -62,7 +62,7 @@ Artefatos-fonte: `resumo_experimentos/ner/finetune/modelos_treinados/{ner_stjiri
 
 ## 3. Curvas de Treinamento e Taxas de Convergência (`ep 0.5 → ep 3.0`)
 
-![Curvas comparativas dos 3 modelos completos na L40](../../../transf_estatisticas/m5_ner/finetune/modelos_treinados/comparativo_curvas_ner_full.png)
+![Curvas comparativas dos 3 modelos completos na L40](../../../estatisticas/m5_ner/finetune/modelos_treinados/comparativo_curvas_ner_full.png)
 
 ### Progressão completa nos 6 pontos de validação (`n = 27.824` docs)
 

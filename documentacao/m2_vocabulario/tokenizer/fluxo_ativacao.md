@@ -1,4 +1,4 @@
-> Registro original da ordem de execução no servidor `192.168.15.15`. Para rodar de forma autônoma, use [`COMO_RODAR.md`](../../../transf_experimentos/m2_vocabulario/tokenizer/workspace/COMO_RODAR.md) do workspace.
+> Registro original da ordem de execução no servidor `192.168.15.15`. Para rodar de forma autônoma, use [`COMO_RODAR.md`](../../../experimentos/m2_vocabulario/tokenizer/workspace/COMO_RODAR.md) do workspace.
 
 # Fluxo de ativação — tokenizer
 
@@ -13,10 +13,10 @@ hostname -s
 ip -4 -br addr show scope global
 nvidia-smi --query-gpu=name,memory.total --format=csv,noheader
 python3 -c "import torch; print(torch.__version__, torch.cuda.get_device_name(0), torch.cuda.is_bf16_supported())"
-findmnt -T /srv/refator/trabalho_tcc_deep/resumo_experimentos -o TARGET,SOURCE,OPTIONS
+findmnt -T $TCC_DEPOSITO -o TARGET,SOURCE,OPTIONS
 findmnt -T /datasets -o TARGET,SOURCE,OPTIONS
 findmnt -T /volume/sdb1 -o TARGET,SOURCE,OPTIONS
-df -hT / /datasets /volume/sdb1 /srv/refator/trabalho_tcc_deep/resumo_experimentos
+df -hT / /datasets /volume/sdb1 $TCC_DEPOSITO
 ```
 
 O que precisa estar de pé:
@@ -25,14 +25,14 @@ O que precisa estar de pé:
 |---|---|
 | GPU | RTX 5060 Ti, cerca de 15,5 GB, bf16 |
 | Python | 3.14.4, PyTorch 2.13.0+cu130 |
-| checkout | `/srv/refator/trabalho_tcc_deep` (`protocolo.REPO`; os treinadores saem de `scripts_experimentos/`) |
+| checkout | `/srv/refator/tcc_deep_learning_ufpe` (`protocolo.REPO`; os treinadores saem de `scripts_experimentos/`) |
 | leitura | `/datasets/dados_experimentos/` |
-| depósito | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/` |
+| depósito | `$TCC_DEPOSITO/m2_vocabulario/tokenizer/` |
 
 Fertilidade, protocolo, candidatos, vocabulário e embeddings deste experimento saem nesse depósito. A extensão cased gravou `vocab_bertimbau/`, `vocab_bertimbau_large/` e `vocab_stjiris/`. O ciclo cased usa `vocab_stjiris`. O WordPiece usa `wordpiece_pje/` (`vocab.txt`; o `tokenizer.json` dessa pasta tem 5 peças). `stj_wordpiece_pje/` é a transferência do experimento 05 no estado em que foi gravada: `vocab_size` 5, e esse passo não fornece o modelo do ciclo. A trilha de acréscimo ao BPE usa subpastas novas: `fertilidade_bpe_qwen/`, `fertilidade_bpe_roberta/`, `bpe_qwen/`, `bpe_roberta/`, `fertilidade_bpe_qwen_estendido/` e `fertilidade_bpe_roberta_estendido/`. Essa trilha não regrava `fertilidade.json`, `fertilidade_pos_retreino.json`, `vocab_bertimbau/`, `wordpiece_pje/` nem `stj_wordpiece_pje/`. O `--saida` não aponta para `/datasets_experimentos/entrada_ner/`, `/datasets_experimentos/entrada_ner/datasets_modelos/` nem `/volume/sdb1/checkpoints_tcc/`.
 
 ```bash
-cd /srv/refator/trabalho_tcc_deep
+cd /srv/refator/tcc_deep_learning_ufpe
 python3 -c "import transformers, tokenizers, peft; print('ok')"
 ```
 
@@ -46,7 +46,7 @@ No fim:
 python3 novos_experimentos/base_comum/atualizar_acompanhamento.py
 ```
 
-Esse comando lê `/srv/refator/trabalho_tcc_deep/resumo_experimentos/` e reescreve `metricas.md`, `resultados.md` e o confronto de `resumo.md` no checkout em que rodou.
+Esse comando lê `$TCC_DEPOSITO/` e reescreve `metricas.md`, `resultados.md` e o confronto de `resumo.md` no checkout em que rodou.
 
 ## Ordem
 
@@ -61,15 +61,15 @@ Textos fora de `ids_treino.json`. Como esse arquivo ainda não existe, o recorte
 ```bash
 python3 novos_experimentos/base_comum/tokenizer/01_fertilidade_tokenizers.py \
   --textos /datasets/dados_experimentos/textos_limpos_total \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer \
+  --saida $TCC_DEPOSITO/m2_vocabulario/tokenizer \
   --limite 20000 --executar
 ```
 
 | saída | caminho |
 |---|---|
-| taxa por tokenizer | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/fertilidade.json` |
-| protocolo | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/protocolo.json` |
-| retorno | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/experimento_01.jsonl` |
+| taxa por tokenizer | `$TCC_DEPOSITO/m2_vocabulario/tokenizer/fertilidade.json` |
+| protocolo | `$TCC_DEPOSITO/m2_vocabulario/tokenizer/protocolo.json` |
+| retorno | `$TCC_DEPOSITO/m2_vocabulario/tokenizer/experimento_01.jsonl` |
 
 Qwen e RoBERTa não entram neste passo. `--incluir-qwen` e `--incluir-roberta` são ablações.
 
@@ -80,7 +80,7 @@ Lê `textos.cabecalho`, `textos.corpo` e `textos.assinatura_rodape`. Não lê o 
 ```bash
 python3 novos_experimentos/base_comum/tokenizer/01.5_preparacao_corpus_profiling.py \
   --origem /datasets/dados_experimentos/segmentados/json \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/corpus_secoes \
+  --saida $TCC_DEPOSITO/m2_vocabulario/tokenizer/corpus_secoes \
   --limite 20000 --executar
 ```
 
@@ -92,7 +92,7 @@ python3 novos_experimentos/base_comum/tokenizer/01.5_preparacao_corpus_profiling
 | 6.000 chaves e as grafias | `corpus_secoes/selecao_6000.json` |
 | documentos, tipos e divergências | `corpus_secoes/manifesto.json` |
 
-O prefixo desses caminhos é `/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/`. No Demiurgo, sem `--limite` de até 20.000, o script recusa `segmentados/json`. O acervo inteiro é `--limite 0` no servidor de treino. O cache depositado é esse acervo: 1.041.566 documentos (`manifesto.json`, `limite` 1.041.566). A seleção de 6.000 em `selecao_6000.json` não é a lista da extensão.
+O prefixo desses caminhos é `$TCC_DEPOSITO/m2_vocabulario/tokenizer/`. No Demiurgo, sem `--limite` de até 20.000, o script recusa `segmentados/json`. O acervo inteiro é `--limite 0` no servidor de treino. O cache depositado é esse acervo: 1.041.566 documentos (`manifesto.json`, `limite` 1.041.566). A seleção de 6.000 em `selecao_6000.json` não é a lista da extensão.
 
 ### 1.6. Filtro pelo tokenizer alvo
 
@@ -100,7 +100,7 @@ Não relê o acervo. Compara o vocab do STJ IRIS com o do BERTimbau-base e, para
 
 ```bash
 python3 novos_experimentos/base_comum/tokenizer/01.6_filtrar_corpus.py \
-  --cache /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/corpus_secoes \
+  --cache $TCC_DEPOSITO/m2_vocabulario/tokenizer/corpus_secoes \
   --novos 15000 --executar
 ```
 
@@ -140,8 +140,8 @@ Essas quatro corridas foram chamadas à mão em `02_benchmark_fertilidade.py`, s
 ```bash
 python3 novos_experimentos/base_comum/tokenizer/03_estender_vocabulario.py \
   --modelo neuralmind/bert-base-portuguese-cased \
-  --candidatos /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/corpus_secoes/bert-base-portuguese-cased_diff.json \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/vocab_bertimbau \
+  --candidatos $TCC_DEPOSITO/m2_vocabulario/tokenizer/corpus_secoes/bert-base-portuguese-cased_diff.json \
+  --saida $TCC_DEPOSITO/m2_vocabulario/tokenizer/vocab_bertimbau \
   --confirmar --executar
 ```
 
@@ -150,8 +150,8 @@ python3 novos_experimentos/base_comum/tokenizer/03_estender_vocabulario.py \
 ```bash
 python3 novos_experimentos/base_comum/tokenizer/03_estender_vocabulario.py \
   --modelo neuralmind/bert-large-portuguese-cased \
-  --candidatos /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/corpus_secoes/bert-base-portuguese-cased_diff.json \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/vocab_bertimbau_large \
+  --candidatos $TCC_DEPOSITO/m2_vocabulario/tokenizer/corpus_secoes/bert-base-portuguese-cased_diff.json \
+  --saida $TCC_DEPOSITO/m2_vocabulario/tokenizer/vocab_bertimbau_large \
   --confirmar --executar
 ```
 
@@ -160,8 +160,8 @@ python3 novos_experimentos/base_comum/tokenizer/03_estender_vocabulario.py \
 ```bash
 python3 novos_experimentos/base_comum/tokenizer/03_estender_vocabulario.py \
   --modelo stjiris/bert-large-portuguese-cased-legal-mlm \
-  --candidatos /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/corpus_secoes/bert-large-portuguese-cased-legal-mlm_diff.json \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/vocab_stjiris \
+  --candidatos $TCC_DEPOSITO/m2_vocabulario/tokenizer/corpus_secoes/bert-large-portuguese-cased-legal-mlm_diff.json \
+  --saida $TCC_DEPOSITO/m2_vocabulario/tokenizer/vocab_stjiris \
   --confirmar --executar
 ```
 
@@ -180,16 +180,16 @@ Piloto de 20.000 textos, vocabulário 32.768. O acervo inteiro (`--limite 0 --co
 ```bash
 python3 novos_experimentos/base_comum/tokenizer/09_treinar_wordpiece.py \
   --origem /datasets/dados_experimentos/textos_limpos_total \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/wordpiece_pje \
+  --saida $TCC_DEPOSITO/m2_vocabulario/tokenizer/wordpiece_pje \
   --limite 20000 --vocab-size 32768 --min-frequency 2 \
   --executar
 ```
 
 | saída | caminho |
 |---|---|
-| vocabulário | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/wordpiece_pje/vocab.txt` |
-| ids que treinaram o vocabulário | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/wordpiece_pje/ids_treino.json` |
-| retorno | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/experimento_04.jsonl` |
+| vocabulário | `$TCC_DEPOSITO/m2_vocabulario/tokenizer/wordpiece_pje/vocab.txt` |
+| ids que treinaram o vocabulário | `$TCC_DEPOSITO/m2_vocabulario/tokenizer/wordpiece_pje/ids_treino.json` |
+| retorno | `$TCC_DEPOSITO/m2_vocabulario/tokenizer/experimento_04.jsonl` |
 
 A fertilidade que decide o WordPiece mede documentos fora de `ids_treino.json`. Repita o passo 1 com outro recorte depois deste arquivo existir.
 
@@ -204,16 +204,16 @@ Do jeito que a pasta está, o 05 não fornece o modelo do ciclo. `transferencia.
 ```bash
 python3 novos_experimentos/base_comum/tokenizer/10_transferir_embeddings.py \
   --modelo stjiris/bert-large-portuguese-cased-legal-mlm \
-  --tokenizer-novo /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/wordpiece_pje \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/stj_wordpiece_pje \
+  --tokenizer-novo $TCC_DEPOSITO/m2_vocabulario/tokenizer/wordpiece_pje \
+  --saida $TCC_DEPOSITO/m2_vocabulario/tokenizer/stj_wordpiece_pje \
   --confirmar --executar
 ```
 
 | saída | caminho |
 |---|---|
-| modelo com a matriz reescrita | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/stj_wordpiece_pje/` |
-| registro da cópia | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/stj_wordpiece_pje/transferencia.json` |
-| retorno | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/experimento_05.jsonl` |
+| modelo com a matriz reescrita | `$TCC_DEPOSITO/m2_vocabulario/tokenizer/stj_wordpiece_pje/` |
+| registro da cópia | `$TCC_DEPOSITO/m2_vocabulario/tokenizer/stj_wordpiece_pje/transferencia.json` |
+| retorno | `$TCC_DEPOSITO/m2_vocabulario/tokenizer/experimento_05.jsonl` |
 
 ## Acréscimo ao BPE do Qwen e da RoBERTa
 
@@ -230,7 +230,7 @@ A fertilidade do BPE original e a fertilidade posterior são o mesmo script, com
 ```bash
 python3 novos_experimentos/base_comum/tokenizer/11_fertilidade_bpe_qwen.py \
   --textos /datasets/dados_experimentos/textos_limpos_total \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/fertilidade_bpe_qwen \
+  --saida $TCC_DEPOSITO/m2_vocabulario/tokenizer/fertilidade_bpe_qwen \
   --limite 20000 --executar
 ```
 
@@ -238,23 +238,23 @@ Quando houver `ids_treino.json`, a mesma chamada leva `--ids-treino` nesse arqui
 
 | saída | caminho |
 |---|---|
-| taxa do BPE original | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/fertilidade_bpe_qwen/fertilidade.json` |
-| documentos medidos | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/fertilidade_bpe_qwen/ids_medidos.json` |
-| retorno | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/experimento_06.jsonl` |
+| taxa do BPE original | `$TCC_DEPOSITO/m2_vocabulario/tokenizer/fertilidade_bpe_qwen/fertilidade.json` |
+| documentos medidos | `$TCC_DEPOSITO/m2_vocabulario/tokenizer/fertilidade_bpe_qwen/ids_medidos.json` |
+| retorno | `$TCC_DEPOSITO/m2_vocabulario/tokenizer/experimento_06.jsonl` |
 
 ### 7. Fertilidade do BPE da RoBERTa — experimento 07
 
 ```bash
 python3 novos_experimentos/base_comum/tokenizer/12_fertilidade_bpe_roberta.py \
   --textos /datasets/dados_experimentos/textos_limpos_total \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/fertilidade_bpe_roberta \
+  --saida $TCC_DEPOSITO/m2_vocabulario/tokenizer/fertilidade_bpe_roberta \
   --limite 20000 --executar
 ```
 
 | saída | caminho |
 |---|---|
-| taxa do BPE original | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/fertilidade_bpe_roberta/fertilidade.json` |
-| retorno | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/experimento_07.jsonl` |
+| taxa do BPE original | `$TCC_DEPOSITO/m2_vocabulario/tokenizer/fertilidade_bpe_roberta/fertilidade.json` |
+| retorno | `$TCC_DEPOSITO/m2_vocabulario/tokenizer/experimento_07.jsonl` |
 
 O `--ids-treino`, quando existir, é o mesmo arquivo do passo 6.
 
@@ -264,15 +264,15 @@ Este passo grava o tokenizer estendido. Não espera a queda de 0,10 e não lê a
 
 ```bash
 python3 novos_experimentos/base_comum/tokenizer/13_acrescentar_bpe_qwen.py \
-  --candidatos /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/candidatos_vocabulario.json \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/bpe_qwen \
+  --candidatos $TCC_DEPOSITO/m2_vocabulario/tokenizer/candidatos_vocabulario.json \
+  --saida $TCC_DEPOSITO/m2_vocabulario/tokenizer/bpe_qwen \
   --confirmar --executar
 ```
 
 | saída | caminho |
 |---|---|
-| tokenizer e linhas novas | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/bpe_qwen/` |
-| retorno | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/experimento_08.jsonl` |
+| tokenizer e linhas novas | `$TCC_DEPOSITO/m2_vocabulario/tokenizer/bpe_qwen/` |
+| retorno | `$TCC_DEPOSITO/m2_vocabulario/tokenizer/experimento_08.jsonl` |
 
 ### 9. Acréscimo ao BPE da RoBERTa — experimento 09
 
@@ -280,15 +280,15 @@ A mesma regra, no BPE de `rdenadai/BR_BERTo`.
 
 ```bash
 python3 novos_experimentos/base_comum/tokenizer/14_acrescentar_bpe_roberta.py \
-  --candidatos /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/candidatos_vocabulario.json \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/bpe_roberta \
+  --candidatos $TCC_DEPOSITO/m2_vocabulario/tokenizer/candidatos_vocabulario.json \
+  --saida $TCC_DEPOSITO/m2_vocabulario/tokenizer/bpe_roberta \
   --confirmar --executar
 ```
 
 | saída | caminho |
 |---|---|
-| tokenizer e linhas novas | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/bpe_roberta/` |
-| retorno | `/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/experimento_09.jsonl` |
+| tokenizer e linhas novas | `$TCC_DEPOSITO/m2_vocabulario/tokenizer/bpe_roberta/` |
+| retorno | `$TCC_DEPOSITO/m2_vocabulario/tokenizer/experimento_09.jsonl` |
 
 ### 10. Fertilidade posterior — de novo os experimentos 06 e 07
 
@@ -297,18 +297,18 @@ A decisão de seguir o tokenizer estendido lê esta medida. É o mesmo script do
 ```bash
 python3 novos_experimentos/base_comum/tokenizer/11_fertilidade_bpe_qwen.py \
   --textos /datasets/dados_experimentos/textos_limpos_total \
-  --tokenizer /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/bpe_qwen \
-  --referencia /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/fertilidade_bpe_qwen/fertilidade.json \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/fertilidade_bpe_qwen_estendido \
+  --tokenizer $TCC_DEPOSITO/m2_vocabulario/tokenizer/bpe_qwen \
+  --referencia $TCC_DEPOSITO/m2_vocabulario/tokenizer/fertilidade_bpe_qwen/fertilidade.json \
+  --saida $TCC_DEPOSITO/m2_vocabulario/tokenizer/fertilidade_bpe_qwen_estendido \
   --limite 20000 --executar
 ```
 
 ```bash
 python3 novos_experimentos/base_comum/tokenizer/12_fertilidade_bpe_roberta.py \
   --textos /datasets/dados_experimentos/textos_limpos_total \
-  --tokenizer /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/bpe_roberta \
-  --referencia /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/fertilidade_bpe_roberta/fertilidade.json \
-  --saida /srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/fertilidade_bpe_roberta_estendido \
+  --tokenizer $TCC_DEPOSITO/m2_vocabulario/tokenizer/bpe_roberta \
+  --referencia $TCC_DEPOSITO/m2_vocabulario/tokenizer/fertilidade_bpe_roberta/fertilidade.json \
+  --saida $TCC_DEPOSITO/m2_vocabulario/tokenizer/fertilidade_bpe_roberta_estendido \
   --limite 20000 --executar
 ```
 
