@@ -1,0 +1,63 @@
+{
+  "criado_em": "2026-11-24T11:37:57Z",
+  "modo_sonda": false,
+  "seed": 42,
+  "limit": 0,
+  "profiling": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpus_dapt/corpus_1042000/profiling_corpus.jsonl",
+  "profiling_sha256": "2a0e4b056fb8ab57b531e67bb68b7bb4382ca762ceed2657b40e6803c6429412",
+  "origem_jsons": "/datasets/dados_experimentos/segmentados/json",
+  "diretorio_trabalho": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/deduplicacao",
+  "parametros": {
+    "limiar_similaridade": 0.8,
+    "tamanho_bloco": 2000,
+    "min_chars": 20,
+    "arredondar_decimais": 1,
+    "minerar_regras": false,
+    "aplicar_regras_mineradas": false,
+    "amostra_mineracao": 3000,
+    "freq_minima_corpo": 50,
+    "freq_minima_cabecalho": 5,
+    "incluir_textos_mascarados": true
+  },
+  "etapas": {
+    "auditoria_morfologica": {
+      "diretorio": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/deduplicacao/auditoria_morfologica",
+      "reaproveitado": false,
+      "motor": "pyarrow",
+      "total_documentos_corpus": 1041566,
+      "total_excesso_eliminavel_morfologico": 790905,
+      "taxa_redundancia_global_morfologica": "75.93%"
+    },
+    "tfidf_corpo": {
+      "diretorio": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/deduplicacao/tfidf_corpo",
+      "reaproveitado": false,
+      "total_documentos_validos": 1040778,
+      "metricas_globais": {
+        "total_templates_unicos_corpus": 348638,
+        "total_redundancias_eliminaveis": 692140,
+        "taxa_compressao_global": "66.50%",
+        "tempo_total_minutos": 103.2
+      }
+    },
+    "tfidf_cabecalho": {
+      "diretorio": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/deduplicacao/tfidf_cabecalho",
+      "reaproveitado": false,
+      "total_documentos_validos": 1028669,
+      "metricas_globais": {
+        "total_templates_unicos_corpus": 75441,
+        "total_redundancias_eliminaveis": 953228,
+        "taxa_compressao_global": "92.67%",
+        "tempo_total_minutos": 26.9
+      }
+    },
+    "interpolacao": {
+      "diretorio": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/deduplicacao/interpolacao",
+      "permuta_json": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/deduplicacao/interpolacao/permuta_corpo_cabecalho.json",
+      "arquivos_unicos_txt": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/deduplicacao/interpolacao/arquivos_unicos_permutados.txt",
+      "total_arquivos_varridos": 1040778,
+      "total_permutacoes_unicas_geradas": 455953,
+      "taxa_retencao_pos_interpolacao": "43.81%"
+    }
+  },
+  "tempo_total_segundos": 7885.36
+}

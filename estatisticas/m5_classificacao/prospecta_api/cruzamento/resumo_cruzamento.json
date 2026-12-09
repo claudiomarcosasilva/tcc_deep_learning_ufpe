@@ -1,0 +1,133 @@
+{
+  "criado_em": "2026-12-02T14:19:17Z",
+  "mapa_corpo_origem": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/deduplicacao/tfidf_corpo/mapa_completo_subcategorias.json",
+  "total_templates_lidos_mapa_corpo": 348638,
+  "limit_por_massa": 0,
+  "tempo_total_segundos": 2247.21,
+  "massas": {
+    "template_250000": {
+      "base": {
+        "docs_massa": 250000,
+        "docs_cobertos": 250000,
+        "templates_unicos": 201102,
+        "taxa_compressao_pct": 19.56,
+        "estimativa_runcrate": {
+          "nota": "Estimativa baseada nas taxas observadas em label_metrics.jsonl (DeepSeek-V4-Flash via Runcrate, ~768 tokens cacheados do system prompt e ~4 chars/token para texto novo).",
+          "cenarios": {
+            "max_input_chars_12000": {
+              "chamadas_api": 201102,
+              "tokens_prompt_novos_est": 161858754,
+              "tokens_prompt_cacheados_est": 154446336,
+              "tokens_completion_est": 1206612,
+              "custo_estimado_usd": 12.8577
+            },
+            "max_input_chars_4000": {
+              "chamadas_api": 201102,
+              "tokens_prompt_novos_est": 87159776,
+              "tokens_prompt_cacheados_est": 154446336,
+              "tokens_completion_est": 1206612,
+              "custo_estimado_usd": 8.1516
+            }
+          }
+        }
+      },
+      "agressivo": {
+        "docs_massa": 250000,
+        "docs_cobertos": 250000,
+        "templates_unicos": 122087,
+        "taxa_compressao_pct": 51.17,
+        "estimativa_runcrate": {
+          "nota": "Estimativa baseada nas taxas observadas em label_metrics.jsonl (DeepSeek-V4-Flash via Runcrate, ~768 tokens cacheados do system prompt e ~4 chars/token para texto novo).",
+          "cenarios": {
+            "max_input_chars_12000": {
+              "chamadas_api": 122087,
+              "tokens_prompt_novos_est": 87476580,
+              "tokens_prompt_cacheados_est": 93762816,
+              "tokens_completion_est": 732522,
+              "custo_estimado_usd": 7.1262
+            },
+            "max_input_chars_4000": {
+              "chamadas_api": 122087,
+              "tokens_prompt_novos_est": 49721982,
+              "tokens_prompt_cacheados_est": 93762816,
+              "tokens_completion_est": 732522,
+              "custo_estimado_usd": 4.7477
+            }
+          }
+        }
+      }
+    },
+    "template_200000": {
+      "base": {
+        "docs_massa": 200000,
+        "docs_cobertos": 200000,
+        "templates_unicos": 163701,
+        "taxa_compressao_pct": 18.15,
+        "estimativa_runcrate": {
+          "nota": "Estimativa baseada nas taxas observadas em label_metrics.jsonl (DeepSeek-V4-Flash via Runcrate, ~768 tokens cacheados do system prompt e ~4 chars/token para texto novo).",
+          "cenarios": {
+            "max_input_chars_12000": {
+              "chamadas_api": 163701,
+              "tokens_prompt_novos_est": 130632776,
+              "tokens_prompt_cacheados_est": 125722368,
+              "tokens_completion_est": 982206,
+              "custo_estimado_usd": 10.3956
+            },
+            "max_input_chars_4000": {
+              "chamadas_api": 163701,
+              "tokens_prompt_novos_est": 70508891,
+              "tokens_prompt_cacheados_est": 125722368,
+              "tokens_completion_est": 982206,
+              "custo_estimado_usd": 6.6078
+            }
+          }
+        }
+      },
+      "agressivo": {
+        "docs_massa": 200000,
+        "docs_cobertos": 200000,
+        "templates_unicos": 102023,
+        "taxa_compressao_pct": 48.99,
+        "estimativa_runcrate": {
+          "nota": "Estimativa baseada nas taxas observadas em label_metrics.jsonl (DeepSeek-V4-Flash via Runcrate, ~768 tokens cacheados do system prompt e ~4 chars/token para texto novo).",
+          "cenarios": {
+            "max_input_chars_12000": {
+              "chamadas_api": 102023,
+              "tokens_prompt_novos_est": 73027623,
+              "tokens_prompt_cacheados_est": 78353664,
+              "tokens_completion_est": 612138,
+              "custo_estimado_usd": 5.9505
+            },
+            "max_input_chars_4000": {
+              "chamadas_api": 102023,
+              "tokens_prompt_novos_est": 41471046,
+              "tokens_prompt_cacheados_est": 78353664,
+              "tokens_completion_est": 612138,
+              "custo_estimado_usd": 3.9624
+            }
+          }
+        }
+      }
+    }
+  },
+  "sobreposicao_md5_entre_massas": {
+    "base": {
+      "massas_comparadas": [
+        "template_250000",
+        "template_200000"
+      ],
+      "uniao_templates_unicos": 201242,
+      "intersecao_templates": 163561,
+      "economia_chamadas_compartilhando_labels": 163561
+    },
+    "agressivo": {
+      "massas_comparadas": [
+        "template_250000",
+        "template_200000"
+      ],
+      "uniao_templates_unicos": 127059,
+      "intersecao_templates": 97051,
+      "economia_chamadas_compartilhando_labels": 97051
+    }
+  }
+}

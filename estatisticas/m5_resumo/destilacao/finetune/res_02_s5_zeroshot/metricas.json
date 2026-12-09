@@ -1,0 +1,84 @@
+{
+  "ponto": "RES-02",
+  "modo": "s5_zeroshot",
+  "modelo": "maritaca-ai/S5-nano",
+  "parametros": {
+    "test": "/workspace/dataset_cnj20/test.jsonl",
+    "n_avaliados": 2500,
+    "limite": 2500,
+    "proporcao_head": 0.35,
+    "palavras_alvo": 55,
+    "max_input_tokens": 4096,
+    "max_new_tokens": 160,
+    "incluir_tipo_cabecalho": true,
+    "seed": 42
+  },
+  "metricas": {
+    "n_docs": 2500,
+    "rouge1": 0.588,
+    "rouge2": 0.3763,
+    "rougeL": 0.441,
+    "cosseno_tfidf": 0.4032,
+    "ancoragem_precisao_global": 0.9786,
+    "ancoragem_precisao_com_nums": 0.9743,
+    "taxa_alucinacao_numerica": 0.0257,
+    "ancoragem_recall_ref": 0.8042,
+    "n_docs_com_nums_pred": 2081,
+    "n_docs_com_nums_ref": 1625,
+    "dispositivo_acuracia": 0.4231,
+    "dispositivo_f1_macro": 0.4955,
+    "dispositivo_suporte": 1300,
+    "compressao_media": 0.2882,
+    "len_chars_pred_media": 446.2,
+    "len_chars_ref_media": 339.4,
+    "palavras_pred_media": 67.0,
+    "palavras_ref_media": 51.3,
+    "taxa_paragrafo_unico": 1.0,
+    "taxa_vazamento_think": 0.0,
+    "taxa_markdown": 0.0,
+    "taxa_repeticao_trigram": 0.0,
+    "taxa_corte_abrupto": 0.2928
+  },
+  "desempenho": {
+    "classe_modelo": "causal",
+    "params_visao_cpu": 0,
+    "docs_truncados_head_tail": 755,
+    "duracao_total_s": 2703.035,
+    "tokens_gerados_total": 326212,
+    "tokens_por_s": 120.68,
+    "docs_por_s": 0.92,
+    "latencia": {
+      "n": 2500,
+      "media_ms": 1080.72,
+      "p50_ms": 1070.9,
+      "p90_ms": 1074.19,
+      "p99_ms": 1614.93
+    },
+    "vram": {
+      "disponivel": 1.0,
+      "alocada_mb": 8126.13,
+      "pico_mb": 16889.33,
+      "reservada_mb": 19234.0
+    }
+  },
+  "ambiente": {
+    "host": "pje-s5nano",
+    "plataforma": "Linux-6.8.0-134-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "gpu": {
+      "cuda": true,
+      "nome": "NVIDIA L40S",
+      "vram_total_mb": 45457.6,
+      "n_gpus": 1
+    },
+    "pacotes": {
+      "torch": "2.8.0+cu128",
+      "transformers": "5.26.0",
+      "peft": "0.22.0",
+      "accelerate": "1.16.0",
+      "numpy": "2.5.5",
+      "safetensors": "0.8.0"
+    },
+    "git_head": ""
+  }
+}

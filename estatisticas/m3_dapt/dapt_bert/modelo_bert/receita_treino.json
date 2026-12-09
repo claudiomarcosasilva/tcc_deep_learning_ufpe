@@ -1,0 +1,148 @@
+{
+  "origem_pesos": "encoder_bertmodel_cabeca_mlm_nova",
+  "inicializacao_embeddings": {
+    "prefixo_de_ids_estavel": true,
+    "linhas_embeddings": 67030,
+    "inicializados_por_media_de_subtokens": 37220,
+    "inicializados_por_media_global_e_ruido": 16,
+    "tokens_conhecidos_realinhados": 0,
+    "sigma_ruido": 0.01,
+    "aplicada": true
+  },
+  "conferencia": {
+    "dataset": "/dapt_bert/buckets/bert_larg_ext/cache_bert_mlm_dapt_adaptativa",
+    "janelas_treino": 1454774,
+    "janelas_validacao": 77999,
+    "max_length_manifesto": 512,
+    "max_position_embeddings": 512,
+    "vocab_tokenizador": 67030,
+    "vocab_config_modelo": 67030,
+    "checkpoint_tem_cabeca_mlm": false,
+    "vocab_estendido": true,
+    "epocas": 2,
+    "batch": 32,
+    "accum": 2,
+    "workers": 10,
+    "checkpoint_gradiente": true,
+    "mistura_apos_primeira_epoca": true,
+    "host_demiurgo": false,
+    "expansao": {
+      "vocab_base": 29794,
+      "vocab_expandido": 67030,
+      "tokens_novos": 37236,
+      "amostra_tokens_novos": [
+        "08h00min",
+        "08h30min",
+        "09h00min",
+        "09h20min",
+        "09h30min",
+        "09h40min",
+        "10h00min",
+        "10h20min"
+      ]
+    },
+    "prefixo_de_ids_estavel": true,
+    "plano": {
+      "arquitetura": "large",
+      "hidden_size": 1024,
+      "n_gpus": 1,
+      "batch_efetivo": 64,
+      "passos_por_epoca": 22731,
+      "total_steps": 45462,
+      "b_ref": 64,
+      "fator_batch": 1.0,
+      "learning_rate_referencia": 2.5e-05,
+      "learning_rate_calculado": 2.5e-05,
+      "teto_learning_rate": 4e-05,
+      "learning_rate_sugerido": 2.5e-05,
+      "learning_rate": 2.5e-05,
+      "lr_manual": null,
+      "teto_aplicado": false,
+      "mult_embeddings": 1.0,
+      "learning_rate_embeddings": 2.5e-05,
+      "n_tokens_novos": 37236,
+      "vocab_estendido": true,
+      "warmup_steps": 1000,
+      "lr_scheduler_type": "cosine",
+      "lr_minimo": 0.0,
+      "weight_decay": 0.01,
+      "sugestao_gpu_40gb": {
+        "gpus": 1,
+        "batch": 8,
+        "accum": 8,
+        "workers": 4,
+        "checkpoint_gradiente": true
+      },
+      "aviso_lote": "Lote efetivo 64, o referencial do BERT-large. Checkpoint de gradiente ligado cabe em até 40 GB.",
+      "amostra_learning_rate": [
+        {
+          "step": 0,
+          "learning_rate": 0.0
+        },
+        {
+          "step": 1000,
+          "learning_rate": 2.5e-05
+        },
+        {
+          "step": 4133,
+          "learning_rate": 2.4695e-05
+        },
+        {
+          "step": 8266,
+          "learning_rate": 2.33885e-05
+        },
+        {
+          "step": 12399,
+          "learning_rate": 2.116e-05
+        },
+        {
+          "step": 16532,
+          "learning_rate": 1.81982e-05
+        },
+        {
+          "step": 20665,
+          "learning_rate": 1.4754e-05
+        },
+        {
+          "step": 24797,
+          "learning_rate": 1.11197e-05
+        },
+        {
+          "step": 28930,
+          "learning_rate": 7.6014e-06
+        },
+        {
+          "step": 33063,
+          "learning_rate": 4.498e-06
+        },
+        {
+          "step": 37196,
+          "learning_rate": 2.0721e-06
+        },
+        {
+          "step": 41329,
+          "learning_rate": 5.292e-07
+        },
+        {
+          "step": 45462,
+          "learning_rate": 0.0
+        }
+      ]
+    }
+  },
+  "mistura_apos_primeira_epoca": true,
+  "prob_mascara": 0.15,
+  "bf16": true,
+  "fp16": false,
+  "checkpoint_gradiente": true,
+  "save_steps": 500,
+  "numpy": "2.5.2",
+  "concluido": true,
+  "auc_loss": 66801.748248509,
+  "auc_loss_por_passo": 1.4698177792362648,
+  "queda_learning_rate": 2.4999919807363863e-05,
+  "perplexidade_inicial": null,
+  "perplexidade_validacao": 1.63891006976544,
+  "tokens_uteis_por_segundo": 18702.453158354114,
+  "pico_vram_gib": 19.73031234741211
+}

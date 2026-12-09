@@ -1,0 +1,238 @@
+{
+  "finalizado_em": "2026-12-03T09:05:54-03:00",
+  "input": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/cauda_longa_pendente.json",
+  "output_json": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/reclassificacao_cauda/cauda_reclassificada.json",
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "stopped_reason": null,
+  "total_templates_cauda": 53366,
+  "pendentes_planejados": 0,
+  "pulados_existentes": 53366,
+  "ok": 0,
+  "falhas": 0,
+  "rate_limit_erros_finais": 0,
+  "rate_limit_retries_total": 0,
+  "rotulos_invalidos_retentados": 0,
+  "aliases_resolvidos_automaticamente": 0,
+  "mudaram_em_relacao_ao_inicial": 0,
+  "total_reclassificados_acumulados": 53366,
+  "absorvidos_nas_57_principais": 43408,
+  "pct_absorvidos_57_principais": 81.34,
+  "enquadrados_em_fallbacks_outros": 9939,
+  "pct_fallbacks_outros": 18.62,
+  "template_invalido": 19,
+  "pct_template_invalido": 0.04,
+  "prompt_tokens": 0,
+  "cached_tokens": 0,
+  "completion_tokens": 0,
+  "custo_usd": 0.0,
+  "duracao_segundos": 0.13,
+  "consolidado": {
+    "consolidado_json": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/reclassificacao_cauda/templates_labels_final_consolidado.json",
+    "consolidado_csv": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/reclassificacao_cauda/templates_labels_final_consolidado.csv",
+    "total_chaves_base": 122087,
+    "total_chaves_consolidado": 122087,
+    "md5s_atualizados_da_cauda": 53366
+  },
+  "top_50_destinos": [
+    [
+      "despacho_outros",
+      4833
+    ],
+    [
+      "intimacao_manifestacao_prosseguimento",
+      4171
+    ],
+    [
+      "decisao_conversao_diligencia",
+      3707
+    ],
+    [
+      "decisao_outros",
+      2840
+    ],
+    [
+      "certidao_juntada_documentos",
+      2633
+    ],
+    [
+      "decisao_sobrestamento_tema",
+      2461
+    ],
+    [
+      "intimacao_manifestacao_documentos",
+      2360
+    ],
+    [
+      "certidao_outros",
+      2194
+    ],
+    [
+      "decisao_homologacao_calculos",
+      1856
+    ],
+    [
+      "despacho_dilacao_prazo",
+      1855
+    ],
+    [
+      "intimacao_manifestacao_calculos",
+      1851
+    ],
+    [
+      "despacho_citacao_contestacao",
+      1522
+    ],
+    [
+      "designacao_perito",
+      1486
+    ],
+    [
+      "manifestacao_ciencia",
+      1207
+    ],
+    [
+      "intimacao_regularizacao_autos",
+      1184
+    ],
+    [
+      "expedicao_oficio_requisitorio",
+      1095
+    ],
+    [
+      "certidao_expedicao_oficio",
+      983
+    ],
+    [
+      "decisao_impugnacao_cumprimento_sentenca",
+      935
+    ],
+    [
+      "sentenca_merito_beneficio",
+      903
+    ],
+    [
+      "decisao_declinio_competencia",
+      802
+    ],
+    [
+      "decisao_implantacao_beneficio",
+      760
+    ],
+    [
+      "despacho_conclusao_sentenca",
+      727
+    ],
+    [
+      "sentenca_extincao_sem_merito",
+      697
+    ],
+    [
+      "decisao_indeferimento_pericia",
+      655
+    ],
+    [
+      "intimacao_especificacao_provas",
+      645
+    ],
+    [
+      "decisao_destaque_honorarios",
+      608
+    ],
+    [
+      "designacao_audiencia",
+      567
+    ],
+    [
+      "acordao_recurso_embargos",
+      522
+    ],
+    [
+      "certidao_retificacao_autuacao",
+      489
+    ],
+    [
+      "decisao_inadmissao_recurso_especial",
+      485
+    ],
+    [
+      "conferencia_documental",
+      469
+    ],
+    [
+      "pericia_judicial",
+      461
+    ],
+    [
+      "inicio_cumprimento_sentenca",
+      430
+    ],
+    [
+      "ciencia_juntada_documentos",
+      396
+    ],
+    [
+      "despacho_prevencao",
+      369
+    ],
+    [
+      "resultado_pedido_tutela",
+      327
+    ],
+    [
+      "finalizacao_acao",
+      318
+    ],
+    [
+      "despacho_inspecao",
+      315
+    ],
+    [
+      "intimacao_manifestacao_impugnacao",
+      308
+    ],
+    [
+      "intimacao_contrarrazoes_recurso",
+      301
+    ],
+    [
+      "sentenca_mandado_seguranca",
+      267
+    ],
+    [
+      "certidao_requisicao_honorarios_periciais",
+      244
+    ],
+    [
+      "sentenca_extincao_homologacao",
+      243
+    ],
+    [
+      "expedicao_alvara_pagamento",
+      206
+    ],
+    [
+      "certidao_sobrestamento_autos",
+      196
+    ],
+    [
+      "decisao_embargos_declaracao",
+      191
+    ],
+    [
+      "sentenca_aposentadoria",
+      170
+    ],
+    [
+      "intimacao_autodeclaracao_beneficio",
+      155
+    ],
+    [
+      "intimacao_manifestacao_acordo",
+      155
+    ],
+    [
+      "emenda_peticao_inicial",
+      130
+    ]
+  ]
+}

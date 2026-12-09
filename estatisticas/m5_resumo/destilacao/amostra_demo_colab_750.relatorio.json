@@ -1,0 +1,85 @@
+{
+  "criado_em_utc": "2026-12-06T05:40:59.197485+00:00",
+  "segmentados": "/srv/refator/trabalho_tcc_deep/dados_experimentos/segmentados/json",
+  "saida_jsonl": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/resumo/amostra_demo_colab_750.jsonl",
+  "arquivos_varridos": 1041566,
+  "tipos_brutos_encontrados_varredura": 44,
+  "total_exportado": 750,
+  "embaralhado": false,
+  "blocos": {
+    "enormes": {
+      "faixa_indices": [
+        0,
+        249
+      ],
+      "n": 250,
+      "min_chars": 275,
+      "media_chars": 107907.1,
+      "max_chars": 224602,
+      "tipos_distintos": 8
+    },
+    "diversos": {
+      "faixa_indices": [
+        250,
+        499
+      ],
+      "n": 250,
+      "min_chars": 211,
+      "media_chars": 5292.8,
+      "max_chars": 54174,
+      "tipos_distintos": 37
+    },
+    "aleatorios": {
+      "faixa_indices": [
+        500,
+        749
+      ],
+      "n": 250,
+      "min_chars": 202,
+      "media_chars": 3685.5,
+      "max_chars": 78121,
+      "tipos_distintos": 15
+    }
+  },
+  "tipos_elegantes_unicos": 37,
+  "lista_tipos_elegantes": [
+    "Acórdão",
+    "Admissibilidade do Pedido de Uniformização",
+    "Ato Ordinatório",
+    "Certidão",
+    "Certidão de Intimação",
+    "Certidão de Intimação por Aplicativo WhatsApp",
+    "Certidão de Levantamento de Sobrestamento",
+    "Certidão de Movimentação Processual - Sobrestamento",
+    "Certidão de Retificação de Movimentação Processual",
+    "Certidão de Traslado",
+    "Certidão de Trânsito em Julgado",
+    "Decisão",
+    "Decisão Extintiva",
+    "Decisão Extintiva em Recurso Inominado",
+    "Decisão Monocrática Terminativa com Resolução de Mérito",
+    "Decisão Monocrática Terminativa sem Resolução de Mérito",
+    "Decisão Terminativa",
+    "Decisão de Admissibilidade do Recurso",
+    "Despacho",
+    "Despacho de Mero Expediente",
+    "Despacho de Prevenção",
+    "Informação de Irregularidade",
+    "Interlocutória",
+    "Intimação de Pauta",
+    "Juízo de Admissibilidade de Recurso Especial",
+    "Juízo de Admissibilidade de Recurso Extraordinário",
+    "Sentença",
+    "Sentença Extintiva",
+    "Sentença Extinção Fiscal",
+    "Sentença de Extinção",
+    "Sentença tipo A",
+    "Sentença tipo B",
+    "Sentença tipo C",
+    "Sentença tipo E",
+    "Sentença tipo M",
+    "Termo de Audiência",
+    "Termo de Penhora"
+  ],
+  "duracao_s": 6.26
+}

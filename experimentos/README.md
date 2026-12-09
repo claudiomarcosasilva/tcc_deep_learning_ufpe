@@ -1,80 +1,52 @@
-# Experimentos — trabalho_tcc_deep
+# Experimentos Transferíveis (`transf_experimentos`)
 
-Este diretório contém os scripts de execução e benchmarks dos experimentos de pesquisa do TCC. Cada subpasta isola uma frente metodológica e contém runners com argumentos de linha de comando claros.
+Repositório independente e autossuficiente com o código-fonte, dependências (`requirements.txt`), bibliotecas comuns e documentação de **todos os 24 módulos experimentais** do TCC, organizados por marco (M2 a M6).
 
----
+## Como executar qualquer experimento em máquina alvo (`/workspace`)
 
-## Estrutura dos Experimentos
+Cada subpasta `<fase>/<experimento>/workspace` é uma unidade autônoma que pode ser copiada isoladamente para `/workspace` (ou executada direto após clonar este repositório):
 
-```
-experimentos/
-├── 01_coleta/                     # Testes do scraper PJe, proxies e integridade de rede
-├── 02_ner_pseudo_label/           # Descoberta Base64, geração de pseudo-labels e batimento
-├── 03_segmentacao_estrutura/      # Profiling estrutural de tags HTML e similaridade semântica
-├── 04_extracao_texto_limpo/       # Extração de texto sem tags JSF/UI e stripping de imagens
-└── 05_treino_micromodelos/        # Exportação de datasets e preparação de treino (BIO/HF)
-```
-
----
-
-## Como Executar Cada Experimento
-
-### 1. Coleta PJe (`01_coleta/`)
-Testar execução de um worker ou múltiplos workers simultâneos:
 ```bash
-# Teste de um worker em fatia específica com limite
-python -m experimentos.01_coleta.01_testa_worker_coleta --limite 10
-
-# Teste do orquestrador com 2 workers paralelos
-python -m experimentos.01_coleta.02_testa_multi_workers --num-workers 2 --limite 5
+cp -r <fase>/<experimento>/workspace /workspace
+cd /workspace
+export TCC_REPO=/workspace
+git init -q && git add -A && git -c user.name=tcc -c user.email=tcc@local commit -qm "workspace"   # a telemetria grava o hash do commit
+python3 -m pip install -r requirements.txt
 ```
 
----
+Todos os scripts CLI (`.py` com `#!/usr/bin/env python3` e `.sh`) já possuem permissão de execução (`chmod +x`) e resolvem caminhos a partir de `$TCC_REPO` (com fallback automático para a raiz do próprio `workspace/` quando executado diretamente).
 
-### 2. NER e Pseudo-Labels Base64 (`02_ner_pseudo_label/`)
-Pipeline de Ground Truth fraco e auditoria de batimento:
-```bash
-# 1. Descoberta de Base64 nos HTMLs brutos
-python -m experimentos.02_ner_pseudo_label.01_run_descoberta_base64 --limite 100
+> **Observação:** Pesos de modelos, *buckets* `np.memmap` e *corpora* brutos não são incluídos neste repositório de código; os resultados estatísticos consolidados (`<= 12 MB`) ficam em `../transf_estatisticas/`.
+>
+> Cada workspace tem um `INSUMOS.md` com o que ele lê de outro experimento ou do acervo, o argumento que aponta para cada insumo e a pasta de `transf_estatisticas/` com o resultado original para conferir.
 
-# 2. Extração de pseudo-labels das tags data-polo/data-mostrar
-python -m experimentos.02_ner_pseudo_label.02_run_extracao_pseudo_label --limite 100
+## Índice de Fases e Workspaces (24 módulos)
 
-# 3. Batimento parser vs pseudo-label (gera MATCH_TOTAL, MATCH_PARCIAL, SEM_MATCH)
-python -m experimentos.02_ner_pseudo_label.03_run_validacao_batimento --limite 100
+| Fase | Experimento (`workspace/`) | Escopo |
+|---|---|---|
+| `m2_vocabulario` | `tokenizer/workspace` | Análise de fertilidade, candidatos OOV e expansão de vocabulário (`67,2k`) |
+| `m2_dataset` | `dataset_creator/workspace` | Profiling, deduplicação exata/TF-IDF, currículo e geração de *buckets* |
+| `m3_dapt` | `adaptacao/workspace` | Curadoria e balanço de corpus para pré-treino adaptativo |
+| `m3_dapt` | `dapt_bert/workspace` | DAPT MLM para encoders BERT (`stjiris`, `bertimbau_large`, `stjiris_desotimizado`) |
+| `m3_dapt` | `dapt_s5_clm/workspace` | CLM/LoRA BF16 e estudo de viabilidade do `maritaca-ai/S5-nano` |
+| `m4_tapt` | `tapt_classificacao/workspace` | TAPT MLM focado em `secoes.corpo` com *zero leakage* |
+| `transversal` | `comutacao/workspace` | Grade transversal de comutação de etapas/modelos |
+| `m5_ner` | `zeroshot/workspace` | Avaliação *zero-shot* NER (`LeNER`, `Legal-BERT`) e realinhamento |
+| `m5_ner` | `dataset_bioes_cnj20/workspace` | Preparação do dataset **BIOES** disjunto por `cnj20` |
+| `m5_ner` | `finetune/workspace` | Fine-tuning NER (Linear + Cross-Entropy + Viterbi BIOES) e telemetria |
+| `m5_ner` | `avaliacao/workspace` | Avaliação de spans, parciais e *model soup* de sementes |
+| `m5_ner` | `residuo/workspace` | Auditoria residual de entidades via LLM |
+| `m5_ner` | `amostra_colab/workspace` | Amostra demonstrativa do pipeline NER |
+| `m5_classificacao` | `preparacao/workspace` | Splits disjuntos por `processo_id` e template da taxonomia |
+| `m5_classificacao` | `prospecta_api/workspace` | Rotulagem funcional e reclassificação da cauda longa (`taxonomia_v1`) |
+| `m5_classificacao` | `familia/workspace` | Baseline majoritário e classificação por família |
+| `m5_classificacao` | `tipo_fino/workspace` | Treino/avaliação de **60 classes** (`Mega-Batch`, LLRD, Logit Adjustment) |
+| `m5_classificacao` | `avaliacao/workspace` | Avaliação consolidada em `F1-Macro` |
+| `m5_segmentacao` | `dataset_cnj20/workspace` | Dataset *stand-off* (`dataset_cnj20`) e *buckets* **3-Estados Denso** (`SEG-D02`) |
+| `m5_segmentacao` | `finetune/workspace` | Treino/avaliação **3-Estados + Viterbi Monotônico** (`0 → 1 → 2`) |
+| `m5_segmentacao` | `fronteira/workspace` | Baseline de âncoras regex e avaliador unificado de fronteiras |
+| `m5_resumo` | `prata/workspace` | Pipeline legado de ementas prata + ablações Qwen 1.5B/3B |
+| `m5_resumo` | `destilacao/workspace` | Destilação `107k` (`RES-01..05`): pisos, `S5-nano` LoRA BF16 e `STJ-IRIS` |
+| `m6_orquestracao` | `pipeline/workspace` | Orquestração ponta a ponta dos 4 micro-modelos |
 
-# 4. Revalidação e auditoria dos 26.510 casos de match parcial
-python -m experimentos.02_ner_pseudo_label.04_run_revalidacao_ataque --modo dict --limite 50
-python -m experimentos.02_ner_pseudo_label.04_run_revalidacao_ataque --modo ataque --limite 50
-```
-
----
-
-### 3. Profiling Estrutural e Segmentação (`03_segmentacao_estrutura/`)
-Análise da hierarquia de tags e representações vetoriais das seções:
-```bash
-# Mini profiling sobre a microamostra física (amostra_dataset)
-python -m experimentos.03_segmentacao_estrutura.01_run_mini_profiling --n-por-tipo 20
-
-# Listagem dos tipos de peças judiciais presentes na amostra
-python -m experimentos.03_segmentacao_estrutura.01_run_mini_profiling --listar-tipos
-
-# Profiling estrutural completo
-python -m experimentos.03_segmentacao_estrutura.02_run_perfil_completo --modo sample --n-por-tipo 50
-```
-
----
-
-### 4. Extração de Texto Limpo (`04_extracao_texto_limpo/`)
-Remoção de lixo de interface JSF e isolamento das seções:
-```bash
-python -m experimentos.04_extracao_texto_limpo.01_run_extrai_texto_amostras --limite 50
-```
-
----
-
-### 5. Preparação de Dados para Treino de Modelos (`05_treino_micromodelos/`)
-Exporta os dados anotados para o formato HuggingFace JSONL / BIO:
-```bash
-python -m experimentos.05_treino_micromodelos.01_exportar_dataset_ner --limite 500 --split-val 0.2
-```
+Consulte [`MAPA_FASES.md`](MAPA_FASES.md) e [`00_indice_documentacao.md`](00_indice_documentacao.md) para navegação detalhada.

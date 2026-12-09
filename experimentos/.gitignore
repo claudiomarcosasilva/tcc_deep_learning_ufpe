@@ -1,0 +1,30 @@
+# Bytecode e caches Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais e temporarios
+.venv/
+venv/
+env/
+.staging_*/
+*.tmp
+.DS_Store
+
+# Dados brutos, corpus, buckets e pesos de treino (nao versionar no Git)
+resumo_experimentos/
+dados_experimentos/
+dados_experimentos_mini/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.npy
+*.labels
+*.len
+*.word_ids
+*.char_starts
+*.char_ends
+*.doc_idx
+*.win_idx
+*.tem_fronteira

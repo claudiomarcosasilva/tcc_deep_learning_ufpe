@@ -1,0 +1,23 @@
+{
+  "id": "SEG-D01",
+  "categoria": "segmentacao",
+  "experimento": "dataset_segmentacao_cnj20",
+  "ponto": "experimento_01",
+  "nome": "Dataset de segmentacao CNJ-20 com posicoes e niveis",
+  "grupo": "segmentacao",
+  "fase": "resultado",
+  "massa_dir": "resumo_experimentos/base_comum/dataset_creator/dapt_mlm_250000",
+  "modo_split": 3,
+  "metricas": {
+    "colisoes_cnj20_total": 0,
+    "desalinhamentos_posicoes": 0,
+    "tv_tipo_train_vs_test": 0.001065,
+    "tv_curriculum_train_vs_test": 1e-05,
+    "docs_validos_segmentacao": 250000,
+    "cnj20_unicos_segmentacao": 90401,
+    "docs_train_seg": 199996,
+    "docs_validation_seg": 25002,
+    "docs_test_seg": 25002,
+    "duracao_segundos": 80.0
+  }
+}

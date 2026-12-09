@@ -1,0 +1,2 @@
+modelo,pasta,vocab_size,oov_unk_pct,f1_macro,f1_macro_logit_adj,f1_md5_visto,f1_md5_inedito,delta_md5_gap,f1_q1_facil,f1_q4_complexo,f1_cauda,accuracy,top3_acc,ece,roc_auc_macro,pr_auc_macro,tau_logit_adj,vram_pico_gib,docs_seg_treino,eta_3ep_5060_min,eta_3ep_l40_min,latencia_b1_p50_ms,latencia_b1_p95_ms,status_viabilidade
+stjiris_tapt,stjiris_tapt,67212,0.3037,0.37108,0.511559,0.375881,0.329843,0.046038,0.350849,0.394846,0.221747,0.591333,0.792667,0.103892,0.964806,0.58399,1.0,13.42,32.25,315.5,131.5,13.414,13.434,VIAVEL_AJUSTADO

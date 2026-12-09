@@ -1,0 +1,287 @@
+{
+  "criado_em_utc": "2026-11-30T08:29:36.718822+00:00",
+  "duracao_segundos": 109.74,
+  "origem": "/datasets/dados_experimentos/ner/bioes",
+  "fonte_efetiva": "segregados",
+  "n_arquivos_entrada": 216,
+  "saida": "/resumo_experimentos/ner/bioes_cnj20",
+  "parametros": {
+    "seed": 42,
+    "frac_train": 0.8,
+    "frac_val": 0.1,
+    "frac_test": 0.1,
+    "deduplicar_treino": true,
+    "cap_cnj_treino": 3,
+    "alpha_tipo": 0.5,
+    "alvo_treino": 0,
+    "ordem_treino": "intercalada",
+    "limite_docs": 0,
+    "incluir_metadados_extras": true
+  },
+  "garantias_zero_colisao_cnj20": {
+    "colisoes_train_validation": 0,
+    "colisoes_train_test": 0,
+    "colisoes_validation_test": 0,
+    "colisoes_livres_vs_ner": 0
+  },
+  "passada1": {
+    "docs_indexados": 279323,
+    "duplicados_id_ignorados": 0,
+    "len_mismatch_ignorados": 0,
+    "cnj20_unicos_ner": 75310,
+    "hits_profiling_dedup": 138242,
+    "hits_profiling_total": 140954,
+    "fallback_sem_profiling": 127,
+    "transicoes_bioes_ilegais": {},
+    "livres_fora_ner": {
+      "arquivo": "ids_cnj20_livres.jsonl",
+      "docs": 128243,
+      "cnj20_unicos": 34235,
+      "top_tipos": {
+        "_despacho": 31045,
+        "_sentenca": 26176,
+        "_decisao": 19977,
+        "_certidao": 19294,
+        "_atoordinatorio": 15937,
+        "_acordao": 8218,
+        "_termodeaudiencia": 1944,
+        "_certidaotransitoemjulgado": 1624,
+        "_despachodeinspecao": 1439,
+        "_despachodeprevencao": 854,
+        "_intimacaodepauta": 582,
+        "_informacaodeirregularidade": 341,
+        "_certidaodemovimentacaoprocessualsobrestamento": 196,
+        "_certidaodecorreicao": 127,
+        "_admissibilidadedopedidodeuniformizacao": 116
+      },
+      "colisoes_cnj20_com_ner": 0
+    }
+  },
+  "balanceamento_treino": {
+    "docs_train_bruto": 223487,
+    "docs_apos_cap_cnj": 146452,
+    "docs_apos_dedup_e_raras": 128243,
+    "docs_train_balanceado": 109007,
+    "cnj20_train_balanceado": 53078,
+    "tags_eval_ausentes_no_train_balanceado": []
+  },
+  "splits": {
+    "train_completo": {
+      "docs": 223487,
+      "cnj20_unicos": 60248,
+      "docs_deduplicados": 110659,
+      "pct_deduplicados": 49.51,
+      "docs_gt_400_tokens": 69710,
+      "pct_gt_400_tokens": 31.19,
+      "docs_gt_510_tokens": 54011,
+      "pct_gt_510_tokens": 24.17,
+      "n_tipos_documento": 62,
+      "entropia_normalizada_tipos": 0.544,
+      "top_tipos": {
+        "_atoordinatorio": 51727,
+        "_despacho": 40844,
+        "_decisao": 31722,
+        "_certidao": 28856,
+        "_sentenca": 20872,
+        "_certidaotransitoemjulgado": 15885,
+        "_despachodeinspecao": 9740,
+        "_acordao": 4415,
+        "_sentencatipoa": 3481,
+        "_sentencatipob": 2994,
+        "_certidaodemovimentacaoprocessualsobrestamento": 1950,
+        "_informacaodeirregularidade": 1699,
+        "_decisaomonocraticaterminativacomresolucaodemerito": 1676,
+        "_despachodeprevencao": 1578,
+        "_sentencatipoc": 1420
+      },
+      "faixa_curriculum": {
+        "dificil": 64972,
+        "intermediario": 87390,
+        "facil": 71125
+      },
+      "classe_densidade": {
+        "alto": 67915,
+        "medio": 53441,
+        "baixo": 37696,
+        "altissimo": 64435
+      },
+      "docs_com_entidade": {
+        "NUMERO_PROCESSO": 223487,
+        "MAGISTRADO": 219345,
+        "POLO_ATIVO": 158648,
+        "POLO_PASSIVO": 156665,
+        "ADVOGADO": 153525,
+        "OAB": 151146,
+        "DATA_HORA": 149552,
+        "PRAZO": 66305,
+        "ORGAO_JULGADOR": 40846,
+        "TERCEIRO": 31828,
+        "VALOR_CAUSA": 20652
+      },
+      "n_tags_bioes_unicas": 40
+    },
+    "train_balanceado": {
+      "docs": 109007,
+      "cnj20_unicos": 53078,
+      "docs_deduplicados": 72040,
+      "pct_deduplicados": 66.09,
+      "docs_gt_400_tokens": 47323,
+      "pct_gt_400_tokens": 43.41,
+      "docs_gt_510_tokens": 37469,
+      "pct_gt_510_tokens": 34.37,
+      "n_tipos_documento": 59,
+      "entropia_normalizada_tipos": 0.5578,
+      "top_tipos": {
+        "_atoordinatorio": 21855,
+        "_decisao": 18963,
+        "_despacho": 17546,
+        "_sentenca": 15022,
+        "_certidao": 12963,
+        "_certidaotransitoemjulgado": 5100,
+        "_acordao": 3702,
+        "_sentencatipoa": 3391,
+        "_informacaodeirregularidade": 1591,
+        "_sentencatipob": 1487,
+        "_decisaomonocraticaterminativacomresolucaodemerito": 1314,
+        "_despachodeprevencao": 1254,
+        "_sentencatipoc": 1064,
+        "_termodeaudiencia": 1000,
+        "_despachodeinspecao": 796
+      },
+      "faixa_curriculum": {
+        "intermediario": 39130,
+        "dificil": 43528,
+        "facil": 26349
+      },
+      "classe_densidade": {
+        "alto": 29893,
+        "baixo": 20132,
+        "medio": 25240,
+        "altissimo": 33742
+      },
+      "docs_com_entidade": {
+        "NUMERO_PROCESSO": 109007,
+        "MAGISTRADO": 107279,
+        "POLO_ATIVO": 98689,
+        "POLO_PASSIVO": 97513,
+        "ADVOGADO": 96743,
+        "OAB": 95907,
+        "DATA_HORA": 75034,
+        "PRAZO": 40102,
+        "ORGAO_JULGADOR": 23662,
+        "TERCEIRO": 20186,
+        "VALOR_CAUSA": 15106
+      },
+      "n_tags_bioes_unicas": 40
+    },
+    "validation": {
+      "docs": 27824,
+      "cnj20_unicos": 7531,
+      "docs_deduplicados": 13831,
+      "pct_deduplicados": 49.71,
+      "docs_gt_400_tokens": 8782,
+      "pct_gt_400_tokens": 31.56,
+      "docs_gt_510_tokens": 6850,
+      "pct_gt_510_tokens": 24.62,
+      "n_tipos_documento": 36,
+      "entropia_normalizada_tipos": 0.6308,
+      "top_tipos": {
+        "_atoordinatorio": 6402,
+        "_despacho": 4995,
+        "_decisao": 3920,
+        "_certidao": 3555,
+        "_sentenca": 2610,
+        "_certidaotransitoemjulgado": 2009,
+        "_despachodeinspecao": 1251,
+        "_acordao": 559,
+        "_sentencatipoa": 469,
+        "_sentencatipob": 397,
+        "_decisaomonocraticaterminativacomresolucaodemerito": 230,
+        "_certidaodemovimentacaoprocessualsobrestamento": 225,
+        "_despachodeprevencao": 209,
+        "_informacaodeirregularidade": 209,
+        "_sentencatipoc": 180
+      },
+      "faixa_curriculum": {
+        "dificil": 8157,
+        "intermediario": 10731,
+        "facil": 8936
+      },
+      "classe_densidade": {
+        "baixo": 4764,
+        "medio": 6663,
+        "altissimo": 8032,
+        "alto": 8365
+      },
+      "docs_com_entidade": {
+        "NUMERO_PROCESSO": 27824,
+        "MAGISTRADO": 27323,
+        "POLO_ATIVO": 19568,
+        "POLO_PASSIVO": 19296,
+        "ADVOGADO": 18981,
+        "OAB": 18685,
+        "DATA_HORA": 18674,
+        "PRAZO": 8290,
+        "ORGAO_JULGADOR": 5109,
+        "TERCEIRO": 4008,
+        "VALOR_CAUSA": 2551
+      },
+      "n_tags_bioes_unicas": 39
+    },
+    "test": {
+      "docs": 28012,
+      "cnj20_unicos": 7531,
+      "docs_deduplicados": 13752,
+      "pct_deduplicados": 49.09,
+      "docs_gt_400_tokens": 8623,
+      "pct_gt_400_tokens": 30.78,
+      "docs_gt_510_tokens": 6652,
+      "pct_gt_510_tokens": 23.75,
+      "n_tipos_documento": 42,
+      "entropia_normalizada_tipos": 0.6008,
+      "top_tipos": {
+        "_atoordinatorio": 6501,
+        "_despacho": 5170,
+        "_decisao": 3904,
+        "_certidao": 3678,
+        "_sentenca": 2608,
+        "_certidaotransitoemjulgado": 1946,
+        "_despachodeinspecao": 1203,
+        "_acordao": 542,
+        "_sentencatipoa": 416,
+        "_sentencatipob": 348,
+        "_certidaodemovimentacaoprocessualsobrestamento": 251,
+        "_informacaodeirregularidade": 228,
+        "_decisaomonocraticaterminativacomresolucaodemerito": 219,
+        "_despachodeprevencao": 212,
+        "_sentencatipoc": 180
+      },
+      "faixa_curriculum": {
+        "dificil": 7973,
+        "intermediario": 10944,
+        "facil": 9095
+      },
+      "classe_densidade": {
+        "baixo": 4721,
+        "medio": 6876,
+        "altissimo": 8098,
+        "alto": 8317
+      },
+      "docs_com_entidade": {
+        "NUMERO_PROCESSO": 28012,
+        "MAGISTRADO": 27555,
+        "POLO_ATIVO": 19781,
+        "POLO_PASSIVO": 19523,
+        "ADVOGADO": 19114,
+        "OAB": 18877,
+        "DATA_HORA": 18768,
+        "PRAZO": 8247,
+        "ORGAO_JULGADOR": 5111,
+        "TERCEIRO": 3800,
+        "VALOR_CAUSA": 2583
+      },
+      "n_tags_bioes_unicas": 39
+    }
+  },
+  "sha256_mapa_cnj20_splits": "899ee7ac39f06031e323faea024c5f609ad01de8b5b61f68ecf007b2cfbc8089"
+}

@@ -1,0 +1,15 @@
+neuron
+enp5s0           UP             192.168.15.15/24 
+NVIDIA GeForce RTX 5060 Ti, 16311 MiB
+2.13.0+cu130 NVIDIA GeForce RTX 5060 Ti True
+TARGET SOURCE    OPTIONS
+/      /dev/sdd2 rw,relatime
+TARGET    SOURCE    OPTIONS
+/datasets /dev/sde1 rw,relatime
+TARGET       SOURCE    OPTIONS
+/volume/sdb1 /dev/sdb1 rw,relatime
+Sist. Arq.     Tipo  Tam. Usado Disp. Uso% Montado em
+/dev/sdd2      ext4  468G   98G  347G  22% /
+/dev/sde1      ext4  220G  200G  7,9G  97% /datasets
+/dev/sdb1      ext4  532G  353G  153G  70% /volume/sdb1
+/dev/sdd2      ext4  468G   98G  347G  22% /

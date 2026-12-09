@@ -1,0 +1,11 @@
+{
+  "id": "BC-10",
+  "nome": "Transferência de embeddings",
+  "grupo": "base_comum",
+  "hipotese": "Um WordPiece PJe encaixa nos pesos do STJ IRIS se cada vetor novo nasce da média dos subwords antigos e uma época piloto assenta a matriz.",
+  "modelo": "stjiris/bert-large-portuguese-cased-legal-mlm",
+  "tokenizer_novo": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/acervo_1024000/wordpiece_pje",
+  "copiados": 5,
+  "novos": 0,
+  "vocabulario": 5
+}

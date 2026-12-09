@@ -1,0 +1,34 @@
+# Dependencias minimas para executar `05_treinar_avaliar_segmentacao.py` e
+# `telemetria_segmentacao.py` em `/workspace` (GPU alugada / servidor externo).
+#
+# Estrutura recomendada em `/workspace`:
+#   /workspace/
+#     finetune/        <- copie novos_experimentos/segmentacao/finetune/
+#     modelos/         <- copie modelo_stj, modelo_bert, modelo_stj_desotimizado
+#     buckets_cnj20/   <- copie os buckets gerados por 02_gerar_buckets_segmentacao.py
+#     saidas/
+#
+# Exemplo de uso:
+#   pip install -r /workspace/finetune/requirements_segmentacao.txt
+#   python3 /workspace/finetune/05_treinar_avaliar_segmentacao.py --conferir \
+#     --modelo /workspace/modelos/modelo_stj \
+#     --buckets /workspace/buckets_cnj20/stjiris \
+#     --saida /workspace/saidas/seg_stjiris
+#
+#   python3 /workspace/finetune/05_treinar_avaliar_segmentacao.py \
+#     --treinar --confirmar --avaliar-teste \
+#     --modelo /workspace/modelos/modelo_stj \
+#     --buckets /workspace/buckets_cnj20/stjiris \
+#     --saida /workspace/saidas/seg_stjiris \
+#     --epocas 3 --batch 16 --accum 2 --batch-eval 64 --workers 6 \
+#     --sem-gradient-checkpointing
+
+torch>=2.2.0
+transformers>=4.40.0
+numpy>=1.24.0
+safetensors>=0.4.0
+tokenizers>=0.15.0
+
+# Opcional: necessario apenas com `--modo-treino lora`
+# peft>=0.10.0
+

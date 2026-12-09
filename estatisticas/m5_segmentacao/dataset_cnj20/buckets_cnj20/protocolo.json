@@ -1,0 +1,14 @@
+{
+  "id": "SEG-D02",
+  "categoria": "segmentacao",
+  "experimento": "dataset_segmentacao_cnj20",
+  "ponto": "experimento_02",
+  "nome": "Buckets np.memmap de segmentacao por familia",
+  "grupo": "segmentacao",
+  "fase": "resultado",
+  "metricas": {
+    "buckets_integridade_ok": 1,
+    "modelos_gerados": 1,
+    "janelas_treino_stjiris_desotimizado": 431111
+  }
+}

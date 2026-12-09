@@ -1,0 +1,5154 @@
+{
+  "criado_em": "2026-12-04T12:24:18Z",
+  "duracao_total_segundos": 1568.7,
+  "ambiente": {
+    "hostname": "neuron",
+    "os": "Linux-7.0.0-43-generic-x86_64",
+    "python": "3.14.4",
+    "pacotes": {
+      "torch": "2.13.0+cu130",
+      "transformers": "5.16.1",
+      "numpy": "2.5.2"
+    },
+    "cpu": {
+      "modelo": "AMD Ryzen 7 5700X 8-Core Processor",
+      "nucleos_fisicos": 8,
+      "threads_logicas": 16
+    },
+    "ram_total_gb": 45.93,
+    "gpu": {
+      "disponivel": true,
+      "nome": "NVIDIA GeForce RTX 5060 Ti",
+      "vram_total_mb": 15849.8,
+      "vram_total_gib": 15.478,
+      "compute_capability": "12.0",
+      "bf16_suportado": true
+    }
+  },
+  "modelo": {
+    "nome": "stjiris_dapt",
+    "dir": "/resumo_experimentos/base_comum/dapt_bert/modelo_stj",
+    "vocab_size": 67212,
+    "unk_token_id": 100,
+    "tamanho_pasta_mb": 1429.96,
+    "parametros": {
+      "total": 372773948,
+      "treinaveis": 372773948,
+      "embeddings": 69353472,
+      "encoder": 303358976,
+      "cabeca_cls": 61500
+    }
+  },
+  "execucao": {
+    "modo": "smoke",
+    "visao": 60,
+    "buckets_dir": "/resumo_experimentos/classificacao/tipo_fino/cls_buckets/stjiris",
+    "schedule": "curriculo_ppl_suave",
+    "epocas": 2,
+    "batch": 16,
+    "accum": 4,
+    "lote_efetivo": 64,
+    "lr": 2e-05,
+    "lr_cabeca": 0.0001,
+    "llrd": 0.95,
+    "label_smoothing": 0.05,
+    "gradient_checkpointing": false,
+    "auto_batch_vram": true,
+    "sonda_vram": {
+      "sonda_executada": true,
+      "batch": 16,
+      "accum": 4,
+      "lote_efetivo": 64,
+      "usar_gradient_checkpointing": false,
+      "vram_pico_sonda_gib": 12.861,
+      "vram_total_gib": 15.478,
+      "vram_alvo_frac": 0.86,
+      "vram_folga_gib": 1.25,
+      "folga_livre_gib": 2.586,
+      "historico": [
+        {
+          "grad_ckpt": false,
+          "batch": 8,
+          "ok": true,
+          "dentro_alvo": true,
+          "alloc_gib": 8.829,
+          "reserved_gib": 9.057,
+          "folga_livre_gib": 6.422
+        },
+        {
+          "grad_ckpt": false,
+          "batch": 10,
+          "ok": true,
+          "dentro_alvo": true,
+          "alloc_gib": 9.835,
+          "reserved_gib": 9.879,
+          "folga_livre_gib": 5.599
+        },
+        {
+          "grad_ckpt": false,
+          "batch": 12,
+          "ok": true,
+          "dentro_alvo": true,
+          "alloc_gib": 10.844,
+          "reserved_gib": 10.877,
+          "folga_livre_gib": 4.601
+        },
+        {
+          "grad_ckpt": false,
+          "batch": 14,
+          "ok": true,
+          "dentro_alvo": true,
+          "alloc_gib": 11.853,
+          "reserved_gib": 11.895,
+          "folga_livre_gib": 3.584
+        },
+        {
+          "grad_ckpt": false,
+          "batch": 16,
+          "ok": true,
+          "dentro_alvo": true,
+          "alloc_gib": 12.861,
+          "reserved_gib": 12.893,
+          "folga_livre_gib": 2.586
+        },
+        {
+          "grad_ckpt": false,
+          "batch": 18,
+          "ok": true,
+          "dentro_alvo": false,
+          "alloc_gib": 13.87,
+          "reserved_gib": 13.93,
+          "folga_livre_gib": 1.549
+        }
+      ]
+    },
+    "torch_compile": false,
+    "prefetch_factor": 4,
+    "bf16": true,
+    "docs_treino_processados": 80000,
+    "tokens_uteis_processados": 21248242,
+    "duracao_treino_segundos": 1526.36
+  },
+  "ordenador_epoca_1": {
+    "epoca": 1,
+    "estrategia": "curriculo_ppl_suave",
+    "visao": 60,
+    "n_docs": 40000,
+    "n_lotes": 2500,
+    "tokens_uteis": 10612105,
+    "tokens_pad_sem_ordenacao": 9866871,
+    "tokens_pad_ordenado": 242423,
+    "economia_padding_pct": 97.54,
+    "preenchimento_medio_lote_pct": 97.77
+  },
+  "vram_mb": {
+    "allocated_mb": 4330.29,
+    "reserved_mb": 6238.0,
+    "peak_allocated_mb": 14787.9,
+    "peak_reserved_mb": 15148.0,
+    "total_mb": 15849.75
+  },
+  "latencia_inferencia": {
+    "batch_1_ms": {
+      "n": 48,
+      "media": 13.242,
+      "p50": 13.179,
+      "p95": 13.195,
+      "p99": 15.567,
+      "min": 11.736,
+      "max": 17.605
+    },
+    "batch_eval_ms": {
+      "n": 94,
+      "media": 324.449,
+      "p50": 250.953,
+      "p95": 612.952,
+      "p99": 655.076,
+      "min": 28.735,
+      "max": 655.23
+    },
+    "docs_por_seg_eval": 190.59
+  },
+  "curvas": [
+    {
+      "step": 1,
+      "epoch": 0.002,
+      "loss_treino": 4.22654,
+      "lr": 4.671824389420358e-08
+    },
+    {
+      "step": 25,
+      "epoch": 0.04,
+      "loss_treino": 4.08328,
+      "lr": 1.1679560973550897e-06
+    },
+    {
+      "step": 50,
+      "epoch": 0.08,
+      "loss_treino": 3.79284,
+      "lr": 2.3359121947101795e-06
+    },
+    {
+      "step": 75,
+      "epoch": 0.12,
+      "loss_treino": 3.4306,
+      "lr": 3.5038682920652683e-06
+    },
+    {
+      "step": 100,
+      "epoch": 0.16,
+      "loss_treino": 2.96182,
+      "lr": 4.671824389420359e-06
+    },
+    {
+      "step": 125,
+      "epoch": 0.2,
+      "loss_treino": 2.40682,
+      "lr": 5.839780486775448e-06
+    },
+    {
+      "step": 150,
+      "epoch": 0.24,
+      "loss_treino": 1.98069,
+      "lr": 5.832667780895726e-06
+    },
+    {
+      "step": 175,
+      "epoch": 0.28,
+      "loss_treino": 1.66586,
+      "lr": 5.811364315644639e-06
+    },
+    {
+      "step": 200,
+      "epoch": 0.32,
+      "loss_treino": 1.59235,
+      "lr": 5.775973879363474e-06
+    },
+    {
+      "step": 225,
+      "epoch": 0.36,
+      "loss_treino": 1.46039,
+      "lr": 5.726668890700358e-06
+    },
+    {
+      "step": 250,
+      "epoch": 0.4,
+      "loss_treino": 1.41374,
+      "lr": 5.663689558603938e-06
+    },
+    {
+      "step": 275,
+      "epoch": 0.44,
+      "loss_treino": 1.37819,
+      "lr": 5.587342712049527e-06
+    },
+    {
+      "step": 300,
+      "epoch": 0.48,
+      "loss_treino": 1.31049,
+      "lr": 5.498000305199181e-06
+    },
+    {
+      "step": 312,
+      "epoch": 0.5,
+      "val_f1_macro": 0.589118,
+      "val_f1_inedito": 0.545464,
+      "val_accuracy": 0.706833,
+      "val_eval_loss": 1.097306
+    },
+    {
+      "step": 325,
+      "epoch": 0.52,
+      "loss_treino": 1.36904,
+      "lr": 5.396097605278406e-06
+    },
+    {
+      "step": 350,
+      "epoch": 0.56,
+      "loss_treino": 1.33198,
+      "lr": 5.282131071997994e-06
+    },
+    {
+      "step": 375,
+      "epoch": 0.6,
+      "loss_treino": 1.30171,
+      "lr": 5.156655938852209e-06
+    },
+    {
+      "step": 400,
+      "epoch": 0.64,
+      "loss_treino": 1.3035,
+      "lr": 5.020283508077025e-06
+    },
+    {
+      "step": 425,
+      "epoch": 0.68,
+      "loss_treino": 1.28401,
+      "lr": 4.873678172447066e-06
+    },
+    {
+      "step": 450,
+      "epoch": 0.72,
+      "loss_treino": 1.28842,
+      "lr": 4.717554178420805e-06
+    },
+    {
+      "step": 475,
+      "epoch": 0.76,
+      "loss_treino": 1.21231,
+      "lr": 4.55267214640361e-06
+    },
+    {
+      "step": 500,
+      "epoch": 0.8,
+      "loss_treino": 1.27964,
+      "lr": 4.379835365081586e-06
+    },
+    {
+      "step": 525,
+      "epoch": 0.84,
+      "loss_treino": 1.2435,
+      "lr": 4.199885877879839e-06
+    },
+    {
+      "step": 550,
+      "epoch": 0.88,
+      "loss_treino": 1.24051,
+      "lr": 4.013700380611558e-06
+    },
+    {
+      "step": 575,
+      "epoch": 0.92,
+      "loss_treino": 1.31794,
+      "lr": 3.822185950304132e-06
+    },
+    {
+      "step": 600,
+      "epoch": 0.96,
+      "loss_treino": 1.31786,
+      "lr": 3.626275626011057e-06
+    },
+    {
+      "step": 625,
+      "epoch": 1.0,
+      "loss_treino": 1.3838,
+      "lr": 3.4269238631394526e-06
+    },
+    {
+      "step": 625,
+      "epoch": 1.0,
+      "val_f1_macro": 0.645378,
+      "val_f1_inedito": 0.602238,
+      "val_accuracy": 0.697833,
+      "val_eval_loss": 1.15
+    },
+    {
+      "step": 650,
+      "epoch": 1.04,
+      "loss_treino": 1.22331,
+      "lr": 3.2251018834392573e-06
+    },
+    {
+      "step": 675,
+      "epoch": 1.08,
+      "loss_treino": 1.18378,
+      "lr": 3.021792943308499e-06
+    },
+    {
+      "step": 700,
+      "epoch": 1.12,
+      "loss_treino": 1.18626,
+      "lr": 2.81798754346695e-06
+    },
+    {
+      "step": 725,
+      "epoch": 1.16,
+      "loss_treino": 1.16694,
+      "lr": 2.614678603336191e-06
+    },
+    {
+      "step": 750,
+      "epoch": 1.2,
+      "loss_treino": 1.16911,
+      "lr": 2.412856623635996e-06
+    },
+    {
+      "step": 775,
+      "epoch": 1.24,
+      "loss_treino": 1.18066,
+      "lr": 2.213504860764391e-06
+    },
+    {
+      "step": 800,
+      "epoch": 1.28,
+      "loss_treino": 1.15003,
+      "lr": 2.017594536471316e-06
+    },
+    {
+      "step": 825,
+      "epoch": 1.32,
+      "loss_treino": 1.13557,
+      "lr": 1.8260801061638903e-06
+    },
+    {
+      "step": 850,
+      "epoch": 1.36,
+      "loss_treino": 1.1667,
+      "lr": 1.6398946088956087e-06
+    },
+    {
+      "step": 875,
+      "epoch": 1.4,
+      "loss_treino": 1.11557,
+      "lr": 1.4599451216938626e-06
+    },
+    {
+      "step": 900,
+      "epoch": 1.44,
+      "loss_treino": 1.10991,
+      "lr": 1.2871083403718374e-06
+    },
+    {
+      "step": 925,
+      "epoch": 1.48,
+      "loss_treino": 1.14851,
+      "lr": 1.1222263083546423e-06
+    },
+    {
+      "step": 937,
+      "epoch": 1.5,
+      "val_f1_macro": 0.724292,
+      "val_f1_inedito": 0.662314,
+      "val_accuracy": 0.7695,
+      "val_eval_loss": 0.815818
+    },
+    {
+      "step": 950,
+      "epoch": 1.52,
+      "loss_treino": 1.09758,
+      "lr": 9.661023143283831e-07
+    },
+    {
+      "step": 975,
+      "epoch": 1.56,
+      "loss_treino": 1.11227,
+      "lr": 8.194969786984236e-07
+    },
+    {
+      "step": 1000,
+      "epoch": 1.6,
+      "loss_treino": 1.07502,
+      "lr": 6.831245479232381e-07
+    },
+    {
+      "step": 1025,
+      "epoch": 1.64,
+      "loss_treino": 1.12593,
+      "lr": 5.57649414777454e-07
+    },
+    {
+      "step": 1050,
+      "epoch": 1.68,
+      "loss_treino": 1.12904,
+      "lr": 4.4368288149704146e-07
+    },
+    {
+      "step": 1075,
+      "epoch": 1.72,
+      "loss_treino": 1.15629,
+      "lr": 3.4178018157626664e-07
+    },
+    {
+      "step": 1100,
+      "epoch": 1.76,
+      "loss_treino": 1.13788,
+      "lr": 2.5243777472592013e-07
+    },
+    {
+      "step": 1125,
+      "epoch": 1.8,
+      "loss_treino": 1.08481,
+      "lr": 1.7609092817150992e-07
+    },
+    {
+      "step": 1150,
+      "epoch": 1.84,
+      "loss_treino": 1.04492,
+      "lr": 1.131115960750897e-07
+    },
+    {
+      "step": 1175,
+      "epoch": 1.88,
+      "loss_treino": 1.10301,
+      "lr": 6.380660741197382e-08
+    },
+    {
+      "step": 1200,
+      "epoch": 1.92,
+      "loss_treino": 1.12666,
+      "lr": 2.8416171130808714e-08
+    },
+    {
+      "step": 1225,
+      "epoch": 1.96,
+      "loss_treino": 1.13396,
+      "lr": 7.112705879722186e-09
+    },
+    {
+      "step": 1250,
+      "epoch": 2.0,
+      "loss_treino": 1.10981,
+      "lr": 0.0
+    },
+    {
+      "step": 1250,
+      "epoch": 2.0,
+      "val_f1_macro": 0.731601,
+      "val_f1_inedito": 0.668227,
+      "val_accuracy": 0.774167,
+      "val_eval_loss": 0.798076
+    }
+  ],
+  "avaliacao_validacao_melhor": {
+    "globais": {
+      "n_docs": 6000,
+      "n_classes_ativas": 60,
+      "f1_macro": 0.731601,
+      "f1_weighted": 0.770509,
+      "precision_macro": 0.748908,
+      "recall_macro": 0.732314,
+      "accuracy": 0.774167,
+      "top3_accuracy": 0.931333,
+      "eval_loss_nll": 0.798076,
+      "brier_score": 0.324928,
+      "expected_calibration_error_ece": 0.025417,
+      "roc_auc_macro_ovr": 0.982532,
+      "pr_auc_macro": 0.778996,
+      "oov_unk_token_rate": 0.002921,
+      "subtokens_totais": 1587714,
+      "subtokens_unk": 4637,
+      "reliability_diagram": [
+        {
+          "bin": 0,
+          "intervalo": [
+            0.0,
+            0.0667
+          ],
+          "count": 0,
+          "confianca_media": null,
+          "acuracia_media": null
+        },
+        {
+          "bin": 1,
+          "intervalo": [
+            0.0667,
+            0.1333
+          ],
+          "count": 1,
+          "confianca_media": 0.107642,
+          "acuracia_media": 0.0
+        },
+        {
+          "bin": 2,
+          "intervalo": [
+            0.1333,
+            0.2
+          ],
+          "count": 33,
+          "confianca_media": 0.178809,
+          "acuracia_media": 0.090909
+        },
+        {
+          "bin": 3,
+          "intervalo": [
+            0.2,
+            0.2667
+          ],
+          "count": 104,
+          "confianca_media": 0.234524,
+          "acuracia_media": 0.355769
+        },
+        {
+          "bin": 4,
+          "intervalo": [
+            0.2667,
+            0.3333
+          ],
+          "count": 166,
+          "confianca_media": 0.303297,
+          "acuracia_media": 0.349398
+        },
+        {
+          "bin": 5,
+          "intervalo": [
+            0.3333,
+            0.4
+          ],
+          "count": 219,
+          "confianca_media": 0.370539,
+          "acuracia_media": 0.369863
+        },
+        {
+          "bin": 6,
+          "intervalo": [
+            0.4,
+            0.4667
+          ],
+          "count": 309,
+          "confianca_media": 0.432961,
+          "acuracia_media": 0.443366
+        },
+        {
+          "bin": 7,
+          "intervalo": [
+            0.4667,
+            0.5333
+          ],
+          "count": 328,
+          "confianca_media": 0.500422,
+          "acuracia_media": 0.545732
+        },
+        {
+          "bin": 8,
+          "intervalo": [
+            0.5333,
+            0.6
+          ],
+          "count": 300,
+          "confianca_media": 0.566271,
+          "acuracia_media": 0.6
+        },
+        {
+          "bin": 9,
+          "intervalo": [
+            0.6,
+            0.6667
+          ],
+          "count": 323,
+          "confianca_media": 0.633469,
+          "acuracia_media": 0.600619
+        },
+        {
+          "bin": 10,
+          "intervalo": [
+            0.6667,
+            0.7333
+          ],
+          "count": 334,
+          "confianca_media": 0.700905,
+          "acuracia_media": 0.640719
+        },
+        {
+          "bin": 11,
+          "intervalo": [
+            0.7333,
+            0.8
+          ],
+          "count": 398,
+          "confianca_media": 0.769202,
+          "acuracia_media": 0.751256
+        },
+        {
+          "bin": 12,
+          "intervalo": [
+            0.8,
+            0.8667
+          ],
+          "count": 598,
+          "confianca_media": 0.836925,
+          "acuracia_media": 0.849498
+        },
+        {
+          "bin": 13,
+          "intervalo": [
+            0.8667,
+            0.9333
+          ],
+          "count": 1238,
+          "confianca_media": 0.90563,
+          "acuracia_media": 0.914378
+        },
+        {
+          "bin": 14,
+          "intervalo": [
+            0.9333,
+            1.0
+          ],
+          "count": 1649,
+          "confianca_media": 0.957135,
+          "acuracia_media": 0.984233
+        }
+      ]
+    },
+    "por_md5": {
+      "md5_visto": {
+        "n_docs": 3539,
+        "n_classes_ativas": 60,
+        "f1_macro": 0.744834,
+        "f1_weighted": 0.796555,
+        "precision_macro": 0.765633,
+        "recall_macro": 0.745246,
+        "accuracy": 0.799661,
+        "top3_accuracy": 0.932184,
+        "eval_loss_nll": 0.745806
+      },
+      "md5_inedito": {
+        "n_docs": 2461,
+        "n_classes_ativas": 58,
+        "f1_macro": 0.668227,
+        "f1_weighted": 0.73227,
+        "precision_macro": 0.702413,
+        "recall_macro": 0.666976,
+        "accuracy": 0.737505,
+        "top3_accuracy": 0.93011,
+        "eval_loss_nll": 0.873242
+      },
+      "delta_f1_macro_visto_menos_inedito": 0.076607
+    },
+    "por_quartil_ppl": {
+      "Q1_facil": {
+        "n_docs": 1499,
+        "n_classes_ativas": 60,
+        "f1_macro": 0.743114,
+        "f1_weighted": 0.79735,
+        "precision_macro": 0.779321,
+        "recall_macro": 0.74224,
+        "accuracy": 0.803202,
+        "top3_accuracy": 0.941294,
+        "eval_loss_nll": 0.718817
+      },
+      "Q2_medio_baixo": {
+        "n_docs": 1565,
+        "n_classes_ativas": 60,
+        "f1_macro": 0.732707,
+        "f1_weighted": 0.782256,
+        "precision_macro": 0.751838,
+        "recall_macro": 0.753087,
+        "accuracy": 0.78722,
+        "top3_accuracy": 0.936102,
+        "eval_loss_nll": 0.762695
+      },
+      "Q3_medio_alto": {
+        "n_docs": 1462,
+        "n_classes_ativas": 59,
+        "f1_macro": 0.72539,
+        "f1_weighted": 0.77468,
+        "precision_macro": 0.731503,
+        "recall_macro": 0.734621,
+        "accuracy": 0.777702,
+        "top3_accuracy": 0.934337,
+        "eval_loss_nll": 0.776527
+      },
+      "Q4_complexo": {
+        "n_docs": 1474,
+        "n_classes_ativas": 59,
+        "f1_macro": 0.657209,
+        "f1_weighted": 0.727383,
+        "precision_macro": 0.693173,
+        "recall_macro": 0.658593,
+        "accuracy": 0.727273,
+        "top3_accuracy": 0.913161,
+        "eval_loss_nll": 0.937618
+      }
+    },
+    "por_origem_rotulo": {
+      "cabeca": {
+        "n_docs": 3917,
+        "n_classes_ativas": 57,
+        "f1_macro": 0.776507,
+        "f1_weighted": 0.857331,
+        "precision_macro": 0.764406,
+        "recall_macro": 0.825387,
+        "accuracy": 0.853715,
+        "top3_accuracy": 0.963492,
+        "eval_loss_nll": 0.534495
+      },
+      "cauda_reconvergida": {
+        "n_docs": 2083,
+        "n_classes_ativas": 59,
+        "f1_macro": 0.563026,
+        "f1_weighted": 0.628794,
+        "precision_macro": 0.60005,
+        "recall_macro": 0.612686,
+        "accuracy": 0.62458,
+        "top3_accuracy": 0.870859,
+        "eval_loss_nll": 1.293731
+      }
+    },
+    "por_truncamento": {
+      "completo_ate_512": {
+        "n_docs": 4044,
+        "n_classes_ativas": 60,
+        "f1_macro": 0.713126,
+        "f1_weighted": 0.72972,
+        "precision_macro": 0.747203,
+        "recall_macro": 0.704937,
+        "accuracy": 0.734421,
+        "top3_accuracy": 0.912957,
+        "eval_loss_nll": 0.939937
+      },
+      "truncado_cabeca_cauda": {
+        "n_docs": 1956,
+        "n_classes_ativas": 46,
+        "f1_macro": 0.618114,
+        "f1_weighted": 0.853393,
+        "precision_macro": 0.622006,
+        "recall_macro": 0.628214,
+        "accuracy": 0.856339,
+        "top3_accuracy": 0.969325,
+        "eval_loss_nll": 0.504781
+      }
+    },
+    "por_faixa_comprimento": {
+      "001_128": {
+        "n_docs": 2465,
+        "n_classes_ativas": 57,
+        "f1_macro": 0.649148,
+        "f1_weighted": 0.715445,
+        "precision_macro": 0.686519,
+        "recall_macro": 0.65139,
+        "accuracy": 0.720892,
+        "top3_accuracy": 0.911156,
+        "eval_loss_nll": 0.984516
+      },
+      "129_256": {
+        "n_docs": 882,
+        "n_classes_ativas": 50,
+        "f1_macro": 0.622747,
+        "f1_weighted": 0.702663,
+        "precision_macro": 0.630452,
+        "recall_macro": 0.634198,
+        "accuracy": 0.712018,
+        "top3_accuracy": 0.901361,
+        "eval_loss_nll": 0.999221
+      },
+      "257_384": {
+        "n_docs": 434,
+        "n_classes_ativas": 44,
+        "f1_macro": 0.671795,
+        "f1_weighted": 0.813466,
+        "precision_macro": 0.681951,
+        "recall_macro": 0.697419,
+        "accuracy": 0.822581,
+        "top3_accuracy": 0.935484,
+        "eval_loss_nll": 0.691561
+      },
+      "385_512": {
+        "n_docs": 2219,
+        "n_classes_ativas": 49,
+        "f1_macro": 0.634941,
+        "f1_weighted": 0.845169,
+        "precision_macro": 0.654764,
+        "recall_macro": 0.64081,
+        "accuracy": 0.84858,
+        "top3_accuracy": 0.964849,
+        "eval_loss_nll": 0.53185
+      }
+    },
+    "por_arquetipo": {
+      "atipica_residual": {
+        "n_docs": 372,
+        "n_classes_ativas": 3,
+        "f1_macro": 0.684027,
+        "f1_weighted": 0.667538,
+        "precision_macro": 0.940604,
+        "recall_macro": 0.542181,
+        "accuracy": 0.524194,
+        "top3_accuracy": 0.852151,
+        "eval_loss_nll": 1.519397
+      },
+      "dispersa_polimorfica": {
+        "n_docs": 1126,
+        "n_classes_ativas": 10,
+        "f1_macro": 0.85486,
+        "f1_weighted": 0.858346,
+        "precision_macro": 0.937868,
+        "recall_macro": 0.789381,
+        "accuracy": 0.783304,
+        "top3_accuracy": 0.934281,
+        "eval_loss_nll": 0.7865
+      },
+      "heterogenea_redacional": {
+        "n_docs": 1029,
+        "n_classes_ativas": 10,
+        "f1_macro": 0.710547,
+        "f1_weighted": 0.835726,
+        "precision_macro": 0.826128,
+        "recall_macro": 0.642096,
+        "accuracy": 0.784257,
+        "top3_accuracy": 0.92517,
+        "eval_loss_nll": 0.819036
+      },
+      "intermediaria": {
+        "n_docs": 2980,
+        "n_classes_ativas": 30,
+        "f1_macro": 0.770663,
+        "f1_weighted": 0.811377,
+        "precision_macro": 0.865881,
+        "recall_macro": 0.716884,
+        "accuracy": 0.772148,
+        "top3_accuracy": 0.936577,
+        "eval_loss_nll": 0.788873
+      },
+      "rara_tipica": {
+        "n_docs": 62,
+        "n_classes_ativas": 3,
+        "f1_macro": 0.965873,
+        "f1_weighted": 0.974693,
+        "precision_macro": 1.0,
+        "recall_macro": 0.935345,
+        "accuracy": 0.951613,
+        "top3_accuracy": 1.0,
+        "eval_loss_nll": 0.246983
+      },
+      "tipica_padronizada": {
+        "n_docs": 431,
+        "n_classes_ativas": 4,
+        "f1_macro": 0.958208,
+        "f1_weighted": 0.963309,
+        "precision_macro": 1.0,
+        "recall_macro": 0.921244,
+        "accuracy": 0.930394,
+        "top3_accuracy": 0.960557,
+        "eval_loss_nll": 0.298609
+      }
+    },
+    "por_classe": [
+      {
+        "label_id": 0,
+        "label": "acordao_agravo_interno",
+        "arquetipo": "heterogenea_redacional",
+        "support": 24,
+        "precision": 0.8846,
+        "recall": 0.9583,
+        "f1": 0.92,
+        "support_md5_inedito": 11,
+        "f1_md5_inedito": 0.9565,
+        "ppl_mediana": 2.4448
+      },
+      {
+        "label_id": 1,
+        "label": "acordao_apelacao",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 146,
+        "precision": 0.8543,
+        "recall": 0.8836,
+        "f1": 0.8687,
+        "support_md5_inedito": 54,
+        "f1_md5_inedito": 0.8411,
+        "ppl_mediana": 2.1287
+      },
+      {
+        "label_id": 2,
+        "label": "acordao_recurso_embargos",
+        "arquetipo": "heterogenea_redacional",
+        "support": 502,
+        "precision": 0.9368,
+        "recall": 0.9442,
+        "f1": 0.9405,
+        "support_md5_inedito": 310,
+        "f1_md5_inedito": 0.946,
+        "ppl_mediana": 2.7357
+      },
+      {
+        "label_id": 3,
+        "label": "acordao_remessa_necessaria",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 11,
+        "precision": 0.8,
+        "recall": 0.7273,
+        "f1": 0.7619,
+        "support_md5_inedito": 2,
+        "f1_md5_inedito": 0.6667,
+        "ppl_mediana": 2.5104
+      },
+      {
+        "label_id": 4,
+        "label": "certidao_decurso_prazo",
+        "arquetipo": "intermediaria",
+        "support": 44,
+        "precision": 0.8333,
+        "recall": 0.7955,
+        "f1": 0.814,
+        "support_md5_inedito": 11,
+        "f1_md5_inedito": 0.6667,
+        "ppl_mediana": 2.917
+      },
+      {
+        "label_id": 5,
+        "label": "certidao_expedicao_oficio",
+        "arquetipo": "intermediaria",
+        "support": 46,
+        "precision": 0.5,
+        "recall": 0.5217,
+        "f1": 0.5106,
+        "support_md5_inedito": 22,
+        "f1_md5_inedito": 0.5366,
+        "ppl_mediana": 3.4693
+      },
+      {
+        "label_id": 6,
+        "label": "certidao_juntada_documentos",
+        "arquetipo": "intermediaria",
+        "support": 175,
+        "precision": 0.8197,
+        "recall": 0.8571,
+        "f1": 0.838,
+        "support_md5_inedito": 74,
+        "f1_md5_inedito": 0.875,
+        "ppl_mediana": 2.9959
+      },
+      {
+        "label_id": 7,
+        "label": "certidao_outros",
+        "arquetipo": "atipica_residual",
+        "support": 111,
+        "precision": 0.6441,
+        "recall": 0.6847,
+        "f1": 0.6638,
+        "support_md5_inedito": 44,
+        "f1_md5_inedito": 0.5745,
+        "ppl_mediana": 3.2073
+      },
+      {
+        "label_id": 8,
+        "label": "certidao_prevencao_dependencia",
+        "arquetipo": "tipica_padronizada",
+        "support": 131,
+        "precision": 0.9398,
+        "recall": 0.9542,
+        "f1": 0.947,
+        "support_md5_inedito": 15,
+        "f1_md5_inedito": 0.8,
+        "ppl_mediana": 3.1673
+      },
+      {
+        "label_id": 9,
+        "label": "certidao_requisicao_honorarios_periciais",
+        "arquetipo": "rara_tipica",
+        "support": 29,
+        "precision": 0.9,
+        "recall": 0.931,
+        "f1": 0.9153,
+        "support_md5_inedito": 4,
+        "f1_md5_inedito": 0.8571,
+        "ppl_mediana": 4.7607
+      },
+      {
+        "label_id": 10,
+        "label": "certidao_retificacao_autuacao",
+        "arquetipo": "intermediaria",
+        "support": 25,
+        "precision": 0.8824,
+        "recall": 0.6,
+        "f1": 0.7143,
+        "support_md5_inedito": 8,
+        "f1_md5_inedito": 0.5,
+        "ppl_mediana": 3.3994
+      },
+      {
+        "label_id": 11,
+        "label": "certidao_sobrestamento_autos",
+        "arquetipo": "intermediaria",
+        "support": 15,
+        "precision": 0.8462,
+        "recall": 0.7333,
+        "f1": 0.7857,
+        "support_md5_inedito": 3,
+        "f1_md5_inedito": 0.8,
+        "ppl_mediana": 3.066
+      },
+      {
+        "label_id": 12,
+        "label": "certidao_vista_contrarrazoes",
+        "arquetipo": "rara_tipica",
+        "support": 8,
+        "precision": 0.875,
+        "recall": 0.875,
+        "f1": 0.875,
+        "support_md5_inedito": 0,
+        "f1_md5_inedito": null,
+        "ppl_mediana": 2.4436
+      },
+      {
+        "label_id": 13,
+        "label": "ciencia_juntada_documentos",
+        "arquetipo": "intermediaria",
+        "support": 40,
+        "precision": 0.6429,
+        "recall": 0.45,
+        "f1": 0.5294,
+        "support_md5_inedito": 9,
+        "f1_md5_inedito": 0.2667,
+        "ppl_mediana": 2.9181
+      },
+      {
+        "label_id": 14,
+        "label": "conferencia_documental",
+        "arquetipo": "intermediaria",
+        "support": 199,
+        "precision": 0.7653,
+        "recall": 0.7538,
+        "f1": 0.7595,
+        "support_md5_inedito": 44,
+        "f1_md5_inedito": 0.5814,
+        "ppl_mediana": 3.3047
+      },
+      {
+        "label_id": 15,
+        "label": "decisao_conversao_diligencia",
+        "arquetipo": "heterogenea_redacional",
+        "support": 137,
+        "precision": 0.6735,
+        "recall": 0.7226,
+        "f1": 0.6972,
+        "support_md5_inedito": 103,
+        "f1_md5_inedito": 0.7149,
+        "ppl_mediana": 2.917
+      },
+      {
+        "label_id": 16,
+        "label": "decisao_declinio_competencia",
+        "arquetipo": "heterogenea_redacional",
+        "support": 38,
+        "precision": 0.9429,
+        "recall": 0.8684,
+        "f1": 0.9041,
+        "support_md5_inedito": 19,
+        "f1_md5_inedito": 0.8571,
+        "ppl_mediana": 2.5401
+      },
+      {
+        "label_id": 17,
+        "label": "decisao_destaque_honorarios",
+        "arquetipo": "intermediaria",
+        "support": 34,
+        "precision": 0.6923,
+        "recall": 0.7941,
+        "f1": 0.7397,
+        "support_md5_inedito": 16,
+        "f1_md5_inedito": 0.5946,
+        "ppl_mediana": 2.3383
+      },
+      {
+        "label_id": 18,
+        "label": "decisao_embargos_declaracao",
+        "arquetipo": "heterogenea_redacional",
+        "support": 17,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support_md5_inedito": 13,
+        "f1_md5_inedito": 0.0,
+        "ppl_mediana": 3.0344
+      },
+      {
+        "label_id": 19,
+        "label": "decisao_homologacao_calculos",
+        "arquetipo": "intermediaria",
+        "support": 96,
+        "precision": 0.5812,
+        "recall": 0.7083,
+        "f1": 0.6385,
+        "support_md5_inedito": 40,
+        "f1_md5_inedito": 0.4773,
+        "ppl_mediana": 2.5089
+      },
+      {
+        "label_id": 20,
+        "label": "decisao_implantacao_beneficio",
+        "arquetipo": "intermediaria",
+        "support": 44,
+        "precision": 0.5122,
+        "recall": 0.4773,
+        "f1": 0.4941,
+        "support_md5_inedito": 25,
+        "f1_md5_inedito": 0.5614,
+        "ppl_mediana": 2.1691
+      },
+      {
+        "label_id": 21,
+        "label": "decisao_impugnacao_cumprimento_sentenca",
+        "arquetipo": "heterogenea_redacional",
+        "support": 49,
+        "precision": 0.75,
+        "recall": 0.551,
+        "f1": 0.6353,
+        "support_md5_inedito": 38,
+        "f1_md5_inedito": 0.6567,
+        "ppl_mediana": 2.9
+      },
+      {
+        "label_id": 22,
+        "label": "decisao_inadmissao_recurso_especial",
+        "arquetipo": "intermediaria",
+        "support": 38,
+        "precision": 0.8261,
+        "recall": 1.0,
+        "f1": 0.9048,
+        "support_md5_inedito": 11,
+        "f1_md5_inedito": 0.88,
+        "ppl_mediana": 2.3027
+      },
+      {
+        "label_id": 23,
+        "label": "decisao_indeferimento_pericia",
+        "arquetipo": "intermediaria",
+        "support": 40,
+        "precision": 0.5,
+        "recall": 0.475,
+        "f1": 0.4872,
+        "support_md5_inedito": 13,
+        "f1_md5_inedito": 0.4375,
+        "ppl_mediana": 2.6055
+      },
+      {
+        "label_id": 24,
+        "label": "decisao_outros",
+        "arquetipo": "atipica_residual",
+        "support": 92,
+        "precision": 0.5926,
+        "recall": 0.5217,
+        "f1": 0.5549,
+        "support_md5_inedito": 73,
+        "f1_md5_inedito": 0.5649,
+        "ppl_mediana": 3.5649
+      },
+      {
+        "label_id": 25,
+        "label": "decisao_sobrestamento_tema",
+        "arquetipo": "intermediaria",
+        "support": 140,
+        "precision": 0.8146,
+        "recall": 0.8786,
+        "f1": 0.8454,
+        "support_md5_inedito": 67,
+        "f1_md5_inedito": 0.8227,
+        "ppl_mediana": 2.5011
+      },
+      {
+        "label_id": 26,
+        "label": "designacao_audiencia",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 59,
+        "precision": 0.8125,
+        "recall": 0.8814,
+        "f1": 0.8455,
+        "support_md5_inedito": 23,
+        "f1_md5_inedito": 0.84,
+        "ppl_mediana": 3.3042
+      },
+      {
+        "label_id": 27,
+        "label": "designacao_perito",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 188,
+        "precision": 0.8593,
+        "recall": 0.9096,
+        "f1": 0.8837,
+        "support_md5_inedito": 73,
+        "f1_md5_inedito": 0.8816,
+        "ppl_mediana": 3.2114
+      },
+      {
+        "label_id": 28,
+        "label": "despacho_citacao_contestacao",
+        "arquetipo": "intermediaria",
+        "support": 69,
+        "precision": 0.6333,
+        "recall": 0.5507,
+        "f1": 0.5891,
+        "support_md5_inedito": 38,
+        "f1_md5_inedito": 0.6,
+        "ppl_mediana": 2.5128
+      },
+      {
+        "label_id": 29,
+        "label": "despacho_conclusao_sentenca",
+        "arquetipo": "heterogenea_redacional",
+        "support": 32,
+        "precision": 0.8824,
+        "recall": 0.4688,
+        "f1": 0.6122,
+        "support_md5_inedito": 17,
+        "f1_md5_inedito": 0.6154,
+        "ppl_mediana": 2.5382
+      },
+      {
+        "label_id": 30,
+        "label": "despacho_dilacao_prazo",
+        "arquetipo": "heterogenea_redacional",
+        "support": 71,
+        "precision": 0.6,
+        "recall": 0.507,
+        "f1": 0.5496,
+        "support_md5_inedito": 48,
+        "f1_md5_inedito": 0.5476,
+        "ppl_mediana": 2.9248
+      },
+      {
+        "label_id": 31,
+        "label": "despacho_inspecao",
+        "arquetipo": "intermediaria",
+        "support": 36,
+        "precision": 0.7667,
+        "recall": 0.6389,
+        "f1": 0.697,
+        "support_md5_inedito": 4,
+        "f1_md5_inedito": 0.0,
+        "ppl_mediana": 1.7958
+      },
+      {
+        "label_id": 32,
+        "label": "despacho_outros",
+        "arquetipo": "atipica_residual",
+        "support": 169,
+        "precision": 0.4863,
+        "recall": 0.4201,
+        "f1": 0.4508,
+        "support_md5_inedito": 100,
+        "f1_md5_inedito": 0.4422,
+        "ppl_mediana": 2.9941
+      },
+      {
+        "label_id": 33,
+        "label": "despacho_prevencao",
+        "arquetipo": "intermediaria",
+        "support": 21,
+        "precision": 0.6154,
+        "recall": 0.7619,
+        "f1": 0.6809,
+        "support_md5_inedito": 8,
+        "f1_md5_inedito": 0.5556,
+        "ppl_mediana": 2.4731
+      },
+      {
+        "label_id": 34,
+        "label": "emenda_peticao_inicial",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 124,
+        "precision": 0.8099,
+        "recall": 0.7903,
+        "f1": 0.8,
+        "support_md5_inedito": 43,
+        "f1_md5_inedito": 0.8506,
+        "ppl_mediana": 2.2034
+      },
+      {
+        "label_id": 35,
+        "label": "expedicao_alvara_pagamento",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 59,
+        "precision": 0.7193,
+        "recall": 0.6949,
+        "f1": 0.7069,
+        "support_md5_inedito": 21,
+        "f1_md5_inedito": 0.6531,
+        "ppl_mediana": 4.8379
+      },
+      {
+        "label_id": 36,
+        "label": "expedicao_oficio_requisitorio",
+        "arquetipo": "intermediaria",
+        "support": 152,
+        "precision": 0.68,
+        "recall": 0.6711,
+        "f1": 0.6755,
+        "support_md5_inedito": 69,
+        "f1_md5_inedito": 0.6351,
+        "ppl_mediana": 2.7854
+      },
+      {
+        "label_id": 37,
+        "label": "finalizacao_acao",
+        "arquetipo": "tipica_padronizada",
+        "support": 122,
+        "precision": 0.8797,
+        "recall": 0.959,
+        "f1": 0.9176,
+        "support_md5_inedito": 23,
+        "f1_md5_inedito": 0.7843,
+        "ppl_mediana": 2.1688
+      },
+      {
+        "label_id": 38,
+        "label": "inicio_cumprimento_sentenca",
+        "arquetipo": "intermediaria",
+        "support": 94,
+        "precision": 0.6354,
+        "recall": 0.6489,
+        "f1": 0.6421,
+        "support_md5_inedito": 33,
+        "f1_md5_inedito": 0.6333,
+        "ppl_mediana": 2.237
+      },
+      {
+        "label_id": 39,
+        "label": "intimacao_autodeclaracao_beneficio",
+        "arquetipo": "intermediaria",
+        "support": 19,
+        "precision": 1.0,
+        "recall": 0.1579,
+        "f1": 0.2727,
+        "support_md5_inedito": 7,
+        "f1_md5_inedito": 0.25,
+        "ppl_mediana": 1.9926
+      },
+      {
+        "label_id": 40,
+        "label": "intimacao_contrarrazoes_recurso",
+        "arquetipo": "tipica_padronizada",
+        "support": 101,
+        "precision": 0.8716,
+        "recall": 0.9406,
+        "f1": 0.9048,
+        "support_md5_inedito": 16,
+        "f1_md5_inedito": 0.8,
+        "ppl_mediana": 1.891
+      },
+      {
+        "label_id": 41,
+        "label": "intimacao_embargos_declaracao",
+        "arquetipo": "intermediaria",
+        "support": 32,
+        "precision": 0.8158,
+        "recall": 0.9688,
+        "f1": 0.8857,
+        "support_md5_inedito": 9,
+        "f1_md5_inedito": 0.9,
+        "ppl_mediana": 1.8874
+      },
+      {
+        "label_id": 42,
+        "label": "intimacao_especificacao_provas",
+        "arquetipo": "intermediaria",
+        "support": 43,
+        "precision": 0.6087,
+        "recall": 0.6512,
+        "f1": 0.6292,
+        "support_md5_inedito": 22,
+        "f1_md5_inedito": 0.5778,
+        "ppl_mediana": 2.2055
+      },
+      {
+        "label_id": 43,
+        "label": "intimacao_manifestacao_acordo",
+        "arquetipo": "intermediaria",
+        "support": 27,
+        "precision": 0.7714,
+        "recall": 1.0,
+        "f1": 0.871,
+        "support_md5_inedito": 14,
+        "f1_md5_inedito": 0.875,
+        "ppl_mediana": 2.3414
+      },
+      {
+        "label_id": 44,
+        "label": "intimacao_manifestacao_calculos",
+        "arquetipo": "intermediaria",
+        "support": 216,
+        "precision": 0.7071,
+        "recall": 0.7824,
+        "f1": 0.7429,
+        "support_md5_inedito": 65,
+        "f1_md5_inedito": 0.7467,
+        "ppl_mediana": 2.0505
+      },
+      {
+        "label_id": 45,
+        "label": "intimacao_manifestacao_documentos",
+        "arquetipo": "heterogenea_redacional",
+        "support": 113,
+        "precision": 0.5085,
+        "recall": 0.531,
+        "f1": 0.5195,
+        "support_md5_inedito": 71,
+        "f1_md5_inedito": 0.5816,
+        "ppl_mediana": 2.9032
+      },
+      {
+        "label_id": 46,
+        "label": "intimacao_manifestacao_impugnacao",
+        "arquetipo": "intermediaria",
+        "support": 40,
+        "precision": 0.7222,
+        "recall": 0.65,
+        "f1": 0.6842,
+        "support_md5_inedito": 20,
+        "f1_md5_inedito": 0.7568,
+        "ppl_mediana": 2.3632
+      },
+      {
+        "label_id": 47,
+        "label": "intimacao_manifestacao_prosseguimento",
+        "arquetipo": "intermediaria",
+        "support": 211,
+        "precision": 0.6274,
+        "recall": 0.6303,
+        "f1": 0.6288,
+        "support_md5_inedito": 111,
+        "f1_md5_inedito": 0.6756,
+        "ppl_mediana": 2.5011
+      },
+      {
+        "label_id": 48,
+        "label": "intimacao_oficio_requisitorio",
+        "arquetipo": "tipica_padronizada",
+        "support": 77,
+        "precision": 0.8421,
+        "recall": 0.8312,
+        "f1": 0.8366,
+        "support_md5_inedito": 8,
+        "f1_md5_inedito": 0.5,
+        "ppl_mediana": 1.5832
+      },
+      {
+        "label_id": 49,
+        "label": "intimacao_pauta_julgamento",
+        "arquetipo": "rara_tipica",
+        "support": 25,
+        "precision": 0.9615,
+        "recall": 1.0,
+        "f1": 0.9804,
+        "support_md5_inedito": 0,
+        "f1_md5_inedito": null,
+        "ppl_mediana": 2.1764
+      },
+      {
+        "label_id": 50,
+        "label": "intimacao_regularizacao_autos",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 60,
+        "precision": 0.5873,
+        "recall": 0.6167,
+        "f1": 0.6016,
+        "support_md5_inedito": 25,
+        "f1_md5_inedito": 0.4583,
+        "ppl_mediana": 2.5476
+      },
+      {
+        "label_id": 51,
+        "label": "manifestacao_ciencia",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 303,
+        "precision": 0.6701,
+        "recall": 0.637,
+        "f1": 0.6531,
+        "support_md5_inedito": 107,
+        "f1_md5_inedito": 0.6122,
+        "ppl_mediana": 2.3287
+      },
+      {
+        "label_id": 52,
+        "label": "pericia_judicial",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 140,
+        "precision": 0.7658,
+        "recall": 0.8643,
+        "f1": 0.8121,
+        "support_md5_inedito": 48,
+        "f1_md5_inedito": 0.766,
+        "ppl_mediana": 2.1244
+      },
+      {
+        "label_id": 53,
+        "label": "resultado_pedido_tutela",
+        "arquetipo": "intermediaria",
+        "support": 180,
+        "precision": 0.847,
+        "recall": 0.8611,
+        "f1": 0.854,
+        "support_md5_inedito": 72,
+        "f1_md5_inedito": 0.8406,
+        "ppl_mediana": 2.4115
+      },
+      {
+        "label_id": 54,
+        "label": "sentenca_aposentadoria",
+        "arquetipo": "intermediaria",
+        "support": 337,
+        "precision": 0.8798,
+        "recall": 0.8902,
+        "f1": 0.885,
+        "support_md5_inedito": 88,
+        "f1_md5_inedito": 0.8889,
+        "ppl_mediana": 2.3275
+      },
+      {
+        "label_id": 55,
+        "label": "sentenca_extincao_homologacao",
+        "arquetipo": "intermediaria",
+        "support": 120,
+        "precision": 0.9515,
+        "recall": 0.8167,
+        "f1": 0.8789,
+        "support_md5_inedito": 33,
+        "f1_md5_inedito": 0.6897,
+        "ppl_mediana": 2.7006
+      },
+      {
+        "label_id": 56,
+        "label": "sentenca_extincao_sem_merito",
+        "arquetipo": "heterogenea_redacional",
+        "support": 46,
+        "precision": 0.8333,
+        "recall": 0.8696,
+        "f1": 0.8511,
+        "support_md5_inedito": 29,
+        "f1_md5_inedito": 0.8621,
+        "ppl_mediana": 3.0862
+      },
+      {
+        "label_id": 57,
+        "label": "sentenca_mandado_seguranca",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 36,
+        "precision": 0.6957,
+        "recall": 0.8889,
+        "f1": 0.7805,
+        "support_md5_inedito": 12,
+        "f1_md5_inedito": 0.6667,
+        "ppl_mediana": 3.5085
+      },
+      {
+        "label_id": 58,
+        "label": "sentenca_merito_beneficio",
+        "arquetipo": "intermediaria",
+        "support": 353,
+        "precision": 0.8895,
+        "recall": 0.8669,
+        "f1": 0.878,
+        "support_md5_inedito": 132,
+        "f1_md5_inedito": 0.8955,
+        "ppl_mediana": 2.2016
+      },
+      {
+        "label_id": 59,
+        "label": "termo_audiencia",
+        "arquetipo": "intermediaria",
+        "support": 94,
+        "precision": 0.9885,
+        "recall": 0.9149,
+        "f1": 0.9503,
+        "support_md5_inedito": 43,
+        "f1_md5_inedito": 0.9398,
+        "ppl_mediana": 3.8454
+      }
+    ],
+    "top_10_piores_classes": [
+      {
+        "label_id": 18,
+        "label": "decisao_embargos_declaracao",
+        "arquetipo": "heterogenea_redacional",
+        "support": 17,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support_md5_inedito": 13,
+        "f1_md5_inedito": 0.0,
+        "ppl_mediana": 3.0344
+      },
+      {
+        "label_id": 39,
+        "label": "intimacao_autodeclaracao_beneficio",
+        "arquetipo": "intermediaria",
+        "support": 19,
+        "precision": 1.0,
+        "recall": 0.1579,
+        "f1": 0.2727,
+        "support_md5_inedito": 7,
+        "f1_md5_inedito": 0.25,
+        "ppl_mediana": 1.9926
+      },
+      {
+        "label_id": 32,
+        "label": "despacho_outros",
+        "arquetipo": "atipica_residual",
+        "support": 169,
+        "precision": 0.4863,
+        "recall": 0.4201,
+        "f1": 0.4508,
+        "support_md5_inedito": 100,
+        "f1_md5_inedito": 0.4422,
+        "ppl_mediana": 2.9941
+      },
+      {
+        "label_id": 23,
+        "label": "decisao_indeferimento_pericia",
+        "arquetipo": "intermediaria",
+        "support": 40,
+        "precision": 0.5,
+        "recall": 0.475,
+        "f1": 0.4872,
+        "support_md5_inedito": 13,
+        "f1_md5_inedito": 0.4375,
+        "ppl_mediana": 2.6055
+      },
+      {
+        "label_id": 20,
+        "label": "decisao_implantacao_beneficio",
+        "arquetipo": "intermediaria",
+        "support": 44,
+        "precision": 0.5122,
+        "recall": 0.4773,
+        "f1": 0.4941,
+        "support_md5_inedito": 25,
+        "f1_md5_inedito": 0.5614,
+        "ppl_mediana": 2.1691
+      },
+      {
+        "label_id": 5,
+        "label": "certidao_expedicao_oficio",
+        "arquetipo": "intermediaria",
+        "support": 46,
+        "precision": 0.5,
+        "recall": 0.5217,
+        "f1": 0.5106,
+        "support_md5_inedito": 22,
+        "f1_md5_inedito": 0.5366,
+        "ppl_mediana": 3.4693
+      },
+      {
+        "label_id": 45,
+        "label": "intimacao_manifestacao_documentos",
+        "arquetipo": "heterogenea_redacional",
+        "support": 113,
+        "precision": 0.5085,
+        "recall": 0.531,
+        "f1": 0.5195,
+        "support_md5_inedito": 71,
+        "f1_md5_inedito": 0.5816,
+        "ppl_mediana": 2.9032
+      },
+      {
+        "label_id": 13,
+        "label": "ciencia_juntada_documentos",
+        "arquetipo": "intermediaria",
+        "support": 40,
+        "precision": 0.6429,
+        "recall": 0.45,
+        "f1": 0.5294,
+        "support_md5_inedito": 9,
+        "f1_md5_inedito": 0.2667,
+        "ppl_mediana": 2.9181
+      },
+      {
+        "label_id": 30,
+        "label": "despacho_dilacao_prazo",
+        "arquetipo": "heterogenea_redacional",
+        "support": 71,
+        "precision": 0.6,
+        "recall": 0.507,
+        "f1": 0.5496,
+        "support_md5_inedito": 48,
+        "f1_md5_inedito": 0.5476,
+        "ppl_mediana": 2.9248
+      },
+      {
+        "label_id": 24,
+        "label": "decisao_outros",
+        "arquetipo": "atipica_residual",
+        "support": 92,
+        "precision": 0.5926,
+        "recall": 0.5217,
+        "f1": 0.5549,
+        "support_md5_inedito": 73,
+        "f1_md5_inedito": 0.5649,
+        "ppl_mediana": 3.5649
+      }
+    ],
+    "top_10_melhores_classes": [
+      {
+        "label_id": 49,
+        "label": "intimacao_pauta_julgamento",
+        "arquetipo": "rara_tipica",
+        "support": 25,
+        "precision": 0.9615,
+        "recall": 1.0,
+        "f1": 0.9804,
+        "support_md5_inedito": 0,
+        "f1_md5_inedito": null,
+        "ppl_mediana": 2.1764
+      },
+      {
+        "label_id": 59,
+        "label": "termo_audiencia",
+        "arquetipo": "intermediaria",
+        "support": 94,
+        "precision": 0.9885,
+        "recall": 0.9149,
+        "f1": 0.9503,
+        "support_md5_inedito": 43,
+        "f1_md5_inedito": 0.9398,
+        "ppl_mediana": 3.8454
+      },
+      {
+        "label_id": 8,
+        "label": "certidao_prevencao_dependencia",
+        "arquetipo": "tipica_padronizada",
+        "support": 131,
+        "precision": 0.9398,
+        "recall": 0.9542,
+        "f1": 0.947,
+        "support_md5_inedito": 15,
+        "f1_md5_inedito": 0.8,
+        "ppl_mediana": 3.1673
+      },
+      {
+        "label_id": 2,
+        "label": "acordao_recurso_embargos",
+        "arquetipo": "heterogenea_redacional",
+        "support": 502,
+        "precision": 0.9368,
+        "recall": 0.9442,
+        "f1": 0.9405,
+        "support_md5_inedito": 310,
+        "f1_md5_inedito": 0.946,
+        "ppl_mediana": 2.7357
+      },
+      {
+        "label_id": 0,
+        "label": "acordao_agravo_interno",
+        "arquetipo": "heterogenea_redacional",
+        "support": 24,
+        "precision": 0.8846,
+        "recall": 0.9583,
+        "f1": 0.92,
+        "support_md5_inedito": 11,
+        "f1_md5_inedito": 0.9565,
+        "ppl_mediana": 2.4448
+      },
+      {
+        "label_id": 37,
+        "label": "finalizacao_acao",
+        "arquetipo": "tipica_padronizada",
+        "support": 122,
+        "precision": 0.8797,
+        "recall": 0.959,
+        "f1": 0.9176,
+        "support_md5_inedito": 23,
+        "f1_md5_inedito": 0.7843,
+        "ppl_mediana": 2.1688
+      },
+      {
+        "label_id": 9,
+        "label": "certidao_requisicao_honorarios_periciais",
+        "arquetipo": "rara_tipica",
+        "support": 29,
+        "precision": 0.9,
+        "recall": 0.931,
+        "f1": 0.9153,
+        "support_md5_inedito": 4,
+        "f1_md5_inedito": 0.8571,
+        "ppl_mediana": 4.7607
+      },
+      {
+        "label_id": 40,
+        "label": "intimacao_contrarrazoes_recurso",
+        "arquetipo": "tipica_padronizada",
+        "support": 101,
+        "precision": 0.8716,
+        "recall": 0.9406,
+        "f1": 0.9048,
+        "support_md5_inedito": 16,
+        "f1_md5_inedito": 0.8,
+        "ppl_mediana": 1.891
+      },
+      {
+        "label_id": 22,
+        "label": "decisao_inadmissao_recurso_especial",
+        "arquetipo": "intermediaria",
+        "support": 38,
+        "precision": 0.8261,
+        "recall": 1.0,
+        "f1": 0.9048,
+        "support_md5_inedito": 11,
+        "f1_md5_inedito": 0.88,
+        "ppl_mediana": 2.3027
+      },
+      {
+        "label_id": 16,
+        "label": "decisao_declinio_competencia",
+        "arquetipo": "heterogenea_redacional",
+        "support": 38,
+        "precision": 0.9429,
+        "recall": 0.8684,
+        "f1": 0.9041,
+        "support_md5_inedito": 19,
+        "f1_md5_inedito": 0.8571,
+        "ppl_mediana": 2.5401
+      }
+    ],
+    "top_30_confusoes": [
+      {
+        "real": "sentenca_merito_beneficio",
+        "predito": "sentenca_aposentadoria",
+        "ocorrencias": 36
+      },
+      {
+        "real": "sentenca_aposentadoria",
+        "predito": "sentenca_merito_beneficio",
+        "ocorrencias": 30
+      },
+      {
+        "real": "intimacao_manifestacao_prosseguimento",
+        "predito": "manifestacao_ciencia",
+        "ocorrencias": 26
+      },
+      {
+        "real": "manifestacao_ciencia",
+        "predito": "intimacao_manifestacao_prosseguimento",
+        "ocorrencias": 21
+      },
+      {
+        "real": "expedicao_oficio_requisitorio",
+        "predito": "decisao_homologacao_calculos",
+        "ocorrencias": 19
+      },
+      {
+        "real": "certidao_expedicao_oficio",
+        "predito": "conferencia_documental",
+        "ocorrencias": 15
+      },
+      {
+        "real": "manifestacao_ciencia",
+        "predito": "intimacao_manifestacao_calculos",
+        "ocorrencias": 14
+      },
+      {
+        "real": "decisao_embargos_declaracao",
+        "predito": "acordao_recurso_embargos",
+        "ocorrencias": 13
+      },
+      {
+        "real": "conferencia_documental",
+        "predito": "certidao_juntada_documentos",
+        "ocorrencias": 11
+      },
+      {
+        "real": "despacho_citacao_contestacao",
+        "predito": "despacho_outros",
+        "ocorrencias": 11
+      },
+      {
+        "real": "manifestacao_ciencia",
+        "predito": "intimacao_manifestacao_documentos",
+        "ocorrencias": 11
+      },
+      {
+        "real": "intimacao_manifestacao_prosseguimento",
+        "predito": "intimacao_manifestacao_documentos",
+        "ocorrencias": 11
+      },
+      {
+        "real": "conferencia_documental",
+        "predito": "certidao_outros",
+        "ocorrencias": 10
+      },
+      {
+        "real": "despacho_outros",
+        "predito": "expedicao_oficio_requisitorio",
+        "ocorrencias": 10
+      },
+      {
+        "real": "acordao_apelacao",
+        "predito": "acordao_recurso_embargos",
+        "ocorrencias": 10
+      },
+      {
+        "real": "despacho_outros",
+        "predito": "manifestacao_ciencia",
+        "ocorrencias": 9
+      },
+      {
+        "real": "despacho_outros",
+        "predito": "intimacao_manifestacao_prosseguimento",
+        "ocorrencias": 9
+      },
+      {
+        "real": "certidao_juntada_documentos",
+        "predito": "conferencia_documental",
+        "ocorrencias": 9
+      },
+      {
+        "real": "decisao_implantacao_beneficio",
+        "predito": "inicio_cumprimento_sentenca",
+        "ocorrencias": 9
+      },
+      {
+        "real": "inicio_cumprimento_sentenca",
+        "predito": "intimacao_manifestacao_calculos",
+        "ocorrencias": 9
+      },
+      {
+        "real": "acordao_recurso_embargos",
+        "predito": "acordao_apelacao",
+        "ocorrencias": 9
+      },
+      {
+        "real": "decisao_homologacao_calculos",
+        "predito": "intimacao_manifestacao_calculos",
+        "ocorrencias": 8
+      },
+      {
+        "real": "decisao_outros",
+        "predito": "despacho_outros",
+        "ocorrencias": 8
+      },
+      {
+        "real": "emenda_peticao_inicial",
+        "predito": "intimacao_regularizacao_autos",
+        "ocorrencias": 8
+      },
+      {
+        "real": "conferencia_documental",
+        "predito": "certidao_expedicao_oficio",
+        "ocorrencias": 7
+      },
+      {
+        "real": "intimacao_manifestacao_calculos",
+        "predito": "pericia_judicial",
+        "ocorrencias": 7
+      },
+      {
+        "real": "ciencia_juntada_documentos",
+        "predito": "certidao_juntada_documentos",
+        "ocorrencias": 7
+      },
+      {
+        "real": "despacho_outros",
+        "predito": "despacho_dilacao_prazo",
+        "ocorrencias": 7
+      },
+      {
+        "real": "intimacao_manifestacao_calculos",
+        "predito": "decisao_homologacao_calculos",
+        "ocorrencias": 7
+      },
+      {
+        "real": "intimacao_manifestacao_documentos",
+        "predito": "pericia_judicial",
+        "ocorrencias": 7
+      }
+    ]
+  },
+  "logit_adjustment": {
+    "tau_otimo": 0.25,
+    "f1_macro_sem_ajuste": 0.731601,
+    "f1_macro_com_ajuste": 0.731792,
+    "ganho_f1_macro": 0.000191,
+    "tabela_taus": [
+      {
+        "tau": 0.0,
+        "f1_macro": 0.731601,
+        "f1_weighted": 0.770509,
+        "accuracy": 0.774167
+      },
+      {
+        "tau": 0.25,
+        "f1_macro": 0.731792,
+        "f1_weighted": 0.769206,
+        "accuracy": 0.771667
+      },
+      {
+        "tau": 0.5,
+        "f1_macro": 0.728111,
+        "f1_weighted": 0.764617,
+        "accuracy": 0.765833
+      },
+      {
+        "tau": 0.75,
+        "f1_macro": 0.721999,
+        "f1_weighted": 0.757697,
+        "accuracy": 0.757833
+      },
+      {
+        "tau": 1.0,
+        "f1_macro": 0.713147,
+        "f1_weighted": 0.750687,
+        "accuracy": 0.749333
+      },
+      {
+        "tau": 1.25,
+        "f1_macro": 0.689444,
+        "f1_weighted": 0.736791,
+        "accuracy": 0.731333
+      }
+    ]
+  },
+  "avaliacao_teste": {
+    "globais": {
+      "n_docs": 6000,
+      "n_classes_ativas": 60,
+      "f1_macro": 0.716321,
+      "f1_weighted": 0.762586,
+      "precision_macro": 0.728008,
+      "recall_macro": 0.71612,
+      "accuracy": 0.766333,
+      "top3_accuracy": 0.925667,
+      "eval_loss_nll": 0.816018,
+      "brier_score": 0.333322,
+      "expected_calibration_error_ece": 0.027606,
+      "roc_auc_macro_ovr": 0.98184,
+      "pr_auc_macro": 0.763018,
+      "oov_unk_token_rate": 0.002926,
+      "subtokens_totais": 1586870,
+      "subtokens_unk": 4643,
+      "reliability_diagram": [
+        {
+          "bin": 0,
+          "intervalo": [
+            0.0,
+            0.0667
+          ],
+          "count": 0,
+          "confianca_media": null,
+          "acuracia_media": null
+        },
+        {
+          "bin": 1,
+          "intervalo": [
+            0.0667,
+            0.1333
+          ],
+          "count": 1,
+          "confianca_media": 0.132222,
+          "acuracia_media": 0.0
+        },
+        {
+          "bin": 2,
+          "intervalo": [
+            0.1333,
+            0.2
+          ],
+          "count": 33,
+          "confianca_media": 0.179128,
+          "acuracia_media": 0.151515
+        },
+        {
+          "bin": 3,
+          "intervalo": [
+            0.2,
+            0.2667
+          ],
+          "count": 99,
+          "confianca_media": 0.236102,
+          "acuracia_media": 0.333333
+        },
+        {
+          "bin": 4,
+          "intervalo": [
+            0.2667,
+            0.3333
+          ],
+          "count": 162,
+          "confianca_media": 0.301876,
+          "acuracia_media": 0.351852
+        },
+        {
+          "bin": 5,
+          "intervalo": [
+            0.3333,
+            0.4
+          ],
+          "count": 212,
+          "confianca_media": 0.367854,
+          "acuracia_media": 0.396226
+        },
+        {
+          "bin": 6,
+          "intervalo": [
+            0.4,
+            0.4667
+          ],
+          "count": 281,
+          "confianca_media": 0.433726,
+          "acuracia_media": 0.44484
+        },
+        {
+          "bin": 7,
+          "intervalo": [
+            0.4667,
+            0.5333
+          ],
+          "count": 361,
+          "confianca_media": 0.500733,
+          "acuracia_media": 0.484765
+        },
+        {
+          "bin": 8,
+          "intervalo": [
+            0.5333,
+            0.6
+          ],
+          "count": 345,
+          "confianca_media": 0.56614,
+          "acuracia_media": 0.591304
+        },
+        {
+          "bin": 9,
+          "intervalo": [
+            0.6,
+            0.6667
+          ],
+          "count": 316,
+          "confianca_media": 0.63378,
+          "acuracia_media": 0.607595
+        },
+        {
+          "bin": 10,
+          "intervalo": [
+            0.6667,
+            0.7333
+          ],
+          "count": 330,
+          "confianca_media": 0.699108,
+          "acuracia_media": 0.651515
+        },
+        {
+          "bin": 11,
+          "intervalo": [
+            0.7333,
+            0.8
+          ],
+          "count": 424,
+          "confianca_media": 0.767023,
+          "acuracia_media": 0.700472
+        },
+        {
+          "bin": 12,
+          "intervalo": [
+            0.8,
+            0.8667
+          ],
+          "count": 544,
+          "confianca_media": 0.83565,
+          "acuracia_media": 0.816176
+        },
+        {
+          "bin": 13,
+          "intervalo": [
+            0.8667,
+            0.9333
+          ],
+          "count": 1183,
+          "confianca_media": 0.905778,
+          "acuracia_media": 0.922232
+        },
+        {
+          "bin": 14,
+          "intervalo": [
+            0.9333,
+            1.0
+          ],
+          "count": 1709,
+          "confianca_media": 0.956684,
+          "acuracia_media": 0.98069
+        }
+      ]
+    },
+    "por_md5": {
+      "md5_visto": {
+        "n_docs": 3539,
+        "n_classes_ativas": 60,
+        "f1_macro": 0.722483,
+        "f1_weighted": 0.783809,
+        "precision_macro": 0.729047,
+        "recall_macro": 0.723989,
+        "accuracy": 0.78638,
+        "top3_accuracy": 0.929359,
+        "eval_loss_nll": 0.762902
+      },
+      "md5_inedito": {
+        "n_docs": 2461,
+        "n_classes_ativas": 59,
+        "f1_macro": 0.659907,
+        "f1_weighted": 0.730499,
+        "precision_macro": 0.675564,
+        "recall_macro": 0.671233,
+        "accuracy": 0.737505,
+        "top3_accuracy": 0.920358,
+        "eval_loss_nll": 0.8924
+      },
+      "delta_f1_macro_visto_menos_inedito": 0.062576
+    },
+    "por_quartil_ppl": {
+      "Q1_facil": {
+        "n_docs": 1476,
+        "n_classes_ativas": 60,
+        "f1_macro": 0.721042,
+        "f1_weighted": 0.773372,
+        "precision_macro": 0.75729,
+        "recall_macro": 0.710613,
+        "accuracy": 0.779133,
+        "top3_accuracy": 0.932249,
+        "eval_loss_nll": 0.771137
+      },
+      "Q2_medio_baixo": {
+        "n_docs": 1550,
+        "n_classes_ativas": 60,
+        "f1_macro": 0.700988,
+        "f1_weighted": 0.771257,
+        "precision_macro": 0.7102,
+        "recall_macro": 0.712289,
+        "accuracy": 0.773548,
+        "top3_accuracy": 0.938065,
+        "eval_loss_nll": 0.770117
+      },
+      "Q3_medio_alto": {
+        "n_docs": 1456,
+        "n_classes_ativas": 59,
+        "f1_macro": 0.722603,
+        "f1_weighted": 0.774996,
+        "precision_macro": 0.729725,
+        "recall_macro": 0.733283,
+        "accuracy": 0.778159,
+        "top3_accuracy": 0.925137,
+        "eval_loss_nll": 0.797623
+      },
+      "Q4_complexo": {
+        "n_docs": 1518,
+        "n_classes_ativas": 60,
+        "f1_macro": 0.687171,
+        "f1_weighted": 0.733159,
+        "precision_macro": 0.723357,
+        "recall_macro": 0.688981,
+        "accuracy": 0.735178,
+        "top3_accuracy": 0.907115,
+        "eval_loss_nll": 0.924169
+      }
+    },
+    "por_origem_rotulo": {
+      "cabeca": {
+        "n_docs": 3875,
+        "n_classes_ativas": 57,
+        "f1_macro": 0.761074,
+        "f1_weighted": 0.849004,
+        "precision_macro": 0.754908,
+        "recall_macro": 0.806795,
+        "accuracy": 0.842839,
+        "top3_accuracy": 0.960774,
+        "eval_loss_nll": 0.546717
+      },
+      "cauda_reconvergida": {
+        "n_docs": 2125,
+        "n_classes_ativas": 60,
+        "f1_macro": 0.543396,
+        "f1_weighted": 0.632918,
+        "precision_macro": 0.563632,
+        "recall_macro": 0.580572,
+        "accuracy": 0.626824,
+        "top3_accuracy": 0.861647,
+        "eval_loss_nll": 1.307095
+      }
+    },
+    "por_truncamento": {
+      "completo_ate_512": {
+        "n_docs": 4035,
+        "n_classes_ativas": 58,
+        "f1_macro": 0.686527,
+        "f1_weighted": 0.720967,
+        "precision_macro": 0.700122,
+        "recall_macro": 0.681667,
+        "accuracy": 0.725403,
+        "top3_accuracy": 0.907311,
+        "eval_loss_nll": 0.955464
+      },
+      "truncado_cabeca_cauda": {
+        "n_docs": 1965,
+        "n_classes_ativas": 48,
+        "f1_macro": 0.574298,
+        "f1_weighted": 0.846138,
+        "precision_macro": 0.59963,
+        "recall_macro": 0.580928,
+        "accuracy": 0.850382,
+        "top3_accuracy": 0.963359,
+        "eval_loss_nll": 0.529673
+      }
+    },
+    "por_faixa_comprimento": {
+      "001_128": {
+        "n_docs": 2452,
+        "n_classes_ativas": 54,
+        "f1_macro": 0.610089,
+        "f1_weighted": 0.701749,
+        "precision_macro": 0.616479,
+        "recall_macro": 0.612215,
+        "accuracy": 0.707586,
+        "top3_accuracy": 0.903344,
+        "eval_loss_nll": 1.005995
+      },
+      "129_256": {
+        "n_docs": 897,
+        "n_classes_ativas": 53,
+        "f1_macro": 0.638034,
+        "f1_weighted": 0.725122,
+        "precision_macro": 0.665113,
+        "recall_macro": 0.634212,
+        "accuracy": 0.730212,
+        "top3_accuracy": 0.892977,
+        "eval_loss_nll": 0.974365
+      },
+      "257_384": {
+        "n_docs": 439,
+        "n_classes_ativas": 46,
+        "f1_macro": 0.615671,
+        "f1_weighted": 0.767588,
+        "precision_macro": 0.616434,
+        "recall_macro": 0.629769,
+        "accuracy": 0.776765,
+        "top3_accuracy": 0.947608,
+        "eval_loss_nll": 0.725268
+      },
+      "385_512": {
+        "n_docs": 2212,
+        "n_classes_ativas": 51,
+        "f1_macro": 0.576391,
+        "f1_weighted": 0.838251,
+        "precision_macro": 0.605746,
+        "recall_macro": 0.58208,
+        "accuracy": 0.844033,
+        "top3_accuracy": 0.959313,
+        "eval_loss_nll": 0.559226
+      }
+    },
+    "por_arquetipo": {
+      "atipica_residual": {
+        "n_docs": 372,
+        "n_classes_ativas": 3,
+        "f1_macro": 0.713282,
+        "f1_weighted": 0.700028,
+        "precision_macro": 0.945348,
+        "recall_macro": 0.57754,
+        "accuracy": 0.564516,
+        "top3_accuracy": 0.862903,
+        "eval_loss_nll": 1.429911
+      },
+      "dispersa_polimorfica": {
+        "n_docs": 1125,
+        "n_classes_ativas": 10,
+        "f1_macro": 0.854694,
+        "f1_weighted": 0.846814,
+        "precision_macro": 0.939778,
+        "recall_macro": 0.789484,
+        "accuracy": 0.771556,
+        "top3_accuracy": 0.934222,
+        "eval_loss_nll": 0.806955
+      },
+      "heterogenea_redacional": {
+        "n_docs": 1029,
+        "n_classes_ativas": 10,
+        "f1_macro": 0.746436,
+        "f1_weighted": 0.859357,
+        "precision_macro": 0.952751,
+        "recall_macro": 0.660671,
+        "accuracy": 0.800777,
+        "top3_accuracy": 0.923226,
+        "eval_loss_nll": 0.771843
+      },
+      "intermediaria": {
+        "n_docs": 2981,
+        "n_classes_ativas": 30,
+        "f1_macro": 0.728427,
+        "f1_weighted": 0.791981,
+        "precision_macro": 0.804251,
+        "recall_macro": 0.673416,
+        "accuracy": 0.752768,
+        "top3_accuracy": 0.923851,
+        "eval_loss_nll": 0.835769
+      },
+      "rara_tipica": {
+        "n_docs": 62,
+        "n_classes_ativas": 3,
+        "f1_macro": 0.987349,
+        "f1_weighted": 0.983565,
+        "precision_macro": 1.0,
+        "recall_macro": 0.975172,
+        "accuracy": 0.967742,
+        "top3_accuracy": 1.0,
+        "eval_loss_nll": 0.204892
+      },
+      "tipica_padronizada": {
+        "n_docs": 431,
+        "n_classes_ativas": 4,
+        "f1_macro": 0.947099,
+        "f1_weighted": 0.951864,
+        "precision_macro": 1.0,
+        "recall_macro": 0.901255,
+        "accuracy": 0.909513,
+        "top3_accuracy": 0.965197,
+        "eval_loss_nll": 0.36658
+      }
+    },
+    "por_classe": [
+      {
+        "label_id": 0,
+        "label": "acordao_agravo_interno",
+        "arquetipo": "heterogenea_redacional",
+        "support": 24,
+        "precision": 0.9545,
+        "recall": 0.875,
+        "f1": 0.913,
+        "support_md5_inedito": 14,
+        "f1_md5_inedito": 0.963,
+        "ppl_mediana": 3.0615
+      },
+      {
+        "label_id": 1,
+        "label": "acordao_apelacao",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 146,
+        "precision": 0.8929,
+        "recall": 0.8562,
+        "f1": 0.8741,
+        "support_md5_inedito": 63,
+        "f1_md5_inedito": 0.878,
+        "ppl_mediana": 2.159
+      },
+      {
+        "label_id": 2,
+        "label": "acordao_recurso_embargos",
+        "arquetipo": "heterogenea_redacional",
+        "support": 502,
+        "precision": 0.9335,
+        "recall": 0.9502,
+        "f1": 0.9418,
+        "support_md5_inedito": 330,
+        "f1_md5_inedito": 0.9552,
+        "ppl_mediana": 2.7559
+      },
+      {
+        "label_id": 3,
+        "label": "acordao_remessa_necessaria",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 11,
+        "precision": 0.8333,
+        "recall": 0.9091,
+        "f1": 0.8696,
+        "support_md5_inedito": 3,
+        "f1_md5_inedito": 0.8571,
+        "ppl_mediana": 3.172
+      },
+      {
+        "label_id": 4,
+        "label": "certidao_decurso_prazo",
+        "arquetipo": "intermediaria",
+        "support": 44,
+        "precision": 0.8718,
+        "recall": 0.7727,
+        "f1": 0.8193,
+        "support_md5_inedito": 12,
+        "f1_md5_inedito": 0.5455,
+        "ppl_mediana": 4.4866
+      },
+      {
+        "label_id": 5,
+        "label": "certidao_expedicao_oficio",
+        "arquetipo": "intermediaria",
+        "support": 46,
+        "precision": 0.4651,
+        "recall": 0.4348,
+        "f1": 0.4494,
+        "support_md5_inedito": 27,
+        "f1_md5_inedito": 0.3721,
+        "ppl_mediana": 3.6305
+      },
+      {
+        "label_id": 6,
+        "label": "certidao_juntada_documentos",
+        "arquetipo": "intermediaria",
+        "support": 175,
+        "precision": 0.7838,
+        "recall": 0.8286,
+        "f1": 0.8056,
+        "support_md5_inedito": 73,
+        "f1_md5_inedito": 0.8105,
+        "ppl_mediana": 3.0035
+      },
+      {
+        "label_id": 7,
+        "label": "certidao_outros",
+        "arquetipo": "atipica_residual",
+        "support": 111,
+        "precision": 0.6349,
+        "recall": 0.7207,
+        "f1": 0.6751,
+        "support_md5_inedito": 51,
+        "f1_md5_inedito": 0.5965,
+        "ppl_mediana": 3.3236
+      },
+      {
+        "label_id": 8,
+        "label": "certidao_prevencao_dependencia",
+        "arquetipo": "tipica_padronizada",
+        "support": 131,
+        "precision": 0.9385,
+        "recall": 0.9313,
+        "f1": 0.9349,
+        "support_md5_inedito": 15,
+        "f1_md5_inedito": 0.8276,
+        "ppl_mediana": 3.1673
+      },
+      {
+        "label_id": 9,
+        "label": "certidao_requisicao_honorarios_periciais",
+        "arquetipo": "rara_tipica",
+        "support": 29,
+        "precision": 0.8235,
+        "recall": 0.9655,
+        "f1": 0.8889,
+        "support_md5_inedito": 6,
+        "f1_md5_inedito": 0.8571,
+        "ppl_mediana": 4.7607
+      },
+      {
+        "label_id": 10,
+        "label": "certidao_retificacao_autuacao",
+        "arquetipo": "intermediaria",
+        "support": 25,
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1": 0.6667,
+        "support_md5_inedito": 10,
+        "f1_md5_inedito": 0.6316,
+        "ppl_mediana": 3.445
+      },
+      {
+        "label_id": 11,
+        "label": "certidao_sobrestamento_autos",
+        "arquetipo": "intermediaria",
+        "support": 15,
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8,
+        "support_md5_inedito": 5,
+        "f1_md5_inedito": 0.9091,
+        "ppl_mediana": 2.7827
+      },
+      {
+        "label_id": 12,
+        "label": "certidao_vista_contrarrazoes",
+        "arquetipo": "rara_tipica",
+        "support": 8,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support_md5_inedito": 0,
+        "f1_md5_inedito": null,
+        "ppl_mediana": 2.4436
+      },
+      {
+        "label_id": 13,
+        "label": "ciencia_juntada_documentos",
+        "arquetipo": "intermediaria",
+        "support": 40,
+        "precision": 0.5294,
+        "recall": 0.45,
+        "f1": 0.4865,
+        "support_md5_inedito": 13,
+        "f1_md5_inedito": 0.3158,
+        "ppl_mediana": 2.9981
+      },
+      {
+        "label_id": 14,
+        "label": "conferencia_documental",
+        "arquetipo": "intermediaria",
+        "support": 199,
+        "precision": 0.7421,
+        "recall": 0.7085,
+        "f1": 0.7249,
+        "support_md5_inedito": 51,
+        "f1_md5_inedito": 0.5472,
+        "ppl_mediana": 3.0002
+      },
+      {
+        "label_id": 15,
+        "label": "decisao_conversao_diligencia",
+        "arquetipo": "heterogenea_redacional",
+        "support": 137,
+        "precision": 0.7101,
+        "recall": 0.7153,
+        "f1": 0.7127,
+        "support_md5_inedito": 109,
+        "f1_md5_inedito": 0.7411,
+        "ppl_mediana": 2.7441
+      },
+      {
+        "label_id": 16,
+        "label": "decisao_declinio_competencia",
+        "arquetipo": "heterogenea_redacional",
+        "support": 38,
+        "precision": 0.8947,
+        "recall": 0.8947,
+        "f1": 0.8947,
+        "support_md5_inedito": 26,
+        "f1_md5_inedito": 0.898,
+        "ppl_mediana": 3.0145
+      },
+      {
+        "label_id": 17,
+        "label": "decisao_destaque_honorarios",
+        "arquetipo": "intermediaria",
+        "support": 34,
+        "precision": 0.6667,
+        "recall": 0.4118,
+        "f1": 0.5091,
+        "support_md5_inedito": 11,
+        "f1_md5_inedito": 0.7,
+        "ppl_mediana": 2.1686
+      },
+      {
+        "label_id": 18,
+        "label": "decisao_embargos_declaracao",
+        "arquetipo": "heterogenea_redacional",
+        "support": 17,
+        "precision": 0.5,
+        "recall": 0.0588,
+        "f1": 0.1053,
+        "support_md5_inedito": 9,
+        "f1_md5_inedito": 0.1818,
+        "ppl_mediana": 3.051
+      },
+      {
+        "label_id": 19,
+        "label": "decisao_homologacao_calculos",
+        "arquetipo": "intermediaria",
+        "support": 96,
+        "precision": 0.6168,
+        "recall": 0.6875,
+        "f1": 0.6502,
+        "support_md5_inedito": 55,
+        "f1_md5_inedito": 0.6481,
+        "ppl_mediana": 2.7799
+      },
+      {
+        "label_id": 20,
+        "label": "decisao_implantacao_beneficio",
+        "arquetipo": "intermediaria",
+        "support": 44,
+        "precision": 0.5581,
+        "recall": 0.5455,
+        "f1": 0.5517,
+        "support_md5_inedito": 15,
+        "f1_md5_inedito": 0.5641,
+        "ppl_mediana": 2.4107
+      },
+      {
+        "label_id": 21,
+        "label": "decisao_impugnacao_cumprimento_sentenca",
+        "arquetipo": "heterogenea_redacional",
+        "support": 49,
+        "precision": 0.6579,
+        "recall": 0.5102,
+        "f1": 0.5747,
+        "support_md5_inedito": 29,
+        "f1_md5_inedito": 0.5882,
+        "ppl_mediana": 2.9979
+      },
+      {
+        "label_id": 22,
+        "label": "decisao_inadmissao_recurso_especial",
+        "arquetipo": "intermediaria",
+        "support": 38,
+        "precision": 0.7255,
+        "recall": 0.9737,
+        "f1": 0.8315,
+        "support_md5_inedito": 9,
+        "f1_md5_inedito": 0.8182,
+        "ppl_mediana": 2.3274
+      },
+      {
+        "label_id": 23,
+        "label": "decisao_indeferimento_pericia",
+        "arquetipo": "intermediaria",
+        "support": 40,
+        "precision": 0.6216,
+        "recall": 0.575,
+        "f1": 0.5974,
+        "support_md5_inedito": 18,
+        "f1_md5_inedito": 0.6154,
+        "ppl_mediana": 2.7473
+      },
+      {
+        "label_id": 24,
+        "label": "decisao_outros",
+        "arquetipo": "atipica_residual",
+        "support": 92,
+        "precision": 0.6282,
+        "recall": 0.5326,
+        "f1": 0.5765,
+        "support_md5_inedito": 69,
+        "f1_md5_inedito": 0.576,
+        "ppl_mediana": 3.3998
+      },
+      {
+        "label_id": 25,
+        "label": "decisao_sobrestamento_tema",
+        "arquetipo": "intermediaria",
+        "support": 141,
+        "precision": 0.8112,
+        "recall": 0.8227,
+        "f1": 0.8169,
+        "support_md5_inedito": 62,
+        "f1_md5_inedito": 0.7704,
+        "ppl_mediana": 2.2953
+      },
+      {
+        "label_id": 26,
+        "label": "designacao_audiencia",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 59,
+        "precision": 0.803,
+        "recall": 0.8983,
+        "f1": 0.848,
+        "support_md5_inedito": 16,
+        "f1_md5_inedito": 0.7895,
+        "ppl_mediana": 3.0443
+      },
+      {
+        "label_id": 27,
+        "label": "designacao_perito",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 188,
+        "precision": 0.873,
+        "recall": 0.8777,
+        "f1": 0.8753,
+        "support_md5_inedito": 76,
+        "f1_md5_inedito": 0.8235,
+        "ppl_mediana": 3.4638
+      },
+      {
+        "label_id": 28,
+        "label": "despacho_citacao_contestacao",
+        "arquetipo": "intermediaria",
+        "support": 69,
+        "precision": 0.5789,
+        "recall": 0.4783,
+        "f1": 0.5238,
+        "support_md5_inedito": 37,
+        "f1_md5_inedito": 0.4314,
+        "ppl_mediana": 2.7936
+      },
+      {
+        "label_id": 29,
+        "label": "despacho_conclusao_sentenca",
+        "arquetipo": "heterogenea_redacional",
+        "support": 32,
+        "precision": 0.75,
+        "recall": 0.5625,
+        "f1": 0.6429,
+        "support_md5_inedito": 21,
+        "f1_md5_inedito": 0.7273,
+        "ppl_mediana": 3.1844
+      },
+      {
+        "label_id": 30,
+        "label": "despacho_dilacao_prazo",
+        "arquetipo": "heterogenea_redacional",
+        "support": 71,
+        "precision": 0.7031,
+        "recall": 0.6338,
+        "f1": 0.6667,
+        "support_md5_inedito": 46,
+        "f1_md5_inedito": 0.619,
+        "ppl_mediana": 3.2844
+      },
+      {
+        "label_id": 31,
+        "label": "despacho_inspecao",
+        "arquetipo": "intermediaria",
+        "support": 36,
+        "precision": 0.7,
+        "recall": 0.5833,
+        "f1": 0.6364,
+        "support_md5_inedito": 6,
+        "f1_md5_inedito": 0.25,
+        "ppl_mediana": 2.2452
+      },
+      {
+        "label_id": 32,
+        "label": "despacho_outros",
+        "arquetipo": "atipica_residual",
+        "support": 169,
+        "precision": 0.5548,
+        "recall": 0.4793,
+        "f1": 0.5143,
+        "support_md5_inedito": 113,
+        "f1_md5_inedito": 0.4857,
+        "ppl_mediana": 3.3369
+      },
+      {
+        "label_id": 33,
+        "label": "despacho_prevencao",
+        "arquetipo": "intermediaria",
+        "support": 21,
+        "precision": 0.5926,
+        "recall": 0.7619,
+        "f1": 0.6667,
+        "support_md5_inedito": 9,
+        "f1_md5_inedito": 0.7826,
+        "ppl_mediana": 2.9765
+      },
+      {
+        "label_id": 34,
+        "label": "emenda_peticao_inicial",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 124,
+        "precision": 0.7739,
+        "recall": 0.7177,
+        "f1": 0.7448,
+        "support_md5_inedito": 41,
+        "f1_md5_inedito": 0.7949,
+        "ppl_mediana": 2.0578
+      },
+      {
+        "label_id": 35,
+        "label": "expedicao_alvara_pagamento",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 58,
+        "precision": 0.7302,
+        "recall": 0.7931,
+        "f1": 0.7603,
+        "support_md5_inedito": 14,
+        "f1_md5_inedito": 0.6452,
+        "ppl_mediana": 2.959
+      },
+      {
+        "label_id": 36,
+        "label": "expedicao_oficio_requisitorio",
+        "arquetipo": "intermediaria",
+        "support": 152,
+        "precision": 0.662,
+        "recall": 0.6184,
+        "f1": 0.6395,
+        "support_md5_inedito": 63,
+        "f1_md5_inedito": 0.5802,
+        "ppl_mediana": 2.8612
+      },
+      {
+        "label_id": 37,
+        "label": "finalizacao_acao",
+        "arquetipo": "tipica_padronizada",
+        "support": 122,
+        "precision": 0.9032,
+        "recall": 0.918,
+        "f1": 0.9106,
+        "support_md5_inedito": 30,
+        "f1_md5_inedito": 0.7931,
+        "ppl_mediana": 2.0005
+      },
+      {
+        "label_id": 38,
+        "label": "inicio_cumprimento_sentenca",
+        "arquetipo": "intermediaria",
+        "support": 94,
+        "precision": 0.65,
+        "recall": 0.6915,
+        "f1": 0.6701,
+        "support_md5_inedito": 32,
+        "f1_md5_inedito": 0.7097,
+        "ppl_mediana": 2.0534
+      },
+      {
+        "label_id": 39,
+        "label": "intimacao_autodeclaracao_beneficio",
+        "arquetipo": "intermediaria",
+        "support": 19,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support_md5_inedito": 10,
+        "f1_md5_inedito": 0.0,
+        "ppl_mediana": 2.3621
+      },
+      {
+        "label_id": 40,
+        "label": "intimacao_contrarrazoes_recurso",
+        "arquetipo": "tipica_padronizada",
+        "support": 101,
+        "precision": 0.932,
+        "recall": 0.9505,
+        "f1": 0.9412,
+        "support_md5_inedito": 9,
+        "f1_md5_inedito": 0.8421,
+        "ppl_mediana": 1.7211
+      },
+      {
+        "label_id": 41,
+        "label": "intimacao_embargos_declaracao",
+        "arquetipo": "intermediaria",
+        "support": 32,
+        "precision": 0.7941,
+        "recall": 0.8438,
+        "f1": 0.8182,
+        "support_md5_inedito": 6,
+        "f1_md5_inedito": 0.8333,
+        "ppl_mediana": 1.7133
+      },
+      {
+        "label_id": 42,
+        "label": "intimacao_especificacao_provas",
+        "arquetipo": "intermediaria",
+        "support": 43,
+        "precision": 0.5714,
+        "recall": 0.5581,
+        "f1": 0.5647,
+        "support_md5_inedito": 20,
+        "f1_md5_inedito": 0.4865,
+        "ppl_mediana": 2.7669
+      },
+      {
+        "label_id": 43,
+        "label": "intimacao_manifestacao_acordo",
+        "arquetipo": "intermediaria",
+        "support": 27,
+        "precision": 0.5667,
+        "recall": 0.6296,
+        "f1": 0.5965,
+        "support_md5_inedito": 8,
+        "f1_md5_inedito": 0.5556,
+        "ppl_mediana": 2.7919
+      },
+      {
+        "label_id": 44,
+        "label": "intimacao_manifestacao_calculos",
+        "arquetipo": "intermediaria",
+        "support": 216,
+        "precision": 0.751,
+        "recall": 0.8796,
+        "f1": 0.8102,
+        "support_md5_inedito": 49,
+        "f1_md5_inedito": 0.8067,
+        "ppl_mediana": 2.0338
+      },
+      {
+        "label_id": 45,
+        "label": "intimacao_manifestacao_documentos",
+        "arquetipo": "heterogenea_redacional",
+        "support": 113,
+        "precision": 0.5037,
+        "recall": 0.6018,
+        "f1": 0.5484,
+        "support_md5_inedito": 64,
+        "f1_md5_inedito": 0.5793,
+        "ppl_mediana": 2.8914
+      },
+      {
+        "label_id": 46,
+        "label": "intimacao_manifestacao_impugnacao",
+        "arquetipo": "intermediaria",
+        "support": 40,
+        "precision": 0.7812,
+        "recall": 0.625,
+        "f1": 0.6944,
+        "support_md5_inedito": 15,
+        "f1_md5_inedito": 0.7692,
+        "ppl_mediana": 1.9562
+      },
+      {
+        "label_id": 47,
+        "label": "intimacao_manifestacao_prosseguimento",
+        "arquetipo": "intermediaria",
+        "support": 211,
+        "precision": 0.5833,
+        "recall": 0.564,
+        "f1": 0.5735,
+        "support_md5_inedito": 105,
+        "f1_md5_inedito": 0.6197,
+        "ppl_mediana": 2.6518
+      },
+      {
+        "label_id": 48,
+        "label": "intimacao_oficio_requisitorio",
+        "arquetipo": "tipica_padronizada",
+        "support": 77,
+        "precision": 0.7949,
+        "recall": 0.8052,
+        "f1": 0.8,
+        "support_md5_inedito": 11,
+        "f1_md5_inedito": 0.5263,
+        "ppl_mediana": 1.474
+      },
+      {
+        "label_id": 49,
+        "label": "intimacao_pauta_julgamento",
+        "arquetipo": "rara_tipica",
+        "support": 25,
+        "precision": 1.0,
+        "recall": 0.96,
+        "f1": 0.9796,
+        "support_md5_inedito": 1,
+        "f1_md5_inedito": 0.0,
+        "ppl_mediana": 2.1764
+      },
+      {
+        "label_id": 50,
+        "label": "intimacao_regularizacao_autos",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 60,
+        "precision": 0.5758,
+        "recall": 0.6333,
+        "f1": 0.6032,
+        "support_md5_inedito": 24,
+        "f1_md5_inedito": 0.5,
+        "ppl_mediana": 1.9585
+      },
+      {
+        "label_id": 51,
+        "label": "manifestacao_ciencia",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 303,
+        "precision": 0.619,
+        "recall": 0.6436,
+        "f1": 0.6311,
+        "support_md5_inedito": 89,
+        "f1_md5_inedito": 0.5682,
+        "ppl_mediana": 2.2488
+      },
+      {
+        "label_id": 52,
+        "label": "pericia_judicial",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 140,
+        "precision": 0.7262,
+        "recall": 0.8714,
+        "f1": 0.7922,
+        "support_md5_inedito": 52,
+        "f1_md5_inedito": 0.8305,
+        "ppl_mediana": 2.67
+      },
+      {
+        "label_id": 53,
+        "label": "resultado_pedido_tutela",
+        "arquetipo": "intermediaria",
+        "support": 180,
+        "precision": 0.8306,
+        "recall": 0.8444,
+        "f1": 0.8375,
+        "support_md5_inedito": 69,
+        "f1_md5_inedito": 0.8529,
+        "ppl_mediana": 2.3575
+      },
+      {
+        "label_id": 54,
+        "label": "sentenca_aposentadoria",
+        "arquetipo": "intermediaria",
+        "support": 337,
+        "precision": 0.8889,
+        "recall": 0.8783,
+        "f1": 0.8836,
+        "support_md5_inedito": 105,
+        "f1_md5_inedito": 0.8812,
+        "ppl_mediana": 2.3889
+      },
+      {
+        "label_id": 55,
+        "label": "sentenca_extincao_homologacao",
+        "arquetipo": "intermediaria",
+        "support": 120,
+        "precision": 0.8632,
+        "recall": 0.8417,
+        "f1": 0.8523,
+        "support_md5_inedito": 32,
+        "f1_md5_inedito": 0.7188,
+        "ppl_mediana": 2.6435
+      },
+      {
+        "label_id": 56,
+        "label": "sentenca_extincao_sem_merito",
+        "arquetipo": "heterogenea_redacional",
+        "support": 46,
+        "precision": 0.7255,
+        "recall": 0.8043,
+        "f1": 0.7629,
+        "support_md5_inedito": 21,
+        "f1_md5_inedito": 0.75,
+        "ppl_mediana": 2.8891
+      },
+      {
+        "label_id": 57,
+        "label": "sentenca_mandado_seguranca",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 36,
+        "precision": 0.7353,
+        "recall": 0.6944,
+        "f1": 0.7143,
+        "support_md5_inedito": 11,
+        "f1_md5_inedito": 0.4167,
+        "ppl_mediana": 3.2856
+      },
+      {
+        "label_id": 58,
+        "label": "sentenca_merito_beneficio",
+        "arquetipo": "intermediaria",
+        "support": 353,
+        "precision": 0.8845,
+        "recall": 0.8895,
+        "f1": 0.887,
+        "support_md5_inedito": 135,
+        "f1_md5_inedito": 0.9091,
+        "ppl_mediana": 2.238
+      },
+      {
+        "label_id": 59,
+        "label": "termo_audiencia",
+        "arquetipo": "intermediaria",
+        "support": 94,
+        "precision": 0.9341,
+        "recall": 0.9043,
+        "f1": 0.9189,
+        "support_md5_inedito": 36,
+        "f1_md5_inedito": 0.8889,
+        "ppl_mediana": 4.6076
+      }
+    ],
+    "top_10_piores_classes": [
+      {
+        "label_id": 39,
+        "label": "intimacao_autodeclaracao_beneficio",
+        "arquetipo": "intermediaria",
+        "support": 19,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support_md5_inedito": 10,
+        "f1_md5_inedito": 0.0,
+        "ppl_mediana": 2.3621
+      },
+      {
+        "label_id": 18,
+        "label": "decisao_embargos_declaracao",
+        "arquetipo": "heterogenea_redacional",
+        "support": 17,
+        "precision": 0.5,
+        "recall": 0.0588,
+        "f1": 0.1053,
+        "support_md5_inedito": 9,
+        "f1_md5_inedito": 0.1818,
+        "ppl_mediana": 3.051
+      },
+      {
+        "label_id": 5,
+        "label": "certidao_expedicao_oficio",
+        "arquetipo": "intermediaria",
+        "support": 46,
+        "precision": 0.4651,
+        "recall": 0.4348,
+        "f1": 0.4494,
+        "support_md5_inedito": 27,
+        "f1_md5_inedito": 0.3721,
+        "ppl_mediana": 3.6305
+      },
+      {
+        "label_id": 13,
+        "label": "ciencia_juntada_documentos",
+        "arquetipo": "intermediaria",
+        "support": 40,
+        "precision": 0.5294,
+        "recall": 0.45,
+        "f1": 0.4865,
+        "support_md5_inedito": 13,
+        "f1_md5_inedito": 0.3158,
+        "ppl_mediana": 2.9981
+      },
+      {
+        "label_id": 17,
+        "label": "decisao_destaque_honorarios",
+        "arquetipo": "intermediaria",
+        "support": 34,
+        "precision": 0.6667,
+        "recall": 0.4118,
+        "f1": 0.5091,
+        "support_md5_inedito": 11,
+        "f1_md5_inedito": 0.7,
+        "ppl_mediana": 2.1686
+      },
+      {
+        "label_id": 32,
+        "label": "despacho_outros",
+        "arquetipo": "atipica_residual",
+        "support": 169,
+        "precision": 0.5548,
+        "recall": 0.4793,
+        "f1": 0.5143,
+        "support_md5_inedito": 113,
+        "f1_md5_inedito": 0.4857,
+        "ppl_mediana": 3.3369
+      },
+      {
+        "label_id": 28,
+        "label": "despacho_citacao_contestacao",
+        "arquetipo": "intermediaria",
+        "support": 69,
+        "precision": 0.5789,
+        "recall": 0.4783,
+        "f1": 0.5238,
+        "support_md5_inedito": 37,
+        "f1_md5_inedito": 0.4314,
+        "ppl_mediana": 2.7936
+      },
+      {
+        "label_id": 45,
+        "label": "intimacao_manifestacao_documentos",
+        "arquetipo": "heterogenea_redacional",
+        "support": 113,
+        "precision": 0.5037,
+        "recall": 0.6018,
+        "f1": 0.5484,
+        "support_md5_inedito": 64,
+        "f1_md5_inedito": 0.5793,
+        "ppl_mediana": 2.8914
+      },
+      {
+        "label_id": 20,
+        "label": "decisao_implantacao_beneficio",
+        "arquetipo": "intermediaria",
+        "support": 44,
+        "precision": 0.5581,
+        "recall": 0.5455,
+        "f1": 0.5517,
+        "support_md5_inedito": 15,
+        "f1_md5_inedito": 0.5641,
+        "ppl_mediana": 2.4107
+      },
+      {
+        "label_id": 42,
+        "label": "intimacao_especificacao_provas",
+        "arquetipo": "intermediaria",
+        "support": 43,
+        "precision": 0.5714,
+        "recall": 0.5581,
+        "f1": 0.5647,
+        "support_md5_inedito": 20,
+        "f1_md5_inedito": 0.4865,
+        "ppl_mediana": 2.7669
+      }
+    ],
+    "top_10_melhores_classes": [
+      {
+        "label_id": 12,
+        "label": "certidao_vista_contrarrazoes",
+        "arquetipo": "rara_tipica",
+        "support": 8,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support_md5_inedito": 0,
+        "f1_md5_inedito": null,
+        "ppl_mediana": 2.4436
+      },
+      {
+        "label_id": 49,
+        "label": "intimacao_pauta_julgamento",
+        "arquetipo": "rara_tipica",
+        "support": 25,
+        "precision": 1.0,
+        "recall": 0.96,
+        "f1": 0.9796,
+        "support_md5_inedito": 1,
+        "f1_md5_inedito": 0.0,
+        "ppl_mediana": 2.1764
+      },
+      {
+        "label_id": 2,
+        "label": "acordao_recurso_embargos",
+        "arquetipo": "heterogenea_redacional",
+        "support": 502,
+        "precision": 0.9335,
+        "recall": 0.9502,
+        "f1": 0.9418,
+        "support_md5_inedito": 330,
+        "f1_md5_inedito": 0.9552,
+        "ppl_mediana": 2.7559
+      },
+      {
+        "label_id": 40,
+        "label": "intimacao_contrarrazoes_recurso",
+        "arquetipo": "tipica_padronizada",
+        "support": 101,
+        "precision": 0.932,
+        "recall": 0.9505,
+        "f1": 0.9412,
+        "support_md5_inedito": 9,
+        "f1_md5_inedito": 0.8421,
+        "ppl_mediana": 1.7211
+      },
+      {
+        "label_id": 8,
+        "label": "certidao_prevencao_dependencia",
+        "arquetipo": "tipica_padronizada",
+        "support": 131,
+        "precision": 0.9385,
+        "recall": 0.9313,
+        "f1": 0.9349,
+        "support_md5_inedito": 15,
+        "f1_md5_inedito": 0.8276,
+        "ppl_mediana": 3.1673
+      },
+      {
+        "label_id": 59,
+        "label": "termo_audiencia",
+        "arquetipo": "intermediaria",
+        "support": 94,
+        "precision": 0.9341,
+        "recall": 0.9043,
+        "f1": 0.9189,
+        "support_md5_inedito": 36,
+        "f1_md5_inedito": 0.8889,
+        "ppl_mediana": 4.6076
+      },
+      {
+        "label_id": 0,
+        "label": "acordao_agravo_interno",
+        "arquetipo": "heterogenea_redacional",
+        "support": 24,
+        "precision": 0.9545,
+        "recall": 0.875,
+        "f1": 0.913,
+        "support_md5_inedito": 14,
+        "f1_md5_inedito": 0.963,
+        "ppl_mediana": 3.0615
+      },
+      {
+        "label_id": 37,
+        "label": "finalizacao_acao",
+        "arquetipo": "tipica_padronizada",
+        "support": 122,
+        "precision": 0.9032,
+        "recall": 0.918,
+        "f1": 0.9106,
+        "support_md5_inedito": 30,
+        "f1_md5_inedito": 0.7931,
+        "ppl_mediana": 2.0005
+      },
+      {
+        "label_id": 16,
+        "label": "decisao_declinio_competencia",
+        "arquetipo": "heterogenea_redacional",
+        "support": 38,
+        "precision": 0.8947,
+        "recall": 0.8947,
+        "f1": 0.8947,
+        "support_md5_inedito": 26,
+        "f1_md5_inedito": 0.898,
+        "ppl_mediana": 3.0145
+      },
+      {
+        "label_id": 9,
+        "label": "certidao_requisicao_honorarios_periciais",
+        "arquetipo": "rara_tipica",
+        "support": 29,
+        "precision": 0.8235,
+        "recall": 0.9655,
+        "f1": 0.8889,
+        "support_md5_inedito": 6,
+        "f1_md5_inedito": 0.8571,
+        "ppl_mediana": 4.7607
+      }
+    ],
+    "top_30_confusoes": [
+      {
+        "real": "intimacao_manifestacao_prosseguimento",
+        "predito": "manifestacao_ciencia",
+        "ocorrencias": 36
+      },
+      {
+        "real": "sentenca_aposentadoria",
+        "predito": "sentenca_merito_beneficio",
+        "ocorrencias": 35
+      },
+      {
+        "real": "sentenca_merito_beneficio",
+        "predito": "sentenca_aposentadoria",
+        "ocorrencias": 31
+      },
+      {
+        "real": "manifestacao_ciencia",
+        "predito": "intimacao_manifestacao_prosseguimento",
+        "ocorrencias": 24
+      },
+      {
+        "real": "expedicao_oficio_requisitorio",
+        "predito": "decisao_homologacao_calculos",
+        "ocorrencias": 21
+      },
+      {
+        "real": "conferencia_documental",
+        "predito": "certidao_juntada_documentos",
+        "ocorrencias": 15
+      },
+      {
+        "real": "conferencia_documental",
+        "predito": "certidao_expedicao_oficio",
+        "ocorrencias": 15
+      },
+      {
+        "real": "manifestacao_ciencia",
+        "predito": "intimacao_manifestacao_documentos",
+        "ocorrencias": 15
+      },
+      {
+        "real": "acordao_apelacao",
+        "predito": "acordao_recurso_embargos",
+        "ocorrencias": 14
+      },
+      {
+        "real": "certidao_expedicao_oficio",
+        "predito": "conferencia_documental",
+        "ocorrencias": 13
+      },
+      {
+        "real": "intimacao_manifestacao_documentos",
+        "predito": "intimacao_manifestacao_prosseguimento",
+        "ocorrencias": 12
+      },
+      {
+        "real": "emenda_peticao_inicial",
+        "predito": "intimacao_regularizacao_autos",
+        "ocorrencias": 11
+      },
+      {
+        "real": "decisao_implantacao_beneficio",
+        "predito": "inicio_cumprimento_sentenca",
+        "ocorrencias": 11
+      },
+      {
+        "real": "decisao_outros",
+        "predito": "despacho_outros",
+        "ocorrencias": 11
+      },
+      {
+        "real": "decisao_embargos_declaracao",
+        "predito": "acordao_recurso_embargos",
+        "ocorrencias": 11
+      },
+      {
+        "real": "certidao_outros",
+        "predito": "conferencia_documental",
+        "ocorrencias": 10
+      },
+      {
+        "real": "intimacao_manifestacao_prosseguimento",
+        "predito": "intimacao_manifestacao_documentos",
+        "ocorrencias": 10
+      },
+      {
+        "real": "certidao_juntada_documentos",
+        "predito": "conferencia_documental",
+        "ocorrencias": 9
+      },
+      {
+        "real": "conferencia_documental",
+        "predito": "certidao_outros",
+        "ocorrencias": 9
+      },
+      {
+        "real": "certidao_juntada_documentos",
+        "predito": "certidao_outros",
+        "ocorrencias": 9
+      },
+      {
+        "real": "despacho_outros",
+        "predito": "expedicao_oficio_requisitorio",
+        "ocorrencias": 9
+      },
+      {
+        "real": "conferencia_documental",
+        "predito": "despacho_inspecao",
+        "ocorrencias": 8
+      },
+      {
+        "real": "ciencia_juntada_documentos",
+        "predito": "certidao_juntada_documentos",
+        "ocorrencias": 8
+      },
+      {
+        "real": "manifestacao_ciencia",
+        "predito": "despacho_citacao_contestacao",
+        "ocorrencias": 8
+      },
+      {
+        "real": "despacho_outros",
+        "predito": "designacao_perito",
+        "ocorrencias": 8
+      },
+      {
+        "real": "despacho_citacao_contestacao",
+        "predito": "despacho_outros",
+        "ocorrencias": 8
+      },
+      {
+        "real": "designacao_perito",
+        "predito": "pericia_judicial",
+        "ocorrencias": 8
+      },
+      {
+        "real": "inicio_cumprimento_sentenca",
+        "predito": "intimacao_manifestacao_calculos",
+        "ocorrencias": 8
+      },
+      {
+        "real": "decisao_homologacao_calculos",
+        "predito": "expedicao_oficio_requisitorio",
+        "ocorrencias": 8
+      },
+      {
+        "real": "despacho_outros",
+        "predito": "intimacao_manifestacao_prosseguimento",
+        "ocorrencias": 8
+      }
+    ]
+  },
+  "avaliacao_teste_logit_adjusted": {
+    "globais": {
+      "n_docs": 6000,
+      "n_classes_ativas": 60,
+      "f1_macro": 0.71979,
+      "f1_weighted": 0.762008,
+      "precision_macro": 0.735709,
+      "recall_macro": 0.726228,
+      "accuracy": 0.764333,
+      "top3_accuracy": 0.923667,
+      "eval_loss_nll": 0.830662,
+      "brier_score": 0.3352,
+      "expected_calibration_error_ece": 0.031654,
+      "roc_auc_macro_ovr": 0.982271,
+      "pr_auc_macro": 0.763308,
+      "oov_unk_token_rate": 0.002926,
+      "subtokens_totais": 1586870,
+      "subtokens_unk": 4643,
+      "reliability_diagram": [
+        {
+          "bin": 0,
+          "intervalo": [
+            0.0,
+            0.0667
+          ],
+          "count": 0,
+          "confianca_media": null,
+          "acuracia_media": null
+        },
+        {
+          "bin": 1,
+          "intervalo": [
+            0.0667,
+            0.1333
+          ],
+          "count": 3,
+          "confianca_media": 0.124652,
+          "acuracia_media": 0.0
+        },
+        {
+          "bin": 2,
+          "intervalo": [
+            0.1333,
+            0.2
+          ],
+          "count": 47,
+          "confianca_media": 0.1789,
+          "acuracia_media": 0.234043
+        },
+        {
+          "bin": 3,
+          "intervalo": [
+            0.2,
+            0.2667
+          ],
+          "count": 105,
+          "confianca_media": 0.239418,
+          "acuracia_media": 0.342857
+        },
+        {
+          "bin": 4,
+          "intervalo": [
+            0.2667,
+            0.3333
+          ],
+          "count": 160,
+          "confianca_media": 0.301666,
+          "acuracia_media": 0.35625
+        },
+        {
+          "bin": 5,
+          "intervalo": [
+            0.3333,
+            0.4
+          ],
+          "count": 237,
+          "confianca_media": 0.365955,
+          "acuracia_media": 0.371308
+        },
+        {
+          "bin": 6,
+          "intervalo": [
+            0.4,
+            0.4667
+          ],
+          "count": 300,
+          "confianca_media": 0.433429,
+          "acuracia_media": 0.463333
+        },
+        {
+          "bin": 7,
+          "intervalo": [
+            0.4667,
+            0.5333
+          ],
+          "count": 362,
+          "confianca_media": 0.498795,
+          "acuracia_media": 0.530387
+        },
+        {
+          "bin": 8,
+          "intervalo": [
+            0.5333,
+            0.6
+          ],
+          "count": 320,
+          "confianca_media": 0.568301,
+          "acuracia_media": 0.540625
+        },
+        {
+          "bin": 9,
+          "intervalo": [
+            0.6,
+            0.6667
+          ],
+          "count": 348,
+          "confianca_media": 0.632645,
+          "acuracia_media": 0.591954
+        },
+        {
+          "bin": 10,
+          "intervalo": [
+            0.6667,
+            0.7333
+          ],
+          "count": 350,
+          "confianca_media": 0.701207,
+          "acuracia_media": 0.7
+        },
+        {
+          "bin": 11,
+          "intervalo": [
+            0.7333,
+            0.8
+          ],
+          "count": 388,
+          "confianca_media": 0.767777,
+          "acuracia_media": 0.724227
+        },
+        {
+          "bin": 12,
+          "intervalo": [
+            0.8,
+            0.8667
+          ],
+          "count": 657,
+          "confianca_media": 0.837355,
+          "acuracia_media": 0.818874
+        },
+        {
+          "bin": 13,
+          "intervalo": [
+            0.8667,
+            0.9333
+          ],
+          "count": 1463,
+          "confianca_media": 0.906317,
+          "acuracia_media": 0.942584
+        },
+        {
+          "bin": 14,
+          "intervalo": [
+            0.9333,
+            1.0
+          ],
+          "count": 1260,
+          "confianca_media": 0.953057,
+          "acuracia_media": 0.984921
+        }
+      ]
+    },
+    "por_md5": {
+      "md5_visto": {
+        "n_docs": 3539,
+        "n_classes_ativas": 60,
+        "f1_macro": 0.725087,
+        "f1_weighted": 0.782144,
+        "precision_macro": 0.738194,
+        "recall_macro": 0.73447,
+        "accuracy": 0.78412,
+        "top3_accuracy": 0.930489,
+        "eval_loss_nll": 0.776412
+      },
+      "md5_inedito": {
+        "n_docs": 2461,
+        "n_classes_ativas": 59,
+        "f1_macro": 0.68071,
+        "f1_weighted": 0.731647,
+        "precision_macro": 0.700992,
+        "recall_macro": 0.696948,
+        "accuracy": 0.73588,
+        "top3_accuracy": 0.913856,
+        "eval_loss_nll": 0.908675
+      },
+      "delta_f1_macro_visto_menos_inedito": 0.044377
+    },
+    "por_quartil_ppl": {
+      "Q1_facil": {
+        "n_docs": 1476,
+        "n_classes_ativas": 60,
+        "f1_macro": 0.721984,
+        "f1_weighted": 0.772747,
+        "precision_macro": 0.750265,
+        "recall_macro": 0.718037,
+        "accuracy": 0.777778,
+        "top3_accuracy": 0.932927,
+        "eval_loss_nll": 0.777126
+      },
+      "Q2_medio_baixo": {
+        "n_docs": 1550,
+        "n_classes_ativas": 60,
+        "f1_macro": 0.703481,
+        "f1_weighted": 0.768238,
+        "precision_macro": 0.715717,
+        "recall_macro": 0.721991,
+        "accuracy": 0.767742,
+        "top3_accuracy": 0.935484,
+        "eval_loss_nll": 0.788381
+      },
+      "Q3_medio_alto": {
+        "n_docs": 1456,
+        "n_classes_ativas": 59,
+        "f1_macro": 0.721209,
+        "f1_weighted": 0.77403,
+        "precision_macro": 0.72407,
+        "recall_macro": 0.739614,
+        "accuracy": 0.776099,
+        "top3_accuracy": 0.921703,
+        "eval_loss_nll": 0.81947
+      },
+      "Q4_complexo": {
+        "n_docs": 1518,
+        "n_classes_ativas": 60,
+        "f1_macro": 0.69626,
+        "f1_weighted": 0.736581,
+        "precision_macro": 0.718043,
+        "recall_macro": 0.703269,
+        "accuracy": 0.736495,
+        "top3_accuracy": 0.90448,
+        "eval_loss_nll": 0.936623
+      }
+    },
+    "por_origem_rotulo": {
+      "cabeca": {
+        "n_docs": 3875,
+        "n_classes_ativas": 57,
+        "f1_macro": 0.757369,
+        "f1_weighted": 0.843756,
+        "precision_macro": 0.753517,
+        "recall_macro": 0.815561,
+        "accuracy": 0.836129,
+        "top3_accuracy": 0.95871,
+        "eval_loss_nll": 0.57178
+      },
+      "cauda_reconvergida": {
+        "n_docs": 2125,
+        "n_classes_ativas": 60,
+        "f1_macro": 0.573324,
+        "f1_weighted": 0.639981,
+        "precision_macro": 0.598969,
+        "recall_macro": 0.611877,
+        "accuracy": 0.633412,
+        "top3_accuracy": 0.859765,
+        "eval_loss_nll": 1.30274
+      }
+    },
+    "por_truncamento": {
+      "completo_ate_512": {
+        "n_docs": 4035,
+        "n_classes_ativas": 58,
+        "f1_macro": 0.69156,
+        "f1_weighted": 0.720755,
+        "precision_macro": 0.71168,
+        "recall_macro": 0.693503,
+        "accuracy": 0.723668,
+        "top3_accuracy": 0.904585,
+        "eval_loss_nll": 0.96923
+      },
+      "truncado_cabeca_cauda": {
+        "n_docs": 1965,
+        "n_classes_ativas": 48,
+        "f1_macro": 0.572,
+        "f1_weighted": 0.844154,
+        "precision_macro": 0.585768,
+        "recall_macro": 0.580371,
+        "accuracy": 0.847837,
+        "top3_accuracy": 0.96285,
+        "eval_loss_nll": 0.546121
+      }
+    },
+    "por_faixa_comprimento": {
+      "001_128": {
+        "n_docs": 2452,
+        "n_classes_ativas": 54,
+        "f1_macro": 0.640767,
+        "f1_weighted": 0.702017,
+        "precision_macro": 0.665082,
+        "recall_macro": 0.647201,
+        "accuracy": 0.706362,
+        "top3_accuracy": 0.900082,
+        "eval_loss_nll": 1.022794
+      },
+      "129_256": {
+        "n_docs": 897,
+        "n_classes_ativas": 53,
+        "f1_macro": 0.637741,
+        "f1_weighted": 0.725603,
+        "precision_macro": 0.659122,
+        "recall_macro": 0.63967,
+        "accuracy": 0.729097,
+        "top3_accuracy": 0.891862,
+        "eval_loss_nll": 0.982606
+      },
+      "257_384": {
+        "n_docs": 439,
+        "n_classes_ativas": 46,
+        "f1_macro": 0.617319,
+        "f1_weighted": 0.76654,
+        "precision_macro": 0.614154,
+        "recall_macro": 0.637859,
+        "accuracy": 0.77221,
+        "top3_accuracy": 0.94533,
+        "eval_loss_nll": 0.740688
+      },
+      "385_512": {
+        "n_docs": 2212,
+        "n_classes_ativas": 51,
+        "f1_macro": 0.583367,
+        "f1_weighted": 0.836637,
+        "precision_macro": 0.621639,
+        "recall_macro": 0.586365,
+        "accuracy": 0.84132,
+        "top3_accuracy": 0.958409,
+        "eval_loss_nll": 0.573924
+      }
+    },
+    "por_arquetipo": {
+      "atipica_residual": {
+        "n_docs": 372,
+        "n_classes_ativas": 3,
+        "f1_macro": 0.707176,
+        "f1_weighted": 0.69458,
+        "precision_macro": 0.94793,
+        "recall_macro": 0.568941,
+        "accuracy": 0.556452,
+        "top3_accuracy": 0.849462,
+        "eval_loss_nll": 1.485995
+      },
+      "dispersa_polimorfica": {
+        "n_docs": 1125,
+        "n_classes_ativas": 10,
+        "f1_macro": 0.853161,
+        "f1_weighted": 0.841697,
+        "precision_macro": 0.937944,
+        "recall_macro": 0.788925,
+        "accuracy": 0.764444,
+        "top3_accuracy": 0.926222,
+        "eval_loss_nll": 0.843197
+      },
+      "heterogenea_redacional": {
+        "n_docs": 1029,
+        "n_classes_ativas": 10,
+        "f1_macro": 0.760313,
+        "f1_weighted": 0.863062,
+        "precision_macro": 0.922176,
+        "recall_macro": 0.672133,
+        "accuracy": 0.801749,
+        "top3_accuracy": 0.927114,
+        "eval_loss_nll": 0.779607
+      },
+      "intermediaria": {
+        "n_docs": 2981,
+        "n_classes_ativas": 30,
+        "f1_macro": 0.738749,
+        "f1_weighted": 0.791933,
+        "precision_macro": 0.828868,
+        "recall_macro": 0.689779,
+        "accuracy": 0.752097,
+        "top3_accuracy": 0.92318,
+        "eval_loss_nll": 0.841934
+      },
+      "rara_tipica": {
+        "n_docs": 62,
+        "n_classes_ativas": 3,
+        "f1_macro": 0.994152,
+        "f1_weighted": 0.991794,
+        "precision_macro": 1.0,
+        "recall_macro": 0.988506,
+        "accuracy": 0.983871,
+        "top3_accuracy": 1.0,
+        "eval_loss_nll": 0.160067
+      },
+      "tipica_padronizada": {
+        "n_docs": 431,
+        "n_classes_ativas": 4,
+        "f1_macro": 0.946072,
+        "f1_weighted": 0.950615,
+        "precision_macro": 1.0,
+        "recall_macro": 0.899347,
+        "accuracy": 0.907193,
+        "top3_accuracy": 0.965197,
+        "eval_loss_nll": 0.372711
+      }
+    },
+    "por_classe": [
+      {
+        "label_id": 0,
+        "label": "acordao_agravo_interno",
+        "arquetipo": "heterogenea_redacional",
+        "support": 24,
+        "precision": 0.913,
+        "recall": 0.875,
+        "f1": 0.8936,
+        "support_md5_inedito": 14,
+        "f1_md5_inedito": 0.963,
+        "ppl_mediana": 3.0615
+      },
+      {
+        "label_id": 1,
+        "label": "acordao_apelacao",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 146,
+        "precision": 0.8921,
+        "recall": 0.8493,
+        "f1": 0.8702,
+        "support_md5_inedito": 63,
+        "f1_md5_inedito": 0.878,
+        "ppl_mediana": 2.159
+      },
+      {
+        "label_id": 2,
+        "label": "acordao_recurso_embargos",
+        "arquetipo": "heterogenea_redacional",
+        "support": 502,
+        "precision": 0.9406,
+        "recall": 0.9462,
+        "f1": 0.9434,
+        "support_md5_inedito": 330,
+        "f1_md5_inedito": 0.9564,
+        "ppl_mediana": 2.7559
+      },
+      {
+        "label_id": 3,
+        "label": "acordao_remessa_necessaria",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 11,
+        "precision": 0.8333,
+        "recall": 0.9091,
+        "f1": 0.8696,
+        "support_md5_inedito": 3,
+        "f1_md5_inedito": 0.8571,
+        "ppl_mediana": 3.172
+      },
+      {
+        "label_id": 4,
+        "label": "certidao_decurso_prazo",
+        "arquetipo": "intermediaria",
+        "support": 44,
+        "precision": 0.875,
+        "recall": 0.7955,
+        "f1": 0.8333,
+        "support_md5_inedito": 12,
+        "f1_md5_inedito": 0.5455,
+        "ppl_mediana": 4.4866
+      },
+      {
+        "label_id": 5,
+        "label": "certidao_expedicao_oficio",
+        "arquetipo": "intermediaria",
+        "support": 46,
+        "precision": 0.4237,
+        "recall": 0.5435,
+        "f1": 0.4762,
+        "support_md5_inedito": 27,
+        "f1_md5_inedito": 0.3529,
+        "ppl_mediana": 3.6305
+      },
+      {
+        "label_id": 6,
+        "label": "certidao_juntada_documentos",
+        "arquetipo": "intermediaria",
+        "support": 175,
+        "precision": 0.7838,
+        "recall": 0.8286,
+        "f1": 0.8056,
+        "support_md5_inedito": 73,
+        "f1_md5_inedito": 0.8105,
+        "ppl_mediana": 3.0035
+      },
+      {
+        "label_id": 7,
+        "label": "certidao_outros",
+        "arquetipo": "atipica_residual",
+        "support": 111,
+        "precision": 0.627,
+        "recall": 0.7117,
+        "f1": 0.6667,
+        "support_md5_inedito": 51,
+        "f1_md5_inedito": 0.5841,
+        "ppl_mediana": 3.3236
+      },
+      {
+        "label_id": 8,
+        "label": "certidao_prevencao_dependencia",
+        "arquetipo": "tipica_padronizada",
+        "support": 131,
+        "precision": 0.938,
+        "recall": 0.9237,
+        "f1": 0.9308,
+        "support_md5_inedito": 15,
+        "f1_md5_inedito": 0.7857,
+        "ppl_mediana": 3.1673
+      },
+      {
+        "label_id": 9,
+        "label": "certidao_requisicao_honorarios_periciais",
+        "arquetipo": "rara_tipica",
+        "support": 29,
+        "precision": 0.8235,
+        "recall": 0.9655,
+        "f1": 0.8889,
+        "support_md5_inedito": 6,
+        "f1_md5_inedito": 0.8571,
+        "ppl_mediana": 4.7607
+      },
+      {
+        "label_id": 10,
+        "label": "certidao_retificacao_autuacao",
+        "arquetipo": "intermediaria",
+        "support": 25,
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1": 0.6667,
+        "support_md5_inedito": 10,
+        "f1_md5_inedito": 0.6316,
+        "ppl_mediana": 3.445
+      },
+      {
+        "label_id": 11,
+        "label": "certidao_sobrestamento_autos",
+        "arquetipo": "intermediaria",
+        "support": 15,
+        "precision": 0.75,
+        "recall": 0.8,
+        "f1": 0.7742,
+        "support_md5_inedito": 5,
+        "f1_md5_inedito": 0.9091,
+        "ppl_mediana": 2.7827
+      },
+      {
+        "label_id": 12,
+        "label": "certidao_vista_contrarrazoes",
+        "arquetipo": "rara_tipica",
+        "support": 8,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support_md5_inedito": 0,
+        "f1_md5_inedito": null,
+        "ppl_mediana": 2.4436
+      },
+      {
+        "label_id": 13,
+        "label": "ciencia_juntada_documentos",
+        "arquetipo": "intermediaria",
+        "support": 40,
+        "precision": 0.5349,
+        "recall": 0.575,
+        "f1": 0.5542,
+        "support_md5_inedito": 13,
+        "f1_md5_inedito": 0.381,
+        "ppl_mediana": 2.9981
+      },
+      {
+        "label_id": 14,
+        "label": "conferencia_documental",
+        "arquetipo": "intermediaria",
+        "support": 199,
+        "precision": 0.7515,
+        "recall": 0.6231,
+        "f1": 0.6813,
+        "support_md5_inedito": 51,
+        "f1_md5_inedito": 0.4848,
+        "ppl_mediana": 3.0002
+      },
+      {
+        "label_id": 15,
+        "label": "decisao_conversao_diligencia",
+        "arquetipo": "heterogenea_redacional",
+        "support": 137,
+        "precision": 0.7405,
+        "recall": 0.708,
+        "f1": 0.7239,
+        "support_md5_inedito": 109,
+        "f1_md5_inedito": 0.7558,
+        "ppl_mediana": 2.7441
+      },
+      {
+        "label_id": 16,
+        "label": "decisao_declinio_competencia",
+        "arquetipo": "heterogenea_redacional",
+        "support": 38,
+        "precision": 0.8947,
+        "recall": 0.8947,
+        "f1": 0.8947,
+        "support_md5_inedito": 26,
+        "f1_md5_inedito": 0.898,
+        "ppl_mediana": 3.0145
+      },
+      {
+        "label_id": 17,
+        "label": "decisao_destaque_honorarios",
+        "arquetipo": "intermediaria",
+        "support": 34,
+        "precision": 0.6667,
+        "recall": 0.4118,
+        "f1": 0.5091,
+        "support_md5_inedito": 11,
+        "f1_md5_inedito": 0.7,
+        "ppl_mediana": 2.1686
+      },
+      {
+        "label_id": 18,
+        "label": "decisao_embargos_declaracao",
+        "arquetipo": "heterogenea_redacional",
+        "support": 17,
+        "precision": 0.5,
+        "recall": 0.1176,
+        "f1": 0.1905,
+        "support_md5_inedito": 9,
+        "f1_md5_inedito": 0.3077,
+        "ppl_mediana": 3.051
+      },
+      {
+        "label_id": 19,
+        "label": "decisao_homologacao_calculos",
+        "arquetipo": "intermediaria",
+        "support": 96,
+        "precision": 0.5856,
+        "recall": 0.6771,
+        "f1": 0.628,
+        "support_md5_inedito": 55,
+        "f1_md5_inedito": 0.6182,
+        "ppl_mediana": 2.7799
+      },
+      {
+        "label_id": 20,
+        "label": "decisao_implantacao_beneficio",
+        "arquetipo": "intermediaria",
+        "support": 44,
+        "precision": 0.4727,
+        "recall": 0.5909,
+        "f1": 0.5253,
+        "support_md5_inedito": 15,
+        "f1_md5_inedito": 0.5106,
+        "ppl_mediana": 2.4107
+      },
+      {
+        "label_id": 21,
+        "label": "decisao_impugnacao_cumprimento_sentenca",
+        "arquetipo": "heterogenea_redacional",
+        "support": 49,
+        "precision": 0.625,
+        "recall": 0.5102,
+        "f1": 0.5618,
+        "support_md5_inedito": 29,
+        "f1_md5_inedito": 0.566,
+        "ppl_mediana": 2.9979
+      },
+      {
+        "label_id": 22,
+        "label": "decisao_inadmissao_recurso_especial",
+        "arquetipo": "intermediaria",
+        "support": 38,
+        "precision": 0.7115,
+        "recall": 0.9737,
+        "f1": 0.8222,
+        "support_md5_inedito": 9,
+        "f1_md5_inedito": 0.8182,
+        "ppl_mediana": 2.3274
+      },
+      {
+        "label_id": 23,
+        "label": "decisao_indeferimento_pericia",
+        "arquetipo": "intermediaria",
+        "support": 40,
+        "precision": 0.5778,
+        "recall": 0.65,
+        "f1": 0.6118,
+        "support_md5_inedito": 18,
+        "f1_md5_inedito": 0.6522,
+        "ppl_mediana": 2.7473
+      },
+      {
+        "label_id": 24,
+        "label": "decisao_outros",
+        "arquetipo": "atipica_residual",
+        "support": 92,
+        "precision": 0.64,
+        "recall": 0.5217,
+        "f1": 0.5749,
+        "support_md5_inedito": 69,
+        "f1_md5_inedito": 0.5738,
+        "ppl_mediana": 3.3998
+      },
+      {
+        "label_id": 25,
+        "label": "decisao_sobrestamento_tema",
+        "arquetipo": "intermediaria",
+        "support": 141,
+        "precision": 0.8112,
+        "recall": 0.8227,
+        "f1": 0.8169,
+        "support_md5_inedito": 62,
+        "f1_md5_inedito": 0.7647,
+        "ppl_mediana": 2.2953
+      },
+      {
+        "label_id": 26,
+        "label": "designacao_audiencia",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 59,
+        "precision": 0.803,
+        "recall": 0.8983,
+        "f1": 0.848,
+        "support_md5_inedito": 16,
+        "f1_md5_inedito": 0.7895,
+        "ppl_mediana": 3.0443
+      },
+      {
+        "label_id": 27,
+        "label": "designacao_perito",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 188,
+        "precision": 0.8817,
+        "recall": 0.8723,
+        "f1": 0.877,
+        "support_md5_inedito": 76,
+        "f1_md5_inedito": 0.8267,
+        "ppl_mediana": 3.4638
+      },
+      {
+        "label_id": 28,
+        "label": "despacho_citacao_contestacao",
+        "arquetipo": "intermediaria",
+        "support": 69,
+        "precision": 0.5714,
+        "recall": 0.5217,
+        "f1": 0.5455,
+        "support_md5_inedito": 37,
+        "f1_md5_inedito": 0.4815,
+        "ppl_mediana": 2.7936
+      },
+      {
+        "label_id": 29,
+        "label": "despacho_conclusao_sentenca",
+        "arquetipo": "heterogenea_redacional",
+        "support": 32,
+        "precision": 0.7308,
+        "recall": 0.5938,
+        "f1": 0.6552,
+        "support_md5_inedito": 21,
+        "f1_md5_inedito": 0.7059,
+        "ppl_mediana": 3.1844
+      },
+      {
+        "label_id": 30,
+        "label": "despacho_dilacao_prazo",
+        "arquetipo": "heterogenea_redacional",
+        "support": 71,
+        "precision": 0.6765,
+        "recall": 0.6479,
+        "f1": 0.6619,
+        "support_md5_inedito": 46,
+        "f1_md5_inedito": 0.6207,
+        "ppl_mediana": 3.2844
+      },
+      {
+        "label_id": 31,
+        "label": "despacho_inspecao",
+        "arquetipo": "intermediaria",
+        "support": 36,
+        "precision": 0.5385,
+        "recall": 0.5833,
+        "f1": 0.56,
+        "support_md5_inedito": 6,
+        "f1_md5_inedito": 0.25,
+        "ppl_mediana": 2.2452
+      },
+      {
+        "label_id": 32,
+        "label": "despacho_outros",
+        "arquetipo": "atipica_residual",
+        "support": 169,
+        "precision": 0.5755,
+        "recall": 0.4734,
+        "f1": 0.5195,
+        "support_md5_inedito": 113,
+        "f1_md5_inedito": 0.4928,
+        "ppl_mediana": 3.3369
+      },
+      {
+        "label_id": 33,
+        "label": "despacho_prevencao",
+        "arquetipo": "intermediaria",
+        "support": 21,
+        "precision": 0.5714,
+        "recall": 0.7619,
+        "f1": 0.6531,
+        "support_md5_inedito": 9,
+        "f1_md5_inedito": 0.75,
+        "ppl_mediana": 2.9765
+      },
+      {
+        "label_id": 34,
+        "label": "emenda_peticao_inicial",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 124,
+        "precision": 0.7788,
+        "recall": 0.7097,
+        "f1": 0.7426,
+        "support_md5_inedito": 41,
+        "f1_md5_inedito": 0.7949,
+        "ppl_mediana": 2.0578
+      },
+      {
+        "label_id": 35,
+        "label": "expedicao_alvara_pagamento",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 58,
+        "precision": 0.7231,
+        "recall": 0.8103,
+        "f1": 0.7642,
+        "support_md5_inedito": 14,
+        "f1_md5_inedito": 0.625,
+        "ppl_mediana": 2.959
+      },
+      {
+        "label_id": 36,
+        "label": "expedicao_oficio_requisitorio",
+        "arquetipo": "intermediaria",
+        "support": 152,
+        "precision": 0.6818,
+        "recall": 0.5921,
+        "f1": 0.6338,
+        "support_md5_inedito": 63,
+        "f1_md5_inedito": 0.5873,
+        "ppl_mediana": 2.8612
+      },
+      {
+        "label_id": 37,
+        "label": "finalizacao_acao",
+        "arquetipo": "tipica_padronizada",
+        "support": 122,
+        "precision": 0.9032,
+        "recall": 0.918,
+        "f1": 0.9106,
+        "support_md5_inedito": 30,
+        "f1_md5_inedito": 0.7931,
+        "ppl_mediana": 2.0005
+      },
+      {
+        "label_id": 38,
+        "label": "inicio_cumprimento_sentenca",
+        "arquetipo": "intermediaria",
+        "support": 94,
+        "precision": 0.63,
+        "recall": 0.6702,
+        "f1": 0.6495,
+        "support_md5_inedito": 32,
+        "f1_md5_inedito": 0.6557,
+        "ppl_mediana": 2.0534
+      },
+      {
+        "label_id": 39,
+        "label": "intimacao_autodeclaracao_beneficio",
+        "arquetipo": "intermediaria",
+        "support": 19,
+        "precision": 1.0,
+        "recall": 0.1053,
+        "f1": 0.1905,
+        "support_md5_inedito": 10,
+        "f1_md5_inedito": 0.1818,
+        "ppl_mediana": 2.3621
+      },
+      {
+        "label_id": 40,
+        "label": "intimacao_contrarrazoes_recurso",
+        "arquetipo": "tipica_padronizada",
+        "support": 101,
+        "precision": 0.9412,
+        "recall": 0.9505,
+        "f1": 0.9458,
+        "support_md5_inedito": 9,
+        "f1_md5_inedito": 0.8889,
+        "ppl_mediana": 1.7211
+      },
+      {
+        "label_id": 41,
+        "label": "intimacao_embargos_declaracao",
+        "arquetipo": "intermediaria",
+        "support": 32,
+        "precision": 0.8,
+        "recall": 0.875,
+        "f1": 0.8358,
+        "support_md5_inedito": 6,
+        "f1_md5_inedito": 0.9231,
+        "ppl_mediana": 1.7133
+      },
+      {
+        "label_id": 42,
+        "label": "intimacao_especificacao_provas",
+        "arquetipo": "intermediaria",
+        "support": 43,
+        "precision": 0.5652,
+        "recall": 0.6047,
+        "f1": 0.5843,
+        "support_md5_inedito": 20,
+        "f1_md5_inedito": 0.5128,
+        "ppl_mediana": 2.7669
+      },
+      {
+        "label_id": 43,
+        "label": "intimacao_manifestacao_acordo",
+        "arquetipo": "intermediaria",
+        "support": 27,
+        "precision": 0.5625,
+        "recall": 0.6667,
+        "f1": 0.6102,
+        "support_md5_inedito": 8,
+        "f1_md5_inedito": 0.5263,
+        "ppl_mediana": 2.7919
+      },
+      {
+        "label_id": 44,
+        "label": "intimacao_manifestacao_calculos",
+        "arquetipo": "intermediaria",
+        "support": 216,
+        "precision": 0.7571,
+        "recall": 0.8657,
+        "f1": 0.8078,
+        "support_md5_inedito": 49,
+        "f1_md5_inedito": 0.7931,
+        "ppl_mediana": 2.0338
+      },
+      {
+        "label_id": 45,
+        "label": "intimacao_manifestacao_documentos",
+        "arquetipo": "heterogenea_redacional",
+        "support": 113,
+        "precision": 0.5,
+        "recall": 0.6018,
+        "f1": 0.5462,
+        "support_md5_inedito": 64,
+        "f1_md5_inedito": 0.5946,
+        "ppl_mediana": 2.8914
+      },
+      {
+        "label_id": 46,
+        "label": "intimacao_manifestacao_impugnacao",
+        "arquetipo": "intermediaria",
+        "support": 40,
+        "precision": 0.7576,
+        "recall": 0.625,
+        "f1": 0.6849,
+        "support_md5_inedito": 15,
+        "f1_md5_inedito": 0.7692,
+        "ppl_mediana": 1.9562
+      },
+      {
+        "label_id": 47,
+        "label": "intimacao_manifestacao_prosseguimento",
+        "arquetipo": "intermediaria",
+        "support": 211,
+        "precision": 0.6103,
+        "recall": 0.564,
+        "f1": 0.5862,
+        "support_md5_inedito": 105,
+        "f1_md5_inedito": 0.6311,
+        "ppl_mediana": 2.6518
+      },
+      {
+        "label_id": 48,
+        "label": "intimacao_oficio_requisitorio",
+        "arquetipo": "tipica_padronizada",
+        "support": 77,
+        "precision": 0.775,
+        "recall": 0.8052,
+        "f1": 0.7898,
+        "support_md5_inedito": 11,
+        "f1_md5_inedito": 0.5,
+        "ppl_mediana": 1.474
+      },
+      {
+        "label_id": 49,
+        "label": "intimacao_pauta_julgamento",
+        "arquetipo": "rara_tipica",
+        "support": 25,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support_md5_inedito": 1,
+        "f1_md5_inedito": 1.0,
+        "ppl_mediana": 2.1764
+      },
+      {
+        "label_id": 50,
+        "label": "intimacao_regularizacao_autos",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 60,
+        "precision": 0.52,
+        "recall": 0.65,
+        "f1": 0.5778,
+        "support_md5_inedito": 24,
+        "f1_md5_inedito": 0.4706,
+        "ppl_mediana": 1.9585
+      },
+      {
+        "label_id": 51,
+        "label": "manifestacao_ciencia",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 303,
+        "precision": 0.6404,
+        "recall": 0.6172,
+        "f1": 0.6286,
+        "support_md5_inedito": 89,
+        "f1_md5_inedito": 0.5731,
+        "ppl_mediana": 2.2488
+      },
+      {
+        "label_id": 52,
+        "label": "pericia_judicial",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 140,
+        "precision": 0.7321,
+        "recall": 0.8786,
+        "f1": 0.7987,
+        "support_md5_inedito": 52,
+        "f1_md5_inedito": 0.8376,
+        "ppl_mediana": 2.67
+      },
+      {
+        "label_id": 53,
+        "label": "resultado_pedido_tutela",
+        "arquetipo": "intermediaria",
+        "support": 180,
+        "precision": 0.8398,
+        "recall": 0.8444,
+        "f1": 0.8421,
+        "support_md5_inedito": 69,
+        "f1_md5_inedito": 0.8657,
+        "ppl_mediana": 2.3575
+      },
+      {
+        "label_id": 54,
+        "label": "sentenca_aposentadoria",
+        "arquetipo": "intermediaria",
+        "support": 337,
+        "precision": 0.8889,
+        "recall": 0.8783,
+        "f1": 0.8836,
+        "support_md5_inedito": 105,
+        "f1_md5_inedito": 0.8812,
+        "ppl_mediana": 2.3889
+      },
+      {
+        "label_id": 55,
+        "label": "sentenca_extincao_homologacao",
+        "arquetipo": "intermediaria",
+        "support": 120,
+        "precision": 0.8707,
+        "recall": 0.8417,
+        "f1": 0.8559,
+        "support_md5_inedito": 32,
+        "f1_md5_inedito": 0.7188,
+        "ppl_mediana": 2.6435
+      },
+      {
+        "label_id": 56,
+        "label": "sentenca_extincao_sem_merito",
+        "arquetipo": "heterogenea_redacional",
+        "support": 46,
+        "precision": 0.7308,
+        "recall": 0.8261,
+        "f1": 0.7755,
+        "support_md5_inedito": 21,
+        "f1_md5_inedito": 0.75,
+        "ppl_mediana": 2.8891
+      },
+      {
+        "label_id": 57,
+        "label": "sentenca_mandado_seguranca",
+        "arquetipo": "dispersa_polimorfica",
+        "support": 36,
+        "precision": 0.7143,
+        "recall": 0.6944,
+        "f1": 0.7042,
+        "support_md5_inedito": 11,
+        "f1_md5_inedito": 0.4,
+        "ppl_mediana": 3.2856
+      },
+      {
+        "label_id": 58,
+        "label": "sentenca_merito_beneficio",
+        "arquetipo": "intermediaria",
+        "support": 353,
+        "precision": 0.8842,
+        "recall": 0.8867,
+        "f1": 0.8854,
+        "support_md5_inedito": 135,
+        "f1_md5_inedito": 0.9051,
+        "ppl_mediana": 2.238
+      },
+      {
+        "label_id": 59,
+        "label": "termo_audiencia",
+        "arquetipo": "intermediaria",
+        "support": 94,
+        "precision": 0.9247,
+        "recall": 0.9149,
+        "f1": 0.9198,
+        "support_md5_inedito": 36,
+        "f1_md5_inedito": 0.9041,
+        "ppl_mediana": 4.6076
+      }
+    ],
+    "top_10_piores_classes": [
+      {
+        "label_id": 18,
+        "label": "decisao_embargos_declaracao",
+        "arquetipo": "heterogenea_redacional",
+        "support": 17,
+        "precision": 0.5,
+        "recall": 0.1176,
+        "f1": 0.1905,
+        "support_md5_inedito": 9,
+        "f1_md5_inedito": 0.3077,
+        "ppl_mediana": 3.051
+      },
+      {
+        "label_id": 39,
+        "label": "intimacao_autodeclaracao_beneficio",
+        "arquetipo": "intermediaria",
+        "support": 19,
+        "precision": 1.0,
+        "recall": 0.1053,
+        "f1": 0.1905,
+        "support_md5_inedito": 10,
+        "f1_md5_inedito": 0.1818,
+        "ppl_mediana": 2.3621
+      },
+      {
+        "label_id": 5,
+        "label": "certidao_expedicao_oficio",
+        "arquetipo": "intermediaria",
+        "support": 46,
+        "precision": 0.4237,
+        "recall": 0.5435,
+        "f1": 0.4762,
+        "support_md5_inedito": 27,
+        "f1_md5_inedito": 0.3529,
+        "ppl_mediana": 3.6305
+      },
+      {
+        "label_id": 17,
+        "label": "decisao_destaque_honorarios",
+        "arquetipo": "intermediaria",
+        "support": 34,
+        "precision": 0.6667,
+        "recall": 0.4118,
+        "f1": 0.5091,
+        "support_md5_inedito": 11,
+        "f1_md5_inedito": 0.7,
+        "ppl_mediana": 2.1686
+      },
+      {
+        "label_id": 32,
+        "label": "despacho_outros",
+        "arquetipo": "atipica_residual",
+        "support": 169,
+        "precision": 0.5755,
+        "recall": 0.4734,
+        "f1": 0.5195,
+        "support_md5_inedito": 113,
+        "f1_md5_inedito": 0.4928,
+        "ppl_mediana": 3.3369
+      },
+      {
+        "label_id": 20,
+        "label": "decisao_implantacao_beneficio",
+        "arquetipo": "intermediaria",
+        "support": 44,
+        "precision": 0.4727,
+        "recall": 0.5909,
+        "f1": 0.5253,
+        "support_md5_inedito": 15,
+        "f1_md5_inedito": 0.5106,
+        "ppl_mediana": 2.4107
+      },
+      {
+        "label_id": 28,
+        "label": "despacho_citacao_contestacao",
+        "arquetipo": "intermediaria",
+        "support": 69,
+        "precision": 0.5714,
+        "recall": 0.5217,
+        "f1": 0.5455,
+        "support_md5_inedito": 37,
+        "f1_md5_inedito": 0.4815,
+        "ppl_mediana": 2.7936
+      },
+      {
+        "label_id": 45,
+        "label": "intimacao_manifestacao_documentos",
+        "arquetipo": "heterogenea_redacional",
+        "support": 113,
+        "precision": 0.5,
+        "recall": 0.6018,
+        "f1": 0.5462,
+        "support_md5_inedito": 64,
+        "f1_md5_inedito": 0.5946,
+        "ppl_mediana": 2.8914
+      },
+      {
+        "label_id": 13,
+        "label": "ciencia_juntada_documentos",
+        "arquetipo": "intermediaria",
+        "support": 40,
+        "precision": 0.5349,
+        "recall": 0.575,
+        "f1": 0.5542,
+        "support_md5_inedito": 13,
+        "f1_md5_inedito": 0.381,
+        "ppl_mediana": 2.9981
+      },
+      {
+        "label_id": 31,
+        "label": "despacho_inspecao",
+        "arquetipo": "intermediaria",
+        "support": 36,
+        "precision": 0.5385,
+        "recall": 0.5833,
+        "f1": 0.56,
+        "support_md5_inedito": 6,
+        "f1_md5_inedito": 0.25,
+        "ppl_mediana": 2.2452
+      }
+    ],
+    "top_10_melhores_classes": [
+      {
+        "label_id": 49,
+        "label": "intimacao_pauta_julgamento",
+        "arquetipo": "rara_tipica",
+        "support": 25,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support_md5_inedito": 1,
+        "f1_md5_inedito": 1.0,
+        "ppl_mediana": 2.1764
+      },
+      {
+        "label_id": 12,
+        "label": "certidao_vista_contrarrazoes",
+        "arquetipo": "rara_tipica",
+        "support": 8,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support_md5_inedito": 0,
+        "f1_md5_inedito": null,
+        "ppl_mediana": 2.4436
+      },
+      {
+        "label_id": 40,
+        "label": "intimacao_contrarrazoes_recurso",
+        "arquetipo": "tipica_padronizada",
+        "support": 101,
+        "precision": 0.9412,
+        "recall": 0.9505,
+        "f1": 0.9458,
+        "support_md5_inedito": 9,
+        "f1_md5_inedito": 0.8889,
+        "ppl_mediana": 1.7211
+      },
+      {
+        "label_id": 2,
+        "label": "acordao_recurso_embargos",
+        "arquetipo": "heterogenea_redacional",
+        "support": 502,
+        "precision": 0.9406,
+        "recall": 0.9462,
+        "f1": 0.9434,
+        "support_md5_inedito": 330,
+        "f1_md5_inedito": 0.9564,
+        "ppl_mediana": 2.7559
+      },
+      {
+        "label_id": 8,
+        "label": "certidao_prevencao_dependencia",
+        "arquetipo": "tipica_padronizada",
+        "support": 131,
+        "precision": 0.938,
+        "recall": 0.9237,
+        "f1": 0.9308,
+        "support_md5_inedito": 15,
+        "f1_md5_inedito": 0.7857,
+        "ppl_mediana": 3.1673
+      },
+      {
+        "label_id": 59,
+        "label": "termo_audiencia",
+        "arquetipo": "intermediaria",
+        "support": 94,
+        "precision": 0.9247,
+        "recall": 0.9149,
+        "f1": 0.9198,
+        "support_md5_inedito": 36,
+        "f1_md5_inedito": 0.9041,
+        "ppl_mediana": 4.6076
+      },
+      {
+        "label_id": 37,
+        "label": "finalizacao_acao",
+        "arquetipo": "tipica_padronizada",
+        "support": 122,
+        "precision": 0.9032,
+        "recall": 0.918,
+        "f1": 0.9106,
+        "support_md5_inedito": 30,
+        "f1_md5_inedito": 0.7931,
+        "ppl_mediana": 2.0005
+      },
+      {
+        "label_id": 16,
+        "label": "decisao_declinio_competencia",
+        "arquetipo": "heterogenea_redacional",
+        "support": 38,
+        "precision": 0.8947,
+        "recall": 0.8947,
+        "f1": 0.8947,
+        "support_md5_inedito": 26,
+        "f1_md5_inedito": 0.898,
+        "ppl_mediana": 3.0145
+      },
+      {
+        "label_id": 0,
+        "label": "acordao_agravo_interno",
+        "arquetipo": "heterogenea_redacional",
+        "support": 24,
+        "precision": 0.913,
+        "recall": 0.875,
+        "f1": 0.8936,
+        "support_md5_inedito": 14,
+        "f1_md5_inedito": 0.963,
+        "ppl_mediana": 3.0615
+      },
+      {
+        "label_id": 9,
+        "label": "certidao_requisicao_honorarios_periciais",
+        "arquetipo": "rara_tipica",
+        "support": 29,
+        "precision": 0.8235,
+        "recall": 0.9655,
+        "f1": 0.8889,
+        "support_md5_inedito": 6,
+        "f1_md5_inedito": 0.8571,
+        "ppl_mediana": 4.7607
+      }
+    ],
+    "top_30_confusoes": [
+      {
+        "real": "sentenca_aposentadoria",
+        "predito": "sentenca_merito_beneficio",
+        "ocorrencias": 35
+      },
+      {
+        "real": "intimacao_manifestacao_prosseguimento",
+        "predito": "manifestacao_ciencia",
+        "ocorrencias": 33
+      },
+      {
+        "real": "sentenca_merito_beneficio",
+        "predito": "sentenca_aposentadoria",
+        "ocorrencias": 31
+      },
+      {
+        "real": "manifestacao_ciencia",
+        "predito": "intimacao_manifestacao_prosseguimento",
+        "ocorrencias": 22
+      },
+      {
+        "real": "conferencia_documental",
+        "predito": "certidao_expedicao_oficio",
+        "ocorrencias": 22
+      },
+      {
+        "real": "expedicao_oficio_requisitorio",
+        "predito": "decisao_homologacao_calculos",
+        "ocorrencias": 22
+      },
+      {
+        "real": "conferencia_documental",
+        "predito": "despacho_inspecao",
+        "ocorrencias": 17
+      },
+      {
+        "real": "manifestacao_ciencia",
+        "predito": "intimacao_manifestacao_documentos",
+        "ocorrencias": 17
+      },
+      {
+        "real": "conferencia_documental",
+        "predito": "certidao_juntada_documentos",
+        "ocorrencias": 15
+      },
+      {
+        "real": "acordao_apelacao",
+        "predito": "acordao_recurso_embargos",
+        "ocorrencias": 14
+      },
+      {
+        "real": "emenda_peticao_inicial",
+        "predito": "intimacao_regularizacao_autos",
+        "ocorrencias": 12
+      },
+      {
+        "real": "intimacao_manifestacao_documentos",
+        "predito": "intimacao_manifestacao_prosseguimento",
+        "ocorrencias": 11
+      },
+      {
+        "real": "decisao_implantacao_beneficio",
+        "predito": "inicio_cumprimento_sentenca",
+        "ocorrencias": 11
+      },
+      {
+        "real": "certidao_juntada_documentos",
+        "predito": "certidao_outros",
+        "ocorrencias": 10
+      },
+      {
+        "real": "intimacao_manifestacao_prosseguimento",
+        "predito": "intimacao_manifestacao_documentos",
+        "ocorrencias": 10
+      },
+      {
+        "real": "decisao_outros",
+        "predito": "despacho_outros",
+        "ocorrencias": 10
+      },
+      {
+        "real": "conferencia_documental",
+        "predito": "certidao_outros",
+        "ocorrencias": 9
+      },
+      {
+        "real": "certidao_outros",
+        "predito": "conferencia_documental",
+        "ocorrencias": 9
+      },
+      {
+        "real": "inicio_cumprimento_sentenca",
+        "predito": "decisao_implantacao_beneficio",
+        "ocorrencias": 9
+      },
+      {
+        "real": "decisao_embargos_declaracao",
+        "predito": "acordao_recurso_embargos",
+        "ocorrencias": 9
+      },
+      {
+        "real": "certidao_juntada_documentos",
+        "predito": "conferencia_documental",
+        "ocorrencias": 8
+      },
+      {
+        "real": "ciencia_juntada_documentos",
+        "predito": "certidao_juntada_documentos",
+        "ocorrencias": 8
+      },
+      {
+        "real": "manifestacao_ciencia",
+        "predito": "despacho_citacao_contestacao",
+        "ocorrencias": 8
+      },
+      {
+        "real": "despacho_outros",
+        "predito": "designacao_perito",
+        "ocorrencias": 8
+      },
+      {
+        "real": "certidao_expedicao_oficio",
+        "predito": "conferencia_documental",
+        "ocorrencias": 8
+      },
+      {
+        "real": "designacao_perito",
+        "predito": "pericia_judicial",
+        "ocorrencias": 8
+      },
+      {
+        "real": "despacho_outros",
+        "predito": "expedicao_oficio_requisitorio",
+        "ocorrencias": 8
+      },
+      {
+        "real": "inicio_cumprimento_sentenca",
+        "predito": "intimacao_manifestacao_calculos",
+        "ocorrencias": 8
+      },
+      {
+        "real": "emenda_peticao_inicial",
+        "predito": "despacho_citacao_contestacao",
+        "ocorrencias": 8
+      },
+      {
+        "real": "acordao_recurso_embargos",
+        "predito": "acordao_apelacao",
+        "ocorrencias": 8
+      }
+    ]
+  },
+  "viabilidade_e_melhorias": {
+    "gpu_medida": "NVIDIA GeForce RTX 5060 Ti",
+    "status_viabilidade": "VIAVEL_AJUSTADO",
+    "throughput_medido": {
+      "docs_por_seg_treino": 52.41,
+      "tokens_uteis_por_seg_treino": 13920.8
+    },
+    "vram_gib": {
+      "pico_alocado": 14.441,
+      "total": 15.478,
+      "margem_livre": 1.04
+    },
+    "estimativa_treino_completo_gpu_local": {
+      "n_docs_treino": 198755,
+      "n_docs_val": 24845,
+      "eta_1_epoca_min": 65.6,
+      "eta_2_epocas_min": 131.2,
+      "eta_3_epocas_min": 196.9,
+      "eta_3_epocas_horas": 3.28
+    },
+    "estimativa_l40_48gb_referencia": {
+      "fator_aceleracao_assumido": 2.4,
+      "eta_3_epocas_min": 82.0
+    },
+    "sugestoes_melhoria": [
+      "Margem de VRAM justa (1.04 GiB livres): mantenha gradient_checkpointing ligado e reduza `--batch 8 --accum 8`.",
+      "Ordenador Mega-Batch economizou 97.5% dos tokens de padding neste smoke."
+    ]
+  }
+}

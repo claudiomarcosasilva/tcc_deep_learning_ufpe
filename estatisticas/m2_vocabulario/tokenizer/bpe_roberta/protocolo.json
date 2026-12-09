@@ -1,0 +1,21 @@
+{
+  "id": "BC-14",
+  "nome": "Acréscimo ao BPE da RoBERTa",
+  "grupo": "base_comum",
+  "modelo": "rdenadai/BR_BERTo",
+  "classe_tokenizer": "Roberta",
+  "max_novos": 4000,
+  "min_contagem": 20,
+  "exige_confirmar": true,
+  "hipotese": "Termos repetidos no PJe, ainda partidos por este BPE, entram como token único com vetor inicial na média dos ids antigos.",
+  "candidatos": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/acervo_1024000/candidatos_vocabulario.json",
+  "saida": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/bpe_roberta",
+  "marcas_secao": false,
+  "fase": "resultado",
+  "metricas": {
+    "novos": 200,
+    "ja_eram_token": 0,
+    "pulados_sem_ids": 0
+  },
+  "novos": 200
+}

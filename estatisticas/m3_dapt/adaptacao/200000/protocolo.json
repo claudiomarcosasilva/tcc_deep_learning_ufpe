@@ -1,0 +1,24 @@
+{
+  "id": "BC-04",
+  "nome": "Amostra estratificada",
+  "grupo": "base_comum",
+  "hipotese": "Uma época de MLM no domínio só é comparável se a amostragem não deixar os atos curtos dominarem os passos.",
+  "temperatura": 2.0,
+  "limite": 200000,
+  "origem": "/datasets/dados_experimentos/textos_limpos_total",
+  "seed": 42,
+  "documentos": 198677,
+  "por_familia": {
+    "certidao": 32418,
+    "sentenca": 24045,
+    "despacho": 35066,
+    "ato": 38146,
+    "decisao": 26546,
+    "acordao": 14810,
+    "intimacao": 14340,
+    "audiencia": 6538,
+    "outros": 1316,
+    "calculo": 5452
+  },
+  "arquivo": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/amostra_estratificada.jsonl"
+}

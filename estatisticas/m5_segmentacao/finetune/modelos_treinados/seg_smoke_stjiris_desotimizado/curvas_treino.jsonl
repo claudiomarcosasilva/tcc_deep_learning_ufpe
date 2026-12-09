@@ -1,0 +1,2 @@
+{"tag": "ep1_s569", "step": 569, "eh_melhor": true, "taxa_fronteira_corpo": 0.989667, "taxa_fronteira_assinatura": 1.0, "taxa_ambas_fronteiras_80": 0.989667, "iou_macro": 0.996248, "eval_loss_nll": 0.01093, "ece": 0.000843}
+{"tag": "fim_ep1", "step": 1138, "eh_melhor": true, "taxa_fronteira_corpo": 0.991333, "taxa_fronteira_assinatura": 1.0, "taxa_ambas_fronteiras_80": 0.991333, "iou_macro": 0.997091, "eval_loss_nll": 0.007492, "ece": 0.000807}

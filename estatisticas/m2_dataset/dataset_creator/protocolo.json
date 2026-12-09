@@ -1,0 +1,8 @@
+{
+  "id": "BC-18",
+  "nome": "dataset dapt mlm",
+  "metricas": {
+    "documentos_dataset": 25000,
+    "tipos_no_dataset": 115
+  }
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "step": 16,
+    "epoch": 0.512,
+    "eval_loss": 0.296,
+    "score_selecao": 0.7363,
+    "metricas_gen": {
+      "n_docs": 40,
+      "rouge1": 0.7334,
+      "rouge2": 0.5709,
+      "rougeL": 0.6392,
+      "cosseno_tfidf": 0.5966,
+      "ancoragem_precisao_global": 0.975,
+      "ancoragem_precisao_com_nums": 0.963,
+      "taxa_alucinacao_numerica": 0.037,
+      "ancoragem_recall_ref": 0.8296,
+      "n_docs_com_nums_pred": 27,
+      "n_docs_com_nums_ref": 27,
+      "dispositivo_acuracia": 0.9474,
+      "dispositivo_f1_macro": 0.9365,
+      "dispositivo_suporte": 19,
+      "compressao_media": 0.1803,
+      "len_chars_pred_media": 364.7,
+      "len_chars_ref_media": 351.2,
+      "palavras_pred_media": 55.2,
+      "palavras_ref_media": 53.3,
+      "taxa_paragrafo_unico": 1.0,
+      "taxa_vazamento_think": 0.0,
+      "taxa_markdown": 0.0,
+      "taxa_repeticao_trigram": 0.0,
+      "taxa_corte_abrupto": 0.025
+    },
+    "desempenho_gen": {
+      "docs_truncados_head_tail": 13,
+      "duracao_total_s": 95.562,
+      "tokens_gerados_total": 4332,
+      "tokens_por_s": 45.33,
+      "docs_por_s": 0.42,
+      "latencia": {
+        "n": 40,
+        "media_ms": 2388.34,
+        "p50_ms": 1622.22,
+        "p90_ms": 5504.83,
+        "p99_ms": 5504.83
+      },
+      "vram": {
+        "disponivel": 1.0,
+        "alocada_mb": 8784.98,
+        "pico_mb": 39133.3,
+        "reservada_mb": 43324.0
+      }
+    }
+  },
+  {
+    "step": 32,
+    "epoch": 1.0,
+    "eval_loss": 0.2866,
+    "score_selecao": 0.7532,
+    "metricas_gen": {
+      "n_docs": 40,
+      "rouge1": 0.7512,
+      "rouge2": 0.5899,
+      "rougeL": 0.6633,
+      "cosseno_tfidf": 0.6088,
+      "ancoragem_precisao_global": 0.975,
+      "ancoragem_precisao_com_nums": 0.963,
+      "taxa_alucinacao_numerica": 0.037,
+      "ancoragem_recall_ref": 0.8389,
+      "n_docs_com_nums_pred": 27,
+      "n_docs_com_nums_ref": 27,
+      "dispositivo_acuracia": 0.8947,
+      "dispositivo_f1_macro": 0.8881,
+      "dispositivo_suporte": 19,
+      "compressao_media": 0.1726,
+      "len_chars_pred_media": 342.4,
+      "len_chars_ref_media": 351.2,
+      "palavras_pred_media": 52.0,
+      "palavras_ref_media": 53.3,
+      "taxa_paragrafo_unico": 1.0,
+      "taxa_vazamento_think": 0.0,
+      "taxa_markdown": 0.0,
+      "taxa_repeticao_trigram": 0.0,
+      "taxa_corte_abrupto": 0.025
+    },
+    "desempenho_gen": {
+      "docs_truncados_head_tail": 13,
+      "duracao_total_s": 72.489,
+      "tokens_gerados_total": 4166,
+      "tokens_por_s": 57.47,
+      "docs_por_s": 0.55,
+      "latencia": {
+        "n": 40,
+        "media_ms": 1811.58,
+        "p50_ms": 1955.09,
+        "p90_ms": 2303.0,
+        "p99_ms": 2303.0
+      },
+      "vram": {
+        "disponivel": 1.0,
+        "alocada_mb": 8782.95,
+        "pico_mb": 39133.3,
+        "reservada_mb": 43334.0
+      }
+    }
+  }
+]

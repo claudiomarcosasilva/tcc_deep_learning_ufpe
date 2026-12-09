@@ -1,0 +1,94 @@
+{
+  "criado_em_utc": "2026-12-04T18:21:20.062989+00:00",
+  "modo": "confirmar",
+  "entradas": {
+    "resumos": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/resumo/resumo_maior",
+    "segmentados": "/srv/refator/trabalho_tcc_deep/dados_experimentos/segmentados/json",
+    "total_arquivos_resumos": 107183,
+    "arquivos_processados": 107183,
+    "limite_sonda": 0
+  },
+  "parametros": {
+    "split": "80/10/10",
+    "min_corpo": 200,
+    "min_resumo": 40,
+    "deduplicar_corpo": true,
+    "incluir_tipo_cabecalho": true,
+    "excluir_cnj20_json": null,
+    "seed": 42
+  },
+  "curadoria": {
+    "retidos": 93120,
+    "taxa_retencao": 0.8688,
+    "descartes": {
+      "corpo_menor_minimo": 11108,
+      "duplicado_corpo": 2834,
+      "resumo_maior_ou_igual_corpo": 119,
+      "resumo_menor_minimo": 2
+    },
+    "faixas_retidas": {
+      "curto": 28415,
+      "medio": 20538,
+      "longo": 23483,
+      "muito_longo": 20684
+    },
+    "top_tipos_retidos": {
+      "Sentença": 21484,
+      "Decisão": 16012,
+      "Acórdão": 14210,
+      "Despacho": 12976,
+      "Ato Ordinatório": 7616,
+      "Certidão": 4978,
+      "Sentença tipo A": 4396,
+      "Termo de Audiência": 2525,
+      "Decisão Monocrática Terminativa Com Resolução de Mérito": 1923,
+      "Despacho de Prevenção": 954,
+      "Admissibilidade do Pedido de Uniformização": 899,
+      "Sentença tipo B": 827,
+      "Sentença tipo C": 810,
+      "Intimação de Pauta": 788,
+      "Informação de Irregularidade": 719,
+      "Sentença tipo M": 658,
+      "Certidão de Trânsito em Julgado": 495,
+      "Decisão Monocrática Terminativa Sem Resolução de Mérito": 166,
+      "Decisão Terminativa": 140,
+      "Despacho de Inspeção": 103,
+      "Certidão de Movimentação Processual - Sobrestamento": 96,
+      "Certidão de Intimação por Aplicativo Whatsapp": 85,
+      "Sentença Extintiva": 61,
+      "Juízo de Admissibilidade de Recurso Extraordinário": 59,
+      "Certidão de retificação de movimentação processual": 39
+    }
+  },
+  "splits": {
+    "train": {
+      "n_docs": 74438,
+      "n_cnj20": 49273,
+      "fracao_docs": 0.7994,
+      "media_len_corpo": 12306.2,
+      "media_len_resumo": 339.1
+    },
+    "validation": {
+      "n_docs": 9359,
+      "n_cnj20": 6167,
+      "fracao_docs": 0.1005,
+      "media_len_corpo": 12418.3,
+      "media_len_resumo": 338.0
+    },
+    "test": {
+      "n_docs": 9323,
+      "n_cnj20": 6165,
+      "fracao_docs": 0.1001,
+      "media_len_corpo": 12411.7,
+      "media_len_resumo": 339.6
+    }
+  },
+  "integridade_cnj20": {
+    "processos_totais": 61605,
+    "processos_forcados_fora_teste": 0,
+    "intersecao_train_val": 0,
+    "intersecao_train_test": 0,
+    "intersecao_val_test": 0
+  },
+  "duracao_s": 42.02
+}

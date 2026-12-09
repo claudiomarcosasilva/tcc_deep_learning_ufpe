@@ -1,0 +1,15 @@
+{
+  "id": "BC-09",
+  "nome": "WordPiece PJe",
+  "grupo": "base_comum",
+  "hipotese": "Um WordPiece de 32.768 treinado no texto limpo fragmenta menos EXEQUENTE e LITISCONSORTE do que o vocabulário da Wikipédia.",
+  "vocab_size": 35768,
+  "min_frequency": 2,
+  "origem": "/datasets/dados_experimentos/textos_limpos_total",
+  "limite": 1024000,
+  "uso": "ner_segmentacao_classificacao",
+  "marcas_secao": false,
+  "corpus_extra": null,
+  "documentos": 1024000,
+  "ids_treino": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/acervo_1024000/wordpiece_pje/ids_treino.json"
+}

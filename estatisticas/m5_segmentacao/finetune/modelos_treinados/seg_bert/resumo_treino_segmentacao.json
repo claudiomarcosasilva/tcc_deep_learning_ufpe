@@ -1,0 +1,13 @@
+{
+  "modelo": "/root/workspace/modelos/modelo_bert",
+  "eh_smoke": false,
+  "split_referencia": "test",
+  "duracao_treino_segundos": 21094.37,
+  "taxa_fronteira_corpo": 0.99608,
+  "taxa_fronteira_assinatura": 1.0,
+  "taxa_ambas_fronteiras_80": 0.99608,
+  "iou_macro": 0.998801,
+  "violacoes_monotonicas": 0,
+  "ece_token": 0.000437,
+  "roc_auc_macro_ovr": 0.999933
+}

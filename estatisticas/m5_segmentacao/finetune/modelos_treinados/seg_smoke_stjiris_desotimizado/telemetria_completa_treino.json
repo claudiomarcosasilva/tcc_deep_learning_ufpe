@@ -1,0 +1,738 @@
+{
+  "criado_em_utc": "2026-12-01T17:03:33.448002+00:00",
+  "nome_experimento": "segmentacao_3estados",
+  "notas": "",
+  "eh_smoke": true,
+  "modelo": "/root/workspace/modelos/modelo_stj_desotimizado",
+  "buckets": "/root/workspace/buckets_cnj20/stjiris_desotimizado",
+  "arquitetura": {
+    "usar_label_shift": false,
+    "backbone": "/root/workspace/modelos/modelo_stj_desotimizado"
+  },
+  "hiperparametros": {
+    "modo_treino": "full",
+    "epocas": 1,
+    "batch": 32,
+    "accum": 1,
+    "lr": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.06,
+    "seed": 42,
+    "usar_bf16": true,
+    "usar_sdpa": true,
+    "gradient_checkpointing": false,
+    "peso_shift_viterbi": 1.0
+  },
+  "ambiente": {
+    "hostname": "pje-inference",
+    "os": "Linux-6.8.0-90-generic-x86_64-with-glibc2.39",
+    "python_version": "3.12.3",
+    "git_commit_hash": null,
+    "frameworks": {
+      "pytorch": "2.8.0+cu128",
+      "transformers": "5.24.1",
+      "numpy": "2.5.2",
+      "safetensors": "0.8.0",
+      "tokenizers": "0.23.3",
+      "peft": "0.22.0",
+      "cuda": "12.8",
+      "cudnn": "91002"
+    },
+    "cpu": {
+      "model": "AMD EPYC 7773X 64-Core Processor",
+      "physical_cores": 14,
+      "logical_threads": 14
+    },
+    "ram": {
+      "total_gb": 70.76
+    },
+    "gpu": {
+      "device_name": "NVIDIA L40",
+      "vram_total_mb": 45457.56,
+      "compute_capability": "8.9",
+      "gpu_count": 1,
+      "precision_mode": "fp32_pesos_bf16_autocast",
+      "attention_backend": "sdpa",
+      "bf16_supported": true,
+      "tf32_enabled": true
+    }
+  },
+  "parametros": {
+    "total_parameters": 333349891,
+    "trainable_parameters": 333349891,
+    "frozen_parameters": 0,
+    "trainable_ratio": 1.0
+  },
+  "treino": {
+    "docs_treino": 15000,
+    "janelas_treino": 36312,
+    "docs_val": 3000,
+    "janelas_val": 11323,
+    "steps_totais": 1138,
+    "tokens_vistos": 15619170,
+    "duracao_segundos": 738.22,
+    "vram_pico": {
+      "allocated_mb": 3831.62,
+      "reserved_mb": 27390.0,
+      "peak_allocated_mb": 21326.52,
+      "peak_reserved_mb": 27390.0
+    },
+    "tamanho_melhor_checkpoint_mb": 1272.32,
+    "historico_eval": [
+      {
+        "tag": "ep1_s569",
+        "step": 569,
+        "eh_melhor": true,
+        "taxa_fronteira_corpo": 0.989667,
+        "taxa_fronteira_assinatura": 1.0,
+        "taxa_ambas_fronteiras_80": 0.989667,
+        "iou_macro": 0.996248,
+        "eval_loss_nll": 0.01093,
+        "ece": 0.000843
+      },
+      {
+        "tag": "fim_ep1",
+        "step": 1138,
+        "eh_melhor": true,
+        "taxa_fronteira_corpo": 0.991333,
+        "taxa_fronteira_assinatura": 1.0,
+        "taxa_ambas_fronteiras_80": 0.991333,
+        "iou_macro": 0.997091,
+        "eval_loss_nll": 0.007492,
+        "ece": 0.000807
+      }
+    ]
+  },
+  "avaliacao_validation": {
+    "duracao_segundos": 88.29,
+    "janelas_por_segundo": 128.24,
+    "documentos_por_segundo": 33.98,
+    "latencia_batch_ms": {
+      "p50_ms": 1256.3864,
+      "p95_ms": 1266.2444,
+      "p99_ms": 1267.0548,
+      "mean_ms": 1232.5589,
+      "min_ms": 265.1031,
+      "max_ms": 1267.5974
+    },
+    "metricas_segmentacao": {
+      "documentos": 3000,
+      "taxa_fronteira_corpo": 0.991333,
+      "taxa_fronteira_assinatura": 1.0,
+      "taxa_fronteira_media_80": 0.995667,
+      "taxa_ambas_fronteiras_80": 0.991333,
+      "tolerancias_corpo": {
+        "tol_20_chars": 0.982333,
+        "tol_40_chars": 0.988333,
+        "tol_80_chars": 0.991333,
+        "tol_160_chars": 0.994667
+      },
+      "tolerancias_assinatura": {
+        "tol_20_chars": 1.0,
+        "tol_40_chars": 1.0,
+        "tol_80_chars": 1.0,
+        "tol_160_chars": 1.0
+      },
+      "erro_caracteres_corpo": {
+        "medio_chars": 6.12,
+        "mediano_chars": 0.0,
+        "p90_chars": 0.0,
+        "p95_chars": 0.0,
+        "p99_chars": 59.04
+      },
+      "erro_caracteres_assinatura": {
+        "medio_chars": 0.0,
+        "mediano_chars": 0.0,
+        "p90_chars": 0.0,
+        "p95_chars": 0.0,
+        "p99_chars": 0.0
+      },
+      "iou": {
+        "cabecalho": 0.994972,
+        "corpo": 0.996308,
+        "assinatura": 0.999993,
+        "macro": 0.997091
+      },
+      "span_exato": {
+        "precision": 0.976556,
+        "recall": 0.976556,
+        "f1": 0.976556
+      },
+      "violacoes_monotonicas_argmax_cru": 88,
+      "violacoes_monotonicas_viterbi": 0,
+      "por_faixa_curriculum": {
+        "dificil": {
+          "documentos": 1059,
+          "taxa_fronteira_corpo_80": 0.98678,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.98678,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "facil": {
+          "documentos": 732,
+          "taxa_fronteira_corpo_80": 0.998634,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.998634,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "intermediario": {
+          "documentos": 1209,
+          "taxa_fronteira_corpo_80": 0.990902,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.990902,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        }
+      },
+      "por_comprimento_chars": {
+        "901_2400_chars": {
+          "documentos": 1209,
+          "taxa_fronteira_corpo_80": 0.990902,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.990902,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "0_900_chars": {
+          "documentos": 732,
+          "taxa_fronteira_corpo_80": 0.998634,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.998634,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "gt_6000_chars": {
+          "documentos": 619,
+          "taxa_fronteira_corpo_80": 0.987076,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.987076,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "2401_6000_chars": {
+          "documentos": 440,
+          "taxa_fronteira_corpo_80": 0.986364,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.986364,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        }
+      },
+      "por_tipo_top15": {
+        "_despacho": {
+          "documentos": 643,
+          "taxa_fronteira_corpo_80": 0.99689,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.99689,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_decisao": {
+          "documentos": 578,
+          "taxa_fronteira_corpo_80": 0.991349,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.991349,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_atoordinatorio": {
+          "documentos": 449,
+          "taxa_fronteira_corpo_80": 0.997773,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.997773,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_sentenca": {
+          "documentos": 446,
+          "taxa_fronteira_corpo_80": 0.997758,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.997758,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_certidao": {
+          "documentos": 400,
+          "taxa_fronteira_corpo_80": 0.99,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.99,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_acordao": {
+          "documentos": 219,
+          "taxa_fronteira_corpo_80": 0.977169,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.977169,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_certidaotransitoemjulgado": {
+          "documentos": 53,
+          "taxa_fronteira_corpo_80": 1.0,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 1.0,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_termodeaudiencia": {
+          "documentos": 40,
+          "taxa_fronteira_corpo_80": 0.9,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.9,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_despachodeinspecao": {
+          "documentos": 37,
+          "taxa_fronteira_corpo_80": 1.0,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 1.0,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_sentencatipoa": {
+          "documentos": 28,
+          "taxa_fronteira_corpo_80": 0.928571,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.928571,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_sentencatipob": {
+          "documentos": 16,
+          "taxa_fronteira_corpo_80": 1.0,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 1.0,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_despachodeprevencao": {
+          "documentos": 14,
+          "taxa_fronteira_corpo_80": 0.857143,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.857143,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_decisaomonocraticaterminativacomresolucaodemerito": {
+          "documentos": 13,
+          "taxa_fronteira_corpo_80": 1.0,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 1.0,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_sentencatipoc": {
+          "documentos": 11,
+          "taxa_fronteira_corpo_80": 1.0,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 1.0,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_intimacaodepauta": {
+          "documentos": 10,
+          "taxa_fronteira_corpo_80": 1.0,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 1.0,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        }
+      }
+    },
+    "metricas_token": {
+      "total_tokens_avaliados": 4647421,
+      "oov_unk_token_rate": 0.000339,
+      "macro_f1_token": 0.997777,
+      "por_estado_token": {
+        "CABECALHO": {
+          "precision": 0.995976,
+          "recall": 0.992605,
+          "f1": 0.994288,
+          "support_tokens": 620180
+        },
+        "CORPO": {
+          "precision": 0.998765,
+          "recall": 0.999329,
+          "f1": 0.999047,
+          "support_tokens": 3712480
+        },
+        "ASSINATURA": {
+          "precision": 0.99999,
+          "recall": 1.0,
+          "f1": 0.999995,
+          "support_tokens": 314761
+        }
+      },
+      "calibration_and_ranking": {
+        "eval_loss_nll": 0.007492,
+        "token_accuracy": 0.998477,
+        "roc_auc_macro_ovr": 0.999919,
+        "roc_auc_micro_ovr": 0.999973,
+        "pr_auc_macro": 0.999765,
+        "expected_calibration_error_ece": 0.000807,
+        "brier_score": 0.003007
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "CABECALHO",
+        "CORPO",
+        "ASSINATURA"
+      ],
+      "raw_counts": [
+        [
+          615594,
+          4586,
+          0
+        ],
+        [
+          2487,
+          3709990,
+          3
+        ],
+        [
+          0,
+          0,
+          314761
+        ]
+      ],
+      "normalized_by_true_row": [
+        [
+          0.992605,
+          0.007395,
+          0.0
+        ],
+        [
+          0.00067,
+          0.999329,
+          1e-06
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  },
+  "avaliacao_test": {
+    "duracao_segundos": 695.23,
+    "janelas_por_segundo": 129.73,
+    "documentos_por_segundo": 35.96,
+    "latencia_batch_ms": {
+      "p50_ms": 1203.7561,
+      "p95_ms": 1265.0259,
+      "p99_ms": 1266.7295,
+      "mean_ms": 1220.6187,
+      "min_ms": 181.9531,
+      "max_ms": 1270.4685
+    },
+    "metricas_segmentacao": {
+      "documentos": 25002,
+      "taxa_fronteira_corpo": 0.991481,
+      "taxa_fronteira_assinatura": 1.0,
+      "taxa_fronteira_media_80": 0.99574,
+      "taxa_ambas_fronteiras_80": 0.991481,
+      "tolerancias_corpo": {
+        "tol_20_chars": 0.983961,
+        "tol_40_chars": 0.988881,
+        "tol_80_chars": 0.991481,
+        "tol_160_chars": 0.992921
+      },
+      "tolerancias_assinatura": {
+        "tol_20_chars": 0.99984,
+        "tol_40_chars": 1.0,
+        "tol_80_chars": 1.0,
+        "tol_160_chars": 1.0
+      },
+      "erro_caracteres_corpo": {
+        "medio_chars": 5.18,
+        "mediano_chars": 0.0,
+        "p90_chars": 0.0,
+        "p95_chars": 0.0,
+        "p99_chars": 53.0
+      },
+      "erro_caracteres_assinatura": {
+        "medio_chars": 0.0,
+        "mediano_chars": 0.0,
+        "p90_chars": 0.0,
+        "p95_chars": 0.0,
+        "p99_chars": 0.0
+      },
+      "iou": {
+        "cabecalho": 0.994717,
+        "corpo": 0.996896,
+        "assinatura": 0.99998,
+        "macro": 0.997198
+      },
+      "span_exato": {
+        "precision": 0.976722,
+        "recall": 0.976722,
+        "f1": 0.976722
+      },
+      "violacoes_monotonicas_argmax_cru": 1552,
+      "violacoes_monotonicas_viterbi": 0,
+      "por_faixa_curriculum": {
+        "dificil": {
+          "documentos": 8720,
+          "taxa_fronteira_corpo_80": 0.98578,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.98578,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "facil": {
+          "documentos": 6303,
+          "taxa_fronteira_corpo_80": 0.998889,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.998889,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "intermediario": {
+          "documentos": 9979,
+          "taxa_fronteira_corpo_80": 0.991783,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.991783,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        }
+      },
+      "por_comprimento_chars": {
+        "901_2400_chars": {
+          "documentos": 9979,
+          "taxa_fronteira_corpo_80": 0.991783,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.991783,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "0_900_chars": {
+          "documentos": 6303,
+          "taxa_fronteira_corpo_80": 0.998889,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.998889,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "gt_6000_chars": {
+          "documentos": 5081,
+          "taxa_fronteira_corpo_80": 0.987798,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.987798,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "2401_6000_chars": {
+          "documentos": 3639,
+          "taxa_fronteira_corpo_80": 0.982962,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.982962,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        }
+      },
+      "por_tipo_top15": {
+        "_despacho": {
+          "documentos": 5959,
+          "taxa_fronteira_corpo_80": 0.997986,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.997986,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_decisao": {
+          "documentos": 4502,
+          "taxa_fronteira_corpo_80": 0.990671,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.990671,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_sentenca": {
+          "documentos": 3760,
+          "taxa_fronteira_corpo_80": 0.997074,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.997074,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_atoordinatorio": {
+          "documentos": 3645,
+          "taxa_fronteira_corpo_80": 0.996159,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.996159,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_certidao": {
+          "documentos": 3269,
+          "taxa_fronteira_corpo_80": 0.989905,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.989905,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_acordao": {
+          "documentos": 1756,
+          "taxa_fronteira_corpo_80": 0.968109,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.968109,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_termodeaudiencia": {
+          "documentos": 387,
+          "taxa_fronteira_corpo_80": 0.912145,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.912145,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_certidaotransitoemjulgado": {
+          "documentos": 387,
+          "taxa_fronteira_corpo_80": 1.0,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 1.0,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_despachodeinspecao": {
+          "documentos": 300,
+          "taxa_fronteira_corpo_80": 1.0,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 1.0,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_sentencatipoa": {
+          "documentos": 247,
+          "taxa_fronteira_corpo_80": 1.0,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 1.0,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_despachodeprevencao": {
+          "documentos": 129,
+          "taxa_fronteira_corpo_80": 0.937984,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.937984,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_intimacaodepauta": {
+          "documentos": 122,
+          "taxa_fronteira_corpo_80": 0.97541,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 0.97541,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_decisaomonocraticaterminativacomresolucaodemerito": {
+          "documentos": 107,
+          "taxa_fronteira_corpo_80": 1.0,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 1.0,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_sentencatipob": {
+          "documentos": 74,
+          "taxa_fronteira_corpo_80": 1.0,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 1.0,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        },
+        "_certidaodemovimentacaoprocessualsobrestamento": {
+          "documentos": 58,
+          "taxa_fronteira_corpo_80": 1.0,
+          "taxa_fronteira_assinatura_80": 1.0,
+          "taxa_ambas_fronteiras_80": 1.0,
+          "erro_mediano_corpo_chars": 0.0,
+          "erro_mediano_ass_chars": 0.0
+        }
+      }
+    },
+    "metricas_token": {
+      "total_tokens_avaliados": 36991344,
+      "oov_unk_token_rate": 0.000341,
+      "macro_f1_token": 0.998025,
+      "por_estado_token": {
+        "CABECALHO": {
+          "precision": 0.996275,
+          "recall": 0.99366,
+          "f1": 0.994965,
+          "support_tokens": 5137599
+        },
+        "CORPO": {
+          "precision": 0.998886,
+          "recall": 0.999346,
+          "f1": 0.999116,
+          "support_tokens": 29229619
+        },
+        "ASSINATURA": {
+          "precision": 0.999989,
+          "recall": 1.0,
+          "f1": 0.999995,
+          "support_tokens": 2624126
+        }
+      },
+      "calibration_and_ranking": {
+        "eval_loss_nll": 0.007192,
+        "token_accuracy": 0.998603,
+        "roc_auc_macro_ovr": 0.999785,
+        "roc_auc_micro_ovr": 0.999936,
+        "pr_auc_macro": 0.999609,
+        "expected_calibration_error_ece": 0.000526,
+        "brier_score": 0.002759
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "CABECALHO",
+        "CORPO",
+        "ASSINATURA"
+      ],
+      "raw_counts": [
+        [
+          5105025,
+          32574,
+          0
+        ],
+        [
+          19089,
+          29210502,
+          28
+        ],
+        [
+          0,
+          0,
+          2624126
+        ]
+      ],
+      "normalized_by_true_row": [
+        [
+          0.99366,
+          0.00634,
+          0.0
+        ],
+        [
+          0.000653,
+          0.999346,
+          1e-06
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+# Relatório Classificação Tipo Fino — `stjiris_tapt` (smoke)
+
+- **GPU:** NVIDIA GeForce RTX 5060 Ti · **VRAM Pico:** 6.663 / 15.478 GiB (margem `8.82 GiB`)
+- **Schedule:** `curriculo_ppl_suave` · **Visão:** `60` classes · **Economia padding:** `97.61%`
+- **Vocab / OOV `[UNK]`:** `67212` tokens · taxa `[UNK]` = `0.304%`
+
+## Desempenho
+
+| Eixo | F1-Macro | Accuracy | Top-3 Acc | NLL |
+| --- | ---: | ---: | ---: | ---: |
+| **Global** (`n=3000`) | **0.398299** | 0.602333 | 0.794333 | 1.515157 |
+| `md5` vistos | 0.405495 | 0.624142 | — | 1.456932 |
+| `md5` inéditos | 0.345342 | 0.571885 | — | 1.59645 |
+| PPL Q1 (fácil) | 0.377228 | 0.572764 | — | — |
+| PPL Q4 (complexo) | 0.402498 | 0.602597 | — | — |
+
+- **Calibração:** `ECE = 0.116391` · `Brier = 0.54035` · `ROC-AUC macro = 0.965702` · `PR-AUC macro = 0.596302`
+- **Logit Adjustment:** `tau* = 1.0` (Val F1-macro `0.389543 -> 0.525427`, ganho `+0.1359`)
+
+## Viabilidade & Estimativa de Treino Completo (`198.755` docs)
+
+- **Status:** **`VIAVEL_AJUSTADO`**
+- **Throughput medido:** `37.69 docs/s` (`10061.4 tok/s`)
+- **ETA GPU local:** 1 época = **`90.4 min`** · 3 épocas = **`271.2 min`** (`4.52 h`)
+- **ETA ref. L40 (48 GB):** 3 épocas ≈ **`113.0 min`**
+
+### Possíveis melhorias diagnosticadas
+
+- Sobraram 8.82 GiB de VRAM com gradient_checkpointing ligado: no treino completo na RTX 5060 Ti, teste `--sem-gradient-checkpointing` (ou `--batch 16 --accum 4`) para acelerar ~20–30% sem estourar 15,5 GiB.
+- Logit Adjustment pós-treino ganhou +0.1359 em F1-macro (tau=1.0): ative `--logit-adjustment` e/ou `--crt` nas classes raras.
+- ECE acima de 0,06 (0.1164): recomenda-se temperatura / calibração antes de usar limiar de confiança para rejeição.
+- Ordenador Mega-Batch economizou 97.6% dos tokens de padding neste smoke.

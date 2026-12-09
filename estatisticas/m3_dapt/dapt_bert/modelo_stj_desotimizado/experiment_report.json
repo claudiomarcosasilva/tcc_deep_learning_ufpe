@@ -1,0 +1,195 @@
+{
+  "experiment_metadata": {
+    "experiment_id": "BC-05",
+    "experiment_group": "base_comum",
+    "timestamp_start": "2026-11-28T06:11:05.403185+00:00",
+    "timestamp_end": "2026-11-29T22:52:55.858085+00:00",
+    "total_wall_time_seconds": 146510.4549,
+    "random_seed": 42,
+    "deterministic_cudnn": false,
+    "git_commit_hash": "8ad64e8f2cccbd8023d55b733ebeecf04b8ca409",
+    "notes": "Leitura no Demiurgo, sem treino e sem carregar os pesos. O treino foi em outra GPU: protocolo.host é 192.168.15.15 e training_args.output_dir é /volume/sdb1/checkpoints_tcc/dapt_stj_iris. O perfil de hardware descreve a máquina que leu o arquivo, não a GPU do treino. O treino usou bf16=True. O pico de VRAM não está no arquivo: os dois campos ficam null. total_flos do trainer_state é 1.8068486456313518e+18; TFLOPs e kWh não foram medidos e ficam null. callback_trainer não lê trainer_state; o único ponto repete a regra dele. A eval_loss 0.25311779975891113 está no log, passo 121165. A última loss de treino logada é 4.3584560546875 no passo 121000. Não são a mesma escala: a de treino é a janela logada e a de validação é a eval_loss do MLM. A média train_loss do Trainer, no passo 121165, é 5.818150513012666 e não substitui a janela. A learning_rate do ponto é 7.287349863032943e-08, logada no passo 121000. Não há perplexidade no arquivo; ela fica null e não foi calculada a partir da eval_loss. weight_decay 0.0 e warmup_steps 7269 vêm de training_args.bin. A probabilidade de máscara não está no protocolo nem no training_args e fica null. corpus_size_docs é protocolo.textos (888301). Os documents de treino e validação são os pacotes (1938635 e 102033), não os textos. Não há split de teste. Tokens, entidades, MD5, fertilidade e stride ficam null: o acervo não foi lido. Não houve ajuste fino de NER, F1 de span, latência nem acurácia de token. tokens por segundo não estão no arquivo e ficam null; train_samples_per_second do log entra em avg_samples_per_second. A contagem de parâmetros é o cabeçalho safetensors, sem carregar os pesos; trainable iguala o total porque o protocolo tem usar_lora false. O fim do relógio é o mtime de model.safetensors nesta máquina e a duração é o train_runtime 146510.4549; não é o relógio da GPU de treino. full_determinism no training_args é False."
+  },
+  "hardware_and_environment_profile": {
+    "hostname": "Demiurgo-dev",
+    "os": "Linux-7.0.0-44-generic-x86_64-desconhecido-with-glibc2.43",
+    "python_version": "3.14.4",
+    "frameworks": {
+      "pytorch": "ausente",
+      "transformers": "ausente",
+      "cuda": "ausente",
+      "cudnn": "ausente"
+    },
+    "cpu": {
+      "model": "11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz",
+      "physical_cores": 8,
+      "logical_threads": 16
+    },
+    "ram": {
+      "total_gb": 61.27779769897461,
+      "speed_mts": null
+    },
+    "gpu": {
+      "device_name": "cpu",
+      "vram_total_mb": 0.0,
+      "compute_capability": "indisponivel",
+      "gpu_count": 0,
+      "precision_mode": "fp32",
+      "attention_backend": "eager"
+    }
+  },
+  "dataset_and_preprocessing_profile": {
+    "dataset_name": "BC-05_amostra_estratificada",
+    "dataset_version_hash": null,
+    "tagging_scheme": "COMPLETION_ONLY",
+    "tokenizer": {
+      "name_or_path": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dapt_bert/modelo_stj_desotimizado",
+      "vocab_size": 29794,
+      "max_seq_length": 512,
+      "sliding_window_stride": null,
+      "subword_fertility_avg": null
+    },
+    "treatment_strategy": {
+      "sampling_method": "amostra_estratificada_por_temperatura",
+      "bucketing": "sem_buckets",
+      "deduplication": "nao_registrada"
+    },
+    "splits": {
+      "train": {
+        "documents": 1938635,
+        "tokens": null,
+        "entities": null
+      },
+      "validation": {
+        "documents": 102033,
+        "tokens": null,
+        "entities": null
+      },
+      "test": {
+        "documents": null,
+        "tokens": null,
+        "entities": null
+      }
+    }
+  },
+  "training_pipeline_config": {
+    "stage_1_cpt": {
+      "enabled": true,
+      "base_model": "stjiris/bert-large-portuguese-cased-legal-mlm",
+      "objective": "MLM",
+      "mask_probability": null,
+      "corpus_size_docs": 888301,
+      "epochs": 1.0,
+      "effective_batch_size": 16,
+      "learning_rate": 5e-05,
+      "lr_scheduler": "linear",
+      "warmup_steps": 7269,
+      "weight_decay": 0.0
+    },
+    "stage_2_finetuning": {
+      "task": "token_classification_ner",
+      "head_architecture": "Linear",
+      "peft_config": {
+        "enabled": false,
+        "method": null,
+        "r": null,
+        "alpha": null,
+        "target_modules": []
+      },
+      "frozen_layers": null,
+      "epochs": null,
+      "per_device_batch_size": null,
+      "gradient_accumulation_steps": null,
+      "learning_rate_encoder": null,
+      "learning_rate_head": null,
+      "loss_function": null,
+      "early_stopping_patience": null,
+      "best_checkpoint_step": null,
+      "best_checkpoint_epoch": null
+    }
+  },
+  "computational_profiling": {
+    "training_efficiency": {
+      "peak_vram_allocated_mb": null,
+      "peak_vram_reserved_mb": null,
+      "avg_tokens_per_second": null,
+      "avg_samples_per_second": 13.232,
+      "total_tflops_estimated": null,
+      "energy_consumption_kwh_est": null
+    },
+    "inference_benchmark_test_set": {
+      "batch_size_eval": 1,
+      "latency_p50_ms": null,
+      "latency_p95_ms": null,
+      "latency_p99_ms": null,
+      "throughput_docs_per_sec": null,
+      "model_disk_size_mb": 1275.7875595092773,
+      "total_parameters": 334428258,
+      "trainable_parameters": 334428258
+    }
+  },
+  "training_dynamics_history": [
+    {
+      "epoch": 1.0,
+      "step": 121165,
+      "train_loss": 4.3584560546875,
+      "val_loss": 0.25311779975891113,
+      "cpt_perplexity": null,
+      "val_macro_f1": null,
+      "val_micro_f1": null,
+      "learning_rate": 7.287349863032943e-08
+    }
+  ],
+  "evaluation_metrics_test_set": {
+    "cpt_intrinsic_metrics": {
+      "mlm_or_clm_eval_loss": 0.25311779975891113,
+      "perplexity": null,
+      "token_top1_accuracy": null
+    },
+    "global_sequence_metrics_strict_seqeval": {
+      "micro_precision": null,
+      "micro_recall": null,
+      "micro_f1": null,
+      "macro_precision": null,
+      "macro_recall": null,
+      "macro_f1": null,
+      "weighted_f1": null
+    },
+    "global_sequence_metrics_relaxed_partial": {
+      "partial_match_f1": null,
+      "type_match_ignoring_boundaries_f1": null
+    },
+    "calibration_and_ranking": {
+      "roc_auc_macro_ovr": null,
+      "pr_auc_macro": null,
+      "expected_calibration_error_ece": null,
+      "brier_score": null
+    },
+    "per_class_metrics": {},
+    "confusion_matrix": {
+      "labels": [],
+      "normalized_by_true_row": [],
+      "raw_counts": []
+    },
+    "curve_coordinates_downsampled": {
+      "interpolation_points": 100,
+      "roc_curve_macro": {
+        "fpr": [],
+        "tpr": []
+      },
+      "pr_curve_macro": {
+        "recall": [],
+        "precision": []
+      }
+    },
+    "error_analysis_diagnostics": {
+      "invalid_bioes_transitions_count": null,
+      "oov_unk_token_rate_test": null,
+      "errors_by_sequence_length_bucket": {
+        "0_128_tokens_f1": null,
+        "129_256_tokens_f1": null,
+        "257_512_tokens_f1": null
+      }
+    }
+  }
+}

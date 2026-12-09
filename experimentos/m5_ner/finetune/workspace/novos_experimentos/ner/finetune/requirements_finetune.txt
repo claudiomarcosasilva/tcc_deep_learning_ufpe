@@ -1,0 +1,26 @@
+# Dependências mínimas para executar `06_treinar_avaliar_ner_bioes.py` e
+# `telemetria_ner.py` de forma portável em qualquer servidor / máquina alugada.
+#
+# Exemplo de uso em servidor alugado (levando apenas: finetune/, modelos/, bioes_buckets/):
+#   pip install -r finetune/requirements_finetune.txt
+#   python3 finetune/06_treinar_avaliar_ner_bioes.py --conferir \
+#     --modelo ./modelos/modelo_stj \
+#     --buckets ./bioes_buckets/stjiris \
+#     --saida ./saidas/ner_stjiris
+#
+#   python3 finetune/06_treinar_avaliar_ner_bioes.py --treinar --confirmar --avaliar-teste \
+#     --modelo ./modelos/modelo_stj \
+#     --buckets ./bioes_buckets/stjiris \
+#     --saida ./saidas/ner_stjiris \
+#     --epocas 3 --batch 16 --accum 2 --batch-eval 64 --workers 6 \
+#     --sem-gradient-checkpointing
+
+torch>=2.2.0
+transformers>=4.40.0
+numpy>=1.24.0
+safetensors>=0.4.0
+tokenizers>=0.15.0
+
+# Opcional: necessário apenas se rodar com `--modo-treino lora`
+# peft>=0.10.0
+

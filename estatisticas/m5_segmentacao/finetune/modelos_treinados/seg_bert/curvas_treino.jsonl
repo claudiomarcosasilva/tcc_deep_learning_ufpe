@@ -1,0 +1,5 @@
+{"tag": "ep1_s12808", "step": 12808, "eh_melhor": true, "taxa_fronteira_corpo": 0.992801, "taxa_fronteira_assinatura": 1.0, "taxa_ambas_fronteiras_80": 0.992801, "iou_macro": 0.997973, "eval_loss_nll": 0.005763, "ece": 0.002118}
+{"tag": "fim_ep1", "step": 12808, "eh_melhor": false, "taxa_fronteira_corpo": 0.992801, "taxa_fronteira_assinatura": 1.0, "taxa_ambas_fronteiras_80": 0.992801, "iou_macro": 0.997973, "eval_loss_nll": 0.005763, "ece": 0.002118}
+{"tag": "ep2_s25616", "step": 25616, "eh_melhor": true, "taxa_fronteira_corpo": 0.99584, "taxa_fronteira_assinatura": 1.0, "taxa_ambas_fronteiras_80": 0.99584, "iou_macro": 0.99862, "eval_loss_nll": 0.003002, "ece": 0.000402}
+{"tag": "fim_ep2", "step": 25616, "eh_melhor": false, "taxa_fronteira_corpo": 0.99584, "taxa_fronteira_assinatura": 1.0, "taxa_ambas_fronteiras_80": 0.99584, "iou_macro": 0.99862, "eval_loss_nll": 0.003002, "ece": 0.000402}
+{"tag": "fim_ep3", "step": 38424, "eh_melhor": true, "taxa_fronteira_corpo": 0.99648, "taxa_fronteira_assinatura": 1.0, "taxa_ambas_fronteiras_80": 0.99648, "iou_macro": 0.998845, "eval_loss_nll": 0.00255, "ece": 0.00033}

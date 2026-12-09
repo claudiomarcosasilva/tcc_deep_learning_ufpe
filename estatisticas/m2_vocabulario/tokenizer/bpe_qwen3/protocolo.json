@@ -1,0 +1,14 @@
+{
+  "id": "BC-13",
+  "nome": "Acréscimo ao BPE do Qwen",
+  "grupo": "base_comum",
+  "modelo": "Qwen/Qwen3-4B-Base",
+  "classe_tokenizer": "Qwen3",
+  "max_novos": 4000,
+  "min_contagem": 20,
+  "exige_confirmar": true,
+  "hipotese": "Termos repetidos no PJe, ainda partidos por este BPE, entram como token único com vetor inicial na média dos ids antigos.",
+  "candidatos": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/candidatos_vocabulario.json",
+  "saida": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/bpe_qwen3",
+  "marcas_secao": false
+}

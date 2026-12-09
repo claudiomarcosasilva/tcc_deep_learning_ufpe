@@ -1,0 +1,10 @@
+{
+  "ponto": "stjiris_desotimizado_curriculo_ppl_suave_full",
+  "registrado_em": "2026-12-04T23:21:40Z",
+  "metricas": {
+    "f1_macro": 0.805095,
+    "f1_macro_md5_inedito": 0.717143,
+    "f1_weighted": 0.833662,
+    "accuracy": 0.835017
+  }
+}

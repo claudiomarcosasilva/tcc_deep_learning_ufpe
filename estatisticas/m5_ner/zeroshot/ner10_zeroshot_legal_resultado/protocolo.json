@@ -1,0 +1,13 @@
+{
+  "id": "NER-10",
+  "nome": "Zero-shot legal-BERT-NER no BIOES",
+  "grupo": "ner",
+  "hipotese": "A cabeça pública de NER jurídico emite o tagset LeNER. No ouro de papel do BIOES, a menção e o papel são números separados.",
+  "modelo": "dominguesm/legal-bert-ner-base-cased-ptbr",
+  "max_length": 512,
+  "stride": 64,
+  "batch": 8,
+  "entrada": "/srv/refator/trabalho_tcc_deep/dados_experimentos/ner/bioes/test.jsonl",
+  "limite": 130000,
+  "servidor": "demiurgo"
+}

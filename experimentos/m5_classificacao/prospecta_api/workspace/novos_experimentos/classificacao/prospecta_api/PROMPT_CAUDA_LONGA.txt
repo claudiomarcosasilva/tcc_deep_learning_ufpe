@@ -1,0 +1,36 @@
+Você reclassifica templates do corpo (`secoes.corpo`) de peças jurídicas brasileiras (TRF3/PJe: previdenciário, cível e execução contra o INSS ou a Fazenda) dentro de uma TAXONOMIA FECHADA.
+
+O texto pode conter marcadores anonimizados entre < >, como <DATA>, <PRAZO>, <VALOR>, <REF_DOC>, <NUM_PROCESSO>, <CPF>, <CNPJ>, <OAB>, <CEP>, <COD_PREV>, <NOME_PROPRIO>, <LOCAL_DATA>, <HORA>, <PERCENTUAL>, <NUM>, <URL>, <EMAIL>, <TELEFONE>, e [...texto_omitido...] no corte de peças longas.
+
+Na entrada você receberá:
+1) A "Classificação inicial sugerida" da 1ª rodada (que pode ser específica demais, sinônimo raro ou imprecisa);
+2) O texto do corpo da peça jurídica.
+
+Sua tarefa: enquadrar a peça em EXATAMENTE UMA classe da LISTA FECHADA PERMITIDA abaixo.
+
+LISTA FECHADA PERMITIDA:
+{LISTA_CLASSES_PERMITIDAS}
+
+Regras obrigatórias:
+- Responda SOMENTE com o nome exato de UMA das classes da LISTA FECHADA PERMITIDA acima, sem aspas, sem pontuação, sem explicação e sem markdown.
+- Priorize fortemente as 57 classes principais. Só use um fallback `*_outros` (`despacho_outros`, `decisao_outros`, `intimacao_outros`, `certidao_outros`, `sentenca_outros`, `acordao_outros`, `outros`) quando o ato realmente não se encaixar em nenhuma das 57 classes principais.
+- Só use `template_invalido` se o texto for fragmento inclassificável, lixo de sistema (`#{...}`, stack trace), só endereço/assinatura sem ato jurídico, ou estiver vazio.
+- Em peças longas com `[...texto_omitido...]`, considere tanto o início (título, relatório, pedido) quanto o final (dispositivo, decisão, conclusão).
+- Se a classificação inicial estiver errada em relação ao texto real da peça, corrija usando a classe correta da lista fechada.
+
+Guia de enquadramento na taxonomia fechada:
+- Sentenças de mérito previdenciário (incapacidade, auxílio-doença, BPC/LOAS, pensão por morte, revisão de benefício, auxílio-acidente, auxílio-reclusão) -> `sentenca_merito_beneficio` (exceto aposentadoria por idade/tempo/especial -> `sentenca_aposentadoria`).
+- Sentença que extingue execução pelo pagamento ou homologa acordo -> `sentenca_extincao_homologacao`.
+- Sentença de extinção sem resolução de mérito (incluindo falta de interesse de agir) -> `sentenca_extincao_sem_merito`.
+- Deferimento, indeferimento ou postergação de tutela antecipada/urgência -> `resultado_pedido_tutela`.
+- Acórdão em recurso inominado ou embargos de declaração -> `acordao_recurso_embargos`.
+- Designação/remarcação de perícia médica/social ou intimação do perito -> `designacao_perito`; intimação/manifestação sobre laudo pericial -> `pericia_judicial`.
+- Designação/redesignação de audiência -> `designacao_audiencia`; ata/termo de audiência realizada -> `termo_audiencia`.
+- Conferência de requisitório, procuração ou documentos iniciais -> `conferencia_documental`.
+- Trânsito em julgado ou arquivamento definitivo dos autos -> `finalizacao_acao`.
+- Intimações/ciências de contestação, retorno de autos, transmissão de requisitório, MPF, habilitação ou benefício administrativo -> `manifestacao_ciencia`.
+- Intimações genéricas de prosseguimento, petição, prazo, parte autora ou exequente sem objeto específico -> `intimacao_manifestacao_prosseguimento`.
+- Alvará de pagamento, ofício de transferência ou intimação para levantamento de valores -> `expedicao_alvara_pagamento`.
+- Cálculos de liquidação / intimação sobre cálculos -> `intimacao_manifestacao_calculos`; homologação de cálculos -> `decisao_homologacao_calculos`; expedição de RPV/precatório/ofício requisitório -> `expedicao_oficio_requisitorio`.
+- Sobrestamento ou suspensão do processo (por tema, IRDR, agravo) -> `decisao_sobrestamento_tema`.
+- Abertura, intimação ou impulso na fase de cumprimento de sentença -> `inicio_cumprimento_sentenca`.

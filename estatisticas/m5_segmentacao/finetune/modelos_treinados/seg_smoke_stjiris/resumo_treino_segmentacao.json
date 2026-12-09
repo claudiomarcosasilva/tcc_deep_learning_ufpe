@@ -1,0 +1,13 @@
+{
+  "modelo": "/root/workspace/modelos/modelo_stj",
+  "eh_smoke": true,
+  "split_referencia": "test",
+  "duracao_treino_segundos": 660.15,
+  "taxa_fronteira_corpo": 0.990761,
+  "taxa_fronteira_assinatura": 1.0,
+  "taxa_ambas_fronteiras_80": 0.990761,
+  "iou_macro": 0.996957,
+  "violacoes_monotonicas": 0,
+  "ece_token": 0.000348,
+  "roc_auc_macro_ovr": 0.999869
+}

@@ -1,0 +1,56 @@
+{
+  "criado_em_utc": "2026-12-07T12:28:54.929770+00:00",
+  "origem": "/srv/refator/trabalho_tcc_deep/dados_experimentos/textos_limpos_total",
+  "saida": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/pipeline_completo/massa_colab_2500.jsonl",
+  "arquivos_varridos": 30000,
+  "total_registros": 2500,
+  "cnj20_distintos": 2500,
+  "tamanho_arquivo_mb": 13.83,
+  "min_chars": 237,
+  "media_chars": 5267.3,
+  "max_chars": 98761,
+  "tipos_distintos": 35,
+  "top_10_tipos": [
+    [
+      "Despacho",
+      153
+    ],
+    [
+      "Acórdão",
+      153
+    ],
+    [
+      "Termo de Audiência",
+      153
+    ],
+    [
+      "Decisão",
+      153
+    ],
+    [
+      "Despacho de Inspeção",
+      153
+    ],
+    [
+      "Certidão de Trânsito em Julgado",
+      153
+    ],
+    [
+      "Intimação de Pauta",
+      153
+    ],
+    [
+      "Certidão",
+      153
+    ],
+    [
+      "Sentença",
+      153
+    ],
+    [
+      "Ato Ordinatório",
+      153
+    ]
+  ],
+  "duracao_s": 9.46
+}

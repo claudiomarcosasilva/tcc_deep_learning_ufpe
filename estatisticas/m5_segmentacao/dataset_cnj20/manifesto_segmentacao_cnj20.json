@@ -1,0 +1,164 @@
+{
+  "criado_em_utc": "2026-12-01T11:33:21.904611+00:00",
+  "duracao_segundos": 80.0,
+  "massa_dir": "resumo_experimentos/base_comum/dataset_creator/dapt_mlm_250000",
+  "posicoes_dir": "dados_experimentos/segmentados/posicoes",
+  "saida": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/segmentacao/dataset_cnj20",
+  "parametros": {
+    "modo_split": 3,
+    "fracoes": {
+      "train": 0.8,
+      "validation": 0.1,
+      "test": 0.1
+    },
+    "ordem_treino": "intercalada",
+    "seed": 42,
+    "limite": 0,
+    "excluir_cnj20_json": null
+  },
+  "indexacao": {
+    "lidos_corpus": 250000,
+    "validos_alinhados": 250000,
+    "duplicados_id": 0,
+    "excluidos_por_cnj20": 0,
+    "ausentes_posicoes": 0,
+    "desalinhamentos_posicoes": 0,
+    "gaps_ou_bordas_nao_residuais": 0,
+    "diff_tamanho_chars": 0,
+    "sem_profiling_fallback": 250000,
+    "cnj20_unicos": 90401
+  },
+  "garantias_zero_colisao_cnj20": {
+    "colisoes_train_test": 0,
+    "colisoes_train_validation": 0,
+    "colisoes_validation_test": 0,
+    "colisoes_cnj20_total": 0
+  },
+  "preservacao_niveis_tv": {
+    "train_vs_test": {
+      "tipo_documento": 0.001065,
+      "faixa_curriculum": 1e-05,
+      "classe_densidade": 5e-05,
+      "bucket_mlm_64": 0.008818
+    },
+    "train_vs_validation": {
+      "tipo_documento": 0.001092,
+      "faixa_curriculum": 3.5e-05,
+      "classe_densidade": 3e-05,
+      "bucket_mlm_64": 0.009689
+    }
+  },
+  "splits": {
+    "train": {
+      "docs": 199996,
+      "cnj20_unicos": 72319,
+      "n_tipos": 119,
+      "tamanho_chars_medio": 5079.1,
+      "tamanho_chars_mediana": 1406,
+      "tokens_mlm_medio": 1058.1,
+      "faixa_curriculum": {
+        "facil": 50418,
+        "dificil": 69755,
+        "intermediario": 79823
+      },
+      "classe_densidade": {
+        "altissimo": 50060,
+        "alto": 49975,
+        "baixo": 49988,
+        "medio": 49973
+      },
+      "top_10_tipos": {
+        "_despacho": 47697,
+        "_decisao": 36033,
+        "_sentenca": 30092,
+        "_atoordinatorio": 29180,
+        "_certidao": 26163,
+        "_acordao": 14052,
+        "_termodeaudiencia": 3100,
+        "_certidaotransitoemjulgado": 3095,
+        "_despachodeinspecao": 2398,
+        "_sentencatipoa": 1975
+      },
+      "n_buckets_mlm_64": 33
+    },
+    "validation": {
+      "docs": 25002,
+      "cnj20_unicos": 9041,
+      "n_tipos": 61,
+      "tamanho_chars_medio": 5076.8,
+      "tamanho_chars_mediana": 1403,
+      "tokens_mlm_medio": 1057.7,
+      "faixa_curriculum": {
+        "intermediario": 9978,
+        "facil": 6303,
+        "dificil": 8721
+      },
+      "classe_densidade": {
+        "altissimo": 6258,
+        "medio": 6248,
+        "alto": 6247,
+        "baixo": 6249
+      },
+      "top_10_tipos": {
+        "_despacho": 5959,
+        "_decisao": 4502,
+        "_sentenca": 3760,
+        "_atoordinatorio": 3645,
+        "_certidao": 3269,
+        "_acordao": 1756,
+        "_certidaotransitoemjulgado": 387,
+        "_termodeaudiencia": 387,
+        "_despachodeinspecao": 299,
+        "_sentencatipoa": 247
+      },
+      "n_buckets_mlm_64": 33
+    },
+    "test": {
+      "docs": 25002,
+      "cnj20_unicos": 9041,
+      "n_tipos": 59,
+      "tamanho_chars_medio": 5013.6,
+      "tamanho_chars_mediana": 1395,
+      "tokens_mlm_medio": 1044.5,
+      "faixa_curriculum": {
+        "intermediario": 9979,
+        "facil": 6303,
+        "dificil": 8720
+      },
+      "classe_densidade": {
+        "alto": 6248,
+        "baixo": 6249,
+        "medio": 6248,
+        "altissimo": 6257
+      },
+      "top_10_tipos": {
+        "_despacho": 5959,
+        "_decisao": 4502,
+        "_sentenca": 3760,
+        "_atoordinatorio": 3645,
+        "_certidao": 3269,
+        "_acordao": 1756,
+        "_termodeaudiencia": 387,
+        "_certidaotransitoemjulgado": 387,
+        "_despachodeinspecao": 300,
+        "_sentencatipoa": 247
+      },
+      "n_buckets_mlm_64": 33
+    }
+  },
+  "arquivos": {
+    "train": {
+      "docs": 199996,
+      "bytes": 1172495951
+    },
+    "validation": {
+      "docs": 25002,
+      "bytes": 146528907
+    },
+    "test": {
+      "docs": 25002,
+      "bytes": 144893085
+    }
+  },
+  "sha256_mapa_cnj20_splits": "5a88bf44695312d0595df496622857cb1025868d998484a29150be5e9e5e940b"
+}

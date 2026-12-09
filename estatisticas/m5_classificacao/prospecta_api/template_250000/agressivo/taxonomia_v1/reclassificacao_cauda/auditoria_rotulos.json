@@ -1,0 +1,1354 @@
+{
+  "criado_em": "2026-12-03T12:15:19Z",
+  "labels_origem": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/reclassificacao_cauda/templates_labels_final_consolidado.json",
+  "mapa_docs_origem": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/mapa_documento_para_md5.jsonl",
+  "aliases_aplicados": 0,
+  "excluir_invalidos": true,
+  "min_docs_classe": 20,
+  "agrupar_raras_como": null,
+  "cobertura_templates": {
+    "templates_rotulados": 122087,
+    "templates_catalogo": 122087,
+    "templates_presentes_nos_docs_lidos": 122087,
+    "cobertura_catalogo_pct": 100.0
+  },
+  "cobertura_documentos": {
+    "docs_lidos": 250000,
+    "docs_sem_md5": 0,
+    "docs_sem_label": 0,
+    "docs_com_label": 250000,
+    "cobertura_docs_pct": 100.0,
+    "docs_template_invalido": 1359,
+    "docs_gravados_jsonl": 248641,
+    "docs_elegiveis_treino": 248629
+  },
+  "taxonomia": {
+    "labels_unicos_brutos": 64,
+    "labels_unicos_pos_alias": 64,
+    "labels_unicos_finais": 63,
+    "templates_invalidos": 280,
+    "classes_abaixo_min_docs": 1,
+    "top_100_labels_por_docs": [
+      [
+        "acordao_recurso_embargos",
+        20789
+      ],
+      [
+        "sentenca_merito_beneficio",
+        14624
+      ],
+      [
+        "sentenca_aposentadoria",
+        13953
+      ],
+      [
+        "manifestacao_ciencia",
+        12572
+      ],
+      [
+        "intimacao_manifestacao_calculos",
+        8961
+      ],
+      [
+        "intimacao_manifestacao_prosseguimento",
+        8755
+      ],
+      [
+        "conferencia_documental",
+        8264
+      ],
+      [
+        "designacao_perito",
+        7794
+      ],
+      [
+        "resultado_pedido_tutela",
+        7465
+      ],
+      [
+        "certidao_juntada_documentos",
+        7268
+      ],
+      [
+        "despacho_outros",
+        6997
+      ],
+      [
+        "expedicao_oficio_requisitorio",
+        6296
+      ],
+      [
+        "acordao_apelacao",
+        6046
+      ],
+      [
+        "decisao_sobrestamento_tema",
+        5829
+      ],
+      [
+        "pericia_judicial",
+        5816
+      ],
+      [
+        "decisao_conversao_diligencia",
+        5673
+      ],
+      [
+        "certidao_prevencao_dependencia",
+        5438
+      ],
+      [
+        "emenda_peticao_inicial",
+        5123
+      ],
+      [
+        "finalizacao_acao",
+        5050
+      ],
+      [
+        "sentenca_extincao_homologacao",
+        4990
+      ],
+      [
+        "intimacao_manifestacao_documentos",
+        4682
+      ],
+      [
+        "certidao_outros",
+        4577
+      ],
+      [
+        "intimacao_contrarrazoes_recurso",
+        4172
+      ],
+      [
+        "decisao_homologacao_calculos",
+        3963
+      ],
+      [
+        "termo_audiencia",
+        3911
+      ],
+      [
+        "inicio_cumprimento_sentenca",
+        3887
+      ],
+      [
+        "decisao_outros",
+        3803
+      ],
+      [
+        "intimacao_oficio_requisitorio",
+        3174
+      ],
+      [
+        "despacho_dilacao_prazo",
+        2955
+      ],
+      [
+        "despacho_citacao_contestacao",
+        2862
+      ],
+      [
+        "intimacao_regularizacao_autos",
+        2466
+      ],
+      [
+        "designacao_audiencia",
+        2425
+      ],
+      [
+        "expedicao_alvara_pagamento",
+        2424
+      ],
+      [
+        "decisao_impugnacao_cumprimento_sentenca",
+        2034
+      ],
+      [
+        "sentenca_extincao_sem_merito",
+        1899
+      ],
+      [
+        "certidao_expedicao_oficio",
+        1893
+      ],
+      [
+        "certidao_decurso_prazo",
+        1825
+      ],
+      [
+        "decisao_implantacao_beneficio",
+        1815
+      ],
+      [
+        "intimacao_especificacao_provas",
+        1790
+      ],
+      [
+        "decisao_indeferimento_pericia",
+        1651
+      ],
+      [
+        "ciencia_juntada_documentos",
+        1648
+      ],
+      [
+        "intimacao_manifestacao_impugnacao",
+        1647
+      ],
+      [
+        "decisao_inadmissao_recurso_especial",
+        1571
+      ],
+      [
+        "decisao_declinio_competencia",
+        1560
+      ],
+      [
+        "despacho_inspecao",
+        1509
+      ],
+      [
+        "sentenca_mandado_seguranca",
+        1499
+      ],
+      [
+        "decisao_destaque_honorarios",
+        1398
+      ],
+      [
+        "despacho_conclusao_sentenca",
+        1332
+      ],
+      [
+        "intimacao_embargos_declaracao",
+        1325
+      ],
+      [
+        "certidao_requisicao_honorarios_periciais",
+        1186
+      ],
+      [
+        "intimacao_manifestacao_acordo",
+        1114
+      ],
+      [
+        "certidao_retificacao_autuacao",
+        1044
+      ],
+      [
+        "intimacao_pauta_julgamento",
+        1020
+      ],
+      [
+        "acordao_agravo_interno",
+        980
+      ],
+      [
+        "despacho_prevencao",
+        865
+      ],
+      [
+        "intimacao_autodeclaracao_beneficio",
+        780
+      ],
+      [
+        "decisao_embargos_declaracao",
+        692
+      ],
+      [
+        "certidao_sobrestamento_autos",
+        605
+      ],
+      [
+        "acordao_remessa_necessaria",
+        442
+      ],
+      [
+        "certidao_vista_contrarrazoes",
+        323
+      ],
+      [
+        "intimacao_outros",
+        137
+      ],
+      [
+        "sentenca_outros",
+        41
+      ],
+      [
+        "outros",
+        12
+      ]
+    ],
+    "top_100_labels_por_templates": [
+      [
+        "acordao_recurso_embargos",
+        14956
+      ],
+      [
+        "sentenca_merito_beneficio",
+        6983
+      ],
+      [
+        "sentenca_aposentadoria",
+        5360
+      ],
+      [
+        "manifestacao_ciencia",
+        5304
+      ],
+      [
+        "intimacao_manifestacao_prosseguimento",
+        4952
+      ],
+      [
+        "despacho_outros",
+        4833
+      ],
+      [
+        "decisao_conversao_diligencia",
+        4515
+      ],
+      [
+        "certidao_juntada_documentos",
+        3799
+      ],
+      [
+        "designacao_perito",
+        3681
+      ],
+      [
+        "resultado_pedido_tutela",
+        3372
+      ],
+      [
+        "decisao_sobrestamento_tema",
+        3364
+      ],
+      [
+        "expedicao_oficio_requisitorio",
+        3240
+      ],
+      [
+        "intimacao_manifestacao_calculos",
+        3182
+      ],
+      [
+        "intimacao_manifestacao_documentos",
+        2986
+      ],
+      [
+        "acordao_apelacao",
+        2888
+      ],
+      [
+        "decisao_outros",
+        2840
+      ],
+      [
+        "pericia_judicial",
+        2594
+      ],
+      [
+        "conferencia_documental",
+        2446
+      ],
+      [
+        "emenda_peticao_inicial",
+        2257
+      ],
+      [
+        "despacho_dilacao_prazo",
+        2239
+      ],
+      [
+        "decisao_homologacao_calculos",
+        2235
+      ],
+      [
+        "certidao_outros",
+        2194
+      ],
+      [
+        "termo_audiencia",
+        2116
+      ],
+      [
+        "despacho_citacao_contestacao",
+        1744
+      ],
+      [
+        "inicio_cumprimento_sentenca",
+        1696
+      ],
+      [
+        "sentenca_extincao_homologacao",
+        1608
+      ],
+      [
+        "decisao_impugnacao_cumprimento_sentenca",
+        1563
+      ],
+      [
+        "designacao_audiencia",
+        1305
+      ],
+      [
+        "intimacao_regularizacao_autos",
+        1245
+      ],
+      [
+        "sentenca_extincao_sem_merito",
+        1202
+      ],
+      [
+        "finalizacao_acao",
+        1164
+      ],
+      [
+        "certidao_expedicao_oficio",
+        1150
+      ],
+      [
+        "intimacao_especificacao_provas",
+        1079
+      ],
+      [
+        "decisao_implantacao_beneficio",
+        989
+      ],
+      [
+        "decisao_declinio_competencia",
+        986
+      ],
+      [
+        "despacho_conclusao_sentenca",
+        968
+      ],
+      [
+        "expedicao_alvara_pagamento",
+        932
+      ],
+      [
+        "certidao_prevencao_dependencia",
+        841
+      ],
+      [
+        "intimacao_contrarrazoes_recurso",
+        788
+      ],
+      [
+        "sentenca_mandado_seguranca",
+        773
+      ],
+      [
+        "intimacao_manifestacao_impugnacao",
+        771
+      ],
+      [
+        "decisao_indeferimento_pericia",
+        763
+      ],
+      [
+        "decisao_destaque_honorarios",
+        693
+      ],
+      [
+        "acordao_agravo_interno",
+        648
+      ],
+      [
+        "certidao_decurso_prazo",
+        643
+      ],
+      [
+        "decisao_inadmissao_recurso_especial",
+        600
+      ],
+      [
+        "ciencia_juntada_documentos",
+        588
+      ],
+      [
+        "certidao_retificacao_autuacao",
+        588
+      ],
+      [
+        "intimacao_manifestacao_acordo",
+        557
+      ],
+      [
+        "decisao_embargos_declaracao",
+        544
+      ],
+      [
+        "intimacao_oficio_requisitorio",
+        470
+      ],
+      [
+        "intimacao_embargos_declaracao",
+        468
+      ],
+      [
+        "despacho_prevencao",
+        464
+      ],
+      [
+        "intimacao_autodeclaracao_beneficio",
+        401
+      ],
+      [
+        "despacho_inspecao",
+        375
+      ],
+      [
+        "template_invalido",
+        280
+      ],
+      [
+        "certidao_requisicao_honorarios_periciais",
+        264
+      ],
+      [
+        "certidao_sobrestamento_autos",
+        249
+      ],
+      [
+        "acordao_remessa_necessaria",
+        167
+      ],
+      [
+        "intimacao_pauta_julgamento",
+        77
+      ],
+      [
+        "intimacao_outros",
+        40
+      ],
+      [
+        "certidao_vista_contrarrazoes",
+        36
+      ],
+      [
+        "sentenca_outros",
+        20
+      ],
+      [
+        "outros",
+        12
+      ]
+    ]
+  },
+  "matriz_tipo_pje_para_top5_labels": {
+    "_despacho": {
+      "total_docs_rotulados": 59615,
+      "top_5_labels": [
+        [
+          "despacho_outros",
+          6357
+        ],
+        [
+          "manifestacao_ciencia",
+          4995
+        ],
+        [
+          "intimacao_manifestacao_prosseguimento",
+          4548
+        ],
+        [
+          "intimacao_manifestacao_calculos",
+          3425
+        ],
+        [
+          "expedicao_oficio_requisitorio",
+          3174
+        ]
+      ]
+    },
+    "_decisao": {
+      "total_docs_rotulados": 45037,
+      "top_5_labels": [
+        [
+          "resultado_pedido_tutela",
+          7169
+        ],
+        [
+          "decisao_conversao_diligencia",
+          3829
+        ],
+        [
+          "decisao_outros",
+          2976
+        ],
+        [
+          "decisao_homologacao_calculos",
+          2924
+        ],
+        [
+          "decisao_sobrestamento_tema",
+          2722
+        ]
+      ]
+    },
+    "_sentenca": {
+      "total_docs_rotulados": 37612,
+      "top_5_labels": [
+        [
+          "sentenca_merito_beneficio",
+          13112
+        ],
+        [
+          "sentenca_aposentadoria",
+          12816
+        ],
+        [
+          "acordao_recurso_embargos",
+          4577
+        ],
+        [
+          "sentenca_extincao_homologacao",
+          3778
+        ],
+        [
+          "sentenca_extincao_sem_merito",
+          1491
+        ]
+      ]
+    },
+    "_atoordinatorio": {
+      "total_docs_rotulados": 36470,
+      "top_5_labels": [
+        [
+          "manifestacao_ciencia",
+          5997
+        ],
+        [
+          "intimacao_manifestacao_calculos",
+          4778
+        ],
+        [
+          "intimacao_manifestacao_prosseguimento",
+          3651
+        ],
+        [
+          "pericia_judicial",
+          2821
+        ],
+        [
+          "designacao_perito",
+          2723
+        ]
+      ]
+    },
+    "_certidao": {
+      "total_docs_rotulados": 32701,
+      "top_5_labels": [
+        [
+          "certidao_juntada_documentos",
+          7007
+        ],
+        [
+          "conferencia_documental",
+          6495
+        ],
+        [
+          "certidao_prevencao_dependencia",
+          5095
+        ],
+        [
+          "certidao_outros",
+          4274
+        ],
+        [
+          "certidao_expedicao_oficio",
+          1788
+        ]
+      ]
+    },
+    "_acordao": {
+      "total_docs_rotulados": 17564,
+      "top_5_labels": [
+        [
+          "acordao_recurso_embargos",
+          13204
+        ],
+        [
+          "acordao_apelacao",
+          3352
+        ],
+        [
+          "acordao_agravo_interno",
+          851
+        ],
+        [
+          "acordao_remessa_necessaria",
+          107
+        ],
+        [
+          "decisao_sobrestamento_tema",
+          31
+        ]
+      ]
+    },
+    "_termodeaudiencia": {
+      "total_docs_rotulados": 3874,
+      "top_5_labels": [
+        [
+          "termo_audiencia",
+          3681
+        ],
+        [
+          "template_invalido",
+          31
+        ],
+        [
+          "sentenca_merito_beneficio",
+          30
+        ],
+        [
+          "sentenca_extincao_homologacao",
+          27
+        ],
+        [
+          "intimacao_especificacao_provas",
+          19
+        ]
+      ]
+    },
+    "_certidaotransitoemjulgado": {
+      "total_docs_rotulados": 3869,
+      "top_5_labels": [
+        [
+          "finalizacao_acao",
+          3787
+        ],
+        [
+          "template_invalido",
+          38
+        ],
+        [
+          "sentenca_aposentadoria",
+          22
+        ],
+        [
+          "conferencia_documental",
+          15
+        ],
+        [
+          "certidao_decurso_prazo",
+          2
+        ]
+      ]
+    },
+    "_despachodeinspecao": {
+      "total_docs_rotulados": 2997,
+      "top_5_labels": [
+        [
+          "conferencia_documental",
+          1058
+        ],
+        [
+          "despacho_inspecao",
+          854
+        ],
+        [
+          "template_invalido",
+          795
+        ],
+        [
+          "despacho_outros",
+          56
+        ],
+        [
+          "certidao_outros",
+          48
+        ]
+      ]
+    },
+    "_sentencatipoa": {
+      "total_docs_rotulados": 2469,
+      "top_5_labels": [
+        [
+          "sentenca_merito_beneficio",
+          1240
+        ],
+        [
+          "sentenca_aposentadoria",
+          1028
+        ],
+        [
+          "sentenca_mandado_seguranca",
+          132
+        ],
+        [
+          "acordao_recurso_embargos",
+          27
+        ],
+        [
+          "sentenca_extincao_sem_merito",
+          16
+        ]
+      ]
+    },
+    "_despachodeprevencao": {
+      "total_docs_rotulados": 1295,
+      "top_5_labels": [
+        [
+          "despacho_prevencao",
+          488
+        ],
+        [
+          "emenda_peticao_inicial",
+          344
+        ],
+        [
+          "certidao_prevencao_dependencia",
+          205
+        ],
+        [
+          "despacho_citacao_contestacao",
+          74
+        ],
+        [
+          "designacao_perito",
+          59
+        ]
+      ]
+    },
+    "_intimacaodepauta": {
+      "total_docs_rotulados": 1223,
+      "top_5_labels": [
+        [
+          "intimacao_pauta_julgamento",
+          920
+        ],
+        [
+          "acordao_apelacao",
+          127
+        ],
+        [
+          "termo_audiencia",
+          111
+        ],
+        [
+          "certidao_outros",
+          63
+        ],
+        [
+          "template_invalido",
+          1
+        ]
+      ]
+    },
+    "_decisaomonocraticaterminativacomresolucaodemerito": {
+      "total_docs_rotulados": 1072,
+      "top_5_labels": [
+        [
+          "acordao_apelacao",
+          461
+        ],
+        [
+          "acordao_recurso_embargos",
+          417
+        ],
+        [
+          "acordao_remessa_necessaria",
+          181
+        ],
+        [
+          "sentenca_extincao_homologacao",
+          3
+        ],
+        [
+          "decisao_embargos_declaracao",
+          2
+        ]
+      ]
+    },
+    "_sentencatipob": {
+      "total_docs_rotulados": 741,
+      "top_5_labels": [
+        [
+          "sentenca_extincao_homologacao",
+          482
+        ],
+        [
+          "sentenca_mandado_seguranca",
+          156
+        ],
+        [
+          "sentenca_merito_beneficio",
+          68
+        ],
+        [
+          "sentenca_aposentadoria",
+          23
+        ],
+        [
+          "acordao_recurso_embargos",
+          11
+        ]
+      ]
+    },
+    "_certidaodemovimentacaoprocessualsobrestamento": {
+      "total_docs_rotulados": 577,
+      "top_5_labels": [
+        [
+          "certidao_sobrestamento_autos",
+          409
+        ],
+        [
+          "decisao_sobrestamento_tema",
+          51
+        ],
+        [
+          "template_invalido",
+          29
+        ],
+        [
+          "conferencia_documental",
+          25
+        ],
+        [
+          "finalizacao_acao",
+          19
+        ]
+      ]
+    },
+    "_sentencatipoc": {
+      "total_docs_rotulados": 544,
+      "top_5_labels": [
+        [
+          "sentenca_extincao_sem_merito",
+          309
+        ],
+        [
+          "sentenca_extincao_homologacao",
+          140
+        ],
+        [
+          "sentenca_mandado_seguranca",
+          86
+        ],
+        [
+          "sentenca_merito_beneficio",
+          6
+        ],
+        [
+          "sentenca_aposentadoria",
+          2
+        ]
+      ]
+    },
+    "_admissibilidadedopedidodeuniformizacao": {
+      "total_docs_rotulados": 525,
+      "top_5_labels": [
+        [
+          "decisao_inadmissao_recurso_especial",
+          361
+        ],
+        [
+          "decisao_sobrestamento_tema",
+          89
+        ],
+        [
+          "decisao_outros",
+          60
+        ],
+        [
+          "acordao_recurso_embargos",
+          12
+        ],
+        [
+          "decisao_declinio_competencia",
+          1
+        ]
+      ]
+    },
+    "_informacaodeirregularidade": {
+      "total_docs_rotulados": 407,
+      "top_5_labels": [
+        [
+          "intimacao_regularizacao_autos",
+          209
+        ],
+        [
+          "emenda_peticao_inicial",
+          196
+        ],
+        [
+          "conferencia_documental",
+          2
+        ]
+      ]
+    },
+    "_sentencatipom": {
+      "total_docs_rotulados": 366,
+      "top_5_labels": [
+        [
+          "acordao_recurso_embargos",
+          356
+        ],
+        [
+          "decisao_embargos_declaracao",
+          6
+        ],
+        [
+          "sentenca_merito_beneficio",
+          2
+        ],
+        [
+          "sentenca_extincao_homologacao",
+          1
+        ],
+        [
+          "sentenca_aposentadoria",
+          1
+        ]
+      ]
+    },
+    "_certidaodelevantamentodesobrestamento": {
+      "total_docs_rotulados": 124,
+      "top_5_labels": [
+        [
+          "certidao_sobrestamento_autos",
+          50
+        ],
+        [
+          "certidao_outros",
+          21
+        ],
+        [
+          "conferencia_documental",
+          11
+        ],
+        [
+          "decisao_sobrestamento_tema",
+          10
+        ],
+        [
+          "template_invalido",
+          10
+        ]
+      ]
+    },
+    "_certidaodeinspecao": {
+      "total_docs_rotulados": 118,
+      "top_5_labels": [
+        [
+          "template_invalido",
+          42
+        ],
+        [
+          "despacho_inspecao",
+          38
+        ],
+        [
+          "conferencia_documental",
+          34
+        ],
+        [
+          "certidao_outros",
+          4
+        ]
+      ]
+    },
+    "_certidaodecorreicao": {
+      "total_docs_rotulados": 114,
+      "top_5_labels": [
+        [
+          "template_invalido",
+          101
+        ],
+        [
+          "certidao_outros",
+          7
+        ],
+        [
+          "despacho_outros",
+          5
+        ],
+        [
+          "despacho_dilacao_prazo",
+          1
+        ]
+      ]
+    },
+    "_certidaodeintimacaoporaplicativowhatsapp": {
+      "total_docs_rotulados": 91,
+      "top_5_labels": [
+        [
+          "certidao_outros",
+          68
+        ],
+        [
+          "manifestacao_ciencia",
+          6
+        ],
+        [
+          "ciencia_juntada_documentos",
+          6
+        ],
+        [
+          "certidao_decurso_prazo",
+          4
+        ],
+        [
+          "conferencia_documental",
+          3
+        ]
+      ]
+    },
+    "_decisaomonocraticaterminativasemresolucaodemerito": {
+      "total_docs_rotulados": 91,
+      "top_5_labels": [
+        [
+          "acordao_recurso_embargos",
+          38
+        ],
+        [
+          "acordao_apelacao",
+          32
+        ],
+        [
+          "sentenca_extincao_sem_merito",
+          6
+        ],
+        [
+          "decisao_inadmissao_recurso_especial",
+          4
+        ],
+        [
+          "decisao_declinio_competencia",
+          3
+        ]
+      ]
+    },
+    "_sentencaextintiva": {
+      "total_docs_rotulados": 79,
+      "top_5_labels": [
+        [
+          "sentenca_merito_beneficio",
+          79
+        ]
+      ]
+    },
+    "_decisaoterminativa": {
+      "total_docs_rotulados": 77,
+      "top_5_labels": [
+        [
+          "decisao_declinio_competencia",
+          31
+        ],
+        [
+          "acordao_apelacao",
+          21
+        ],
+        [
+          "sentenca_extincao_homologacao",
+          8
+        ],
+        [
+          "emenda_peticao_inicial",
+          3
+        ],
+        [
+          "decisao_homologacao_calculos",
+          3
+        ]
+      ]
+    },
+    "_certidaodetransmissaodeoficiorequisitorio": {
+      "total_docs_rotulados": 46,
+      "top_5_labels": [
+        [
+          "manifestacao_ciencia",
+          46
+        ]
+      ]
+    },
+    "_juizodeadmissibilidadederecursoextraordinario": {
+      "total_docs_rotulados": 36,
+      "top_5_labels": [
+        [
+          "decisao_inadmissao_recurso_especial",
+          33
+        ],
+        [
+          "intimacao_regularizacao_autos",
+          1
+        ],
+        [
+          "decisao_outros",
+          1
+        ],
+        [
+          "decisao_sobrestamento_tema",
+          1
+        ]
+      ]
+    },
+    "_decisaoextintivaemrecursoinominado": {
+      "total_docs_rotulados": 33,
+      "top_5_labels": [
+        [
+          "acordao_recurso_embargos",
+          32
+        ],
+        [
+          "intimacao_contrarrazoes_recurso",
+          1
+        ]
+      ]
+    },
+    "__sem_cat": {
+      "total_docs_rotulados": 30,
+      "top_5_labels": [
+        [
+          "certidao_juntada_documentos",
+          14
+        ],
+        [
+          "conferencia_documental",
+          5
+        ],
+        [
+          "manifestacao_ciencia",
+          4
+        ],
+        [
+          "certidao_expedicao_oficio",
+          3
+        ],
+        [
+          "intimacao_manifestacao_prosseguimento",
+          2
+        ]
+      ]
+    },
+    "_certidaoderetificacaodemovimentacaoprocessual": {
+      "total_docs_rotulados": 21,
+      "top_5_labels": [
+        [
+          "certidao_retificacao_autuacao",
+          21
+        ]
+      ]
+    },
+    "_decisaoextintiva": {
+      "total_docs_rotulados": 17,
+      "top_5_labels": [
+        [
+          "decisao_sobrestamento_tema",
+          17
+        ]
+      ]
+    },
+    "_certidaodeintimacao": {
+      "total_docs_rotulados": 8,
+      "top_5_labels": [
+        [
+          "pericia_judicial",
+          8
+        ]
+      ]
+    },
+    "_sentencaextincaofiscal": {
+      "total_docs_rotulados": 8,
+      "top_5_labels": [
+        [
+          "sentenca_extincao_homologacao",
+          5
+        ],
+        [
+          "sentenca_extincao_sem_merito",
+          3
+        ]
+      ]
+    },
+    "_juizodeadmissibilidadederecursoespecial": {
+      "total_docs_rotulados": 6,
+      "top_5_labels": [
+        [
+          "decisao_inadmissao_recurso_especial",
+          5
+        ],
+        [
+          "decisao_outros",
+          1
+        ]
+      ]
+    },
+    "_retificacao": {
+      "total_docs_rotulados": 6,
+      "top_5_labels": [
+        [
+          "conferencia_documental",
+          4
+        ],
+        [
+          "certidao_retificacao_autuacao",
+          2
+        ]
+      ]
+    },
+    "_termodepenhora": {
+      "total_docs_rotulados": 5,
+      "top_5_labels": [
+        [
+          "certidao_outros",
+          2
+        ],
+        [
+          "termo_audiencia",
+          2
+        ],
+        [
+          "outros",
+          1
+        ]
+      ]
+    },
+    "_art535cpc": {
+      "total_docs_rotulados": 4,
+      "top_5_labels": [
+        [
+          "intimacao_oficio_requisitorio",
+          4
+        ]
+      ]
+    },
+    "_certidaodeautoinspecao": {
+      "total_docs_rotulados": 4,
+      "top_5_labels": [
+        [
+          "certidao_outros",
+          4
+        ]
+      ]
+    },
+    "_despachodemeroexpediente": {
+      "total_docs_rotulados": 4,
+      "top_5_labels": [
+        [
+          "manifestacao_ciencia",
+          1
+        ],
+        [
+          "conferencia_documental",
+          1
+        ],
+        [
+          "intimacao_contrarrazoes_recurso",
+          1
+        ],
+        [
+          "decisao_declinio_competencia",
+          1
+        ]
+      ]
+    }
+  }
+}

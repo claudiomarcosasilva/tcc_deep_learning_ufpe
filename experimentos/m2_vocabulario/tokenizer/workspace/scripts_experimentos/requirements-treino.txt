@@ -1,0 +1,8 @@
+# Interpretador do servidor de treino (PyTorch 2.13 + CUDA 13). Não instalar no Demiurgo para treinar.
+torch
+transformers
+tokenizers
+accelerate
+peft
+bitsandbytes
+datasets

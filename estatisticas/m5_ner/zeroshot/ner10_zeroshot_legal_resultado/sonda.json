@@ -1,0 +1,206 @@
+{
+  "documentos": 27932,
+  "modelo": "dominguesm/legal-bert-ner-base-cased-ptbr",
+  "servidor": "demiurgo",
+  "batch": 8,
+  "dtype": "bfloat16",
+  "do_lower_case": false,
+  "id2label": {
+    "0": "O",
+    "1": "B-ORGANIZACAO",
+    "10": "I-LEGISLACAO",
+    "11": "B-JURISPRUDENCIA",
+    "12": "I-JURISPRUDENCIA",
+    "2": "I-ORGANIZACAO",
+    "3": "B-PESSOA",
+    "4": "I-PESSOA",
+    "5": "B-TEMPO",
+    "6": "I-TEMPO",
+    "7": "B-LOCAL",
+    "8": "I-LOCAL",
+    "9": "B-LEGISLACAO"
+  },
+  "mencao_overlap": {
+    "precisao": 0.29334451313499926,
+    "recall": 0.6662751431507855,
+    "f1": 0.40734504801204824,
+    "ouro": 211141,
+    "pred": 2234983
+  },
+  "f1_mencao_exact": 0.12581221404908555,
+  "f1_lener": 0.036301360863033316,
+  "sem_par_lener": 87727,
+  "f1_pje": 0.0,
+  "papel": {
+    "por_rotulo": {
+      "ADVOGADO": {
+        "precisao": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "acerto": 0,
+        "ouro": 8664,
+        "pred": 0
+      },
+      "DATA_HORA": {
+        "precisao": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "acerto": 0,
+        "ouro": 5164,
+        "pred": 0
+      },
+      "JURISPRUDENCIA": {
+        "precisao": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "acerto": 0,
+        "ouro": 0,
+        "pred": 82563
+      },
+      "LEGISLACAO": {
+        "precisao": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "acerto": 0,
+        "ouro": 0,
+        "pred": 150458
+      },
+      "LOCAL": {
+        "precisao": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "acerto": 0,
+        "ouro": 0,
+        "pred": 29434
+      },
+      "MAGISTRADO": {
+        "precisao": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "acerto": 0,
+        "ouro": 20528,
+        "pred": 0
+      },
+      "NUMERO_PROCESSO": {
+        "precisao": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "acerto": 0,
+        "ouro": 146,
+        "pred": 0
+      },
+      "OAB": {
+        "precisao": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "acerto": 0,
+        "ouro": 2495,
+        "pred": 0
+      },
+      "ORGANIZACAO": {
+        "precisao": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "acerto": 0,
+        "ouro": 0,
+        "pred": 111192
+      },
+      "ORGAO_JULGADOR": {
+        "precisao": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "acerto": 0,
+        "ouro": 2991,
+        "pred": 0
+      },
+      "PESSOA": {
+        "precisao": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "acerto": 0,
+        "ouro": 0,
+        "pred": 96205
+      },
+      "POLO_ATIVO": {
+        "precisao": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "acerto": 0,
+        "ouro": 8830,
+        "pred": 0
+      },
+      "POLO_PASSIVO": {
+        "precisao": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "acerto": 0,
+        "ouro": 5832,
+        "pred": 0
+      },
+      "PRAZO": {
+        "precisao": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "acerto": 0,
+        "ouro": 5004,
+        "pred": 0
+      },
+      "TEMPO": {
+        "precisao": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "acerto": 0,
+        "ouro": 0,
+        "pred": 180363
+      },
+      "TERCEIRO": {
+        "precisao": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "acerto": 0,
+        "ouro": 2185,
+        "pred": 0
+      },
+      "VALOR_CAUSA": {
+        "precisao": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "acerto": 0,
+        "ouro": 2335,
+        "pred": 0
+      }
+    },
+    "micro_densos": {
+      "precisao": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "acerto": 0,
+      "ouro": 48680,
+      "pred": 0
+    },
+    "micro_raros": {
+      "precisao": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "acerto": 0,
+      "ouro": 10330,
+      "pred": 0
+    },
+    "micro_todos": {
+      "precisao": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "acerto": 0,
+      "ouro": 64174,
+      "pred": 650215
+    }
+  },
+  "rotulos_previstos": {
+    "ORGANIZACAO": 519342,
+    "LOCAL": 157874,
+    "JURISPRUDENCIA": 147183,
+    "PESSOA": 530832,
+    "LEGISLACAO": 196992,
+    "TEMPO": 682760
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "documentos": 27932,
+  "ouro": 211141,
+  "acerto": 140678,
+  "erro": 70463,
+  "extras": 1579363,
+  "recall_encaixe": 0.6662751431507855,
+  "documentos_sem_predicao": 0
+}

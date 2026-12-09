@@ -1,0 +1,226 @@
+{
+  "finalizado_em": "2026-12-02T14:30:39-03:00",
+  "input": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/templates_input.json",
+  "output_json": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/rotulos/templates_labels.json",
+  "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+  "stopped_reason": null,
+  "total_templates_elegiveis": 122087,
+  "pendentes_planejados": 122037,
+  "pulados_existentes": 50,
+  "reaproveitados": 0,
+  "ok": 122037,
+  "falhas": 0,
+  "rate_limit_erros_finais": 0,
+  "rate_limit_retries_total": 0,
+  "rotulos_invalidos_retentados": 148,
+  "total_labels_acumulados": 122087,
+  "labels_unicos": 15099,
+  "template_invalido_qtd": 261,
+  "prompt_tokens": 261507224,
+  "cached_tokens": 188098560,
+  "completion_tokens": 1268417,
+  "custo_usd": 7.827029,
+  "duracao_segundos": 9216.53,
+  "top_50_labels": [
+    [
+      "acordao_recurso_inominado",
+      8082
+    ],
+    [
+      "acordao_embargos_declaracao",
+      6352
+    ],
+    [
+      "sentenca_aposentadoria",
+      5050
+    ],
+    [
+      "acordao_apelacao",
+      2763
+    ],
+    [
+      "intimacao_manifestacao_contestacao",
+      2486
+    ],
+    [
+      "intimacao_laudo_pericial",
+      2133
+    ],
+    [
+      "sentenca_revisao_beneficio",
+      1928
+    ],
+    [
+      "designacao_pericia_medica",
+      1918
+    ],
+    [
+      "certidao_conferencia_requisitorio",
+      1835
+    ],
+    [
+      "termo_audiencia_instrucao",
+      1801
+    ],
+    [
+      "expedicao_oficio_requisitorio",
+      1774
+    ],
+    [
+      "sentenca_beneficio_incapacidade",
+      1726
+    ],
+    [
+      "tutela_antecipada_indeferida",
+      1705
+    ],
+    [
+      "emenda_peticao_inicial",
+      1372
+    ],
+    [
+      "sentenca_pensao_morte",
+      1313
+    ],
+    [
+      "ciencia_transmissao_requisitorio",
+      956
+    ],
+    [
+      "sentenca_extincao_execucao",
+      801
+    ],
+    [
+      "intimacao_manifestacao_calculos",
+      800
+    ],
+    [
+      "tutela_antecipada_deferida",
+      796
+    ],
+    [
+      "certidao_prevencao_dependencia",
+      775
+    ],
+    [
+      "certidao_transito_julgado",
+      709
+    ],
+    [
+      "sentenca_bpc_loas",
+      649
+    ],
+    [
+      "inicio_cumprimento_sentenca",
+      620
+    ],
+    [
+      "acordao_agravo_interno",
+      613
+    ],
+    [
+      "certidao_decurso_prazo",
+      602
+    ],
+    [
+      "decisao_conversao_diligencia",
+      575
+    ],
+    [
+      "sentenca_homologacao_acordo",
+      564
+    ],
+    [
+      "tutela_postergada_pericia",
+      544
+    ],
+    [
+      "intimacao_manifestacao_documentos",
+      508
+    ],
+    [
+      "designacao_audiencia_instrucao",
+      484
+    ],
+    [
+      "decisao_impugnacao_cumprimento_sentenca",
+      429
+    ],
+    [
+      "intimacao_oficio_requisitorio",
+      417
+    ],
+    [
+      "expedicao_alvara_pagamento",
+      416
+    ],
+    [
+      "despacho_emenda_inicial",
+      365
+    ],
+    [
+      "sentenca_extincao_sem_merito",
+      356
+    ],
+    [
+      "decisao_embargos_declaracao",
+      353
+    ],
+    [
+      "sentenca_mandado_seguranca",
+      350
+    ],
+    [
+      "intimacao_manifestacao_acordo",
+      334
+    ],
+    [
+      "intimacao_manifestacao_calculo",
+      320
+    ],
+    [
+      "intimacao_manifestacao_impugnacao",
+      314
+    ],
+    [
+      "intimacao_manifestacao_prosseguimento",
+      290
+    ],
+    [
+      "intimacao_contrarrazoes_apelacao",
+      287
+    ],
+    [
+      "intimacao_embargos_declaracao",
+      272
+    ],
+    [
+      "sentenca_auxilio_acidente",
+      269
+    ],
+    [
+      "expedicao_oficio_transferencia",
+      262
+    ],
+    [
+      "template_invalido",
+      261
+    ],
+    [
+      "certidao_juntada_email",
+      250
+    ],
+    [
+      "intimacao_autodeclaracao_beneficio",
+      246
+    ],
+    [
+      "despacho_conclusao_sentenca",
+      241
+    ],
+    [
+      "expedicao_requisicao_pagamento",
+      240
+    ]
+  ]
+}

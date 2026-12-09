@@ -1,0 +1,79 @@
+{
+  "stj_iris": {
+    "original": {
+      "familia": "stj_iris",
+      "tipo": "original",
+      "do_lower_case": false,
+      "vocab_size_base": 29794,
+      "total_tokens": 29794,
+      "unicos_normalizados": 25884,
+      "colisoes_caixa_acento": 3910
+    },
+    "expandido": {
+      "familia": "stj_iris",
+      "tipo": "expandido",
+      "do_lower_case": false,
+      "vocab_size_base": 29794,
+      "total_tokens": 67212,
+      "unicos_normalizados": 40885,
+      "colisoes_caixa_acento": 26327,
+      "acrescentados_superficie": 37418,
+      "acrescentados_cuja_forma_ja_existia": 0,
+      "formas_novas": 15001,
+      "formas_so_na_original": 0
+    }
+  },
+  "bertimbau_large": {
+    "original": {
+      "familia": "bertimbau_large",
+      "tipo": "original",
+      "do_lower_case": false,
+      "vocab_size_base": 29794,
+      "total_tokens": 29794,
+      "unicos_normalizados": 25884,
+      "colisoes_caixa_acento": 3910
+    },
+    "expandido": {
+      "familia": "bertimbau_large",
+      "tipo": "expandido",
+      "do_lower_case": false,
+      "vocab_size_base": 29794,
+      "total_tokens": 67030,
+      "unicos_normalizados": 40885,
+      "colisoes_caixa_acento": 26145,
+      "acrescentados_superficie": 37236,
+      "acrescentados_cuja_forma_ja_existia": 0,
+      "formas_novas": 15001,
+      "formas_so_na_original": 0
+    }
+  },
+  "bertimbau": {
+    "original": {
+      "familia": "bertimbau",
+      "tipo": "original",
+      "do_lower_case": false,
+      "vocab_size_base": 29794,
+      "total_tokens": 29794,
+      "unicos_normalizados": 25884,
+      "colisoes_caixa_acento": 3910
+    },
+    "expandido": {
+      "familia": "bertimbau",
+      "tipo": "expandido",
+      "do_lower_case": false,
+      "vocab_size_base": 29794,
+      "total_tokens": 67030,
+      "unicos_normalizados": 40885,
+      "colisoes_caixa_acento": 26145,
+      "acrescentados_superficie": 37236,
+      "acrescentados_cuja_forma_ja_existia": 0,
+      "formas_novas": 15001,
+      "formas_so_na_original": 0
+    }
+  },
+  "comparacao": {
+    "formas_expandidas_bertimbau_igual_large": true,
+    "formas_so_no_stj_iris": 53,
+    "formas_so_no_bertimbau": 53
+  }
+}

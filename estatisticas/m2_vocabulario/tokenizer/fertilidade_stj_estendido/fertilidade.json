@@ -1,0 +1,14 @@
+{
+  "stjiris/bert-large-portuguese-cased-legal-mlm": {
+    "palavras": 7526781,
+    "tokens": 16698658,
+    "docs": 20000,
+    "tokens_por_palavra": 2.2186
+  },
+  "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/vocab_stjiris": {
+    "palavras": 7526781,
+    "tokens": 14609130,
+    "docs": 20000,
+    "tokens_por_palavra": 1.941
+  }
+}

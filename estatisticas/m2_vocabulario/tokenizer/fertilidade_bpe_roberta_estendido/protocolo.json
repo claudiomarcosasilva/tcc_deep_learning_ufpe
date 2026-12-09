@@ -1,0 +1,24 @@
+{
+  "id": "BC-12",
+  "nome": "Fertilidade do BPE da RoBERTa",
+  "grupo": "base_comum",
+  "modelo": "rdenadai/BR_BERTo",
+  "classe_tokenizer": "Roberta",
+  "chave_taxa": "tokens_por_palavra_bpe_roberta",
+  "chave_taxa_estendida": "tokens_por_palavra_bpe_roberta_estendido",
+  "chave_queda": "queda_relativa_bpe_roberta",
+  "hipotese": "O portão é a queda do BPE estendido contra este BPE, no held-out. A taxa já medida contra o BERTimbau não é essa queda.",
+  "textos": "/datasets/dados_experimentos/textos_limpos_total",
+  "limite": 1024000,
+  "tokenizer": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/bpe_roberta",
+  "ids_treino": null,
+  "referencia": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/fertilidade_bpe_roberta/fertilidade.json",
+  "estendido": true,
+  "fase": "resultado",
+  "metricas": {
+    "documentos": 1024000,
+    "palavras": 532716254,
+    "tokens_por_palavra_bpe_roberta_estendido": 2.3312
+  },
+  "documentos": 1024000
+}

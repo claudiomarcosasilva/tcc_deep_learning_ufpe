@@ -1,0 +1,1 @@
+{"categoria": "base_comum", "experimento": "dataset_creator", "ponto": "experimento_07", "id": "qwen_clm", "registrado_em": "2026-11-27T13:55:48Z", "fase": "protocolo", "metricas": {"total_janelas_treino": 502520, "total_janelas_validacao": 26332}, "nome": "buckets S5; lido de buckets_s5_clm_4k/receita_manifesto.json"}

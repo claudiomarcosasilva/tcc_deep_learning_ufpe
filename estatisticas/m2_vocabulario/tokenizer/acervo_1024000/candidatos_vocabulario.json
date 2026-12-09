@@ -1,0 +1,1077 @@
+{
+  "documentos": 1024000,
+  "palavras": 532716254,
+  "caracteres": 3571962290,
+  "caracteres_por_palavra": 6.705,
+  "candidatos_frequentes": [
+    {
+      "termo": "ESPECIAL",
+      "contagem": 2371976
+    },
+    {
+      "termo": "INSS",
+      "contagem": 2310447
+    },
+    {
+      "termo": "PROCESSO",
+      "contagem": 2099801
+    },
+    {
+      "termo": "BENEFICIO",
+      "contagem": 1517347
+    },
+    {
+      "termo": "NACIONAL",
+      "contagem": 1452705
+    },
+    {
+      "termo": "ADVOGADO",
+      "contagem": 1400488
+    },
+    {
+      "termo": "INSTITUTO",
+      "contagem": 1328983
+    },
+    {
+      "termo": "APOSENTADORIA",
+      "contagem": 1269364
+    },
+    {
+      "termo": "SOCIAL",
+      "contagem": 1259662
+    },
+    {
+      "termo": "DOCUMENTO",
+      "contagem": 1254763
+    },
+    {
+      "termo": "SEGURO",
+      "contagem": 1235675
+    },
+    {
+      "termo": "AUTOR",
+      "contagem": 1192275
+    },
+    {
+      "termo": "ELETRONICAMENTE",
+      "contagem": 1110386
+    },
+    {
+      "termo": "ASSINADO",
+      "contagem": 1087712
+    },
+    {
+      "termo": "ATIVIDADE",
+      "contagem": 1056959
+    },
+    {
+      "termo": "IMPRIMIR",
+      "contagem": 1027848
+    },
+    {
+      "termo": "CONSULTADOCUMENTO",
+      "contagem": 1024103
+    },
+    {
+      "termo": "LISTVIEW",
+      "contagem": 1024103
+    },
+    {
+      "termo": "SENTENCA",
+      "contagem": 986481
+    },
+    {
+      "termo": "TRABALHO",
+      "contagem": 918484
+    },
+    {
+      "termo": "SEGURADO",
+      "contagem": 898167
+    },
+    {
+      "termo": "CONTRIBUICAO",
+      "contagem": 859778
+    },
+    {
+      "termo": "JUDICIARIO",
+      "contagem": 823298
+    },
+    {
+      "termo": "CIVEL",
+      "contagem": 770105
+    },
+    {
+      "termo": "PODER",
+      "contagem": 764168
+    },
+    {
+      "termo": "CONCESSAO",
+      "contagem": 735742
+    },
+    {
+      "termo": "EXEQUENTE",
+      "contagem": 730819
+    },
+    {
+      "termo": "EXPOSICAO",
+      "contagem": 720062
+    },
+    {
+      "termo": "JULGAMENTO",
+      "contagem": 719553
+    },
+    {
+      "termo": "CONFORME",
+      "contagem": 708741
+    },
+    {
+      "termo": "JUIZADO",
+      "contagem": 678280
+    },
+    {
+      "termo": "FEDERAL",
+      "contagem": 677612
+    },
+    {
+      "termo": "TRIBUNAL",
+      "contagem": 661356
+    },
+    {
+      "termo": "PROCEDIMENTO",
+      "contagem": 638611
+    },
+    {
+      "termo": "INCAPACIDADE",
+      "contagem": 592921
+    },
+    {
+      "termo": "ESPECIAIS",
+      "contagem": 590993
+    },
+    {
+      "termo": "PREVIDENCIARIO",
+      "contagem": 588467
+    },
+    {
+      "termo": "CONDICOES",
+      "contagem": 559036
+    },
+    {
+      "termo": "PAGAMENTO",
+      "contagem": 545512
+    },
+    {
+      "termo": "CUMPRIMENTO",
+      "contagem": 539205
+    },
+    {
+      "termo": "SILVA",
+      "contagem": 472491
+    },
+    {
+      "termo": "JUDICIAL",
+      "contagem": 453952
+    },
+    {
+      "termo": "RESOLUCAO",
+      "contagem": 453282
+    },
+    {
+      "termo": "RECONHECIMENTO",
+      "contagem": 449215
+    },
+    {
+      "termo": "REGIAO",
+      "contagem": 429388
+    },
+    {
+      "termo": "ATIVIDADES",
+      "contagem": 429255
+    },
+    {
+      "termo": "ADMINISTRATIVO",
+      "contagem": 420759
+    },
+    {
+      "termo": "PERIODOS",
+      "contagem": 415424
+    },
+    {
+      "termo": "HONORARIOS",
+      "contagem": 414834
+    },
+    {
+      "termo": "GABINETE",
+      "contagem": 414664
+    },
+    {
+      "termo": "REQUISITOS",
+      "contagem": 406553
+    },
+    {
+      "termo": "PRESENTE",
+      "contagem": 404008
+    },
+    {
+      "termo": "DOCUMENTOS",
+      "contagem": 386644
+    },
+    {
+      "termo": "DECLARACAO",
+      "contagem": 380621
+    },
+    {
+      "termo": "SUPERIOR",
+      "contagem": 376707
+    },
+    {
+      "termo": "COMPROVACAO",
+      "contagem": 375678
+    },
+    {
+      "termo": "PREVIDENCIA",
+      "contagem": 367155
+    },
+    {
+      "termo": "PAULO",
+      "contagem": 329613
+    },
+    {
+      "termo": "REQUERIMENTO",
+      "contagem": 325212
+    },
+    {
+      "termo": "PREVIDENCIARIA",
+      "contagem": 321114
+    },
+    {
+      "termo": "QUALQUER",
+      "contagem": 319114
+    },
+    {
+      "termo": "BENEFICIOS",
+      "contagem": 313158
+    },
+    {
+      "termo": "EXECUTADO",
+      "contagem": 307163
+    },
+    {
+      "termo": "CALCULOS",
+      "contagem": 303977
+    },
+    {
+      "termo": "CONVERSAO",
+      "contagem": 302137
+    },
+    {
+      "termo": "AUSENCIA",
+      "contagem": 301285
+    },
+    {
+      "termo": "SANTOS",
+      "contagem": 298528
+    },
+    {
+      "termo": "DISPOSTO",
+      "contagem": 298052
+    },
+    {
+      "termo": "EMBARGOS",
+      "contagem": 295613
+    },
+    {
+      "termo": "ADVOGADOS",
+      "contagem": 293621
+    },
+    {
+      "termo": "PERICIAL",
+      "contagem": 292248
+    },
+    {
+      "termo": "PERMANENTE",
+      "contagem": 290883
+    },
+    {
+      "termo": "EXERCICIO",
+      "contagem": 288627
+    },
+    {
+      "termo": "COMUM",
+      "contagem": 284484
+    },
+    {
+      "termo": "BALCAO-VIRTUAL",
+      "contagem": 277950
+    },
+    {
+      "termo": "REGIONAL",
+      "contagem": 274947
+    },
+    {
+      "termo": "OLIVEIRA",
+      "contagem": 270858
+    },
+    {
+      "termo": "CARENCIA",
+      "contagem": 270629
+    },
+    {
+      "termo": "APELACAO",
+      "contagem": 269828
+    },
+    {
+      "termo": "PROFISSIONAL",
+      "contagem": 269009
+    },
+    {
+      "termo": "CONSTITUCIONAL",
+      "contagem": 265327
+    },
+    {
+      "termo": "APRESENTACAO",
+      "contagem": 260419
+    },
+    {
+      "termo": "ASSINATURA",
+      "contagem": 259314
+    },
+    {
+      "termo": "TRABALHADOR",
+      "contagem": 257526
+    },
+    {
+      "termo": "LEGISLACAO",
+      "contagem": 256255
+    },
+    {
+      "termo": "PUBLICA",
+      "contagem": 255133
+    },
+    {
+      "termo": "FAZENDA",
+      "contagem": 255010
+    },
+    {
+      "termo": "CERTIDAO",
+      "contagem": 254645
+    },
+    {
+      "termo": "CONTRA",
+      "contagem": 250119
+    },
+    {
+      "termo": "RECORRENTE",
+      "contagem": 246268
+    },
+    {
+      "termo": "POSSIVEL",
+      "contagem": 245875
+    },
+    {
+      "termo": "PROCESSUAL",
+      "contagem": 244720
+    },
+    {
+      "termo": "REALIZACAO",
+      "contagem": 244526
+    },
+    {
+      "termo": "ENTENDIMENTO",
+      "contagem": 242846
+    },
+    {
+      "termo": "PROVIMENTO",
+      "contagem": 242078
+    },
+    {
+      "termo": "CONSIDERANDO",
+      "contagem": 240621
+    },
+    {
+      "termo": "RECURSO",
+      "contagem": 239089
+    },
+    {
+      "termo": "ELETRONICA",
+      "contagem": 234696
+    },
+    {
+      "termo": "ESPECIALIDADE",
+      "contagem": 234162
+    },
+    {
+      "termo": "MEDIANTE",
+      "contagem": 230468
+    },
+    {
+      "termo": "ANTERIOR",
+      "contagem": 229737
+    },
+    {
+      "termo": "CERTIFICO",
+      "contagem": 227928
+    },
+    {
+      "termo": "INTIMEM-SE",
+      "contagem": 227922
+    },
+    {
+      "termo": "SEGUINTES",
+      "contagem": 225177
+    },
+    {
+      "termo": "JOSE",
+      "contagem": 225134
+    },
+    {
+      "termo": "MARIA",
+      "contagem": 222914
+    },
+    {
+      "termo": "JUIZADOS",
+      "contagem": 221255
+    },
+    {
+      "termo": "FEDERAIS",
+      "contagem": 218976
+    },
+    {
+      "termo": "PORTARIA",
+      "contagem": 218721
+    },
+    {
+      "termo": "INFORMACOES",
+      "contagem": 217683
+    },
+    {
+      "termo": "RECORRIDO",
+      "contagem": 216030
+    },
+    {
+      "termo": "RECURSAIS",
+      "contagem": 214520
+    },
+    {
+      "termo": "RELATORIO",
+      "contagem": 212839
+    },
+    {
+      "termo": "SEGURANCA",
+      "contagem": 211107
+    },
+    {
+      "termo": "HIPOTESE",
+      "contagem": 210042
+    },
+    {
+      "termo": "PORTANTO",
+      "contagem": 209023
+    },
+    {
+      "termo": "ENQUADRAMENTO",
+      "contagem": 207038
+    },
+    {
+      "termo": "CONTRIBUICOES",
+      "contagem": 205246
+    },
+    {
+      "termo": "CONSTITUICAO",
+      "contagem": 205175
+    },
+    {
+      "termo": "ORDINATORIO",
+      "contagem": 204304
+    },
+    {
+      "termo": "NATUREZA",
+      "contagem": 204201
+    },
+    {
+      "termo": "SUSTENTACAO",
+      "contagem": 202907
+    },
+    {
+      "termo": "JUDICIARIA",
+      "contagem": 202369
+    },
+    {
+      "termo": "MINISTRO",
+      "contagem": 199416
+    },
+    {
+      "termo": "NECESSARIO",
+      "contagem": 196804
+    },
+    {
+      "termo": "INTIME-SE",
+      "contagem": 193852
+    },
+    {
+      "termo": "RELATOR",
+      "contagem": 193706
+    },
+    {
+      "termo": "CONDENACAO",
+      "contagem": 192573
+    },
+    {
+      "termo": "MANIFESTACAO",
+      "contagem": 192403
+    },
+    {
+      "termo": "RECURSAL",
+      "contagem": 189965
+    },
+    {
+      "termo": "JURISPRUDENCIA",
+      "contagem": 188242
+    },
+    {
+      "termo": "RODRIGUES",
+      "contagem": 187937
+    },
+    {
+      "termo": "PROTECAO",
+      "contagem": 186325
+    },
+    {
+      "termo": "DEFICIENCIA",
+      "contagem": 185617
+    },
+    {
+      "termo": "PRESTACAO",
+      "contagem": 185509
+    },
+    {
+      "termo": "POSSIBILIDADE",
+      "contagem": 185381
+    },
+    {
+      "termo": "SEGUINTE",
+      "contagem": 183533
+    },
+    {
+      "termo": "INDIVIDUAL",
+      "contagem": 183160
+    },
+    {
+      "termo": "TRATA-SE",
+      "contagem": 182126
+    },
+    {
+      "termo": "REALIZADA",
+      "contagem": 180798
+    },
+    {
+      "termo": "PARAGRAFO",
+      "contagem": 180092
+    },
+    {
+      "termo": "EVENTUAL",
+      "contagem": 180000
+    },
+    {
+      "termo": "EXECUCAO",
+      "contagem": 179986
+    },
+    {
+      "termo": "NECESSIDADE",
+      "contagem": 179956
+    },
+    {
+      "termo": "APLICACAO",
+      "contagem": 179281
+    },
+    {
+      "termo": "DESPACHO",
+      "contagem": 177145
+    },
+    {
+      "termo": "SOUZA",
+      "contagem": 176764
+    },
+    {
+      "termo": "REQUISITORIO",
+      "contagem": 175316
+    },
+    {
+      "termo": "ADVOCATICIOS",
+      "contagem": 172825
+    },
+    {
+      "termo": "ELETRONICO",
+      "contagem": 172457
+    },
+    {
+      "termo": "AUTARQUIA",
+      "contagem": 165032
+    },
+    {
+      "termo": "UNIFORMIZACAO",
+      "contagem": 164438
+    },
+    {
+      "termo": "REQUISICAO",
+      "contagem": 164372
+    },
+    {
+      "termo": "PARTICIPANTES",
+      "contagem": 163870
+    },
+    {
+      "termo": "EXISTENCIA",
+      "contagem": 163176
+    },
+    {
+      "termo": "VIGENCIA",
+      "contagem": 161496
+    },
+    {
+      "termo": "TRANSITO",
+      "contagem": 161443
+    },
+    {
+      "termo": "ADMINISTRATIVA",
+      "contagem": 160523
+    },
+    {
+      "termo": "INTIMACAO",
+      "contagem": 160499
+    },
+    {
+      "termo": "HABITUAL",
+      "contagem": 159615
+    },
+    {
+      "termo": "INDICACAO",
+      "contagem": 159516
+    },
+    {
+      "termo": "PUBLICACAO",
+      "contagem": 158150
+    },
+    {
+      "termo": "QUALIDADE",
+      "contagem": 157049
+    },
+    {
+      "termo": "OUTROS",
+      "contagem": 156684
+    },
+    {
+      "termo": "PREVISTA",
+      "contagem": 156092
+    },
+    {
+      "termo": "APRESENTAR",
+      "contagem": 155601
+    },
+    {
+      "termo": "MATERIAL",
+      "contagem": 155519
+    },
+    {
+      "termo": "GRATUITA",
+      "contagem": 154131
+    },
+    {
+      "termo": "RECURSOS",
+      "contagem": 152352
+    },
+    {
+      "termo": "CONCLUSAO",
+      "contagem": 152281
+    },
+    {
+      "termo": "CONCLUSOS",
+      "contagem": 150481
+    },
+    {
+      "termo": "PRIMEIRA",
+      "contagem": 150342
+    },
+    {
+      "termo": "MINISTERIO",
+      "contagem": 148690
+    },
+    {
+      "termo": "MONETARIA",
+      "contagem": 147133
+    },
+    {
+      "termo": "PROFISSIOGRAFICO",
+      "contagem": 146576
+    },
+    {
+      "termo": "INTERESSE",
+      "contagem": 146183
+    },
+    {
+      "termo": "CORRECAO",
+      "contagem": 145199
+    },
+    {
+      "termo": "CTPS",
+      "contagem": 144173
+    },
+    {
+      "termo": "PREVISTO",
+      "contagem": 143438
+    },
+    {
+      "termo": "INOMINADO",
+      "contagem": 142214
+    },
+    {
+      "termo": "INCLUSIVE",
+      "contagem": 140522
+    },
+    {
+      "termo": "FORMULARIO",
+      "contagem": 140329
+    },
+    {
+      "termo": "AUXILIO-DOENCA",
+      "contagem": 140281
+    },
+    {
+      "termo": "TEMPO",
+      "contagem": 139872
+    },
+    {
+      "termo": "INTEGRIDADE",
+      "contagem": 139423
+    },
+    {
+      "termo": "EXPEDICAO",
+      "contagem": 139176
+    },
+    {
+      "termo": "PAULISTA",
+      "contagem": 139058
+    },
+    {
+      "termo": "PEREIRA",
+      "contagem": 138013
+    },
+    {
+      "termo": "CARLOS",
+      "contagem": 137590
+    },
+    {
+      "termo": "ANTONIO",
+      "contagem": 136204
+    },
+    {
+      "termo": "JUNIOR",
+      "contagem": 135814
+    },
+    {
+      "termo": "PRESCRICAO",
+      "contagem": 135327
+    },
+    {
+      "termo": "FUNDAMENTO",
+      "contagem": 135069
+    },
+    {
+      "termo": "APELADO",
+      "contagem": 134286
+    },
+    {
+      "termo": "REPRESENTANTE",
+      "contagem": 134067
+    },
+    {
+      "termo": "FERREIRA",
+      "contagem": 133752
+    },
+    {
+      "termo": "PRESENTES",
+      "contagem": 133303
+    },
+    {
+      "termo": "PARCELAS",
+      "contagem": 132754
+    },
+    {
+      "termo": "AMBIENTAIS",
+      "contagem": 131281
+    },
+    {
+      "termo": "RECOLHIMENTO",
+      "contagem": 129066
+    }
+  ],
+  "siglas": [
+    [
+      "DE",
+      2571945
+    ],
+    [
+      "INSS",
+      2314436
+    ],
+    [
+      "DO",
+      2074784
+    ],
+    [
+      "ID",
+      1488787
+    ],
+    [
+      "DA",
+      1282095
+    ],
+    [
+      "SOCIAL",
+      1260990
+    ],
+    [
+      "NACIONAL",
+      1251092
+    ],
+    [
+      "SEGURO",
+      1235836
+    ],
+    [
+      "AUTOR",
+      1192289
+    ],
+    [
+      "PDF",
+      1027456
+    ],
+    [
+      "ESPECIAL",
+      875496
+    ],
+    [
+      "SP",
+      783256
+    ],
+    [
+      "PODER",
+      764196
+    ],
+    [
+      "JUIZADO",
+      678274
+    ],
+    [
+      "FEDERAL",
+      677629
+    ],
+    [
+      "REU",
+      580922
+    ],
+    [
+      "ADVOGADO",
+      528365
+    ],
+    [
+      "CPC",
+      508152
+    ],
+    [
+      "II",
+      491112
+    ],
+    [
+      "JEF",
+      484423
+    ],
+    [
+      "SILVA",
+      472510
+    ],
+    [
+      "PPP",
+      425487
+    ],
+    [
+      "STJ",
+      398566
+    ],
+    [
+      "DOS",
+      379622
+    ],
+    [
+      "PAULO",
+      329787
+    ],
+    [
+      "CEP",
+      322948
+    ],
+    [
+      "SANTOS",
+      298551
+    ],
+    [
+      "COMUM",
+      284497
+    ],
+    [
+      "FAZENDA",
+      255013
+    ],
+    [
+      "OLIVEIRA",
+      251823
+    ],
+    [
+      "CONTRA",
+      250122
+    ],
+    [
+      "RECURSO",
+      239087
+    ],
+    [
+      "EC",
+      238274
+    ],
+    [
+      "DER",
+      229252
+    ],
+    [
+      "EPI",
+      229007
+    ],
+    [
+      "MARIA",
+      221764
+    ],
+    [
+      "JOSE",
+      211839
+    ],
+    [
+      "III",
+      211315
+    ],
+    [
+      "IV",
+      204315
+    ],
+    [
+      "RELATOR",
+      193709
+    ]
+  ],
+  "termos_de_controle": [
+    {
+      "termo": "EXEQUENTE",
+      "contagem": 730819
+    },
+    {
+      "termo": "EXECUTADO",
+      "contagem": 307163
+    },
+    {
+      "termo": "LITISCONSORTE",
+      "contagem": 12604
+    },
+    {
+      "termo": "IMPETRANTE",
+      "contagem": 125738
+    },
+    {
+      "termo": "IMPETRADO",
+      "contagem": 46010
+    },
+    {
+      "termo": "APELANTE",
+      "contagem": 124334
+    },
+    {
+      "termo": "APELADO",
+      "contagem": 134286
+    },
+    {
+      "termo": "RECORRENTE",
+      "contagem": 246268
+    },
+    {
+      "termo": "RECORRIDO",
+      "contagem": 216030
+    },
+    {
+      "termo": "AGRAVANTE",
+      "contagem": 12561
+    },
+    {
+      "termo": "AGRAVADO",
+      "contagem": 3316
+    },
+    {
+      "termo": "JUIZADO",
+      "contagem": 678280
+    },
+    {
+      "termo": "PREVIDENCIARIA",
+      "contagem": 321114
+    },
+    {
+      "termo": "PREVIDENCIARIO",
+      "contagem": 588467
+    },
+    {
+      "termo": "RPV",
+      "contagem": 0
+    },
+    {
+      "termo": "CEAB",
+      "contagem": 19249
+    },
+    {
+      "termo": "INSS",
+      "contagem": 2310447
+    },
+    {
+      "termo": "TRF",
+      "contagem": 0
+    },
+    {
+      "termo": "JEF",
+      "contagem": 0
+    },
+    {
+      "termo": "DESPACHO",
+      "contagem": 177145
+    },
+    {
+      "termo": "EMENTA",
+      "contagem": 14965
+    },
+    {
+      "termo": "ACORDAO",
+      "contagem": 54423
+    },
+    {
+      "termo": "ACORDAO",
+      "contagem": 54423
+    },
+    {
+      "termo": "ORDINATORIO",
+      "contagem": 204304
+    },
+    {
+      "termo": "ORDINATORIO",
+      "contagem": 204304
+    }
+  ],
+  "termos_de_controle_ausentes_na_amostra": [
+    "RPV",
+    "TRF",
+    "JEF"
+  ]
+}

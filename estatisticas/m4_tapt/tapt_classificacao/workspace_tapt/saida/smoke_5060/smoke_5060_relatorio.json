@@ -1,0 +1,41 @@
+{
+  "gerado_em": "2026-12-03T13:14:13Z",
+  "modelo": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/workspace_tapt_l40/modelo_base",
+  "dataset": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/workspace_tapt_l40/dataset",
+  "limite_janelas": 128,
+  "janelas_treino_totais": 47538,
+  "tokens_uteis_treino_epoca": 13958001,
+  "resultados": [
+    {
+      "perfil": "b8_a8_adamw",
+      "batch": 8,
+      "accum": 8,
+      "optim": "adamw_torch_fused",
+      "descricao": "RTX 5060 Ti 16 GB (rápido)",
+      "duracao_wall_s": 45.67,
+      "returncode": 0,
+      "oom": false,
+      "ok": true,
+      "status": "OK",
+      "gpu_nome": "NVIDIA GeForce RTX 5060 Ti",
+      "gpu_vram_total_gib": 15.478,
+      "pico_vram_gib": 7.372,
+      "margem_vram_gib": 8.106,
+      "pct_vram": 47.6,
+      "tokens_uteis_por_segundo": 2173.9,
+      "segundos_por_passo": 1.647,
+      "eta_1_epoca_min": 107.01,
+      "eta_2_epocas_min": 214.02,
+      "perplexidade_inicial": 2.468667512411741
+    }
+  ],
+  "recomendacao": {
+    "veredito": "USAR_L40",
+    "perfil_recomendado": "b8_a8_adamw",
+    "batch": 8,
+    "accum": 8,
+    "optim": "adamw_torch_fused",
+    "eta_2_epocas_min": 214.02,
+    "motivo": "Coube na 5060 (`b8_a8_adamw`), mas o ETA para 2 épocas ficou em 214.02 min (> 180 min). Recomenda-se subir o workspace para a L40 (~15–25 min)."
+  }
+}

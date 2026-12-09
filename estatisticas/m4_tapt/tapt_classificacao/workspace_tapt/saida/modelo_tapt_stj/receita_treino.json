@@ -1,0 +1,144 @@
+{
+  "fase": "tapt_classificacao_corpo",
+  "origem_pesos": "pesos_mlm_carregados",
+  "inicializacao_embeddings": {
+    "aplicada": false
+  },
+  "conferencia": {
+    "fase": "tapt_classificacao_corpo",
+    "dataset": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/workspace_tapt_l40/dataset",
+    "modelo": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/workspace_tapt_l40/modelo_base",
+    "janelas_treino": 47538,
+    "janelas_validacao": 2327,
+    "tokens_uteis_treino_epoca": 13958001,
+    "max_length_manifesto": 512,
+    "packing_manifesto": "doc_sentences",
+    "estrategia_doc_longo": "cabeca_cauda",
+    "max_position_embeddings": 512,
+    "vocab_tokenizador": 67212,
+    "vocab_config_modelo": 67212,
+    "checkpoint_tem_cabeca_mlm": true,
+    "vocab_estendido": false,
+    "optim": "adamw_torch_fused",
+    "epocas": 2,
+    "batch": 8,
+    "accum": 8,
+    "workers": 4,
+    "checkpoint_gradiente": true,
+    "mistura_apos_primeira_epoca": true,
+    "host_demiurgo": false,
+    "plano": {
+      "arquitetura": "large",
+      "hidden_size": 1024,
+      "n_gpus": 1,
+      "batch_efetivo": 64,
+      "passos_por_epoca": 743,
+      "total_steps": 1486,
+      "b_ref": 64,
+      "fator_batch": 1.0,
+      "learning_rate_referencia": 2.5e-05,
+      "learning_rate_calculado": 2.5e-05,
+      "teto_learning_rate": 4e-05,
+      "learning_rate_sugerido": 2.5e-05,
+      "learning_rate": 1e-05,
+      "lr_manual": 1e-05,
+      "teto_aplicado": false,
+      "mult_embeddings": 1.0,
+      "learning_rate_embeddings": 1e-05,
+      "n_tokens_novos": 0,
+      "vocab_estendido": false,
+      "warmup_steps": 148,
+      "lr_scheduler_type": "cosine",
+      "lr_minimo": 0.0,
+      "weight_decay": 0.01,
+      "sugestao_gpu_40gb": {
+        "gpus": 1,
+        "batch": 8,
+        "accum": 8,
+        "workers": 4,
+        "checkpoint_gradiente": true
+      },
+      "aviso_lote": "Lote efetivo 64, o referencial do BERT-large. Checkpoint de gradiente ligado cabe em até 40 GB.",
+      "amostra_learning_rate": [
+        {
+          "step": 0,
+          "learning_rate": 0.0
+        },
+        {
+          "step": 135,
+          "learning_rate": 9.1216e-06
+        },
+        {
+          "step": 148,
+          "learning_rate": 1e-05
+        },
+        {
+          "step": 270,
+          "learning_rate": 9.7963e-06
+        },
+        {
+          "step": 405,
+          "learning_rate": 9.117e-06
+        },
+        {
+          "step": 540,
+          "learning_rate": 8.0275e-06
+        },
+        {
+          "step": 675,
+          "learning_rate": 6.6363e-06
+        },
+        {
+          "step": 811,
+          "learning_rate": 5.0704e-06
+        },
+        {
+          "step": 946,
+          "learning_rate": 3.5086e-06
+        },
+        {
+          "step": 1081,
+          "learning_rate": 2.0954e-06
+        },
+        {
+          "step": 1216,
+          "learning_rate": 9.715e-07
+        },
+        {
+          "step": 1351,
+          "learning_rate": 2.491e-07
+        },
+        {
+          "step": 1486,
+          "learning_rate": 0.0
+        }
+      ]
+    }
+  },
+  "gpu_nome": "NVIDIA GeForce RTX 5060 Ti",
+  "gpu_vram_total_gib": 15.478,
+  "optim_usado": "adamw_torch_fused",
+  "mistura_apos_primeira_epoca": true,
+  "prob_mascara": 0.15,
+  "bf16": true,
+  "fp16": false,
+  "checkpoint_gradiente": true,
+  "save_steps": 250,
+  "sem_salvar_modelo": false,
+  "numpy": "2.5.2",
+  "concluido": true,
+  "duracao_treino_segundos": 5002.582,
+  "passos_executados": 1486,
+  "segundos_por_passo": 3.366,
+  "auc_loss": 8659.784691492718,
+  "auc_loss_por_passo": 5.875023535612427,
+  "queda_learning_rate": 9.998001670982024e-06,
+  "perplexidade_inicial": 2.183141463481907,
+  "perplexidade_validacao": 1.9735089409036306,
+  "tokens_uteis_por_segundo": 5587.213783569758,
+  "eta_estimado_minutos": {
+    "1_epoca": 41.64,
+    "2_epocas": 83.27
+  },
+  "pico_vram_gib": 9.274494171142578
+}

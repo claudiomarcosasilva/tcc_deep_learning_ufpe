@@ -1,0 +1,2 @@
+{"categoria": "base_comum", "experimento": "tokenizer", "ponto": "experimento_09", "id": "BC-14", "registrado_em": "2026-11-10T04:16:08Z", "fase": "protocolo", "metricas": {}, "nome": "Acréscimo ao BPE da RoBERTa"}
+{"categoria": "base_comum", "experimento": "tokenizer", "ponto": "experimento_09", "id": "BC-14", "registrado_em": "2026-11-10T04:16:46Z", "fase": "resultado", "metricas": {"novos": 200, "ja_eram_token": 0, "pulados_sem_ids": 0}, "nome": "Acréscimo ao BPE da RoBERTa"}

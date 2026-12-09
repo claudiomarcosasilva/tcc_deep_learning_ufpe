@@ -1,0 +1,24 @@
+# Dependencias para o modulo portavel de sumarizacao/destilacao (`/workspace/destilacao/`).
+#
+# Estrutura recomendada no servidor GPU (/workspace):
+#   /workspace/
+#     destilacao/      <- copie novos_experimentos/resumo/destilacao/
+#     dataset_cnj20/   <- copie resumo_experimentos/resumo/dataset_cnj20/
+#     modelos/         <- copie modelo_stj/ (e S5-nano baixado ou em cache HF)
+#     saidas/
+#
+# Instalacao basica:
+#   pip install -r /workspace/destilacao/requirements_destilacao.txt
+
+torch>=2.4.0
+transformers>=4.51.0
+peft>=0.14.0
+accelerate>=1.0.0
+numpy>=1.26.0
+safetensors>=0.4.3
+tokenizers>=0.21.0
+
+# Opcionais para metricas extras (--calcular-bertscore / --modelo-cosseno):
+# bert-score>=0.3.13
+# sentence-transformers>=3.0.0
+# flash-attn>=2.7.0

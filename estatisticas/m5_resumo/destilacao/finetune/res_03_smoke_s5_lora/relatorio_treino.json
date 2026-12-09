@@ -1,0 +1,96 @@
+{
+  "ponto": "RES-03",
+  "modo": "smoke",
+  "modelo": "maritaca-ai/S5-nano",
+  "classe_carregada": "causal",
+  "visao_params_cpu": 0,
+  "tie_word_embeddings_antes": true,
+  "n_alvos_lora": 248,
+  "n_train": 1000,
+  "n_val": 200,
+  "duracao_treino_s": 7200.79,
+  "melhor_adaptador": "/workspace/saidas/res_03_smoke_s5_lora/melhor_adaptador",
+  "melhor_validacao": {
+    "score": 0.7435499999999999,
+    "step": 32,
+    "metricas": {
+      "step": 32,
+      "epoch": 1.0,
+      "eval_loss": 0.2898,
+      "score_selecao": 0.7435,
+      "metricas_gen": {
+        "n_docs": 40,
+        "rouge1": 0.7398,
+        "rouge2": 0.5777,
+        "rougeL": 0.6495,
+        "cosseno_tfidf": 0.6,
+        "ancoragem_precisao_global": 0.975,
+        "ancoragem_precisao_com_nums": 0.963,
+        "taxa_alucinacao_numerica": 0.037,
+        "ancoragem_recall_ref": 0.842,
+        "n_docs_com_nums_pred": 27,
+        "n_docs_com_nums_ref": 27,
+        "dispositivo_acuracia": 0.8947,
+        "dispositivo_f1_macro": 0.8881,
+        "dispositivo_suporte": 19,
+        "compressao_media": 0.1701,
+        "len_chars_pred_media": 343.5,
+        "len_chars_ref_media": 351.2,
+        "palavras_pred_media": 52.0,
+        "palavras_ref_media": 53.3,
+        "taxa_paragrafo_unico": 1.0,
+        "taxa_vazamento_think": 0.0,
+        "taxa_markdown": 0.0,
+        "taxa_repeticao_trigram": 0.0,
+        "taxa_corte_abrupto": 0.05
+      },
+      "desempenho_gen": {
+        "docs_truncados_head_tail": 13,
+        "duracao_total_s": 67.776,
+        "tokens_gerados_total": 4189,
+        "tokens_por_s": 61.81,
+        "docs_por_s": 0.59,
+        "latencia": {
+          "n": 40,
+          "media_ms": 1693.91,
+          "p50_ms": 1791.14,
+          "p90_ms": 1820.84,
+          "p99_ms": 1820.84
+        },
+        "vram": {
+          "disponivel": 1.0,
+          "alocada_mb": 8892.21,
+          "pico_mb": 24278.95,
+          "reservada_mb": 37258.0
+        }
+      }
+    }
+  },
+  "vram_pico_treino": {
+    "disponivel": 1.0,
+    "alocada_mb": 8890.74,
+    "pico_mb": 24278.95,
+    "reservada_mb": 37258.0
+  },
+  "ambiente": {
+    "host": "pje-s5nano",
+    "plataforma": "Linux-6.8.0-134-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "gpu": {
+      "cuda": true,
+      "nome": "NVIDIA L40S",
+      "vram_total_mb": 45457.6,
+      "n_gpus": 1
+    },
+    "pacotes": {
+      "torch": "2.8.0+cu128",
+      "transformers": "5.26.0",
+      "peft": "0.22.0",
+      "accelerate": "1.16.0",
+      "numpy": "2.5.5",
+      "safetensors": "0.8.0"
+    },
+    "git_head": ""
+  },
+  "smoke_consistencia_batch1_vs_batch4": "4/4"
+}

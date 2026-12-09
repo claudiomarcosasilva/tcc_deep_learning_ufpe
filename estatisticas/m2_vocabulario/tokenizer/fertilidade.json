@@ -1,0 +1,26 @@
+{
+  "neuralmind/bert-base-portuguese-cased": {
+    "palavras": 7526781,
+    "tokens": 16698658,
+    "docs": 20000,
+    "tokens_por_palavra": 2.2186
+  },
+  "stjiris/bert-large-portuguese-cased-legal-mlm": {
+    "palavras": 7526781,
+    "tokens": 16698658,
+    "docs": 20000,
+    "tokens_por_palavra": 2.2186
+  },
+  "Qwen/Qwen2.5-1.5B-Instruct": {
+    "palavras": 7526781,
+    "tokens": 18951048,
+    "docs": 20000,
+    "tokens_por_palavra": 2.5178
+  },
+  "rdenadai/BR_BERTo": {
+    "palavras": 7526781,
+    "tokens": 21714053,
+    "docs": 20000,
+    "tokens_por_palavra": 2.8849
+  }
+}

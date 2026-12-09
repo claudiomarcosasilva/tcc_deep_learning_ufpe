@@ -1,0 +1,9 @@
+torch>=2.2.0
+transformers>=4.40.0
+numpy>=1.24.0
+safetensors>=0.4.0
+tokenizers>=0.15.0
+peft>=0.14.0
+accelerate>=1.0.0
+rouge-score>=0.1.2
+bitsandbytes>=0.43.0

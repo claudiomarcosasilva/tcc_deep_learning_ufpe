@@ -1,0 +1,205 @@
+{
+  "experiment_metadata": {
+    "experiment_id": "dapt_bert_modelo_stj",
+    "experiment_group": "base_comum",
+    "timestamp_start": "2026-11-25T21:39:05.544600+00:00",
+    "timestamp_end": "2026-11-26T17:52:30+00:00",
+    "total_wall_time_seconds": 72804.4554,
+    "random_seed": 42,
+    "deterministic_cudnn": false,
+    "git_commit_hash": "8ad64e8f2cccbd8023d55b733ebeecf04b8ca409",
+    "notes": "Leitura no Demiurgo, sem treino e sem carregar os pesos. O treino foi em outra GPU: receita.host_demiurgo é false e training_args.output_dir é /dapt_bert/checkpoints_stj/equilibrada. O perfil de hardware descreve a máquina que leu o arquivo, não a GPU do treino. O treino usou bf16=True. O pico de VRAM alocado veio de relatorio_treino.json, campo pico_vram_bytes (21232253952); o pico reservado não está no arquivo e fica null. total_flos do trainer_state é 2.6239023427031286e+18; TFLOPs e kWh não foram medidos e ficam null. callback_trainer não lê trainer_state; cada ponto repete a regra dele: a loss de treino é a última janela logada antes da eval e a taxa é a última learning_rate logada. A eval do trainer_state está no passo 21995 (eval_loss 0.557924747467041, janela de treino 1.2499903869628906 no passo 21950). A eval final não está no trainer_state: veio de relatorio_treino.json, eval_loss 0.5133236646652222 e perplexidade 1.6708352726717852 no passo 43990. A janela de treino desse ponto é 1.139144515991211 no passo 43950, com learning_rate 5.610638158237702e-11 logada no passo 43950. A média train_loss do Trainer no passo 43990 é 1.4990832245330914 e não substitui a janela. corpus_size_docs e os documents de treino e validação são as janelas da receita (1407677 e 75184), não peças de origem. Não há split de teste. Tokens, entidades, MD5 e fertilidade ficam null: o acervo não foi lido. Stride não está no arquivo. Não houve ajuste fino de NER, F1 de span, latência nem acurácia de token. A contagem de parâmetros é o cabeçalho safetensors, sem carregar os pesos; trainable iguala o total porque a receita não liga LoRA nem congela camada. O fim do relógio é o mtime de relatorio_treino.json e a duração é o train_runtime 72804.4554; não é o relógio da GPU de treino. full_determinism no training_args é False."
+  },
+  "hardware_and_environment_profile": {
+    "hostname": "Demiurgo-dev",
+    "os": "Linux-7.0.0-44-generic-x86_64-desconhecido-with-glibc2.43",
+    "python_version": "3.14.4",
+    "frameworks": {
+      "pytorch": "ausente",
+      "transformers": "ausente",
+      "cuda": "ausente",
+      "cudnn": "ausente"
+    },
+    "cpu": {
+      "model": "11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz",
+      "physical_cores": 8,
+      "logical_threads": 16
+    },
+    "ram": {
+      "total_gb": 61.27779769897461,
+      "speed_mts": null
+    },
+    "gpu": {
+      "device_name": "cpu",
+      "vram_total_mb": 0.0,
+      "compute_capability": "indisponivel",
+      "gpu_count": 0,
+      "precision_mode": "fp32",
+      "attention_backend": "eager"
+    }
+  },
+  "dataset_and_preprocessing_profile": {
+    "dataset_name": "dapt_bert_stj_buckets",
+    "dataset_version_hash": null,
+    "tagging_scheme": "COMPLETION_ONLY",
+    "tokenizer": {
+      "name_or_path": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dapt_bert/modelo_stj",
+      "vocab_size": 67212,
+      "max_seq_length": 512,
+      "sliding_window_stride": null,
+      "subword_fertility_avg": null
+    },
+    "treatment_strategy": {
+      "sampling_method": "mistura_apos_primeira_epoca",
+      "bucketing": "buckets",
+      "deduplication": "deduplicado"
+    },
+    "splits": {
+      "train": {
+        "documents": 1407677,
+        "tokens": null,
+        "entities": null
+      },
+      "validation": {
+        "documents": 75184,
+        "tokens": null,
+        "entities": null
+      },
+      "test": {
+        "documents": null,
+        "tokens": null,
+        "entities": null
+      }
+    }
+  },
+  "training_pipeline_config": {
+    "stage_1_cpt": {
+      "enabled": true,
+      "base_model": "STJ IRIS large vocabulario estendido 67212",
+      "objective": "MLM",
+      "mask_probability": 0.15,
+      "corpus_size_docs": 1407677,
+      "epochs": 2.0,
+      "effective_batch_size": 64,
+      "learning_rate": 2.5e-05,
+      "lr_scheduler": "cosine",
+      "warmup_steps": 1000,
+      "weight_decay": 0.01
+    },
+    "stage_2_finetuning": {
+      "task": "token_classification_ner",
+      "head_architecture": "Linear",
+      "peft_config": {
+        "enabled": false,
+        "method": null,
+        "r": null,
+        "alpha": null,
+        "target_modules": []
+      },
+      "frozen_layers": null,
+      "epochs": null,
+      "per_device_batch_size": null,
+      "gradient_accumulation_steps": null,
+      "learning_rate_encoder": null,
+      "learning_rate_head": null,
+      "loss_function": null,
+      "early_stopping_patience": null,
+      "best_checkpoint_step": null,
+      "best_checkpoint_epoch": null
+    }
+  },
+  "computational_profiling": {
+    "training_efficiency": {
+      "peak_vram_allocated_mb": 20248.6552734375,
+      "peak_vram_reserved_mb": null,
+      "avg_tokens_per_second": 18747.538198169434,
+      "avg_samples_per_second": null,
+      "total_tflops_estimated": null,
+      "energy_consumption_kwh_est": null
+    },
+    "inference_benchmark_test_set": {
+      "batch_size_eval": 1,
+      "latency_p50_ms": null,
+      "latency_p95_ms": null,
+      "latency_p99_ms": null,
+      "throughput_docs_per_sec": null,
+      "model_disk_size_mb": 1422.0944519042969,
+      "total_parameters": 372781708,
+      "trainable_parameters": 372781708
+    }
+  },
+  "training_dynamics_history": [
+    {
+      "epoch": 1.0,
+      "step": 21995,
+      "train_loss": 1.2499903869628906,
+      "val_loss": 0.557924747467041,
+      "cpt_perplexity": 1.7470431799361394,
+      "val_macro_f1": null,
+      "val_micro_f1": null,
+      "learning_rate": 1.2998620170057118e-05
+    },
+    {
+      "epoch": 2.0,
+      "step": 43990,
+      "train_loss": 1.139144515991211,
+      "val_loss": 0.5133236646652222,
+      "cpt_perplexity": 1.6708352726717852,
+      "val_macro_f1": null,
+      "val_micro_f1": null,
+      "learning_rate": 5.610638158237702e-11
+    }
+  ],
+  "evaluation_metrics_test_set": {
+    "cpt_intrinsic_metrics": {
+      "mlm_or_clm_eval_loss": 0.5133236646652222,
+      "perplexity": 1.6708352726717852,
+      "token_top1_accuracy": null
+    },
+    "global_sequence_metrics_strict_seqeval": {
+      "micro_precision": null,
+      "micro_recall": null,
+      "micro_f1": null,
+      "macro_precision": null,
+      "macro_recall": null,
+      "macro_f1": null,
+      "weighted_f1": null
+    },
+    "global_sequence_metrics_relaxed_partial": {
+      "partial_match_f1": null,
+      "type_match_ignoring_boundaries_f1": null
+    },
+    "calibration_and_ranking": {
+      "roc_auc_macro_ovr": null,
+      "pr_auc_macro": null,
+      "expected_calibration_error_ece": null,
+      "brier_score": null
+    },
+    "per_class_metrics": {},
+    "confusion_matrix": {
+      "labels": [],
+      "normalized_by_true_row": [],
+      "raw_counts": []
+    },
+    "curve_coordinates_downsampled": {
+      "interpolation_points": 100,
+      "roc_curve_macro": {
+        "fpr": [],
+        "tpr": []
+      },
+      "pr_curve_macro": {
+        "recall": [],
+        "precision": []
+      }
+    },
+    "error_analysis_diagnostics": {
+      "invalid_bioes_transitions_count": null,
+      "oov_unk_token_rate_test": null,
+      "errors_by_sequence_length_bucket": {
+        "0_128_tokens_f1": null,
+        "129_256_tokens_f1": null,
+        "257_512_tokens_f1": null
+      }
+    }
+  }
+}

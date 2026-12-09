@@ -1,0 +1,9 @@
+{
+  "id": "BC-02",
+  "nome": "Candidatos de vocabulário",
+  "grupo": "base_comum",
+  "hipotese": "O ganho de vocabulário está em papéis repetidos (EXEQUENTE, JUIZADO, LITISCONSORTE), não num token único por CNJ.",
+  "origem": "/datasets/dados_experimentos/textos_limpos_total",
+  "limite": 20000,
+  "min_contagem": 2
+}

@@ -1,0 +1,13 @@
+{
+  "id": "BC-11",
+  "modelo": "Qwen/Qwen2.5-1.5B-Instruct",
+  "tokenizer": "Qwen/Qwen2.5-1.5B-Instruct",
+  "estendido": false,
+  "held_out": false,
+  "documentos": 1024000,
+  "excluidos": 0,
+  "palavras": 532716254,
+  "tokens": 1275176184,
+  "tokens_por_palavra": 2.3937,
+  "ids_treino": null
+}

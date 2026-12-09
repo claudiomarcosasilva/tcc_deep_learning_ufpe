@@ -1,0 +1,11 @@
+{
+  "id": "BC-16",
+  "nome": "profiling do corpus antes do DAPT",
+  "metricas": {
+    "arquivos_perfilados": 456233,
+    "tipos_perfilados": 139
+  },
+  "alfa": 0.6,
+  "beta": 0.8,
+  "gama": 0.4
+}

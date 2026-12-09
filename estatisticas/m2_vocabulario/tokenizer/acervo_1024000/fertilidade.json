@@ -1,0 +1,14 @@
+{
+  "neuralmind/bert-base-portuguese-cased": {
+    "palavras": 532716254,
+    "tokens": 1095438141,
+    "docs": 1024000,
+    "tokens_por_palavra": 2.0563
+  },
+  "stjiris/bert-large-portuguese-cased-legal-mlm": {
+    "palavras": 532716254,
+    "tokens": 1095438141,
+    "docs": 1024000,
+    "tokens_por_palavra": 2.0563
+  }
+}

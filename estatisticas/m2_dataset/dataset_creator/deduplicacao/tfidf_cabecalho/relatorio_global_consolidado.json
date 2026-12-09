@@ -1,0 +1,1346 @@
+{
+  "secao": "cabecalho",
+  "corpus_analisado": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpus_dapt/corpus_1042000/profiling_corpus.jsonl",
+  "origem_jsons": "/datasets/dados_experimentos/segmentados/json",
+  "regras_extras_arquivo": null,
+  "total_regras_template_masking": 37,
+  "limiar_similaridade": 0.8,
+  "tamanho_bloco": 2000,
+  "min_chars": 20,
+  "limit": 0,
+  "total_documentos_mapeados": 1041566,
+  "total_documentos_faltantes": 0,
+  "total_documentos_validos": 1028669,
+  "total_classes_processadas": 147,
+  "metricas_globais": {
+    "total_templates_unicos_corpus": 75441,
+    "total_redundancias_eliminaveis": 953228,
+    "taxa_compressao_global": "92.67%",
+    "tempo_total_minutos": 26.9
+  },
+  "detalhe_por_classe": {
+    "_atoordinatorio": {
+      "total_arquivos_lidos": 274619,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 274530,
+      "total_templates_unicos": 14657,
+      "arquivos_redundantes_eliminaveis": 259873,
+      "taxa_redundancia": "94.66%",
+      "tempo_segundos": 521.42
+    },
+    "_despacho": {
+      "total_arquivos_lidos": 175515,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 175294,
+      "total_templates_unicos": 10829,
+      "arquivos_redundantes_eliminaveis": 164465,
+      "taxa_redundancia": "93.82%",
+      "tempo_segundos": 260.3
+    },
+    "_certidao": {
+      "total_arquivos_lidos": 146484,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 144655,
+      "total_templates_unicos": 13804,
+      "arquivos_redundantes_eliminaveis": 130851,
+      "taxa_redundancia": "90.46%",
+      "tempo_segundos": 245.8
+    },
+    "_decisao": {
+      "total_arquivos_lidos": 132438,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 132390,
+      "total_templates_unicos": 10644,
+      "arquivos_redundantes_eliminaveis": 121746,
+      "taxa_redundancia": "91.96%",
+      "tempo_segundos": 188.27
+    },
+    "_sentenca": {
+      "total_arquivos_lidos": 96424,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 96414,
+      "total_templates_unicos": 7473,
+      "arquivos_redundantes_eliminaveis": 88941,
+      "taxa_redundancia": "92.25%",
+      "tempo_segundos": 114.5
+    },
+    "_despachodeinspecao": {
+      "total_arquivos_lidos": 49685,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 49679,
+      "total_templates_unicos": 4149,
+      "arquivos_redundantes_eliminaveis": 45530,
+      "taxa_redundancia": "91.65%",
+      "tempo_segundos": 29.23
+    },
+    "_certidaotransitoemjulgado": {
+      "total_arquivos_lidos": 43338,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 43283,
+      "total_templates_unicos": 4122,
+      "arquivos_redundantes_eliminaveis": 39161,
+      "taxa_redundancia": "90.48%",
+      "tempo_segundos": 28.31
+    },
+    "_intimacaodepauta": {
+      "total_arquivos_lidos": 38835,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 28319,
+      "total_templates_unicos": 499,
+      "arquivos_redundantes_eliminaveis": 27820,
+      "taxa_redundancia": "98.24%",
+      "tempo_segundos": 13.65
+    },
+    "_acordao": {
+      "total_arquivos_lidos": 38570,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 38570,
+      "total_templates_unicos": 2350,
+      "arquivos_redundantes_eliminaveis": 36220,
+      "taxa_redundancia": "93.91%",
+      "tempo_segundos": 29.12
+    },
+    "_termodeaudiencia": {
+      "total_arquivos_lidos": 7933,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 7861,
+      "total_templates_unicos": 1672,
+      "arquivos_redundantes_eliminaveis": 6189,
+      "taxa_redundancia": "78.73%",
+      "tempo_segundos": 4.18
+    },
+    "_despachodeprevencao": {
+      "total_arquivos_lidos": 6939,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 6936,
+      "total_templates_unicos": 531,
+      "arquivos_redundantes_eliminaveis": 6405,
+      "taxa_redundancia": "92.34%",
+      "tempo_segundos": 2.79
+    },
+    "_informacaodeirregularidade": {
+      "total_arquivos_lidos": 5614,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 5614,
+      "total_templates_unicos": 347,
+      "arquivos_redundantes_eliminaveis": 5267,
+      "taxa_redundancia": "93.82%",
+      "tempo_segundos": 2.41
+    },
+    "_sentencatipoa": {
+      "total_arquivos_lidos": 4874,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 4874,
+      "total_templates_unicos": 681,
+      "arquivos_redundantes_eliminaveis": 4193,
+      "taxa_redundancia": "86.03%",
+      "tempo_segundos": 2.52
+    },
+    "_certidaodemovimentacaoprocessualsobrestamento": {
+      "total_arquivos_lidos": 4581,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 4573,
+      "total_templates_unicos": 659,
+      "arquivos_redundantes_eliminaveis": 3914,
+      "taxa_redundancia": "85.59%",
+      "tempo_segundos": 2.07
+    },
+    "_sentencatipob": {
+      "total_arquivos_lidos": 3808,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 3808,
+      "total_templates_unicos": 584,
+      "arquivos_redundantes_eliminaveis": 3224,
+      "taxa_redundancia": "84.66%",
+      "tempo_segundos": 2.01
+    },
+    "_decisaomonocraticaterminativacomresolucaodemerito": {
+      "total_arquivos_lidos": 2123,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 2123,
+      "total_templates_unicos": 443,
+      "arquivos_redundantes_eliminaveis": 1680,
+      "taxa_redundancia": "79.13%",
+      "tempo_segundos": 1.43
+    },
+    "_sentencatipoc": {
+      "total_arquivos_lidos": 1781,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1781,
+      "total_templates_unicos": 290,
+      "arquivos_redundantes_eliminaveis": 1491,
+      "taxa_redundancia": "83.72%",
+      "tempo_segundos": 1.05
+    },
+    "_certidaodelevantamentodesobrestamento": {
+      "total_arquivos_lidos": 1439,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1414,
+      "total_templates_unicos": 171,
+      "arquivos_redundantes_eliminaveis": 1243,
+      "taxa_redundancia": "87.91%",
+      "tempo_segundos": 0.7
+    },
+    "_sentencaextintiva": {
+      "total_arquivos_lidos": 1366,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1366,
+      "total_templates_unicos": 109,
+      "arquivos_redundantes_eliminaveis": 1257,
+      "taxa_redundancia": "92.02%",
+      "tempo_segundos": 0.79
+    },
+    "_admissibilidadedopedidodeuniformizacao": {
+      "total_arquivos_lidos": 1196,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1196,
+      "total_templates_unicos": 130,
+      "arquivos_redundantes_eliminaveis": 1066,
+      "taxa_redundancia": "89.13%",
+      "tempo_segundos": 0.73
+    },
+    "_certidaodecorreicao": {
+      "total_arquivos_lidos": 883,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 883,
+      "total_templates_unicos": 191,
+      "arquivos_redundantes_eliminaveis": 692,
+      "taxa_redundancia": "78.37%",
+      "tempo_segundos": 0.44
+    },
+    "_sentencatipom": {
+      "total_arquivos_lidos": 737,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 737,
+      "total_templates_unicos": 181,
+      "arquivos_redundantes_eliminaveis": 556,
+      "taxa_redundancia": "75.44%",
+      "tempo_segundos": 0.56
+    },
+    "_certidaodeinspecao": {
+      "total_arquivos_lidos": 562,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 562,
+      "total_templates_unicos": 177,
+      "arquivos_redundantes_eliminaveis": 385,
+      "taxa_redundancia": "68.51%",
+      "tempo_segundos": 0.12
+    },
+    "_certidaodeintimacaoporaplicativowhatsapp": {
+      "total_arquivos_lidos": 292,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 292,
+      "total_templates_unicos": 71,
+      "arquivos_redundantes_eliminaveis": 221,
+      "taxa_redundancia": "75.68%",
+      "tempo_segundos": 0.06
+    },
+    "_decisaoextintivaemrecursoinominado": {
+      "total_arquivos_lidos": 235,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 235,
+      "total_templates_unicos": 60,
+      "arquivos_redundantes_eliminaveis": 175,
+      "taxa_redundancia": "74.47%",
+      "tempo_segundos": 0.08
+    },
+    "_certidaodetransmissaodeoficiorequisitorio": {
+      "total_arquivos_lidos": 221,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 221,
+      "total_templates_unicos": 84,
+      "arquivos_redundantes_eliminaveis": 137,
+      "taxa_redundancia": "61.99%",
+      "tempo_segundos": 0.05
+    },
+    "_decisaomonocraticaterminativasemresolucaodemerito": {
+      "total_arquivos_lidos": 171,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 171,
+      "total_templates_unicos": 76,
+      "arquivos_redundantes_eliminaveis": 95,
+      "taxa_redundancia": "55.56%",
+      "tempo_segundos": 0.05
+    },
+    "_decisaoterminativa": {
+      "total_arquivos_lidos": 162,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 162,
+      "total_templates_unicos": 95,
+      "arquivos_redundantes_eliminaveis": 67,
+      "taxa_redundancia": "41.36%",
+      "tempo_segundos": 0.04
+    },
+    "_decisaoextintiva": {
+      "total_arquivos_lidos": 137,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 137,
+      "total_templates_unicos": 28,
+      "arquivos_redundantes_eliminaveis": 109,
+      "taxa_redundancia": "79.56%",
+      "tempo_segundos": 0.04
+    },
+    "_sentencaextincaofiscal": {
+      "total_arquivos_lidos": 90,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 90,
+      "total_templates_unicos": 11,
+      "arquivos_redundantes_eliminaveis": 79,
+      "taxa_redundancia": "87.78%",
+      "tempo_segundos": 0.02
+    },
+    "_juizodeadmissibilidadederecursoextraordinario": {
+      "total_arquivos_lidos": 83,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 83,
+      "total_templates_unicos": 48,
+      "arquivos_redundantes_eliminaveis": 35,
+      "taxa_redundancia": "42.17%",
+      "tempo_segundos": 0.03
+    },
+    "__sem_cat": {
+      "total_arquivos_lidos": 70,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 70,
+      "total_templates_unicos": 36,
+      "arquivos_redundantes_eliminaveis": 34,
+      "taxa_redundancia": "48.57%",
+      "tempo_segundos": 0.02
+    },
+    "_certidaoderetificacaodemovimentacaoprocessual": {
+      "total_arquivos_lidos": 56,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 56,
+      "total_templates_unicos": 38,
+      "arquivos_redundantes_eliminaveis": 18,
+      "taxa_redundancia": "32.14%",
+      "tempo_segundos": 0.02
+    },
+    "_certidaodeintimacao": {
+      "total_arquivos_lidos": 28,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 19,
+      "total_templates_unicos": 9,
+      "arquivos_redundantes_eliminaveis": 10,
+      "taxa_redundancia": "52.63%",
+      "tempo_segundos": 0.01
+    },
+    "_execucaoinvertida": {
+      "total_arquivos_lidos": 20,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 20,
+      "total_templates_unicos": 5,
+      "arquivos_redundantes_eliminaveis": 15,
+      "taxa_redundancia": "75.00%",
+      "tempo_segundos": 0.0
+    },
+    "_retificacao": {
+      "total_arquivos_lidos": 18,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 18,
+      "total_templates_unicos": 8,
+      "arquivos_redundantes_eliminaveis": 10,
+      "taxa_redundancia": "55.56%",
+      "tempo_segundos": 0.01
+    },
+    "_art535cpc": {
+      "total_arquivos_lidos": 13,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 13,
+      "total_templates_unicos": 7,
+      "arquivos_redundantes_eliminaveis": 6,
+      "taxa_redundancia": "46.15%",
+      "tempo_segundos": 0.0
+    },
+    "_juizodeadmissibilidadederecursoespecial": {
+      "total_arquivos_lidos": 13,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 13,
+      "total_templates_unicos": 12,
+      "arquivos_redundantes_eliminaveis": 1,
+      "taxa_redundancia": "7.69%",
+      "tempo_segundos": 0.01
+    },
+    "_inss": {
+      "total_arquivos_lidos": 11,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 11,
+      "total_templates_unicos": 4,
+      "arquivos_redundantes_eliminaveis": 7,
+      "taxa_redundancia": "63.64%",
+      "tempo_segundos": 0.0
+    },
+    "_certidaodedecursodeprazo": {
+      "total_arquivos_lidos": 9,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 9,
+      "total_templates_unicos": 6,
+      "arquivos_redundantes_eliminaveis": 3,
+      "taxa_redundancia": "33.33%",
+      "tempo_segundos": 0.0
+    },
+    "_contrarrazoes": {
+      "total_arquivos_lidos": 9,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 9,
+      "total_templates_unicos": 4,
+      "arquivos_redundantes_eliminaveis": 5,
+      "taxa_redundancia": "55.56%",
+      "tempo_segundos": 0.0
+    },
+    "_despachodemeroexpediente": {
+      "total_arquivos_lidos": 9,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 9,
+      "total_templates_unicos": 6,
+      "arquivos_redundantes_eliminaveis": 3,
+      "taxa_redundancia": "33.33%",
+      "tempo_segundos": 0.0
+    },
+    "_termodepenhora": {
+      "total_arquivos_lidos": 9,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 9,
+      "total_templates_unicos": 9,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_certidaodeautoinspecao": {
+      "total_arquivos_lidos": 8,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 8,
+      "total_templates_unicos": 5,
+      "arquivos_redundantes_eliminaveis": 3,
+      "taxa_redundancia": "37.50%",
+      "tempo_segundos": 0.0
+    },
+    "_ativaemproposta": {
+      "total_arquivos_lidos": 7,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 7,
+      "total_templates_unicos": 2,
+      "arquivos_redundantes_eliminaveis": 5,
+      "taxa_redundancia": "71.43%",
+      "tempo_segundos": 0.0
+    },
+    "_autor": {
+      "total_arquivos_lidos": 6,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 6,
+      "total_templates_unicos": 4,
+      "arquivos_redundantes_eliminaveis": 2,
+      "taxa_redundancia": "33.33%",
+      "tempo_segundos": 0.0
+    },
+    "_certidaodebaixaemdiligenciaconciliacao": {
+      "total_arquivos_lidos": 5,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 5,
+      "total_templates_unicos": 2,
+      "arquivos_redundantes_eliminaveis": 3,
+      "taxa_redundancia": "60.00%",
+      "tempo_segundos": 0.0
+    },
+    "_certidaodetraslado": {
+      "total_arquivos_lidos": 5,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 5,
+      "total_templates_unicos": 5,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_decisaodeadmissibilidadedorecurso": {
+      "total_arquivos_lidos": 5,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 5,
+      "total_templates_unicos": 3,
+      "arquivos_redundantes_eliminaveis": 2,
+      "taxa_redundancia": "40.00%",
+      "tempo_segundos": 0.0
+    },
+    "_interlocutoria": {
+      "total_arquivos_lidos": 5,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 5,
+      "total_templates_unicos": 5,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_valoreslevantados": {
+      "total_arquivos_lidos": 5,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 5,
+      "total_templates_unicos": 2,
+      "arquivos_redundantes_eliminaveis": 3,
+      "taxa_redundancia": "60.00%",
+      "tempo_segundos": 0.0
+    },
+    "_ajg": {
+      "total_arquivos_lidos": 4,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 4,
+      "total_templates_unicos": 3,
+      "arquivos_redundantes_eliminaveis": 1,
+      "taxa_redundancia": "25.00%",
+      "tempo_segundos": 0.0
+    },
+    "_intimarinss": {
+      "total_arquivos_lidos": 4,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 4,
+      "total_templates_unicos": 4,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_requisitoriodepositado": {
+      "total_arquivos_lidos": 4,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 4,
+      "total_templates_unicos": 3,
+      "arquivos_redundantes_eliminaveis": 1,
+      "taxa_redundancia": "25.00%",
+      "tempo_segundos": 0.0
+    },
+    "_rpv": {
+      "total_arquivos_lidos": 4,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 4,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 3,
+      "taxa_redundancia": "75.00%",
+      "tempo_segundos": 0.0
+    },
+    "_202": {
+      "total_arquivos_lidos": 3,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 3,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 2,
+      "taxa_redundancia": "66.67%",
+      "tempo_segundos": 0.0
+    },
+    "_datapericia": {
+      "total_arquivos_lidos": 3,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 3,
+      "total_templates_unicos": 2,
+      "arquivos_redundantes_eliminaveis": 1,
+      "taxa_redundancia": "33.33%",
+      "tempo_segundos": 0.0
+    },
+    "_laudopericial": {
+      "total_arquivos_lidos": 3,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 3,
+      "total_templates_unicos": 3,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_email": {
+      "total_arquivos_lidos": 2,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 2,
+      "total_templates_unicos": 2,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_encaminhamentoceabdj": {
+      "total_arquivos_lidos": 2,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 2,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 1,
+      "taxa_redundancia": "50.00%",
+      "tempo_segundos": 0.0
+    },
+    "_idoso": {
+      "total_arquivos_lidos": 2,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 2,
+      "total_templates_unicos": 2,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_prc": {
+      "total_arquivos_lidos": 2,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 2,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 1,
+      "taxa_redundancia": "50.00%",
+      "tempo_segundos": 0.0
+    },
+    "_sisbajud": {
+      "total_arquivos_lidos": 2,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 2,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 1,
+      "taxa_redundancia": "50.00%",
+      "tempo_segundos": 0.01
+    },
+    "_trf3": {
+      "total_arquivos_lidos": 2,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 0,
+      "total_templates_unicos": 0,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_1ograuetr": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_adquiriualiquigasdistribuidora": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_advdativa": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_advogado": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_atacadodecolchoesemoveisemgeral": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_ativoemproposta2027": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_audiencia22072026": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_audienciarealizadaem090816": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_autora": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_comarcadeaquidabatjse": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_complementares": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_complemento": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_corpodebombeiros": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_cp03020231aprevjfsp": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_cp062024": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_cp072025": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_cp082025": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_cp112023": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_cp162025": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_cp282022": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_cp372025": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_cp422025": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_cp482024": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_cp562024": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_duaspericias": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_emailperito": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_enviorecibo": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_habilitacaodeherdeiros": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_honorariosdoperito": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_hospitalsantacasa": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_id265429587": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_id297489200id297491703eid": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_id34384755e34384760": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_id38378344": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_id46024452": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_ids149551911e": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_inclusaoexclusaoadv": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_incorporouatam": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_informacaodeobito": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_irmao": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_laudo": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_laudosocial": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_libhonorarioscontratuais": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_librpvcuradora": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_medesoc": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_modalidadereinclusao": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_no3092022apspirgexpir": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_no80004996720": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_nomeacaoajg": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_oficiono1381cgj": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_oficiorespostapirelli": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_oficioseino149422025mps": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_parecercontabil": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_pcumprimentocomurgencia": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 0,
+      "total_templates_unicos": 0,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_pericia": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_poloativo": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_proc50010354420254039301": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_quinze": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_re": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_recebidaporemail": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_recursoadesivo": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_reenvio": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_reenviocartaprecatoria": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_reexpedicao": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_repostadocomandodaaeronautica": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_requisitoriosdepositados": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_respostadaembraer": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_respostadagm": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_rpvprc": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_saojosedospinhaispr": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_sentencadeextincao": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_sentencatipoe": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_social250emedica200": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_sucumbencia": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_tjsp": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_tr": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_transmitidosem170225": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_uniao": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_usp": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_videoco": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 1,
+      "total_templates_unicos": 1,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_vlprinchonor": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 0,
+      "total_templates_unicos": 0,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_vlprinchonorcontrat": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 0,
+      "total_templates_unicos": 0,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    },
+    "_whatsapp": {
+      "total_arquivos_lidos": 1,
+      "total_arquivos_faltantes": 0,
+      "total_arquivos_validos": 0,
+      "total_templates_unicos": 0,
+      "arquivos_redundantes_eliminaveis": 0,
+      "taxa_redundancia": "0.00%",
+      "tempo_segundos": 0.0
+    }
+  }
+}

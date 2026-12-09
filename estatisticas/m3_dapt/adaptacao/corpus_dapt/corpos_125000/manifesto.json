@@ -1,0 +1,660 @@
+{
+  "origem": "/srv/refator/trabalho_tcc_deep/dados_experimentos/segmentados/json",
+  "arquivo": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpos_125000/corpos.jsonl",
+  "criterio": "proporcional_com_piso",
+  "limite": 125000,
+  "minimo": 20,
+  "min_chars": 200,
+  "seed": 42,
+  "json_lidos": 1041566,
+  "documentos": 120758,
+  "divergencias_tipo_documento": 37,
+  "chars_corpo": 370105153,
+  "chars_documento": 445216574,
+  "por_tipo": {
+    "_certidaotransitoemjulgado": 5196,
+    "_sentenca": 11567,
+    "_despacho": 21059,
+    "_atoordinatorio": 32966,
+    "_certidao": 17594,
+    "_decisao": 15889,
+    "_despachodeinspecao": 1923,
+    "_sentencatipoc": 210,
+    "_acordao": 4624,
+    "_intimacaodepauta": 4656,
+    "_certidaodemovimentacaoprocessualsobrestamento": 546,
+    "_sentencatipob": 453,
+    "_termodeaudiencia": 947,
+    "_decisaomonocraticaterminativacomresolucaodemerito": 251,
+    "_sentencatipoa": 581,
+    "_certidaodeinspecao": 2,
+    "_decisaoextintivaemrecursoinominado": 24,
+    "_decisaoextintiva": 20,
+    "_certidaodeintimacaoporaplicativowhatsapp": 31,
+    "_certidaodecorreicao": 3,
+    "_admissibilidadedopedidodeuniformizacao": 139,
+    "_certidaodelevantamentodesobrestamento": 169,
+    "_sentencaextintiva": 160,
+    "_juizodeadmissibilidadederecursoextraordinario": 20,
+    "_despachodeprevencao": 829,
+    "_decisaomonocraticaterminativasemresolucaodemerito": 20,
+    "_decisaodeadmissibilidadedorecurso": 5,
+    "_sentencatipom": 84,
+    "_certidaodeintimacao": 20,
+    "_decisaoterminativa": 20,
+    "_interlocutoria": 5,
+    "_certidaoderetificacaodemovimentacaoprocessual": 20,
+    "_sentencaextincaofiscal": 20,
+    "_termodepenhora": 9,
+    "_despachodemeroexpediente": 6,
+    "_informacaodeirregularidade": 670,
+    "_juizodeadmissibilidadederecursoespecial": 13,
+    "_certidaodetraslado": 5,
+    "_sentencatipoe": 1,
+    "_sentencadeextincao": 1
+  },
+  "por_familia": {
+    "certidao": 23586,
+    "sentenca": 13077,
+    "despacho": 23817,
+    "ato": 32966,
+    "decisao": 15958,
+    "acordao": 4895,
+    "intimacao": 4656,
+    "audiencia": 947,
+    "outros": 186,
+    "calculo": 670
+  },
+  "confronto": {
+    "_atoordinatorio": {
+      "origem": 274734,
+      "cota": 32966,
+      "aceitos": 32966,
+      "proporcao_origem": 0.26377013074543526,
+      "proporcao_amostra": 0.2729922655227811
+    },
+    "_despacho": {
+      "origem": 175514,
+      "cota": 21059,
+      "aceitos": 21059,
+      "proporcao_origem": 0.16850972477980272,
+      "proporcao_amostra": 0.17439010251908776
+    },
+    "_certidao": {
+      "origem": 146648,
+      "cota": 17594,
+      "aceitos": 17594,
+      "proporcao_origem": 0.1407956864951429,
+      "proporcao_amostra": 0.14569635138044684
+    },
+    "_decisao": {
+      "origem": 132438,
+      "cota": 15889,
+      "aceitos": 15889,
+      "proporcao_origem": 0.12715276804350373,
+      "proporcao_amostra": 0.13157720399476638
+    },
+    "_sentenca": {
+      "origem": 96423,
+      "cota": 11567,
+      "aceitos": 11567,
+      "proporcao_origem": 0.09257502645055618,
+      "proporcao_amostra": 0.09578661455141688
+    },
+    "_despachodeinspecao": {
+      "origem": 49685,
+      "cota": 5958,
+      "aceitos": 1923,
+      "proporcao_origem": 0.047702209941568756,
+      "proporcao_amostra": 0.015924410805081238
+    },
+    "_certidaotransitoemjulgado": {
+      "origem": 43338,
+      "cota": 5196,
+      "aceitos": 5196,
+      "proporcao_origem": 0.04160850104554104,
+      "proporcao_amostra": 0.04302820517067192
+    },
+    "_intimacaodepauta": {
+      "origem": 38835,
+      "cota": 4656,
+      "aceitos": 4656,
+      "proporcao_origem": 0.037285203242041313,
+      "proporcao_amostra": 0.03855645174646814
+    },
+    "_acordao": {
+      "origem": 38570,
+      "cota": 4624,
+      "aceitos": 4624,
+      "proporcao_origem": 0.03703077865444917,
+      "proporcao_amostra": 0.03829145895095977
+    },
+    "_termodeaudiencia": {
+      "origem": 7933,
+      "cota": 947,
+      "aceitos": 947,
+      "proporcao_origem": 0.007616416050447115,
+      "proporcao_amostra": 0.007842130542075887
+    },
+    "_despachodeprevencao": {
+      "origem": 6939,
+      "cota": 829,
+      "aceitos": 829,
+      "proporcao_origem": 0.00666208382378073,
+      "proporcao_amostra": 0.0068649696086387655
+    },
+    "_informacaodeirregularidade": {
+      "origem": 5614,
+      "cota": 670,
+      "aceitos": 670,
+      "proporcao_origem": 0.005389960885820006,
+      "proporcao_amostra": 0.005548286655956541
+    },
+    "_sentencatipoa": {
+      "origem": 4874,
+      "cota": 581,
+      "aceitos": 581,
+      "proporcao_origem": 0.004679492226128733,
+      "proporcao_amostra": 0.004811275443448881
+    },
+    "_certidaodemovimentacaoprocessualsobrestamento": {
+      "origem": 4581,
+      "cota": 546,
+      "aceitos": 546,
+      "proporcao_origem": 0.004398185040602324,
+      "proporcao_amostra": 0.004521439573361599
+    },
+    "_sentencatipob": {
+      "origem": 3808,
+      "cota": 453,
+      "aceitos": 453,
+      "proporcao_origem": 0.0036560333190599537,
+      "proporcao_amostra": 0.003751304261415393
+    },
+    "_decisaomonocraticaterminativacomresolucaodemerito": {
+      "origem": 2123,
+      "cota": 251,
+      "aceitos": 251,
+      "proporcao_origem": 0.002038276979087259,
+      "proporcao_amostra": 0.002078537239768794
+    },
+    "_sentencatipoc": {
+      "origem": 1781,
+      "cota": 210,
+      "aceitos": 210,
+      "proporcao_origem": 0.0017099252471758871,
+      "proporcao_amostra": 0.001739015220523692
+    },
+    "_certidaodelevantamentodesobrestamento": {
+      "origem": 1439,
+      "cota": 169,
+      "aceitos": 169,
+      "proporcao_origem": 0.0013815735152645152,
+      "proporcao_amostra": 0.0013994932012785903
+    },
+    "_sentencaextintiva": {
+      "origem": 1366,
+      "cota": 160,
+      "aceitos": 160,
+      "proporcao_origem": 0.0013114867420787545,
+      "proporcao_amostra": 0.0013249639775418606
+    },
+    "_admissibilidadedopedidodeuniformizacao": {
+      "origem": 1196,
+      "cota": 139,
+      "aceitos": 139,
+      "proporcao_origem": 0.0011482709689064352,
+      "proporcao_amostra": 0.0011510624554894914
+    },
+    "_certidaodecorreicao": {
+      "origem": 883,
+      "cota": 102,
+      "aceitos": 3,
+      "proporcao_origem": 0.0008477619277126941,
+      "proporcao_amostra": 2.4843074578909887e-05
+    },
+    "_sentencatipom": {
+      "origem": 737,
+      "cota": 84,
+      "aceitos": 84,
+      "proporcao_origem": 0.0007075883813411728,
+      "proporcao_amostra": 0.0006956060882094768
+    },
+    "_certidaodeinspecao": {
+      "origem": 562,
+      "cota": 63,
+      "aceitos": 2,
+      "proporcao_origem": 0.0005395721442520205,
+      "proporcao_amostra": 1.6562049719273256e-05
+    },
+    "_certidaodeintimacaoporaplicativowhatsapp": {
+      "origem": 292,
+      "cota": 31,
+      "aceitos": 31,
+      "proporcao_origem": 0.0002803470927430427,
+      "proporcao_amostra": 0.0002567117706487355
+    },
+    "_decisaoextintivaemrecursoinominado": {
+      "origem": 235,
+      "cota": 24,
+      "aceitos": 24,
+      "proporcao_origem": 0.00022562180409114736,
+      "proporcao_amostra": 0.0001987445966312791
+    },
+    "_certidaodetransmissaodeoficiorequisitorio": {
+      "origem": 221,
+      "cota": 22,
+      "aceitos": 0,
+      "proporcao_origem": 0.0002121805051240152,
+      "proporcao_amostra": 0.0
+    },
+    "_decisaomonocraticaterminativasemresolucaodemerito": {
+      "origem": 171,
+      "cota": 20,
+      "aceitos": 20,
+      "proporcao_origem": 0.00016417586595568595,
+      "proporcao_amostra": 0.00016562049719273257
+    },
+    "_decisaoterminativa": {
+      "origem": 162,
+      "cota": 20,
+      "aceitos": 20,
+      "proporcao_origem": 0.0001555350309053867,
+      "proporcao_amostra": 0.00016562049719273257
+    },
+    "_decisaoextintiva": {
+      "origem": 137,
+      "cota": 20,
+      "aceitos": 20,
+      "proporcao_origem": 0.00013153271132122207,
+      "proporcao_amostra": 0.00016562049719273257
+    },
+    "_sentencaextincaofiscal": {
+      "origem": 90,
+      "cota": 20,
+      "aceitos": 20,
+      "proporcao_origem": 8.640835050299261e-05,
+      "proporcao_amostra": 0.00016562049719273257
+    },
+    "_juizodeadmissibilidadederecursoextraordinario": {
+      "origem": 83,
+      "cota": 20,
+      "aceitos": 20,
+      "proporcao_origem": 7.968770101942652e-05,
+      "proporcao_amostra": 0.00016562049719273257
+    },
+    "_certidaoderetificacaodemovimentacaoprocessual": {
+      "origem": 56,
+      "cota": 20,
+      "aceitos": 20,
+      "proporcao_origem": 5.376519586852874e-05,
+      "proporcao_amostra": 0.00016562049719273257
+    },
+    "_certidaodeintimacao": {
+      "origem": 28,
+      "cota": 20,
+      "aceitos": 20,
+      "proporcao_origem": 2.688259793426437e-05,
+      "proporcao_amostra": 0.00016562049719273257
+    },
+    "_juizodeadmissibilidadederecursoespecial": {
+      "origem": 13,
+      "cota": 13,
+      "aceitos": 13,
+      "proporcao_origem": 1.2481206183765598e-05,
+      "proporcao_amostra": 0.00010765332317527617
+    },
+    "_certidaodedecursodeprazo": {
+      "origem": 9,
+      "cota": 9,
+      "aceitos": 0,
+      "proporcao_origem": 8.64083505029926e-06,
+      "proporcao_amostra": 0.0
+    },
+    "_termodepenhora": {
+      "origem": 9,
+      "cota": 9,
+      "aceitos": 9,
+      "proporcao_origem": 8.64083505029926e-06,
+      "proporcao_amostra": 7.452922373672965e-05
+    },
+    "_despachodemeroexpediente": {
+      "origem": 9,
+      "cota": 9,
+      "aceitos": 6,
+      "proporcao_origem": 8.64083505029926e-06,
+      "proporcao_amostra": 4.9686149157819774e-05
+    },
+    "_certidaodeautoinspecao": {
+      "origem": 8,
+      "cota": 8,
+      "aceitos": 0,
+      "proporcao_origem": 7.680742266932676e-06,
+      "proporcao_amostra": 0.0
+    },
+    "_decisaodeadmissibilidadedorecurso": {
+      "origem": 5,
+      "cota": 5,
+      "aceitos": 5,
+      "proporcao_origem": 4.800463916832923e-06,
+      "proporcao_amostra": 4.140512429818314e-05
+    },
+    "_interlocutoria": {
+      "origem": 5,
+      "cota": 5,
+      "aceitos": 5,
+      "proporcao_origem": 4.800463916832923e-06,
+      "proporcao_amostra": 4.140512429818314e-05
+    },
+    "_certidaodebaixaemdiligenciaconciliacao": {
+      "origem": 5,
+      "cota": 5,
+      "aceitos": 0,
+      "proporcao_origem": 4.800463916832923e-06,
+      "proporcao_amostra": 0.0
+    },
+    "_certidaodetraslado": {
+      "origem": 5,
+      "cota": 5,
+      "aceitos": 5,
+      "proporcao_origem": 4.800463916832923e-06,
+      "proporcao_amostra": 4.140512429818314e-05
+    },
+    "_sentencatipoe": {
+      "origem": 1,
+      "cota": 1,
+      "aceitos": 1,
+      "proporcao_origem": 9.600927833665845e-07,
+      "proporcao_amostra": 8.281024859636628e-06
+    },
+    "_sentencadeextincao": {
+      "origem": 1,
+      "cota": 1,
+      "aceitos": 1,
+      "proporcao_origem": 9.600927833665845e-07,
+      "proporcao_amostra": 8.281024859636628e-06
+    }
+  },
+  "chars_por_tipo": {
+    "_acordao": {
+      "n": 4624,
+      "media": 14862.85553633218,
+      "q1": 6161.75,
+      "mediana": 10425.5,
+      "q3": 18922.75
+    },
+    "_admissibilidadedopedidodeuniformizacao": {
+      "n": 139,
+      "media": 5456.589928057554,
+      "q1": 2710.5,
+      "mediana": 4820.0,
+      "q3": 6619.0
+    },
+    "_atoordinatorio": {
+      "n": 32966,
+      "media": 739.1371109628102,
+      "q1": 316.0,
+      "mediana": 474.0,
+      "q3": 994.0
+    },
+    "_certidao": {
+      "n": 17594,
+      "media": 730.018699556667,
+      "q1": 231.0,
+      "mediana": 340.0,
+      "q3": 829.0
+    },
+    "_certidaodecorreicao": {
+      "n": 3,
+      "media": 233.66666666666666,
+      "q1": 233.5,
+      "mediana": 234.0,
+      "q3": 234.0
+    },
+    "_certidaodeinspecao": {
+      "n": 2,
+      "media": 245.0,
+      "q1": 245.0,
+      "mediana": 245.0,
+      "q3": 245.0
+    },
+    "_certidaodeintimacao": {
+      "n": 20,
+      "media": 277.6,
+      "q1": 265.0,
+      "mediana": 276.5,
+      "q3": 289.0
+    },
+    "_certidaodeintimacaoporaplicativowhatsapp": {
+      "n": 31,
+      "media": 328.51612903225805,
+      "q1": 212.0,
+      "mediana": 358.0,
+      "q3": 406.0
+    },
+    "_certidaodelevantamentodesobrestamento": {
+      "n": 169,
+      "media": 297.4852071005917,
+      "q1": 213.0,
+      "mediana": 246.0,
+      "q3": 373.0
+    },
+    "_certidaodemovimentacaoprocessualsobrestamento": {
+      "n": 546,
+      "media": 251.32051282051282,
+      "q1": 207.0,
+      "mediana": 243.0,
+      "q3": 273.0
+    },
+    "_certidaoderetificacaodemovimentacaoprocessual": {
+      "n": 20,
+      "media": 235.7,
+      "q1": 217.0,
+      "mediana": 217.5,
+      "q3": 226.75
+    },
+    "_certidaodetraslado": {
+      "n": 5,
+      "media": 298.8,
+      "q1": 250.0,
+      "mediana": 254.0,
+      "q3": 317.0
+    },
+    "_certidaotransitoemjulgado": {
+      "n": 5196,
+      "media": 434.19207082371054,
+      "q1": 233.0,
+      "mediana": 294.0,
+      "q3": 495.0
+    },
+    "_decisao": {
+      "n": 15889,
+      "media": 3925.6573730253635,
+      "q1": 889.0,
+      "mediana": 1926.0,
+      "q3": 3961.0
+    },
+    "_decisaodeadmissibilidadedorecurso": {
+      "n": 5,
+      "media": 3302.4,
+      "q1": 2133.0,
+      "mediana": 2133.0,
+      "q3": 2133.0
+    },
+    "_decisaoextintiva": {
+      "n": 20,
+      "media": 3641.5,
+      "q1": 3641.5,
+      "mediana": 3655.0,
+      "q3": 3655.0
+    },
+    "_decisaoextintivaemrecursoinominado": {
+      "n": 24,
+      "media": 9914.25,
+      "q1": 9820.0,
+      "mediana": 9994.0,
+      "q3": 9994.0
+    },
+    "_decisaomonocraticaterminativacomresolucaodemerito": {
+      "n": 251,
+      "media": 19243.91235059761,
+      "q1": 6781.0,
+      "mediana": 10341.0,
+      "q3": 25391.0
+    },
+    "_decisaomonocraticaterminativasemresolucaodemerito": {
+      "n": 20,
+      "media": 10207.15,
+      "q1": 2768.75,
+      "mediana": 5590.0,
+      "q3": 9001.0
+    },
+    "_decisaoterminativa": {
+      "n": 20,
+      "media": 7535.3,
+      "q1": 1569.0,
+      "mediana": 2829.0,
+      "q3": 8066.0
+    },
+    "_despacho": {
+      "n": 21059,
+      "media": 999.3763236620922,
+      "q1": 330.0,
+      "mediana": 558.0,
+      "q3": 1164.0
+    },
+    "_despachodeinspecao": {
+      "n": 1923,
+      "media": 333.17628705148206,
+      "q1": 211.0,
+      "mediana": 266.0,
+      "q3": 293.0
+    },
+    "_despachodemeroexpediente": {
+      "n": 6,
+      "media": 489.1666666666667,
+      "q1": 416.75,
+      "mediana": 473.0,
+      "q3": 522.5
+    },
+    "_despachodeprevencao": {
+      "n": 829,
+      "media": 906.7189384800965,
+      "q1": 437.0,
+      "mediana": 676.0,
+      "q3": 1202.0
+    },
+    "_informacaodeirregularidade": {
+      "n": 670,
+      "media": 7889.43880597015,
+      "q1": 7646.0,
+      "mediana": 7691.0,
+      "q3": 9606.0
+    },
+    "_interlocutoria": {
+      "n": 5,
+      "media": 4265.2,
+      "q1": 1374.0,
+      "mediana": 1486.0,
+      "q3": 3889.0
+    },
+    "_intimacaodepauta": {
+      "n": 4656,
+      "media": 2455.612328178694,
+      "q1": 1801.0,
+      "mediana": 2523.0,
+      "q3": 2787.0
+    },
+    "_juizodeadmissibilidadederecursoespecial": {
+      "n": 13,
+      "media": 6716.692307692308,
+      "q1": 3129.0,
+      "mediana": 3361.0,
+      "q3": 6625.0
+    },
+    "_juizodeadmissibilidadederecursoextraordinario": {
+      "n": 20,
+      "media": 3249.9,
+      "q1": 1909.5,
+      "mediana": 3099.0,
+      "q3": 4540.25
+    },
+    "_sentenca": {
+      "n": 11567,
+      "media": 11747.155269300596,
+      "q1": 1958.0,
+      "mediana": 6610.0,
+      "q3": 16215.0
+    },
+    "_sentencadeextincao": {
+      "n": 1,
+      "media": 7480.0,
+      "q1": 7480.0,
+      "mediana": 7480.0,
+      "q3": 7480.0
+    },
+    "_sentencaextincaofiscal": {
+      "n": 20,
+      "media": 1398.8,
+      "q1": 882.0,
+      "mediana": 882.0,
+      "q3": 1881.0
+    },
+    "_sentencaextintiva": {
+      "n": 160,
+      "media": 6400.14375,
+      "q1": 6332.0,
+      "mediana": 6332.0,
+      "q3": 6332.0
+    },
+    "_sentencatipoa": {
+      "n": 581,
+      "media": 21865.736660929433,
+      "q1": 9285.0,
+      "mediana": 15983.0,
+      "q3": 31266.0
+    },
+    "_sentencatipob": {
+      "n": 453,
+      "media": 2414.373068432671,
+      "q1": 452.0,
+      "mediana": 1275.0,
+      "q3": 2548.0
+    },
+    "_sentencatipoc": {
+      "n": 210,
+      "media": 2605.8380952380953,
+      "q1": 890.0,
+      "mediana": 1970.5,
+      "q3": 3176.25
+    },
+    "_sentencatipoe": {
+      "n": 1,
+      "media": 6867.0,
+      "q1": 6867.0,
+      "mediana": 6867.0,
+      "q3": 6867.0
+    },
+    "_sentencatipom": {
+      "n": 84,
+      "media": 4589.416666666667,
+      "q1": 1829.25,
+      "mediana": 3227.0,
+      "q3": 4870.25
+    },
+    "_termodeaudiencia": {
+      "n": 947,
+      "media": 2152.6927138331575,
+      "q1": 1294.5,
+      "mediana": 1764.0,
+      "q3": 2310.0
+    },
+    "_termodepenhora": {
+      "n": 9,
+      "media": 876.1111111111111,
+      "q1": 810.0,
+      "mediana": 891.0,
+      "q3": 937.0
+    }
+  }
+}

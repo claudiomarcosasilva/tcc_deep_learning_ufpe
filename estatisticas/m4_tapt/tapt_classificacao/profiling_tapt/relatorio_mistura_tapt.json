@@ -1,0 +1,152 @@
+{
+  "criado_em": "2026-12-03T12:19:48Z",
+  "profiling_origem": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/dapt_mlm_250000/profiling_corpus.jsonl",
+  "mapa_md5_origem": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/mapa_documento_para_md5.jsonl",
+  "labels_llm_origem": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/reclassificacao_cauda/templates_labels_final_consolidado.json",
+  "parametros": {
+    "limit": 50000,
+    "estrategia_tapt": "long_tail_equilibrada",
+    "alpha_efetivo": 0.5,
+    "max_docs_por_md5_efetivo": 10,
+    "limiar_tokens_longo": 512,
+    "limiar_classe_rara": 500,
+    "min_palavras_corpo": 10,
+    "campo_classe": "label_llm",
+    "seed": 42
+  },
+  "filtragem": {
+    "total_linhas_profiling": 250000,
+    "descartados_exclusao": 49983,
+    "descartados_corpo_curto": 854,
+    "pool_elegivel": 199163,
+    "pool_pos_cap_md5": 165365,
+    "zero_overlap_exclusao_ok": true
+  },
+  "comparativo": {
+    "antes": {
+      "docs": 199163,
+      "classes_ativas": 76,
+      "classes_raras": 19,
+      "pct_docs_em_classes_raras": 0.99,
+      "docs_longos": 66163,
+      "pct_docs_longos": 33.22,
+      "entropia_shannon": 3.7532,
+      "entropia_classes_norm": 0.8666
+    },
+    "depois": {
+      "docs": 50000,
+      "classes_ativas": 76,
+      "classes_raras_cobertas": 19,
+      "pct_docs_em_classes_raras": 2.82,
+      "docs_longos": 18535,
+      "pct_docs_longos": 37.07,
+      "entropia_shannon": 4.0267,
+      "entropia_classes_norm": 0.9298,
+      "md5_unicos": 48154,
+      "max_docs_por_md5_observado": 10
+    }
+  },
+  "top_25_classes_selecionadas": [
+    [
+      "acordao_recurso_embargos",
+      2199
+    ],
+    [
+      "sentenca_merito_beneficio",
+      1733
+    ],
+    [
+      "sentenca_aposentadoria",
+      1623
+    ],
+    [
+      "manifestacao_ciencia",
+      1563
+    ],
+    [
+      "intimacao_manifestacao_prosseguimento",
+      1390
+    ],
+    [
+      "intimacao_manifestacao_calculos",
+      1300
+    ],
+    [
+      "despacho_outros",
+      1266
+    ],
+    [
+      "designacao_perito",
+      1260
+    ],
+    [
+      "resultado_pedido_tutela",
+      1251
+    ],
+    [
+      "certidao_juntada_documentos",
+      1244
+    ],
+    [
+      "decisao_sobrestamento_tema",
+      1170
+    ],
+    [
+      "decisao_conversao_diligencia",
+      1169
+    ],
+    [
+      "expedicao_oficio_requisitorio",
+      1138
+    ],
+    [
+      "acordao_apelacao",
+      1109
+    ],
+    [
+      "pericia_judicial",
+      1083
+    ],
+    [
+      "conferencia_documental",
+      1067
+    ],
+    [
+      "emenda_peticao_inicial",
+      1025
+    ],
+    [
+      "intimacao_manifestacao_documentos",
+      1020
+    ],
+    [
+      "certidao_outros",
+      981
+    ],
+    [
+      "sentenca_extincao_homologacao",
+      950
+    ],
+    [
+      "decisao_outros",
+      946
+    ],
+    [
+      "termo_audiencia",
+      918
+    ],
+    [
+      "decisao_homologacao_calculos",
+      907
+    ],
+    [
+      "inicio_cumprimento_sentenca",
+      900
+    ],
+    [
+      "finalizacao_acao",
+      854
+    ]
+  ],
+  "tempo_segundos": 5.36
+}

@@ -1,0 +1,704 @@
+{
+  "criado_em": "2026-12-03T12:16:16Z",
+  "seed": 42,
+  "ratios_alvo": {
+    "treino": 0.8,
+    "val": 0.1,
+    "teste": 0.1
+  },
+  "docs_rotulados_origem": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/reclassificacao_cauda/documentos_rotulados.jsonl",
+  "classes_57_origem": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/classes_canonicas_57.json",
+  "docs_lidos": 248641,
+  "docs_ignorados_invalidos": 0,
+  "docs_validos_totais": 248641,
+  "processos_totais": 90338,
+  "zero_leakage_processo_ok": true,
+  "processos_por_split": {
+    "treino": 72375,
+    "val": 8980,
+    "teste": 8983
+  },
+  "docs_validos_por_split": {
+    "treino": 198913,
+    "val": 24864,
+    "teste": 24864
+  },
+  "docs_gravados_por_visao": {
+    "60_classes": {
+      "treino": 198755,
+      "val": 24845,
+      "teste": 24851
+    },
+    "57_classes": {
+      "treino": 186453,
+      "val": 23308,
+      "teste": 23313
+    }
+  },
+  "taxa_md5_inedito_vs_treino": {
+    "val": {
+      "docs_60_total": 24845,
+      "docs_60_md5_inedito": 10230,
+      "pct_60_md5_inedito": 41.18,
+      "docs_57_total": 23308,
+      "docs_57_md5_inedito": 9339,
+      "pct_57_md5_inedito": 40.07
+    },
+    "teste": {
+      "docs_60_total": 24851,
+      "docs_60_md5_inedito": 10236,
+      "pct_60_md5_inedito": 41.19,
+      "docs_57_total": 23313,
+      "docs_57_md5_inedito": 9340,
+      "pct_57_md5_inedito": 40.06
+    }
+  },
+  "estatisticas_60_classes": {
+    "treino": {
+      "total_docs": 198755,
+      "classes_com_docs": 60,
+      "min": 257,
+      "mediana": 2131.0,
+      "max": 16632
+    },
+    "val": {
+      "total_docs": 24845,
+      "classes_com_docs": 60,
+      "min": 33,
+      "mediana": 266.5,
+      "max": 2078
+    },
+    "teste": {
+      "total_docs": 24851,
+      "classes_com_docs": 60,
+      "min": 33,
+      "mediana": 266.5,
+      "max": 2079
+    }
+  },
+  "estatisticas_57_classes": {
+    "treino": {
+      "total_docs": 186453,
+      "classes_com_docs": 57,
+      "min": 257,
+      "mediana": 1939,
+      "max": 16632
+    },
+    "val": {
+      "total_docs": 23308,
+      "classes_com_docs": 57,
+      "min": 33,
+      "mediana": 243,
+      "max": 2078
+    },
+    "teste": {
+      "total_docs": 23313,
+      "classes_com_docs": 57,
+      "min": 33,
+      "mediana": 243,
+      "max": 2079
+    }
+  },
+  "tabela_por_classe": [
+    {
+      "classe": "acordao_agravo_interno",
+      "grupo_57": true,
+      "total": 980,
+      "treino": 784,
+      "val": 98,
+      "teste": 98,
+      "pct_val": 10.0,
+      "pct_teste": 10.0
+    },
+    {
+      "classe": "acordao_apelacao",
+      "grupo_57": true,
+      "total": 6046,
+      "treino": 4837,
+      "val": 604,
+      "teste": 605,
+      "pct_val": 9.99,
+      "pct_teste": 10.01
+    },
+    {
+      "classe": "acordao_recurso_embargos",
+      "grupo_57": true,
+      "total": 20789,
+      "treino": 16632,
+      "val": 2078,
+      "teste": 2079,
+      "pct_val": 10.0,
+      "pct_teste": 10.0
+    },
+    {
+      "classe": "acordao_remessa_necessaria",
+      "grupo_57": true,
+      "total": 442,
+      "treino": 353,
+      "val": 45,
+      "teste": 44,
+      "pct_val": 10.18,
+      "pct_teste": 9.95
+    },
+    {
+      "classe": "certidao_decurso_prazo",
+      "grupo_57": true,
+      "total": 1825,
+      "treino": 1459,
+      "val": 183,
+      "teste": 183,
+      "pct_val": 10.03,
+      "pct_teste": 10.03
+    },
+    {
+      "classe": "certidao_expedicao_oficio",
+      "grupo_57": true,
+      "total": 1893,
+      "treino": 1514,
+      "val": 190,
+      "teste": 189,
+      "pct_val": 10.04,
+      "pct_teste": 9.98
+    },
+    {
+      "classe": "certidao_juntada_documentos",
+      "grupo_57": true,
+      "total": 7268,
+      "treino": 5814,
+      "val": 727,
+      "teste": 727,
+      "pct_val": 10.0,
+      "pct_teste": 10.0
+    },
+    {
+      "classe": "certidao_outros",
+      "grupo_57": false,
+      "total": 4577,
+      "treino": 3661,
+      "val": 458,
+      "teste": 458,
+      "pct_val": 10.01,
+      "pct_teste": 10.01
+    },
+    {
+      "classe": "certidao_prevencao_dependencia",
+      "grupo_57": true,
+      "total": 5438,
+      "treino": 4350,
+      "val": 544,
+      "teste": 544,
+      "pct_val": 10.0,
+      "pct_teste": 10.0
+    },
+    {
+      "classe": "certidao_requisicao_honorarios_periciais",
+      "grupo_57": true,
+      "total": 1186,
+      "treino": 948,
+      "val": 119,
+      "teste": 119,
+      "pct_val": 10.03,
+      "pct_teste": 10.03
+    },
+    {
+      "classe": "certidao_retificacao_autuacao",
+      "grupo_57": true,
+      "total": 1044,
+      "treino": 835,
+      "val": 104,
+      "teste": 105,
+      "pct_val": 9.96,
+      "pct_teste": 10.06
+    },
+    {
+      "classe": "certidao_sobrestamento_autos",
+      "grupo_57": true,
+      "total": 605,
+      "treino": 483,
+      "val": 61,
+      "teste": 61,
+      "pct_val": 10.08,
+      "pct_teste": 10.08
+    },
+    {
+      "classe": "certidao_vista_contrarrazoes",
+      "grupo_57": true,
+      "total": 323,
+      "treino": 257,
+      "val": 33,
+      "teste": 33,
+      "pct_val": 10.22,
+      "pct_teste": 10.22
+    },
+    {
+      "classe": "ciencia_juntada_documentos",
+      "grupo_57": true,
+      "total": 1648,
+      "treino": 1318,
+      "val": 165,
+      "teste": 165,
+      "pct_val": 10.01,
+      "pct_teste": 10.01
+    },
+    {
+      "classe": "conferencia_documental",
+      "grupo_57": true,
+      "total": 8264,
+      "treino": 6612,
+      "val": 826,
+      "teste": 826,
+      "pct_val": 10.0,
+      "pct_teste": 10.0
+    },
+    {
+      "classe": "decisao_conversao_diligencia",
+      "grupo_57": true,
+      "total": 5673,
+      "treino": 4538,
+      "val": 568,
+      "teste": 567,
+      "pct_val": 10.01,
+      "pct_teste": 9.99
+    },
+    {
+      "classe": "decisao_declinio_competencia",
+      "grupo_57": true,
+      "total": 1560,
+      "treino": 1248,
+      "val": 156,
+      "teste": 156,
+      "pct_val": 10.0,
+      "pct_teste": 10.0
+    },
+    {
+      "classe": "decisao_destaque_honorarios",
+      "grupo_57": true,
+      "total": 1398,
+      "treino": 1118,
+      "val": 140,
+      "teste": 140,
+      "pct_val": 10.01,
+      "pct_teste": 10.01
+    },
+    {
+      "classe": "decisao_embargos_declaracao",
+      "grupo_57": true,
+      "total": 692,
+      "treino": 553,
+      "val": 69,
+      "teste": 70,
+      "pct_val": 9.97,
+      "pct_teste": 10.12
+    },
+    {
+      "classe": "decisao_homologacao_calculos",
+      "grupo_57": true,
+      "total": 3963,
+      "treino": 3170,
+      "val": 396,
+      "teste": 397,
+      "pct_val": 9.99,
+      "pct_teste": 10.02
+    },
+    {
+      "classe": "decisao_implantacao_beneficio",
+      "grupo_57": true,
+      "total": 1815,
+      "treino": 1451,
+      "val": 182,
+      "teste": 182,
+      "pct_val": 10.03,
+      "pct_teste": 10.03
+    },
+    {
+      "classe": "decisao_impugnacao_cumprimento_sentenca",
+      "grupo_57": true,
+      "total": 2034,
+      "treino": 1627,
+      "val": 204,
+      "teste": 203,
+      "pct_val": 10.03,
+      "pct_teste": 9.98
+    },
+    {
+      "classe": "decisao_inadmissao_recurso_especial",
+      "grupo_57": true,
+      "total": 1571,
+      "treino": 1257,
+      "val": 157,
+      "teste": 157,
+      "pct_val": 9.99,
+      "pct_teste": 9.99
+    },
+    {
+      "classe": "decisao_indeferimento_pericia",
+      "grupo_57": true,
+      "total": 1651,
+      "treino": 1321,
+      "val": 165,
+      "teste": 165,
+      "pct_val": 9.99,
+      "pct_teste": 9.99
+    },
+    {
+      "classe": "decisao_outros",
+      "grupo_57": false,
+      "total": 3803,
+      "treino": 3043,
+      "val": 380,
+      "teste": 380,
+      "pct_val": 9.99,
+      "pct_teste": 9.99
+    },
+    {
+      "classe": "decisao_sobrestamento_tema",
+      "grupo_57": true,
+      "total": 5829,
+      "treino": 4664,
+      "val": 582,
+      "teste": 583,
+      "pct_val": 9.98,
+      "pct_teste": 10.0
+    },
+    {
+      "classe": "designacao_audiencia",
+      "grupo_57": true,
+      "total": 2425,
+      "treino": 1939,
+      "val": 243,
+      "teste": 243,
+      "pct_val": 10.02,
+      "pct_teste": 10.02
+    },
+    {
+      "classe": "designacao_perito",
+      "grupo_57": true,
+      "total": 7794,
+      "treino": 6235,
+      "val": 779,
+      "teste": 780,
+      "pct_val": 9.99,
+      "pct_teste": 10.01
+    },
+    {
+      "classe": "despacho_citacao_contestacao",
+      "grupo_57": true,
+      "total": 2862,
+      "treino": 2290,
+      "val": 286,
+      "teste": 286,
+      "pct_val": 9.99,
+      "pct_teste": 9.99
+    },
+    {
+      "classe": "despacho_conclusao_sentenca",
+      "grupo_57": true,
+      "total": 1332,
+      "treino": 1066,
+      "val": 133,
+      "teste": 133,
+      "pct_val": 9.98,
+      "pct_teste": 9.98
+    },
+    {
+      "classe": "despacho_dilacao_prazo",
+      "grupo_57": true,
+      "total": 2955,
+      "treino": 2363,
+      "val": 296,
+      "teste": 296,
+      "pct_val": 10.02,
+      "pct_teste": 10.02
+    },
+    {
+      "classe": "despacho_inspecao",
+      "grupo_57": true,
+      "total": 1509,
+      "treino": 1207,
+      "val": 151,
+      "teste": 151,
+      "pct_val": 10.01,
+      "pct_teste": 10.01
+    },
+    {
+      "classe": "despacho_outros",
+      "grupo_57": false,
+      "total": 6997,
+      "treino": 5598,
+      "val": 699,
+      "teste": 700,
+      "pct_val": 9.99,
+      "pct_teste": 10.0
+    },
+    {
+      "classe": "despacho_prevencao",
+      "grupo_57": true,
+      "total": 865,
+      "treino": 691,
+      "val": 87,
+      "teste": 87,
+      "pct_val": 10.06,
+      "pct_teste": 10.06
+    },
+    {
+      "classe": "emenda_peticao_inicial",
+      "grupo_57": true,
+      "total": 5123,
+      "treino": 4099,
+      "val": 512,
+      "teste": 512,
+      "pct_val": 9.99,
+      "pct_teste": 9.99
+    },
+    {
+      "classe": "expedicao_alvara_pagamento",
+      "grupo_57": true,
+      "total": 2424,
+      "treino": 1939,
+      "val": 243,
+      "teste": 242,
+      "pct_val": 10.02,
+      "pct_teste": 9.98
+    },
+    {
+      "classe": "expedicao_oficio_requisitorio",
+      "grupo_57": true,
+      "total": 6296,
+      "treino": 5037,
+      "val": 629,
+      "teste": 630,
+      "pct_val": 9.99,
+      "pct_teste": 10.01
+    },
+    {
+      "classe": "finalizacao_acao",
+      "grupo_57": true,
+      "total": 5050,
+      "treino": 4040,
+      "val": 505,
+      "teste": 505,
+      "pct_val": 10.0,
+      "pct_teste": 10.0
+    },
+    {
+      "classe": "inicio_cumprimento_sentenca",
+      "grupo_57": true,
+      "total": 3887,
+      "treino": 3109,
+      "val": 389,
+      "teste": 389,
+      "pct_val": 10.01,
+      "pct_teste": 10.01
+    },
+    {
+      "classe": "intimacao_autodeclaracao_beneficio",
+      "grupo_57": true,
+      "total": 780,
+      "treino": 624,
+      "val": 78,
+      "teste": 78,
+      "pct_val": 10.0,
+      "pct_teste": 10.0
+    },
+    {
+      "classe": "intimacao_contrarrazoes_recurso",
+      "grupo_57": true,
+      "total": 4172,
+      "treino": 3338,
+      "val": 417,
+      "teste": 417,
+      "pct_val": 10.0,
+      "pct_teste": 10.0
+    },
+    {
+      "classe": "intimacao_embargos_declaracao",
+      "grupo_57": true,
+      "total": 1325,
+      "treino": 1059,
+      "val": 133,
+      "teste": 133,
+      "pct_val": 10.04,
+      "pct_teste": 10.04
+    },
+    {
+      "classe": "intimacao_especificacao_provas",
+      "grupo_57": true,
+      "total": 1790,
+      "treino": 1432,
+      "val": 179,
+      "teste": 179,
+      "pct_val": 10.0,
+      "pct_teste": 10.0
+    },
+    {
+      "classe": "intimacao_manifestacao_acordo",
+      "grupo_57": true,
+      "total": 1114,
+      "treino": 890,
+      "val": 112,
+      "teste": 112,
+      "pct_val": 10.05,
+      "pct_teste": 10.05
+    },
+    {
+      "classe": "intimacao_manifestacao_calculos",
+      "grupo_57": true,
+      "total": 8961,
+      "treino": 7169,
+      "val": 896,
+      "teste": 896,
+      "pct_val": 10.0,
+      "pct_teste": 10.0
+    },
+    {
+      "classe": "intimacao_manifestacao_documentos",
+      "grupo_57": true,
+      "total": 4682,
+      "treino": 3746,
+      "val": 468,
+      "teste": 468,
+      "pct_val": 10.0,
+      "pct_teste": 10.0
+    },
+    {
+      "classe": "intimacao_manifestacao_impugnacao",
+      "grupo_57": true,
+      "total": 1647,
+      "treino": 1317,
+      "val": 165,
+      "teste": 165,
+      "pct_val": 10.02,
+      "pct_teste": 10.02
+    },
+    {
+      "classe": "intimacao_manifestacao_prosseguimento",
+      "grupo_57": true,
+      "total": 8755,
+      "treino": 7005,
+      "val": 875,
+      "teste": 875,
+      "pct_val": 9.99,
+      "pct_teste": 9.99
+    },
+    {
+      "classe": "intimacao_oficio_requisitorio",
+      "grupo_57": true,
+      "total": 3174,
+      "treino": 2539,
+      "val": 318,
+      "teste": 317,
+      "pct_val": 10.02,
+      "pct_teste": 9.99
+    },
+    {
+      "classe": "intimacao_pauta_julgamento",
+      "grupo_57": true,
+      "total": 1020,
+      "treino": 816,
+      "val": 102,
+      "teste": 102,
+      "pct_val": 10.0,
+      "pct_teste": 10.0
+    },
+    {
+      "classe": "intimacao_regularizacao_autos",
+      "grupo_57": true,
+      "total": 2466,
+      "treino": 1972,
+      "val": 247,
+      "teste": 247,
+      "pct_val": 10.02,
+      "pct_teste": 10.02
+    },
+    {
+      "classe": "manifestacao_ciencia",
+      "grupo_57": true,
+      "total": 12572,
+      "treino": 10059,
+      "val": 1256,
+      "teste": 1257,
+      "pct_val": 9.99,
+      "pct_teste": 10.0
+    },
+    {
+      "classe": "pericia_judicial",
+      "grupo_57": true,
+      "total": 5816,
+      "treino": 4653,
+      "val": 581,
+      "teste": 582,
+      "pct_val": 9.99,
+      "pct_teste": 10.01
+    },
+    {
+      "classe": "resultado_pedido_tutela",
+      "grupo_57": true,
+      "total": 7465,
+      "treino": 5973,
+      "val": 746,
+      "teste": 746,
+      "pct_val": 9.99,
+      "pct_teste": 9.99
+    },
+    {
+      "classe": "sentenca_aposentadoria",
+      "grupo_57": true,
+      "total": 13953,
+      "treino": 11163,
+      "val": 1395,
+      "teste": 1395,
+      "pct_val": 10.0,
+      "pct_teste": 10.0
+    },
+    {
+      "classe": "sentenca_extincao_homologacao",
+      "grupo_57": true,
+      "total": 4990,
+      "treino": 3992,
+      "val": 499,
+      "teste": 499,
+      "pct_val": 10.0,
+      "pct_teste": 10.0
+    },
+    {
+      "classe": "sentenca_extincao_sem_merito",
+      "grupo_57": true,
+      "total": 1899,
+      "treino": 1519,
+      "val": 190,
+      "teste": 190,
+      "pct_val": 10.01,
+      "pct_teste": 10.01
+    },
+    {
+      "classe": "sentenca_mandado_seguranca",
+      "grupo_57": true,
+      "total": 1499,
+      "treino": 1199,
+      "val": 150,
+      "teste": 150,
+      "pct_val": 10.01,
+      "pct_teste": 10.01
+    },
+    {
+      "classe": "sentenca_merito_beneficio",
+      "grupo_57": true,
+      "total": 14624,
+      "treino": 11701,
+      "val": 1461,
+      "teste": 1462,
+      "pct_val": 9.99,
+      "pct_teste": 10.0
+    },
+    {
+      "classe": "termo_audiencia",
+      "grupo_57": true,
+      "total": 3911,
+      "treino": 3129,
+      "val": 391,
+      "teste": 391,
+      "pct_val": 10.0,
+      "pct_teste": 10.0
+    }
+  ]
+}

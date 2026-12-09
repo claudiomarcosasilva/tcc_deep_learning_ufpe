@@ -1,0 +1,92 @@
+{
+  "criado_em_utc": "2026-12-06T08:21:31.148693+00:00",
+  "textos_dir": "/srv/refator/trabalho_tcc_deep/dados_experimentos/textos_limpos_total",
+  "saida_jsonl": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/ner/amostra_demo_ner_colab_750.jsonl",
+  "arquivos_varridos": 1042907,
+  "tipos_brutos_encontrados_varredura": 44,
+  "total_exportado": 750,
+  "embaralhado": false,
+  "blocos": {
+    "enormes": {
+      "faixa_indices": [
+        0,
+        249
+      ],
+      "n": 250,
+      "min_chars": 96190,
+      "media_chars": 123242.5,
+      "max_chars": 1208876,
+      "tipos_distintos": 8
+    },
+    "diversos": {
+      "faixa_indices": [
+        250,
+        499
+      ],
+      "n": 250,
+      "min_chars": 265,
+      "media_chars": 4177.9,
+      "max_chars": 63535,
+      "tipos_distintos": 44
+    },
+    "aleatorios": {
+      "faixa_indices": [
+        500,
+        749
+      ],
+      "n": 250,
+      "min_chars": 348,
+      "media_chars": 3439.7,
+      "max_chars": 72882,
+      "tipos_distintos": 14
+    }
+  },
+  "tipos_elegantes_unicos": 44,
+  "lista_tipos_elegantes": [
+    "Acórdão",
+    "Admissibilidade do Pedido de Uniformização",
+    "Ato Ordinatório",
+    "Certidão",
+    "Certidão de Autoinspeção",
+    "Certidão de Baixa em Diligência Conciliação",
+    "Certidão de Correição",
+    "Certidão de Decurso de Prazo",
+    "Certidão de Inspeção",
+    "Certidão de Intimação",
+    "Certidão de Intimação por Aplicativo WhatsApp",
+    "Certidão de Levantamento de Sobrestamento",
+    "Certidão de Movimentação Processual - Sobrestamento",
+    "Certidão de Retificação de Movimentação Processual",
+    "Certidão de Transmissão de Ofício Requisitório",
+    "Certidão de Traslado",
+    "Certidão de Trânsito em Julgado",
+    "Decisão",
+    "Decisão Extintiva",
+    "Decisão Extintiva em Recurso Inominado",
+    "Decisão Monocrática Terminativa com Resolução de Mérito",
+    "Decisão Monocrática Terminativa sem Resolução de Mérito",
+    "Decisão Terminativa",
+    "Decisão de Admissibilidade do Recurso",
+    "Despacho",
+    "Despacho de Inspeção",
+    "Despacho de Mero Expediente",
+    "Despacho de Prevenção",
+    "Informação de Irregularidade",
+    "Interlocutória",
+    "Intimação de Pauta",
+    "Juízo de Admissibilidade de Recurso Especial",
+    "Juízo de Admissibilidade de Recurso Extraordinário",
+    "Sentença",
+    "Sentença Extintiva",
+    "Sentença Extinção Fiscal",
+    "Sentença de Extinção",
+    "Sentença tipo A",
+    "Sentença tipo B",
+    "Sentença tipo C",
+    "Sentença tipo E",
+    "Sentença tipo M",
+    "Termo de Audiência",
+    "Termo de Penhora"
+  ],
+  "duracao_s": 19.04
+}

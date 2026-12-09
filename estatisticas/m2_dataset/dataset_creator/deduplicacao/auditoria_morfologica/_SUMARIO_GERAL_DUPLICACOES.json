@@ -1,0 +1,1040 @@
+{
+  "arquivo_analisado": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/adaptacao/corpus_dapt/corpus_1042000/profiling_corpus.jsonl",
+  "motor": "pyarrow",
+  "total_documentos_corpus": 1041566,
+  "total_tipos": 147,
+  "total_excesso_eliminavel_morfologico": 790905,
+  "taxa_redundancia_global_morfologica": "75.93%",
+  "classes": {
+    "_1ograuetr": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_1ograuetr.json"
+    },
+    "_202": {
+      "total_docs": 3,
+      "templates_unicos": 3,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_202.json"
+    },
+    "__sem_cat": {
+      "total_docs": 70,
+      "templates_unicos": 61,
+      "excesso_eliminavel": 9,
+      "taxa_redundancia": "12.86%",
+      "relatorio_individual": "__sem_cat.json"
+    },
+    "_acordao": {
+      "total_docs": 38570,
+      "templates_unicos": 32822,
+      "excesso_eliminavel": 5748,
+      "taxa_redundancia": "14.90%",
+      "relatorio_individual": "_acordao.json"
+    },
+    "_admissibilidadedopedidodeuniformizacao": {
+      "total_docs": 1196,
+      "templates_unicos": 1137,
+      "excesso_eliminavel": 59,
+      "taxa_redundancia": "4.93%",
+      "relatorio_individual": "_admissibilidadedopedidodeuniformizacao.json"
+    },
+    "_adquiriualiquigasdistribuidora": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_adquiriualiquigasdistribuidora.json"
+    },
+    "_advdativa": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_advdativa.json"
+    },
+    "_advogado": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_advogado.json"
+    },
+    "_ajg": {
+      "total_docs": 4,
+      "templates_unicos": 4,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_ajg.json"
+    },
+    "_art535cpc": {
+      "total_docs": 13,
+      "templates_unicos": 12,
+      "excesso_eliminavel": 1,
+      "taxa_redundancia": "7.69%",
+      "relatorio_individual": "_art535cpc.json"
+    },
+    "_atacadodecolchoesemoveisemgeral": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_atacadodecolchoesemoveisemgeral.json"
+    },
+    "_ativaemproposta": {
+      "total_docs": 7,
+      "templates_unicos": 7,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_ativaemproposta.json"
+    },
+    "_ativoemproposta2027": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_ativoemproposta2027.json"
+    },
+    "_atoordinatorio": {
+      "total_docs": 274619,
+      "templates_unicos": 16136,
+      "excesso_eliminavel": 258483,
+      "taxa_redundancia": "94.12%",
+      "relatorio_individual": "_atoordinatorio.json"
+    },
+    "_audiencia22072026": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_audiencia22072026.json"
+    },
+    "_audienciarealizadaem090816": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_audienciarealizadaem090816.json"
+    },
+    "_autor": {
+      "total_docs": 6,
+      "templates_unicos": 6,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_autor.json"
+    },
+    "_autora": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_autora.json"
+    },
+    "_certidao": {
+      "total_docs": 146484,
+      "templates_unicos": 10819,
+      "excesso_eliminavel": 135665,
+      "taxa_redundancia": "92.61%",
+      "relatorio_individual": "_certidao.json"
+    },
+    "_certidaodeautoinspecao": {
+      "total_docs": 8,
+      "templates_unicos": 7,
+      "excesso_eliminavel": 1,
+      "taxa_redundancia": "12.50%",
+      "relatorio_individual": "_certidaodeautoinspecao.json"
+    },
+    "_certidaodebaixaemdiligenciaconciliacao": {
+      "total_docs": 5,
+      "templates_unicos": 2,
+      "excesso_eliminavel": 3,
+      "taxa_redundancia": "60.00%",
+      "relatorio_individual": "_certidaodebaixaemdiligenciaconciliacao.json"
+    },
+    "_certidaodecorreicao": {
+      "total_docs": 883,
+      "templates_unicos": 20,
+      "excesso_eliminavel": 863,
+      "taxa_redundancia": "97.73%",
+      "relatorio_individual": "_certidaodecorreicao.json"
+    },
+    "_certidaodedecursodeprazo": {
+      "total_docs": 9,
+      "templates_unicos": 8,
+      "excesso_eliminavel": 1,
+      "taxa_redundancia": "11.11%",
+      "relatorio_individual": "_certidaodedecursodeprazo.json"
+    },
+    "_certidaodeinspecao": {
+      "total_docs": 562,
+      "templates_unicos": 252,
+      "excesso_eliminavel": 310,
+      "taxa_redundancia": "55.16%",
+      "relatorio_individual": "_certidaodeinspecao.json"
+    },
+    "_certidaodeintimacao": {
+      "total_docs": 28,
+      "templates_unicos": 19,
+      "excesso_eliminavel": 9,
+      "taxa_redundancia": "32.14%",
+      "relatorio_individual": "_certidaodeintimacao.json"
+    },
+    "_certidaodeintimacaoporaplicativowhatsapp": {
+      "total_docs": 292,
+      "templates_unicos": 128,
+      "excesso_eliminavel": 164,
+      "taxa_redundancia": "56.16%",
+      "relatorio_individual": "_certidaodeintimacaoporaplicativowhatsapp.json"
+    },
+    "_certidaodelevantamentodesobrestamento": {
+      "total_docs": 1439,
+      "templates_unicos": 372,
+      "excesso_eliminavel": 1067,
+      "taxa_redundancia": "74.15%",
+      "relatorio_individual": "_certidaodelevantamentodesobrestamento.json"
+    },
+    "_certidaodemovimentacaoprocessualsobrestamento": {
+      "total_docs": 4581,
+      "templates_unicos": 772,
+      "excesso_eliminavel": 3809,
+      "taxa_redundancia": "83.15%",
+      "relatorio_individual": "_certidaodemovimentacaoprocessualsobrestamento.json"
+    },
+    "_certidaoderetificacaodemovimentacaoprocessual": {
+      "total_docs": 56,
+      "templates_unicos": 45,
+      "excesso_eliminavel": 11,
+      "taxa_redundancia": "19.64%",
+      "relatorio_individual": "_certidaoderetificacaodemovimentacaoprocessual.json"
+    },
+    "_certidaodetransmissaodeoficiorequisitorio": {
+      "total_docs": 221,
+      "templates_unicos": 99,
+      "excesso_eliminavel": 122,
+      "taxa_redundancia": "55.20%",
+      "relatorio_individual": "_certidaodetransmissaodeoficiorequisitorio.json"
+    },
+    "_certidaodetraslado": {
+      "total_docs": 5,
+      "templates_unicos": 5,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_certidaodetraslado.json"
+    },
+    "_certidaotransitoemjulgado": {
+      "total_docs": 43338,
+      "templates_unicos": 3100,
+      "excesso_eliminavel": 40238,
+      "taxa_redundancia": "92.85%",
+      "relatorio_individual": "_certidaotransitoemjulgado.json"
+    },
+    "_comarcadeaquidabatjse": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_comarcadeaquidabatjse.json"
+    },
+    "_complementares": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_complementares.json"
+    },
+    "_complemento": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_complemento.json"
+    },
+    "_contrarrazoes": {
+      "total_docs": 9,
+      "templates_unicos": 8,
+      "excesso_eliminavel": 1,
+      "taxa_redundancia": "11.11%",
+      "relatorio_individual": "_contrarrazoes.json"
+    },
+    "_corpodebombeiros": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_corpodebombeiros.json"
+    },
+    "_cp03020231aprevjfsp": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_cp03020231aprevjfsp.json"
+    },
+    "_cp062024": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_cp062024.json"
+    },
+    "_cp072025": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_cp072025.json"
+    },
+    "_cp082025": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_cp082025.json"
+    },
+    "_cp112023": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_cp112023.json"
+    },
+    "_cp162025": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_cp162025.json"
+    },
+    "_cp282022": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_cp282022.json"
+    },
+    "_cp372025": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_cp372025.json"
+    },
+    "_cp422025": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_cp422025.json"
+    },
+    "_cp482024": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_cp482024.json"
+    },
+    "_cp562024": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_cp562024.json"
+    },
+    "_datapericia": {
+      "total_docs": 3,
+      "templates_unicos": 3,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_datapericia.json"
+    },
+    "_decisao": {
+      "total_docs": 132438,
+      "templates_unicos": 57198,
+      "excesso_eliminavel": 75240,
+      "taxa_redundancia": "56.81%",
+      "relatorio_individual": "_decisao.json"
+    },
+    "_decisaodeadmissibilidadedorecurso": {
+      "total_docs": 5,
+      "templates_unicos": 5,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_decisaodeadmissibilidadedorecurso.json"
+    },
+    "_decisaoextintiva": {
+      "total_docs": 137,
+      "templates_unicos": 62,
+      "excesso_eliminavel": 75,
+      "taxa_redundancia": "54.74%",
+      "relatorio_individual": "_decisaoextintiva.json"
+    },
+    "_decisaoextintivaemrecursoinominado": {
+      "total_docs": 235,
+      "templates_unicos": 130,
+      "excesso_eliminavel": 105,
+      "taxa_redundancia": "44.68%",
+      "relatorio_individual": "_decisaoextintivaemrecursoinominado.json"
+    },
+    "_decisaomonocraticaterminativacomresolucaodemerito": {
+      "total_docs": 2123,
+      "templates_unicos": 2100,
+      "excesso_eliminavel": 23,
+      "taxa_redundancia": "1.08%",
+      "relatorio_individual": "_decisaomonocraticaterminativacomresolucaodemerito.json"
+    },
+    "_decisaomonocraticaterminativasemresolucaodemerito": {
+      "total_docs": 171,
+      "templates_unicos": 169,
+      "excesso_eliminavel": 2,
+      "taxa_redundancia": "1.17%",
+      "relatorio_individual": "_decisaomonocraticaterminativasemresolucaodemerito.json"
+    },
+    "_decisaoterminativa": {
+      "total_docs": 162,
+      "templates_unicos": 161,
+      "excesso_eliminavel": 1,
+      "taxa_redundancia": "0.62%",
+      "relatorio_individual": "_decisaoterminativa.json"
+    },
+    "_despacho": {
+      "total_docs": 175515,
+      "templates_unicos": 26936,
+      "excesso_eliminavel": 148579,
+      "taxa_redundancia": "84.65%",
+      "relatorio_individual": "_despacho.json"
+    },
+    "_despachodeinspecao": {
+      "total_docs": 49685,
+      "templates_unicos": 1730,
+      "excesso_eliminavel": 47955,
+      "taxa_redundancia": "96.52%",
+      "relatorio_individual": "_despachodeinspecao.json"
+    },
+    "_despachodemeroexpediente": {
+      "total_docs": 9,
+      "templates_unicos": 7,
+      "excesso_eliminavel": 2,
+      "taxa_redundancia": "22.22%",
+      "relatorio_individual": "_despachodemeroexpediente.json"
+    },
+    "_despachodeprevencao": {
+      "total_docs": 6939,
+      "templates_unicos": 2687,
+      "excesso_eliminavel": 4252,
+      "taxa_redundancia": "61.28%",
+      "relatorio_individual": "_despachodeprevencao.json"
+    },
+    "_duaspericias": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_duaspericias.json"
+    },
+    "_email": {
+      "total_docs": 2,
+      "templates_unicos": 2,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_email.json"
+    },
+    "_emailperito": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_emailperito.json"
+    },
+    "_encaminhamentoceabdj": {
+      "total_docs": 2,
+      "templates_unicos": 2,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_encaminhamentoceabdj.json"
+    },
+    "_enviorecibo": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_enviorecibo.json"
+    },
+    "_execucaoinvertida": {
+      "total_docs": 20,
+      "templates_unicos": 12,
+      "excesso_eliminavel": 8,
+      "taxa_redundancia": "40.00%",
+      "relatorio_individual": "_execucaoinvertida.json"
+    },
+    "_habilitacaodeherdeiros": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_habilitacaodeherdeiros.json"
+    },
+    "_honorariosdoperito": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_honorariosdoperito.json"
+    },
+    "_hospitalsantacasa": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_hospitalsantacasa.json"
+    },
+    "_id265429587": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_id265429587.json"
+    },
+    "_id297489200id297491703eid": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_id297489200id297491703eid.json"
+    },
+    "_id34384755e34384760": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_id34384755e34384760.json"
+    },
+    "_id38378344": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_id38378344.json"
+    },
+    "_id46024452": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_id46024452.json"
+    },
+    "_idoso": {
+      "total_docs": 2,
+      "templates_unicos": 2,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_idoso.json"
+    },
+    "_ids149551911e": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_ids149551911e.json"
+    },
+    "_inclusaoexclusaoadv": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_inclusaoexclusaoadv.json"
+    },
+    "_incorporouatam": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_incorporouatam.json"
+    },
+    "_informacaodeirregularidade": {
+      "total_docs": 5614,
+      "templates_unicos": 1617,
+      "excesso_eliminavel": 3997,
+      "taxa_redundancia": "71.20%",
+      "relatorio_individual": "_informacaodeirregularidade.json"
+    },
+    "_informacaodeobito": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_informacaodeobito.json"
+    },
+    "_inss": {
+      "total_docs": 11,
+      "templates_unicos": 11,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_inss.json"
+    },
+    "_interlocutoria": {
+      "total_docs": 5,
+      "templates_unicos": 5,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_interlocutoria.json"
+    },
+    "_intimacaodepauta": {
+      "total_docs": 38835,
+      "templates_unicos": 3599,
+      "excesso_eliminavel": 35236,
+      "taxa_redundancia": "90.73%",
+      "relatorio_individual": "_intimacaodepauta.json"
+    },
+    "_intimarinss": {
+      "total_docs": 4,
+      "templates_unicos": 4,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_intimarinss.json"
+    },
+    "_irmao": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_irmao.json"
+    },
+    "_juizodeadmissibilidadederecursoespecial": {
+      "total_docs": 13,
+      "templates_unicos": 13,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_juizodeadmissibilidadederecursoespecial.json"
+    },
+    "_juizodeadmissibilidadederecursoextraordinario": {
+      "total_docs": 83,
+      "templates_unicos": 74,
+      "excesso_eliminavel": 9,
+      "taxa_redundancia": "10.84%",
+      "relatorio_individual": "_juizodeadmissibilidadederecursoextraordinario.json"
+    },
+    "_laudo": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_laudo.json"
+    },
+    "_laudopericial": {
+      "total_docs": 3,
+      "templates_unicos": 3,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_laudopericial.json"
+    },
+    "_laudosocial": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_laudosocial.json"
+    },
+    "_libhonorarioscontratuais": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_libhonorarioscontratuais.json"
+    },
+    "_librpvcuradora": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_librpvcuradora.json"
+    },
+    "_medesoc": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_medesoc.json"
+    },
+    "_modalidadereinclusao": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_modalidadereinclusao.json"
+    },
+    "_no3092022apspirgexpir": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_no3092022apspirgexpir.json"
+    },
+    "_no80004996720": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_no80004996720.json"
+    },
+    "_nomeacaoajg": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_nomeacaoajg.json"
+    },
+    "_oficiono1381cgj": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_oficiono1381cgj.json"
+    },
+    "_oficiorespostapirelli": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_oficiorespostapirelli.json"
+    },
+    "_oficioseino149422025mps": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_oficioseino149422025mps.json"
+    },
+    "_parecercontabil": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_parecercontabil.json"
+    },
+    "_pcumprimentocomurgencia": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_pcumprimentocomurgencia.json"
+    },
+    "_pericia": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_pericia.json"
+    },
+    "_poloativo": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_poloativo.json"
+    },
+    "_prc": {
+      "total_docs": 2,
+      "templates_unicos": 2,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_prc.json"
+    },
+    "_proc50010354420254039301": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_proc50010354420254039301.json"
+    },
+    "_quinze": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_quinze.json"
+    },
+    "_re": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_re.json"
+    },
+    "_recebidaporemail": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_recebidaporemail.json"
+    },
+    "_recursoadesivo": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_recursoadesivo.json"
+    },
+    "_reenvio": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_reenvio.json"
+    },
+    "_reenviocartaprecatoria": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_reenviocartaprecatoria.json"
+    },
+    "_reexpedicao": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_reexpedicao.json"
+    },
+    "_repostadocomandodaaeronautica": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_repostadocomandodaaeronautica.json"
+    },
+    "_requisitoriodepositado": {
+      "total_docs": 4,
+      "templates_unicos": 4,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_requisitoriodepositado.json"
+    },
+    "_requisitoriosdepositados": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_requisitoriosdepositados.json"
+    },
+    "_respostadaembraer": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_respostadaembraer.json"
+    },
+    "_respostadagm": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_respostadagm.json"
+    },
+    "_retificacao": {
+      "total_docs": 18,
+      "templates_unicos": 17,
+      "excesso_eliminavel": 1,
+      "taxa_redundancia": "5.56%",
+      "relatorio_individual": "_retificacao.json"
+    },
+    "_rpv": {
+      "total_docs": 4,
+      "templates_unicos": 4,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_rpv.json"
+    },
+    "_rpvprc": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_rpvprc.json"
+    },
+    "_saojosedospinhaispr": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_saojosedospinhaispr.json"
+    },
+    "_sentenca": {
+      "total_docs": 96424,
+      "templates_unicos": 72412,
+      "excesso_eliminavel": 24012,
+      "taxa_redundancia": "24.90%",
+      "relatorio_individual": "_sentenca.json"
+    },
+    "_sentencadeextincao": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_sentencadeextincao.json"
+    },
+    "_sentencaextincaofiscal": {
+      "total_docs": 90,
+      "templates_unicos": 32,
+      "excesso_eliminavel": 58,
+      "taxa_redundancia": "64.44%",
+      "relatorio_individual": "_sentencaextincaofiscal.json"
+    },
+    "_sentencaextintiva": {
+      "total_docs": 1366,
+      "templates_unicos": 303,
+      "excesso_eliminavel": 1063,
+      "taxa_redundancia": "77.82%",
+      "relatorio_individual": "_sentencaextintiva.json"
+    },
+    "_sentencatipoa": {
+      "total_docs": 4874,
+      "templates_unicos": 4843,
+      "excesso_eliminavel": 31,
+      "taxa_redundancia": "0.64%",
+      "relatorio_individual": "_sentencatipoa.json"
+    },
+    "_sentencatipob": {
+      "total_docs": 3808,
+      "templates_unicos": 1795,
+      "excesso_eliminavel": 2013,
+      "taxa_redundancia": "52.86%",
+      "relatorio_individual": "_sentencatipob.json"
+    },
+    "_sentencatipoc": {
+      "total_docs": 1781,
+      "templates_unicos": 1268,
+      "excesso_eliminavel": 513,
+      "taxa_redundancia": "28.80%",
+      "relatorio_individual": "_sentencatipoc.json"
+    },
+    "_sentencatipoe": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_sentencatipoe.json"
+    },
+    "_sentencatipom": {
+      "total_docs": 737,
+      "templates_unicos": 720,
+      "excesso_eliminavel": 17,
+      "taxa_redundancia": "2.31%",
+      "relatorio_individual": "_sentencatipom.json"
+    },
+    "_sisbajud": {
+      "total_docs": 2,
+      "templates_unicos": 2,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_sisbajud.json"
+    },
+    "_social250emedica200": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_social250emedica200.json"
+    },
+    "_sucumbencia": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_sucumbencia.json"
+    },
+    "_termodeaudiencia": {
+      "total_docs": 7933,
+      "templates_unicos": 6785,
+      "excesso_eliminavel": 1148,
+      "taxa_redundancia": "14.47%",
+      "relatorio_individual": "_termodeaudiencia.json"
+    },
+    "_termodepenhora": {
+      "total_docs": 9,
+      "templates_unicos": 9,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_termodepenhora.json"
+    },
+    "_tjsp": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_tjsp.json"
+    },
+    "_tr": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_tr.json"
+    },
+    "_transmitidosem170225": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_transmitidosem170225.json"
+    },
+    "_trf3": {
+      "total_docs": 2,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 1,
+      "taxa_redundancia": "50.00%",
+      "relatorio_individual": "_trf3.json"
+    },
+    "_uniao": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_uniao.json"
+    },
+    "_usp": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_usp.json"
+    },
+    "_valoreslevantados": {
+      "total_docs": 5,
+      "templates_unicos": 5,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_valoreslevantados.json"
+    },
+    "_videoco": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_videoco.json"
+    },
+    "_vlprinchonor": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_vlprinchonor.json"
+    },
+    "_vlprinchonorcontrat": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_vlprinchonorcontrat.json"
+    },
+    "_whatsapp": {
+      "total_docs": 1,
+      "templates_unicos": 1,
+      "excesso_eliminavel": 0,
+      "taxa_redundancia": "0.00%",
+      "relatorio_individual": "_whatsapp.json"
+    }
+  },
+  "tempo_segundos": 9.91
+}

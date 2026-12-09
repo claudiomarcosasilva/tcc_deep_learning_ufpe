@@ -1,0 +1,1391 @@
+{
+  "n_docs_treino_base": 198755,
+  "n_epocas": 4,
+  "seed_base": 42,
+  "estrategias": {
+    "disperso_equilibrado": {
+      "epoca_1": {
+        "n_docs": 198755,
+        "classes_cobertas_total": 60,
+        "decis": [
+          {
+            "decil": 1,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5834,
+            "rank_ppl_medio": 0.495,
+            "pct_cauda": 34.94
+          },
+          {
+            "decil": 2,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5898,
+            "rank_ppl_medio": 0.4949,
+            "pct_cauda": 34.78
+          },
+          {
+            "decil": 3,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5852,
+            "rank_ppl_medio": 0.4953,
+            "pct_cauda": 35.07
+          },
+          {
+            "decil": 4,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.587,
+            "rank_ppl_medio": 0.4946,
+            "pct_cauda": 34.76
+          },
+          {
+            "decil": 5,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5831,
+            "rank_ppl_medio": 0.4946,
+            "pct_cauda": 34.8
+          },
+          {
+            "decil": 6,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.586,
+            "rank_ppl_medio": 0.494,
+            "pct_cauda": 34.58
+          },
+          {
+            "decil": 7,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5779,
+            "rank_ppl_medio": 0.4942,
+            "pct_cauda": 34.85
+          },
+          {
+            "decil": 8,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5847,
+            "rank_ppl_medio": 0.4953,
+            "pct_cauda": 34.54
+          },
+          {
+            "decil": 9,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5804,
+            "rank_ppl_medio": 0.4941,
+            "pct_cauda": 34.87
+          },
+          {
+            "decil": 10,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5855,
+            "rank_ppl_medio": 0.4945,
+            "pct_cauda": 34.86
+          }
+        ]
+      },
+      "epoca_2": {
+        "n_docs": 198755,
+        "classes_cobertas_total": 60,
+        "decis": [
+          {
+            "decil": 1,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.589,
+            "rank_ppl_medio": 0.4953,
+            "pct_cauda": 34.99
+          },
+          {
+            "decil": 2,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5881,
+            "rank_ppl_medio": 0.495,
+            "pct_cauda": 34.96
+          },
+          {
+            "decil": 3,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5813,
+            "rank_ppl_medio": 0.4943,
+            "pct_cauda": 34.9
+          },
+          {
+            "decil": 4,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5861,
+            "rank_ppl_medio": 0.4936,
+            "pct_cauda": 34.84
+          },
+          {
+            "decil": 5,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5831,
+            "rank_ppl_medio": 0.4945,
+            "pct_cauda": 34.68
+          },
+          {
+            "decil": 6,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5917,
+            "rank_ppl_medio": 0.496,
+            "pct_cauda": 34.8
+          },
+          {
+            "decil": 7,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5841,
+            "rank_ppl_medio": 0.4946,
+            "pct_cauda": 34.95
+          },
+          {
+            "decil": 8,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.578,
+            "rank_ppl_medio": 0.4937,
+            "pct_cauda": 34.95
+          },
+          {
+            "decil": 9,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5747,
+            "rank_ppl_medio": 0.4947,
+            "pct_cauda": 34.45
+          },
+          {
+            "decil": 10,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5842,
+            "rank_ppl_medio": 0.4947,
+            "pct_cauda": 34.53
+          }
+        ]
+      },
+      "epoca_3": {
+        "n_docs": 198755,
+        "classes_cobertas_total": 60,
+        "decis": [
+          {
+            "decil": 1,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5799,
+            "rank_ppl_medio": 0.4947,
+            "pct_cauda": 34.87
+          },
+          {
+            "decil": 2,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.584,
+            "rank_ppl_medio": 0.4938,
+            "pct_cauda": 34.72
+          },
+          {
+            "decil": 3,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5827,
+            "rank_ppl_medio": 0.495,
+            "pct_cauda": 35.37
+          },
+          {
+            "decil": 4,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5889,
+            "rank_ppl_medio": 0.4948,
+            "pct_cauda": 34.51
+          },
+          {
+            "decil": 5,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5916,
+            "rank_ppl_medio": 0.4952,
+            "pct_cauda": 34.81
+          },
+          {
+            "decil": 6,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5805,
+            "rank_ppl_medio": 0.495,
+            "pct_cauda": 34.86
+          },
+          {
+            "decil": 7,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5928,
+            "rank_ppl_medio": 0.4954,
+            "pct_cauda": 34.79
+          },
+          {
+            "decil": 8,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5784,
+            "rank_ppl_medio": 0.4948,
+            "pct_cauda": 34.73
+          },
+          {
+            "decil": 9,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5787,
+            "rank_ppl_medio": 0.4936,
+            "pct_cauda": 34.8
+          },
+          {
+            "decil": 10,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5831,
+            "rank_ppl_medio": 0.494,
+            "pct_cauda": 34.6
+          }
+        ]
+      },
+      "epoca_4": {
+        "n_docs": 198755,
+        "classes_cobertas_total": 60,
+        "decis": [
+          {
+            "decil": 1,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.586,
+            "rank_ppl_medio": 0.4939,
+            "pct_cauda": 34.58
+          },
+          {
+            "decil": 2,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5876,
+            "rank_ppl_medio": 0.4957,
+            "pct_cauda": 35.3
+          },
+          {
+            "decil": 3,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.582,
+            "rank_ppl_medio": 0.4947,
+            "pct_cauda": 34.62
+          },
+          {
+            "decil": 4,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5831,
+            "rank_ppl_medio": 0.4948,
+            "pct_cauda": 35.0
+          },
+          {
+            "decil": 5,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5917,
+            "rank_ppl_medio": 0.4946,
+            "pct_cauda": 34.57
+          },
+          {
+            "decil": 6,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5806,
+            "rank_ppl_medio": 0.4938,
+            "pct_cauda": 34.7
+          },
+          {
+            "decil": 7,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5841,
+            "rank_ppl_medio": 0.4942,
+            "pct_cauda": 34.99
+          },
+          {
+            "decil": 8,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5868,
+            "rank_ppl_medio": 0.4947,
+            "pct_cauda": 34.88
+          },
+          {
+            "decil": 9,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5875,
+            "rank_ppl_medio": 0.4952,
+            "pct_cauda": 34.76
+          },
+          {
+            "decil": 10,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5707,
+            "rank_ppl_medio": 0.4946,
+            "pct_cauda": 34.66
+          }
+        ]
+      }
+    },
+    "curriculo_ppl_suave": {
+      "epoca_1": {
+        "n_docs": 198755,
+        "classes_cobertas_total": 60,
+        "decis": [
+          {
+            "decil": 1,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 1.5132,
+            "rank_ppl_medio": 0.0689,
+            "pct_cauda": 26.63
+          },
+          {
+            "decil": 2,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 1.7186,
+            "rank_ppl_medio": 0.1425,
+            "pct_cauda": 30.94
+          },
+          {
+            "decil": 3,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 1.9334,
+            "rank_ppl_medio": 0.241,
+            "pct_cauda": 32.02
+          },
+          {
+            "decil": 4,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.1895,
+            "rank_ppl_medio": 0.3434,
+            "pct_cauda": 32.5
+          },
+          {
+            "decil": 5,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.434,
+            "rank_ppl_medio": 0.4424,
+            "pct_cauda": 34.41
+          },
+          {
+            "decil": 6,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.7297,
+            "rank_ppl_medio": 0.5441,
+            "pct_cauda": 35.29
+          },
+          {
+            "decil": 7,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 3.0848,
+            "rank_ppl_medio": 0.6454,
+            "pct_cauda": 35.72
+          },
+          {
+            "decil": 8,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 3.5659,
+            "rank_ppl_medio": 0.7473,
+            "pct_cauda": 36.57
+          },
+          {
+            "decil": 9,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 4.5082,
+            "rank_ppl_medio": 0.8463,
+            "pct_cauda": 38.16
+          },
+          {
+            "decil": 10,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 6.3828,
+            "rank_ppl_medio": 0.925,
+            "pct_cauda": 45.83
+          }
+        ]
+      },
+      "epoca_2": {
+        "n_docs": 198755,
+        "classes_cobertas_total": 60,
+        "decis": [
+          {
+            "decil": 1,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.589,
+            "rank_ppl_medio": 0.4953,
+            "pct_cauda": 34.99
+          },
+          {
+            "decil": 2,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5881,
+            "rank_ppl_medio": 0.495,
+            "pct_cauda": 34.96
+          },
+          {
+            "decil": 3,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5813,
+            "rank_ppl_medio": 0.4943,
+            "pct_cauda": 34.9
+          },
+          {
+            "decil": 4,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5861,
+            "rank_ppl_medio": 0.4936,
+            "pct_cauda": 34.84
+          },
+          {
+            "decil": 5,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5831,
+            "rank_ppl_medio": 0.4945,
+            "pct_cauda": 34.68
+          },
+          {
+            "decil": 6,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5917,
+            "rank_ppl_medio": 0.496,
+            "pct_cauda": 34.8
+          },
+          {
+            "decil": 7,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5841,
+            "rank_ppl_medio": 0.4946,
+            "pct_cauda": 34.95
+          },
+          {
+            "decil": 8,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.578,
+            "rank_ppl_medio": 0.4937,
+            "pct_cauda": 34.95
+          },
+          {
+            "decil": 9,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5747,
+            "rank_ppl_medio": 0.4947,
+            "pct_cauda": 34.45
+          },
+          {
+            "decil": 10,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5842,
+            "rank_ppl_medio": 0.4947,
+            "pct_cauda": 34.53
+          }
+        ]
+      },
+      "epoca_3": {
+        "n_docs": 198755,
+        "classes_cobertas_total": 60,
+        "decis": [
+          {
+            "decil": 1,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5799,
+            "rank_ppl_medio": 0.4947,
+            "pct_cauda": 34.87
+          },
+          {
+            "decil": 2,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.584,
+            "rank_ppl_medio": 0.4938,
+            "pct_cauda": 34.72
+          },
+          {
+            "decil": 3,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5827,
+            "rank_ppl_medio": 0.495,
+            "pct_cauda": 35.37
+          },
+          {
+            "decil": 4,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5889,
+            "rank_ppl_medio": 0.4948,
+            "pct_cauda": 34.51
+          },
+          {
+            "decil": 5,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5916,
+            "rank_ppl_medio": 0.4952,
+            "pct_cauda": 34.81
+          },
+          {
+            "decil": 6,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5805,
+            "rank_ppl_medio": 0.495,
+            "pct_cauda": 34.86
+          },
+          {
+            "decil": 7,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5928,
+            "rank_ppl_medio": 0.4954,
+            "pct_cauda": 34.79
+          },
+          {
+            "decil": 8,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5784,
+            "rank_ppl_medio": 0.4948,
+            "pct_cauda": 34.73
+          },
+          {
+            "decil": 9,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5787,
+            "rank_ppl_medio": 0.4936,
+            "pct_cauda": 34.8
+          },
+          {
+            "decil": 10,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5831,
+            "rank_ppl_medio": 0.494,
+            "pct_cauda": 34.6
+          }
+        ]
+      },
+      "epoca_4": {
+        "n_docs": 198755,
+        "classes_cobertas_total": 60,
+        "decis": [
+          {
+            "decil": 1,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.586,
+            "rank_ppl_medio": 0.4939,
+            "pct_cauda": 34.58
+          },
+          {
+            "decil": 2,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5876,
+            "rank_ppl_medio": 0.4957,
+            "pct_cauda": 35.3
+          },
+          {
+            "decil": 3,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.582,
+            "rank_ppl_medio": 0.4947,
+            "pct_cauda": 34.62
+          },
+          {
+            "decil": 4,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5831,
+            "rank_ppl_medio": 0.4948,
+            "pct_cauda": 35.0
+          },
+          {
+            "decil": 5,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5917,
+            "rank_ppl_medio": 0.4946,
+            "pct_cauda": 34.57
+          },
+          {
+            "decil": 6,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5806,
+            "rank_ppl_medio": 0.4938,
+            "pct_cauda": 34.7
+          },
+          {
+            "decil": 7,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5841,
+            "rank_ppl_medio": 0.4942,
+            "pct_cauda": 34.99
+          },
+          {
+            "decil": 8,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5868,
+            "rank_ppl_medio": 0.4947,
+            "pct_cauda": 34.88
+          },
+          {
+            "decil": 9,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5875,
+            "rank_ppl_medio": 0.4952,
+            "pct_cauda": 34.76
+          },
+          {
+            "decil": 10,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5707,
+            "rank_ppl_medio": 0.4946,
+            "pct_cauda": 34.66
+          }
+        ]
+      }
+    },
+    "fases_clean_first": {
+      "epoca_1": {
+        "n_docs": 139632,
+        "classes_cobertas_total": 60,
+        "decis": [
+          {
+            "decil": 1,
+            "n_docs": 13963,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.1726,
+            "rank_ppl_medio": 0.3447,
+            "pct_cauda": 33.3
+          },
+          {
+            "decil": 2,
+            "n_docs": 13963,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.1662,
+            "rank_ppl_medio": 0.3439,
+            "pct_cauda": 33.68
+          },
+          {
+            "decil": 3,
+            "n_docs": 13963,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.1669,
+            "rank_ppl_medio": 0.3452,
+            "pct_cauda": 32.7
+          },
+          {
+            "decil": 4,
+            "n_docs": 13963,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.1723,
+            "rank_ppl_medio": 0.3443,
+            "pct_cauda": 33.78
+          },
+          {
+            "decil": 5,
+            "n_docs": 13964,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.1726,
+            "rank_ppl_medio": 0.3439,
+            "pct_cauda": 32.93
+          },
+          {
+            "decil": 6,
+            "n_docs": 13963,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.1726,
+            "rank_ppl_medio": 0.3436,
+            "pct_cauda": 33.57
+          },
+          {
+            "decil": 7,
+            "n_docs": 13963,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.1675,
+            "rank_ppl_medio": 0.3438,
+            "pct_cauda": 33.78
+          },
+          {
+            "decil": 8,
+            "n_docs": 13963,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.1751,
+            "rank_ppl_medio": 0.3451,
+            "pct_cauda": 33.27
+          },
+          {
+            "decil": 9,
+            "n_docs": 13963,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.168,
+            "rank_ppl_medio": 0.344,
+            "pct_cauda": 33.38
+          },
+          {
+            "decil": 10,
+            "n_docs": 13964,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.1673,
+            "rank_ppl_medio": 0.3445,
+            "pct_cauda": 33.46
+          }
+        ]
+      },
+      "epoca_2": {
+        "n_docs": 198755,
+        "classes_cobertas_total": 60,
+        "decis": [
+          {
+            "decil": 1,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.589,
+            "rank_ppl_medio": 0.4953,
+            "pct_cauda": 34.99
+          },
+          {
+            "decil": 2,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5881,
+            "rank_ppl_medio": 0.495,
+            "pct_cauda": 34.96
+          },
+          {
+            "decil": 3,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5813,
+            "rank_ppl_medio": 0.4943,
+            "pct_cauda": 34.9
+          },
+          {
+            "decil": 4,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5861,
+            "rank_ppl_medio": 0.4936,
+            "pct_cauda": 34.84
+          },
+          {
+            "decil": 5,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5831,
+            "rank_ppl_medio": 0.4945,
+            "pct_cauda": 34.68
+          },
+          {
+            "decil": 6,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5917,
+            "rank_ppl_medio": 0.496,
+            "pct_cauda": 34.8
+          },
+          {
+            "decil": 7,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5841,
+            "rank_ppl_medio": 0.4946,
+            "pct_cauda": 34.95
+          },
+          {
+            "decil": 8,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.578,
+            "rank_ppl_medio": 0.4937,
+            "pct_cauda": 34.95
+          },
+          {
+            "decil": 9,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5747,
+            "rank_ppl_medio": 0.4947,
+            "pct_cauda": 34.45
+          },
+          {
+            "decil": 10,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5842,
+            "rank_ppl_medio": 0.4947,
+            "pct_cauda": 34.53
+          }
+        ]
+      },
+      "epoca_3": {
+        "n_docs": 198755,
+        "classes_cobertas_total": 60,
+        "decis": [
+          {
+            "decil": 1,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5799,
+            "rank_ppl_medio": 0.4947,
+            "pct_cauda": 34.87
+          },
+          {
+            "decil": 2,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.584,
+            "rank_ppl_medio": 0.4938,
+            "pct_cauda": 34.72
+          },
+          {
+            "decil": 3,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5827,
+            "rank_ppl_medio": 0.495,
+            "pct_cauda": 35.37
+          },
+          {
+            "decil": 4,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5889,
+            "rank_ppl_medio": 0.4948,
+            "pct_cauda": 34.51
+          },
+          {
+            "decil": 5,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5916,
+            "rank_ppl_medio": 0.4952,
+            "pct_cauda": 34.81
+          },
+          {
+            "decil": 6,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5805,
+            "rank_ppl_medio": 0.495,
+            "pct_cauda": 34.86
+          },
+          {
+            "decil": 7,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5928,
+            "rank_ppl_medio": 0.4954,
+            "pct_cauda": 34.79
+          },
+          {
+            "decil": 8,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5784,
+            "rank_ppl_medio": 0.4948,
+            "pct_cauda": 34.73
+          },
+          {
+            "decil": 9,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5787,
+            "rank_ppl_medio": 0.4936,
+            "pct_cauda": 34.8
+          },
+          {
+            "decil": 10,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5831,
+            "rank_ppl_medio": 0.494,
+            "pct_cauda": 34.6
+          }
+        ]
+      },
+      "epoca_4": {
+        "n_docs": 198755,
+        "classes_cobertas_total": 60,
+        "decis": [
+          {
+            "decil": 1,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.586,
+            "rank_ppl_medio": 0.4939,
+            "pct_cauda": 34.58
+          },
+          {
+            "decil": 2,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5876,
+            "rank_ppl_medio": 0.4957,
+            "pct_cauda": 35.3
+          },
+          {
+            "decil": 3,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.582,
+            "rank_ppl_medio": 0.4947,
+            "pct_cauda": 34.62
+          },
+          {
+            "decil": 4,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5831,
+            "rank_ppl_medio": 0.4948,
+            "pct_cauda": 35.0
+          },
+          {
+            "decil": 5,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5917,
+            "rank_ppl_medio": 0.4946,
+            "pct_cauda": 34.57
+          },
+          {
+            "decil": 6,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5806,
+            "rank_ppl_medio": 0.4938,
+            "pct_cauda": 34.7
+          },
+          {
+            "decil": 7,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5841,
+            "rank_ppl_medio": 0.4942,
+            "pct_cauda": 34.99
+          },
+          {
+            "decil": 8,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5868,
+            "rank_ppl_medio": 0.4947,
+            "pct_cauda": 34.88
+          },
+          {
+            "decil": 9,
+            "n_docs": 19875,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5875,
+            "rank_ppl_medio": 0.4952,
+            "pct_cauda": 34.76
+          },
+          {
+            "decil": 10,
+            "n_docs": 19876,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.5707,
+            "rank_ppl_medio": 0.4946,
+            "pct_cauda": 34.66
+          }
+        ]
+      }
+    },
+    "curriculo_ppl_com_cap_md5": {
+      "epoca_1": {
+        "n_docs": 183882,
+        "classes_cobertas_total": 60,
+        "decis": [
+          {
+            "decil": 1,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 1.5259,
+            "rank_ppl_medio": 0.0754,
+            "pct_cauda": 29.33
+          },
+          {
+            "decil": 2,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 1.7392,
+            "rank_ppl_medio": 0.1562,
+            "pct_cauda": 34.03
+          },
+          {
+            "decil": 3,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 1.9737,
+            "rank_ppl_medio": 0.261,
+            "pct_cauda": 34.78
+          },
+          {
+            "decil": 4,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.2169,
+            "rank_ppl_medio": 0.3595,
+            "pct_cauda": 34.85
+          },
+          {
+            "decil": 5,
+            "n_docs": 18389,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.4717,
+            "rank_ppl_medio": 0.462,
+            "pct_cauda": 36.74
+          },
+          {
+            "decil": 6,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.7681,
+            "rank_ppl_medio": 0.5609,
+            "pct_cauda": 37.8
+          },
+          {
+            "decil": 7,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 3.1285,
+            "rank_ppl_medio": 0.6589,
+            "pct_cauda": 38.24
+          },
+          {
+            "decil": 8,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 3.6458,
+            "rank_ppl_medio": 0.757,
+            "pct_cauda": 38.82
+          },
+          {
+            "decil": 9,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 4.5862,
+            "rank_ppl_medio": 0.8519,
+            "pct_cauda": 40.39
+          },
+          {
+            "decil": 10,
+            "n_docs": 18389,
+            "classes_cobertas": 60,
+            "ppl_mediana": 6.4902,
+            "rank_ppl_medio": 0.9277,
+            "pct_cauda": 47.85
+          }
+        ]
+      },
+      "epoca_2": {
+        "n_docs": 183882,
+        "classes_cobertas_total": 60,
+        "decis": [
+          {
+            "decil": 1,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6307,
+            "rank_ppl_medio": 0.5082,
+            "pct_cauda": 37.36
+          },
+          {
+            "decil": 2,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6226,
+            "rank_ppl_medio": 0.5072,
+            "pct_cauda": 37.39
+          },
+          {
+            "decil": 3,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6245,
+            "rank_ppl_medio": 0.5075,
+            "pct_cauda": 37.55
+          },
+          {
+            "decil": 4,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6126,
+            "rank_ppl_medio": 0.5066,
+            "pct_cauda": 36.81
+          },
+          {
+            "decil": 5,
+            "n_docs": 18389,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6314,
+            "rank_ppl_medio": 0.5079,
+            "pct_cauda": 37.14
+          },
+          {
+            "decil": 6,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6235,
+            "rank_ppl_medio": 0.5063,
+            "pct_cauda": 37.41
+          },
+          {
+            "decil": 7,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6159,
+            "rank_ppl_medio": 0.506,
+            "pct_cauda": 37.65
+          },
+          {
+            "decil": 8,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6146,
+            "rank_ppl_medio": 0.5064,
+            "pct_cauda": 37.2
+          },
+          {
+            "decil": 9,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6284,
+            "rank_ppl_medio": 0.5077,
+            "pct_cauda": 36.96
+          },
+          {
+            "decil": 10,
+            "n_docs": 18389,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6162,
+            "rank_ppl_medio": 0.5067,
+            "pct_cauda": 37.37
+          }
+        ]
+      },
+      "epoca_3": {
+        "n_docs": 183882,
+        "classes_cobertas_total": 60,
+        "decis": [
+          {
+            "decil": 1,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6277,
+            "rank_ppl_medio": 0.5072,
+            "pct_cauda": 36.94
+          },
+          {
+            "decil": 2,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6264,
+            "rank_ppl_medio": 0.5062,
+            "pct_cauda": 37.39
+          },
+          {
+            "decil": 3,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6251,
+            "rank_ppl_medio": 0.508,
+            "pct_cauda": 37.3
+          },
+          {
+            "decil": 4,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6153,
+            "rank_ppl_medio": 0.5063,
+            "pct_cauda": 37.23
+          },
+          {
+            "decil": 5,
+            "n_docs": 18389,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6204,
+            "rank_ppl_medio": 0.5073,
+            "pct_cauda": 37.44
+          },
+          {
+            "decil": 6,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6188,
+            "rank_ppl_medio": 0.5068,
+            "pct_cauda": 37.59
+          },
+          {
+            "decil": 7,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6133,
+            "rank_ppl_medio": 0.5067,
+            "pct_cauda": 36.81
+          },
+          {
+            "decil": 8,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6279,
+            "rank_ppl_medio": 0.508,
+            "pct_cauda": 37.53
+          },
+          {
+            "decil": 9,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6221,
+            "rank_ppl_medio": 0.5072,
+            "pct_cauda": 37.29
+          },
+          {
+            "decil": 10,
+            "n_docs": 18389,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6244,
+            "rank_ppl_medio": 0.5068,
+            "pct_cauda": 37.34
+          }
+        ]
+      },
+      "epoca_4": {
+        "n_docs": 183882,
+        "classes_cobertas_total": 60,
+        "decis": [
+          {
+            "decil": 1,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6189,
+            "rank_ppl_medio": 0.5065,
+            "pct_cauda": 37.45
+          },
+          {
+            "decil": 2,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6231,
+            "rank_ppl_medio": 0.5072,
+            "pct_cauda": 37.29
+          },
+          {
+            "decil": 3,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6269,
+            "rank_ppl_medio": 0.5069,
+            "pct_cauda": 37.46
+          },
+          {
+            "decil": 4,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6213,
+            "rank_ppl_medio": 0.507,
+            "pct_cauda": 37.81
+          },
+          {
+            "decil": 5,
+            "n_docs": 18389,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6193,
+            "rank_ppl_medio": 0.5071,
+            "pct_cauda": 37.16
+          },
+          {
+            "decil": 6,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6277,
+            "rank_ppl_medio": 0.5075,
+            "pct_cauda": 37.04
+          },
+          {
+            "decil": 7,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6169,
+            "rank_ppl_medio": 0.5068,
+            "pct_cauda": 37.08
+          },
+          {
+            "decil": 8,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6185,
+            "rank_ppl_medio": 0.507,
+            "pct_cauda": 37.33
+          },
+          {
+            "decil": 9,
+            "n_docs": 18388,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6287,
+            "rank_ppl_medio": 0.5077,
+            "pct_cauda": 37.24
+          },
+          {
+            "decil": 10,
+            "n_docs": 18389,
+            "classes_cobertas": 60,
+            "ppl_mediana": 2.6184,
+            "rank_ppl_medio": 0.5067,
+            "pct_cauda": 36.99
+          }
+        ]
+      }
+    }
+  }
+}

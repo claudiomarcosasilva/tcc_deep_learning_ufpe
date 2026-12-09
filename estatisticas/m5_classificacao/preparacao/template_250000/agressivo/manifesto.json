@@ -1,0 +1,100 @@
+{
+  "criado_em": "2026-12-02T14:03:30Z",
+  "massa": "template_250000",
+  "versao": "agressivo",
+  "secao": "secoes.corpo",
+  "profiling_origem": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/dataset_creator/dapt_mlm_250000/profiling_corpus.jsonl",
+  "docs_massa": 250000,
+  "docs_cobertos": 250000,
+  "docs_sem_match": 0,
+  "docs_filtrados_por_tamanho": 0,
+  "cobertura_pct": 100.0,
+  "templates_unicos": 122087,
+  "templates_filtrados_por_tamanho": 0,
+  "taxa_compressao_pct": 51.17,
+  "chars_stats_bruto": {
+    "min": 14,
+    "p50": 792,
+    "p95": 17371,
+    "p99": 36798,
+    "max": 219288,
+    "qtd_acima_12000": 10890,
+    "qtd_acima_135000": 10
+  },
+  "chars_stats_envio": {
+    "min": 14,
+    "p50": 792,
+    "p95": 17371,
+    "p99": 36798,
+    "max": 219288,
+    "qtd_acima_12000": 10890,
+    "qtd_acima_135000": 10
+  },
+  "cobertura_top_k": {
+    "top_1000": {
+      "templates_considerados": 1000,
+      "docs_cobertos": 51266,
+      "cobertura_pct": 20.51
+    },
+    "top_5000": {
+      "templates_considerados": 5000,
+      "docs_cobertos": 93836,
+      "cobertura_pct": 37.53
+    },
+    "top_10000": {
+      "templates_considerados": 10000,
+      "docs_cobertos": 116595,
+      "cobertura_pct": 46.64
+    },
+    "top_25000": {
+      "templates_considerados": 25000,
+      "docs_cobertos": 150952,
+      "cobertura_pct": 60.38
+    },
+    "top_50000": {
+      "templates_considerados": 50000,
+      "docs_cobertos": 177913,
+      "cobertura_pct": 71.17
+    },
+    "top_100000": {
+      "templates_considerados": 100000,
+      "docs_cobertos": 227913,
+      "cobertura_pct": 91.17
+    }
+  },
+  "estimativa_runcrate": {
+    "nota": "Estimativa baseada nas taxas observadas em label_metrics.jsonl (DeepSeek-V4-Flash via Runcrate, ~768 tokens cacheados do system prompt e ~4 chars/token para texto novo).",
+    "cenarios": {
+      "max_input_chars_12000": {
+        "chamadas_api": 122087,
+        "tokens_prompt_novos_est": 87476580,
+        "tokens_prompt_cacheados_est": 93762816,
+        "tokens_completion_est": 732522,
+        "custo_estimado_usd": 7.1262
+      },
+      "max_input_chars_4000": {
+        "chamadas_api": 122087,
+        "tokens_prompt_novos_est": 49721982,
+        "tokens_prompt_cacheados_est": 93762816,
+        "tokens_completion_est": 732522,
+        "custo_estimado_usd": 4.7477
+      }
+    }
+  },
+  "parametros": {
+    "max_chars_envio": 0,
+    "max_chars_filtro": 0,
+    "limiar_agressivo": 0.6,
+    "agrupamento_agressivo": "classe",
+    "tamanho_bloco": 2000,
+    "ngram_range": [
+      1,
+      2
+    ]
+  },
+  "arquivos_gerados": {
+    "templates_input_json": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/templates_input.json",
+    "catalogo_templates_jsonl": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/catalogo_templates.jsonl",
+    "mapa_documento_para_md5_jsonl": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/mapa_documento_para_md5.jsonl"
+  }
+}

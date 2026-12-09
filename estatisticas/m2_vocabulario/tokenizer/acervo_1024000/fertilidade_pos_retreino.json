@@ -1,0 +1,30 @@
+{
+  "docs": 18907,
+  "excluidos_pelo_treino": 1024000,
+  "vocabulario": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/base_comum/tokenizer/acervo_1024000/wordpiece_pje/vocab.txt",
+  "pecas_vocabulario": 35768,
+  "wordpiece_do_lower_case": true,
+  "observacao": "O WordPiece PJe foi treinado em minúsculas. BERTimbau e STJ IRIS distinguem maiúsculas. A queda relativa mistura o vocabulário novo com o efeito de ignorar a caixa.",
+  "porta_queda_relativa": 0.1,
+  "queda_relativa_contra_bertimbau": 0.3168,
+  "tokenizers": {
+    "neuralmind/bert-base-portuguese-cased": {
+      "palavras": 9977384,
+      "tokens": 20402911,
+      "docs": 18907,
+      "tokens_por_palavra": 2.0449
+    },
+    "stjiris/bert-large-portuguese-cased-legal-mlm": {
+      "palavras": 9977384,
+      "tokens": 20402911,
+      "docs": 18907,
+      "tokens_por_palavra": 2.0449
+    },
+    "wordpiece_pje": {
+      "palavras": 9977384,
+      "tokens": 13938919,
+      "docs": 18907,
+      "tokens_por_palavra": 1.3971
+    }
+  }
+}

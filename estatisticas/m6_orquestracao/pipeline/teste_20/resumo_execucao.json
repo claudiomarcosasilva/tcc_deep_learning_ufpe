@@ -1,0 +1,13 @@
+{
+  "finalizado_em_utc": "2026-12-07T11:39:46.014808+00:00",
+  "host": "neuron",
+  "processados_nesta_execucao": 20,
+  "rejeitados_classificacao": 0,
+  "erros": 0,
+  "total_acumulado_resposta": 20,
+  "duracao_s": 201.2,
+  "docs_por_s": 0.099,
+  "limiar_confianca": 0.25,
+  "margem_empate": 0.05,
+  "backend_resumo": "ollama"
+}

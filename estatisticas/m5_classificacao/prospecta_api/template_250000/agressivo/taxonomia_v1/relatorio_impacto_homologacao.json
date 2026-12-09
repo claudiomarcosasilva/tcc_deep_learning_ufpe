@@ -1,0 +1,37 @@
+{
+  "criado_em": "2026-12-03T09:09:12Z",
+  "fonte_homologacao_csv": "/tmp/lista_ambivalencia/lista_126_classes_resposta.csv",
+  "sha256_templates_labels_original": "6d1a15a6404a27ffebe8805cccfd15cc36f1cee520321e608b3af52f447f91ef",
+  "classes_cabeca_antes": 126,
+  "classes_canonicas_depois": 57,
+  "total_aliases_aplicados": 80,
+  "docs_na_cabeca_antes": 161751,
+  "docs_absorvidos_da_cauda": 150,
+  "docs_na_cabeca_depois": 161901,
+  "pct_docs_validos_na_cabeca_depois": 65.1,
+  "templates_na_cabeca_depois": 68460,
+  "cauda_pendente_labels_unicos": 14971,
+  "cauda_pendente_templates": 53366,
+  "cauda_pendente_docs": 86800,
+  "pct_docs_validos_na_cauda_pendente": 34.9,
+  "template_invalido_templates": 261,
+  "template_invalido_docs": 1299,
+  "menor_classe_canonica_docs": 206,
+  "maior_classe_canonica_docs": 20056,
+  "verificacoes_sem_efeito_colateral": {
+    "zero_chaves_md5_perdidas": true,
+    "zero_cadeias_transitivas": true,
+    "todos_alvos_snake_case": true,
+    "original_intacto": true,
+    "soma_docs_conservada": true,
+    "soma_templates_conservada": true
+  },
+  "arquivos": {
+    "aliases_cabeca_homologados": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/aliases_cabeca_homologados.json",
+    "classes_canonicas_57": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/classes_canonicas_57.json",
+    "lista_126_homologada_limpa": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/lista_126_homologada_limpa.csv",
+    "templates_labels_cabeca_aplicada": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/templates_labels_cabeca_aplicada.json",
+    "cauda_longa_pendente": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/cauda_longa_pendente.json",
+    "cauda_longa_rotulos_atuais": "/srv/refator/trabalho_tcc_deep/resumo_experimentos/classificacao/template_250000/agressivo/taxonomia_v1/cauda_longa_rotulos_atuais.json"
+  }
+}

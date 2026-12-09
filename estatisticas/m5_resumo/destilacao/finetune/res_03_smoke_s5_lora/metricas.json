@@ -1,0 +1,72 @@
+{
+  "ponto": "RES-03",
+  "modelo": "maritaca-ai/S5-nano",
+  "adaptador": "/workspace/saidas/res_03_smoke_s5_lora/melhor_adaptador",
+  "n_avaliados": 100,
+  "metricas": {
+    "n_docs": 100,
+    "rouge1": 0.7339,
+    "rouge2": 0.5699,
+    "rougeL": 0.649,
+    "cosseno_tfidf": 0.5884,
+    "ancoragem_precisao_global": 0.9643,
+    "ancoragem_precisao_com_nums": 0.9536,
+    "taxa_alucinacao_numerica": 0.0464,
+    "ancoragem_recall_ref": 0.8498,
+    "n_docs_com_nums_pred": 77,
+    "n_docs_com_nums_ref": 72,
+    "dispositivo_acuracia": 0.8621,
+    "dispositivo_f1_macro": 0.8449,
+    "dispositivo_suporte": 58,
+    "compressao_media": 0.1943,
+    "len_chars_pred_media": 323.8,
+    "len_chars_ref_media": 337.1,
+    "palavras_pred_media": 48.5,
+    "palavras_ref_media": 50.7,
+    "taxa_paragrafo_unico": 1.0,
+    "taxa_vazamento_think": 0.0,
+    "taxa_markdown": 0.0,
+    "taxa_repeticao_trigram": 0.0,
+    "taxa_corte_abrupto": 0.02
+  },
+  "desempenho": {
+    "docs_truncados_head_tail": 30,
+    "duracao_total_s": 168.033,
+    "tokens_gerados_total": 10268,
+    "tokens_por_s": 61.11,
+    "docs_por_s": 0.6,
+    "latencia": {
+      "n": 100,
+      "media_ms": 1679.84,
+      "p50_ms": 1709.62,
+      "p90_ms": 1969.09,
+      "p99_ms": 2348.62
+    },
+    "vram": {
+      "disponivel": 1.0,
+      "alocada_mb": 8891.12,
+      "pico_mb": 17655.59,
+      "reservada_mb": 37258.0
+    }
+  },
+  "ambiente": {
+    "host": "pje-s5nano",
+    "plataforma": "Linux-6.8.0-134-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "gpu": {
+      "cuda": true,
+      "nome": "NVIDIA L40S",
+      "vram_total_mb": 45457.6,
+      "n_gpus": 1
+    },
+    "pacotes": {
+      "torch": "2.8.0+cu128",
+      "transformers": "5.26.0",
+      "peft": "0.22.0",
+      "accelerate": "1.16.0",
+      "numpy": "2.5.5",
+      "safetensors": "0.8.0"
+    },
+    "git_head": ""
+  }
+}
